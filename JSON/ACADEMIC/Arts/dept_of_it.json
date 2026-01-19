@@ -2,7 +2,7 @@
   "title": "Department of Information Technology",
   "bannerCon": "Equipping students with modern IT skills and practical knowledge, to innovate and excel in the digital world.",
   "applyLink": "#",
-  "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
+  "bannerImg": "/images/Kahe/academics/arts-and-science/information-technology/it-banner.png",
   "tabs": [
     {
       "id": "overview",
@@ -49,12 +49,12 @@
           "type": "overview",
           "subTitle": "Overview",
           "contents": "The Department of Information Technology stands as a vibrant hub of innovation, academic excellence, and industry-aligned learning. With a strong commitment to shaping future-ready IT professionals, the department blends cutting-edge curriculum, hands-on lab experience, and real-world problem-solving to prepare students for emerging technologies and global opportunities.Our faculty team comprises highly qualified academicians, industry experts, and research mentors dedicated to nurturing every learner’s potential. We encourage curiosity, creativity, and continuous learning — the values that define the IT profession.",
-          "image": "/images/others/video-07.jpg"
+          "image": "/images/Kahe/academics/arts-and-science/information-technology/overview.webp"
         },
         {
           "type": "vision",
           "subTitle": "Vision",
-          "src": "/images/Kahe/Innerpages/vision.png",
+          "src": "/images/Kahe/icons/academics/vision.svg",
           "content": [
             "To emerge as a leading center for excellence in Information Technology education and innovation, committed to producing ethically responsible, technically skilled, and socially conscious IT professionals who contribute meaningfully to global and local communities."
           ]
@@ -62,7 +62,7 @@
         {
           "type": "mission",
           "subTitle": "Mission",
-          "src": "/images/Kahe/Innerpages/goal.png",
+          "src": "/images/Kahe/icons/academics/mission.svg",
           "content": [
             "To deliver value-based and quality IT education using modern tools and e-learning platforms.",
             "To foster creativity, innovation, and problem-solving abilities through project-based and research-oriented learning.",
@@ -139,7 +139,7 @@
           {
             "key": "ug",
             "title": "B.Sc. Information Technology",
-            "img": "/images/others/health-b-02.png",
+            "img": "/images/Kahe/academics/arts-and-science/information-technology/studentprogrammes.webp",
             "multiItems": [
               {
                 "title": "Programme",
@@ -156,7 +156,7 @@
           {
             "key": "bsc-it",
             "title": "B.Sc. Information Technology",
-            "img": "/images/others/health-b-02.png",
+            "img": "/images/Kahe/academics/arts-and-science/information-technology/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -519,7 +519,7 @@
           "data1": {
             "type": "vision",
             "subTitle": "Value-Added Training & Certifications",
-            "src": "/images/Kahe/Innerpages/vision.png",
+            "src": "/images/Kahe/icons/academics/vision.svg",
             "content": [
               "AWS, Azure, Google Cloud",
               "Python, R, Machine Learning",
@@ -531,7 +531,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Placement",
-            "src": "/images/Kahe/Innerpages/goal.png",
+            "src": "/images/Kahe/icons/academics/mission.svg",
             "content": [
               "Students placed in: TCS, Wipro, Infosys, Cognizant, HCL, Accenture, Tech Mahindra",
               "Pre-placement training, aptitude guidance",
@@ -543,7 +543,7 @@
           "data1": {
             "type": "mission",
             "subTitle": "Student Achievements",
-            "src": "/images/Kahe/Innerpages/goal.png",
+            "src": "/images/Kahe/icons/academics/mission.svg",
             "content": [
               "Hackathon winners",
               "Internship selections",
@@ -554,7 +554,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Faculty Achievements",
-            "src": "/images/Kahe/Innerpages/goal.png",
+            "src": "/images/Kahe/icons/academics/mission.svg",
             "content": [
               "Research publications",
               "Patents",

@@ -42,7 +42,7 @@
           "src": [
             {
               "id": 1,
-              "src": "/images/Kahe/Innerpages/image-1.jpg",
+              "src": "/images/Kahe/general/downloads/faculty-of-pharmacy.webp",
               "target": "_blank"
             }
           ]
@@ -90,7 +90,7 @@
           "src": [
             {
               "id": 1,
-              "src": "/images/Kahe/Innerpages/image-1.jpg",
+             "src": "/images/Kahe/general/downloads/faculty-of-architecture.webp",
               "target": "_blank"
             }
           ]
@@ -126,7 +126,7 @@
           "src": [
             {
               "id": 1,
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/1.jpg",
+              "src": "/images/Kahe/general/downloads/faculty-of-engineering.webp",
               "alt": "Annual Research Congress - Karpagam Academy - 5"
             }
           ]
@@ -162,7 +162,7 @@
           "src": [
             {
               "id": 1,
-              "src": "/images/Kahe/Innerpages/image-1.jpg"
+               "src": "/images/Kahe/general/downloads/faculty-of-arts-science.webp"
             }
           ]
         }
@@ -220,6 +220,7 @@
             }
           ]
         },
+        
         "annualResearch13": {
           "title": "",
           "content": [
