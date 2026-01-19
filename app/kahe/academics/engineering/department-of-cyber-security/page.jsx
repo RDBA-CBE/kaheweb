@@ -1,4 +1,3 @@
-import DepartmentOfBiotechEng from "@/components/00-Kahe/AcademicsComponents/Engineering/DepartmentOfBiotechEng";
 import DepartmentOfCyberSecurity from "@/components/00-Kahe/AcademicsComponents/Engineering/DepartmentOfCyberSecurity";
 
 export const metadata = {

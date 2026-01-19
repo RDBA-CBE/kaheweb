@@ -21,11 +21,11 @@ const DepartmentOfPharmacy = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'engineering',
-      href: `academics/engineering/`,
+      label: 'Pharmacy',
+      href: `academics/pharmacy/`,
     },
 
-    { label: 'Department of Civil Engineering' },
+    { label: 'Department of Pharmacy' },
   ];
 
   return (

@@ -21,11 +21,11 @@ const DepartmentOfCyberSecurity = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'engineering',
+      label: 'Engineering',
       href: `academics/engineering/`,
     },
 
-    { label: 'Department of Biotechnology' },
+    { label: 'Department of Cyber Security' },
   ];
 
   return (

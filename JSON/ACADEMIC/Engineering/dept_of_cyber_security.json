@@ -227,13 +227,7 @@
     },
     {
       "tab": "Faculty",
-      "slug": "engineering-biotechnology",
-      "basic": {
-        "title": "Faculty",
-        "description": "The Engineering Biotechnology faculty specializes in applying engineering approaches to biological systems, bioprocess development, and sustainable technologies. By integrating quantitative analysis, laboratory innovation, and translational research, the faculty guides students in developing scalable solutions for healthcare, agriculture, and bio-industries.",
-        "src": "/images/Kahe/academics/faculty.webp",
-        "buttonText": "View All Faculty"
-      },
+      "slug": "department-of-cyber-security",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -244,13 +238,20 @@
           "href": "academics/engineering/"
         },
         {
-          "label": "Department of Biotechnology",
-          "href": "/academics/engineering/department-of-biotechnology"
+          "label": "Department of Cyber Security",
+          "href": "/academics/engineering/department-of-cyber-security"
         },
         {
           "label": "Faculty"
         }
       ],
+      "basic": {
+        "title": "Faculty",
+        "description": "The Engineering Biotechnology faculty specializes in applying engineering approaches to biological systems, bioprocess development, and sustainable technologies. By integrating quantitative analysis, laboratory innovation, and translational research, the faculty guides students in developing scalable solutions for healthcare, agriculture, and bio-industries.",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+
       "faculty": [
         {
           "name": "Dr. Roopa Chandrika R",
@@ -397,7 +398,6 @@
         }
       ]
     },
-  
 
     {
       "tab": "Infrastructure",
@@ -485,19 +485,23 @@
         },
         {
           "type": "gallery",
-         "slug": "department-of-cyber-security",
+          "slug": "department-of-cyber-security",
           "breadcrumbItems": [
-            { "label": "Academics", "href": "academics" },
             {
-              "label": "Arts, Science, Commerce and Management",
-              "href": "academics/arts-science-and-humanities/"
+              "label": "Academics",
+              "href": "/academics"
             },
-
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
             {
               "label": "Department of Cyber Security",
-              "href": "/academics/arts-science-and-humanities/department-of-microbiology"
+              "href": "/academics/engineering/department-of-cyber-security"
             },
-            { "label": "Gallery" }
+            {
+              "label": "Infrastructure Gallery"
+            }
           ],
           "images": [
             {
@@ -553,19 +557,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-cyber-security",
-          "breadcrumbItems": [
-            { "label": "Academics", "href": "academics" },
-            {
-              "label": "Arts, Science, Commerce and Management",
-              "href": "academics/arts-science-and-humanities/"
-            },
-
-            {
-              "label": "Department of Cyber Security",
-              "href": "/academics/arts-science-and-humanities/department-of-microbiology"
-            },
-            { "label": "Publications" }
-          ],
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Cyber Security",
+          "href": "/academics/engineering/department-of-cyber-security"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -1928,20 +1936,24 @@
 
     {
       "tab": "Events",
-     "slug": "department-of-cyber-security",
-          "breadcrumbItems": [
-            { "label": "Academics", "href": "academics" },
-            {
-              "label": "Arts, Science, Commerce and Management",
-              "href": "academics/arts-science-and-humanities/"
-            },
-
-            {
-              "label": "Department of Cyber Security",
-              "href": "/academics/arts-science-and-humanities/department-of-microbiology"
-            },
-            { "label": "Events" }
-          ],
+      "slug": "department-of-cyber-security",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Cyber Security",
+          "href": "/academics/engineering/department-of-cyber-security"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "National Conference / Seminar / Symposium",

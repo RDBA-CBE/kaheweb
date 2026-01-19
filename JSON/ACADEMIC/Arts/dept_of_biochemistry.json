@@ -72,28 +72,21 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": [
-              "B.Sc. Biochemistry"
-            ],
+            "items": ["B.Sc. Biochemistry"],
             "type": "programme"
           },
           {
             "key": "pg",
             "title": "Post Graduate Programmes",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": [
-              "M.Sc. Biochemistry (Strength: 30)"
-            ],
+            "items": ["M.Sc. Biochemistry (Strength: 30)"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programmes",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": [
-              "M.Phil Biochemistry",
-              "Ph.D. Biochemistry"
-            ],
+            "items": ["M.Phil Biochemistry", "Ph.D. Biochemistry"],
             "type": "programme"
           }
         ]
@@ -373,6 +366,23 @@
         {
           "type": "gallery",
           "slug": "department-of-biochemistry",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "academics"
+            },
+            {
+              "label": "Arts, Science, Commerce and Management",
+              "href": "academics/arts-science-and-humanities/"
+            },
+            {
+              "label": "Department of Biochemistry",
+              "href": "/academics/arts-science-and-humanities/department-of-biochemistry"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Ultra-Violet-Visible-Spectrometer-150x150.png",
@@ -446,6 +456,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-biochemistry",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Biochemistry",
+          "href": "/academics/arts-science-and-humanities/department-of-biochemistry"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -543,6 +570,23 @@
     {
       "tab": "Events",
       "slug": "department-of-biochemistry",
+       "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Biochemistry",
+          "href": "/academics/arts-science-and-humanities/department-of-biochemistry"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Conference / Workshop / Guest Lecture",

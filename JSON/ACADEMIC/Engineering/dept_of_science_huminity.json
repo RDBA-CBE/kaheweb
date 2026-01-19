@@ -2558,6 +2558,29 @@
                   }
                 ]
               }
+            },
+            {
+              "table": {
+                "content": [
+                  {
+                    "head": [
+                      {
+                        "id": "col1",
+                        "label": "Best Five Publication Archives"
+                      }
+                    ],
+                    "data": [
+                      {
+                        "col1": {
+                          "text": "Best Five Publication Archives",
+                          "url": "https://kahedu.edu.in/academics/engineering/science-and-humanities/publication-archives/",
+                          "target": "_blank"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
             }
           ]
         }
@@ -2590,7 +2613,6 @@
           "multiContent": [
             {
               "title": " Academic Year: 2023-2024",
-              
 
               "table": {
                 "content": [
@@ -2927,25 +2949,22 @@
             },
 
             {
-              
               "table": {
                 "content": [
                   {
                     "head": [
                       {
                         "id": "col1",
-                        "label": ""
+                        "label": "Guest Lecture/Seminar Archives"
                       }
-                     
                     ],
                     "data": [
                       {
                         "col1": {
                           "text": "Guest Lecture/Seminar Archives",
-                          "url":"https://kahedu.edu.in/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
-                          "target":"_blank"
+                          "url": "https://kahedu.edu.in/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
+                          "target": "_blank"
                         }
-                       
                       }
                     ]
                   }

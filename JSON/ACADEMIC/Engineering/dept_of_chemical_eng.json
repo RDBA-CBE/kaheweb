@@ -62,7 +62,7 @@
           {
             "key": "be",
             "title": "B.Tech. Chemical Engineering",
-             "img": "/images/Kahe/academics/engineering/Chemical-Eng/chemicalengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Chemical-Eng/chemicalengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -81,7 +81,7 @@
       "basic": {
         "title": "Faculty",
         "description": "The Department of Chemical Engineering faculty brings expertise in process analysis, material transformation, and sustainable engineering practices. Through outcome-based teaching, research guidance, and industry engagement, the faculty equips students to address complex challenges in chemical processing, energy systems, and emerging technologies.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
@@ -157,6 +157,23 @@
         {
           "type": "gallery",
           "slug": "department-of-chemical-engineering",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Chemical Engineering",
+              "href": "/academics/engineering/department-of-chemical-engineering"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/che4-1-241x180.png",
@@ -195,6 +212,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-chemical-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Chemical Engineering",
+          "href": "/academics/engineering/department-of-chemical-engineering"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -243,6 +277,23 @@
     {
       "tab": "Events",
       "slug": "department-of-chemical-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Chemical Engineering",
+          "href": "/academics/engineering/department-of-chemical-engineering"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "National Conference / Seminar / Symposium",

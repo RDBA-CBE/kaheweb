@@ -60,7 +60,7 @@
           {
             "key": "pg",
             "title": "Post Graduate Programmes",
-             "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
+            "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
             "items": [
               "M.Arch – Advance Design (Strength: 20)",
               "M.Plan – Town and Country Planning (Strength: 20)"
@@ -119,7 +119,7 @@
           {
             "key": "ba-interior-design",
             "title": "B.A. (Hons.) Interior Design",
-             "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
+            "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -163,7 +163,7 @@
           {
             "key": "march",
             "title": "M.Arch – Advance Design",
-             "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
+            "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -195,7 +195,7 @@
           {
             "key": "mplan",
             "title": "M.Plan – Town and Country Planning",
-             "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
+            "img": "/images/Kahe/academics/architecure/architecure-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -238,12 +238,12 @@
           "href": "academics"
         },
         {
-          "label": "Arts, Science, Commerce and Management",
-          "href": "academics/arts-science-and-humanities/"
+          "label": "Faculty of Architecture, Design and Planning",
+          "href": "/academics/architecture/"
         },
         {
           "label": "Department of Architecture",
-          "href": "/academics/arts-science-and-humanities/department-of-architecture"
+          "href": "/academics/architecture/department-of-architecture"
         },
         {
           "label": "Faculty"
@@ -657,6 +657,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-architecture",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Faculty of Architecture, Design and Planning",
+          "href": "/academics/architecture/"
+        },
+        {
+          "label": "Department of Architecture",
+          "href": "/academics/architecture/department-of-architecture"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -699,6 +716,23 @@
     {
       "tab": "Events",
       "slug": "department-of-architecture",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Faculty of Architecture, Design and Planning",
+          "href": "/academics/architecture/"
+        },
+        {
+          "label": "Department of Architecture",
+          "href": "/academics/architecture/department-of-architecture"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Festivals",
@@ -722,17 +756,11 @@
         },
         {
           "title": "Study Tours",
-          "content": [
-            "South India",
-            "North India",
-            "International"
-          ]
+          "content": ["South India", "North India", "International"]
         },
         {
           "title": "Extra Curricular Activities",
-          "content": [
-            "National Association for students of acrchitecture"
-          ]
+          "content": ["National Association for students of acrchitecture"]
         },
         {
           "title": "Webinar",
@@ -760,12 +788,12 @@
           "href": "academics"
         },
         {
-          "label": "Arts, Science, Commerce and Management",
-          "href": "academics/arts-science-and-humanities/"
+          "label": "Faculty of Architecture, Design and Planning",
+          "href": "/academics/architecture/"
         },
         {
           "label": "Department of Architecture",
-          "href": "/academics/arts-science-and-humanities/department-of-architecture"
+          "href": "/academics/architecture/department-of-architecture"
         },
         {
           "label": "Gallery"

@@ -29,9 +29,17 @@ export const subMenu = {
   title: "Academics",
   content: [
     {
+      category: "Academics",
+      link: "/academics/",
+    },
+    {
       category: "Arts, Science, Commerce and Management",
       link: "academics/arts-science-and-humanities/",
       items: [
+        {
+          name: "Overview",
+          link: "/academics/arts-science-and-humanities/",
+        },
         {
           name: "Department of Mathematics",
           link: "/academics/arts-science-and-humanities/department-of-mathematics/",
@@ -100,8 +108,12 @@ export const subMenu = {
     },
     {
       category: "Engineering",
-      link: "academics/engineering/",
+     
       items: [
+        {
+          name: "Overview",
+           link: "/academics/engineering/",
+        },
         {
           name: "Department of Biotechnology",
           link: "/academics/engineering/biotechnology",
@@ -147,18 +159,23 @@ export const subMenu = {
           link: "/academics/engineering/mechanical-sciences-engineering/",
         },
         {
-          category: "Science and Humanities",
+          name: "Science and Humanities",
 
           link: "/academics/engineering/science-and-humanities/",
           item: [
             {
-              name: "Guest Lecture/Seminar Archives",
-              link: "/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
+              name: "Science and Humanities",
+              link: "/academics/engineering/science-and-humanities/",
             },
-            {
-              name: "Publication Archives",
-              link: "/academics/engineering/science-and-humanities/publication-archives/",
-            },
+
+            // {
+            //   name: "Guest Lecture/Seminar Archives",
+            //   link: "/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
+            // },
+            // {
+            //   name: "Publication Archives",
+            //   link: "/academics/engineering/science-and-humanities/publication-archives/",
+            // },
           ],
         },
       ],
@@ -166,37 +183,49 @@ export const subMenu = {
 
     {
       category: "Faculty of Architecture, Design and Planning",
-      link: "/academics/architecture/",
+      
 
-      // items: [
-      //   {
-      //     name: "Department of Architecture",
-      //     link: "/academics/architecture/department-of-architecture/",
-      //   },
-      // ],
+      items: [
+        {
+          name: "Overview",
+          link: "/academics/architecture/",
+        },
+        {
+          name: "Department of Architecture",
+          link: "/academics/architecture/department-of-architecture/",
+        },
+      ],
     },
     {
       category: "Pharmacy",
       link: "/academics/pharmacy/",
 
-      // items: [
-      //   {
-      //     name: "Department of Pharmacy",
-      //     link: "/academics/pharmacy/department-of-pharmacy/",
-      //   },
-      // ],
+      items: [
+         {
+          name: "Overview",
+          link: "/academics/pharmacy/",
+        },
+        {
+          name: "Department of Pharmacy",
+          link: "/academics/pharmacy/department-of-pharmacy/",
+        },
+      ],
     },
 
     {
       category: "Library",
-      link: "/academics/library/",
+      
 
-      // items: [
-      //   {
-      //     name: "KAHE — Learning Management System (LMS)",
-      //     link: "/academics/library/learning-management-system-lms/",
-      //   },
-      // ],
+      items: [
+         {
+          name: "Overview",
+          link: "/academics/library/",
+        },
+        {
+          name: "KAHE — Learning Management System (LMS)",
+          link: "/academics/library/learning-management-system-lms/",
+        },
+      ],
     },
 
     {
@@ -205,12 +234,11 @@ export const subMenu = {
     },
     {
       category: "NEP",
-      link: "/academics/nep/",
-
+     
       items: [
         {
           name: "Overview",
-          link: "/academics/nep/overview/",
+          link: "/academics/nep/",
         },
       ],
     },
@@ -527,7 +555,6 @@ export const Placement = {
 export const OfficeOfInternationalAffairsJson = {
   title: "Office of International Affairs",
   content: [
-    
     {
       category: "Overview",
       link: "/office-of-international-affairs/office-of-international-affairs-overview/",

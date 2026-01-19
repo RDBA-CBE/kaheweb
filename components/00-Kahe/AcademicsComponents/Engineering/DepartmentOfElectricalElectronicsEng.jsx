@@ -21,11 +21,11 @@ const DepartmentOfElectricalElectronicsEng = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'engineering',
+      label: 'Engineering',
       href: `academics/engineering/`,
     },
 
-    { label: 'Department of Civil Engineering' },
+    { label: 'Department of Electrical and Electronics Engineering' },
   ];
 
   return (

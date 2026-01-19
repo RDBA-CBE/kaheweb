@@ -391,6 +391,23 @@
         {
           "type": "gallery",
           "slug": "department-of-electronics-communication-engineering",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Electronics and Communication Engineering",
+              "href": "/academics/engineering/department-of-electronics-communication-engineering"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ECE_1-583x376.jpg",
@@ -438,7 +455,24 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-electronics-and-communication-engineering",
+      "slug": "department-of-electronics-communication-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Electronics and Communication Engineering",
+          "href": "/academics/engineering/department-of-electronics-communication-engineering"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [

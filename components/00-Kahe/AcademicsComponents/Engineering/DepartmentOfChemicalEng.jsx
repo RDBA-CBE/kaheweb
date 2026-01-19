@@ -21,7 +21,7 @@ const DepartmentOfchemEng = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'engineering',
+      label: 'Engineering',
       href: `academics/engineering/`,
     },
 

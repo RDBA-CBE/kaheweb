@@ -21,7 +21,7 @@ const DepartmentOfArchitecture = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'Architecture',
+      label: 'Faculty of Architecture, Design and Planning',
       href: `academics/architecture/`,
     },
 

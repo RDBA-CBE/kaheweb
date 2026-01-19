@@ -593,15 +593,14 @@
           "breadcrumbItems": [
             { "label": "Academics", "href": "academics" },
             {
-              "label": "Arts, Science, Commerce and Management",
-              "href": "academics/arts-science-and-humanities/"
+              "label": "Engineering",
+              "href": "academics/engineering/"
             },
-
             {
               "label": "Department of Computer Science and Engineering",
-              "href": "/academics/arts-science-and-humanities/department-of-computer-science-and-engineering"
+              "href": "/academics/engineering/department-of-computer-science-and-engineering"
             },
-            { "label": "Gallery" }
+            { "label": "Infrastructure Gallery" }
           ],
           "images": [
             {
@@ -659,13 +658,12 @@
       "breadcrumbItems": [
         { "label": "Academics", "href": "academics" },
         {
-          "label": "Arts, Science, Commerce and Management",
-          "href": "academics/arts-science-and-humanities/"
+          "label": "Engineering",
+          "href": "academics/engineering/"
         },
-
         {
           "label": "Department of Computer Science and Engineering",
-          "href": "/academics/arts-science-and-humanities/department-of-computer-science-and-engineering"
+          "href": "/academics/engineering/department-of-computer-science-and-engineering"
         },
         { "label": "Publications" }
       ],
@@ -2034,13 +2032,12 @@
       "breadcrumbItems": [
         { "label": "Academics", "href": "academics" },
         {
-          "label": "Arts, Science, Commerce and Management",
-          "href": "academics/arts-science-and-humanities/"
+          "label": "Engineering",
+          "href": "academics/engineering/"
         },
-
         {
           "label": "Department of Computer Science and Engineering",
-          "href": "/academics/arts-science-and-humanities/department-of-computer-science-and-engineering"
+          "href": "/academics/engineering/department-of-computer-science-and-engineering"
         },
         { "label": "Events" }
       ],

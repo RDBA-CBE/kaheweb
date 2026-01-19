@@ -1,31 +1,31 @@
-'use client';
+"use client";
 
-import BreadCrumb from '@/components/00-Kahe/common-components/BreadCrumb';
+import BreadCrumb from "@/components/00-Kahe/common-components/BreadCrumb";
 // import MenuData from "@/data/kahe/MegaMenu.json";
 // import BreadcrumbImage from "../../../../../public/images/Kahe/breadcrumb/banner-inner1.jpg";
 // import CourseData from "../../../../../data/course-details/courseData.json";
-import TabInnerSection from '@/components/00-Kahe/Components/TabInnerSection';
-import { subMenu } from '@/JSON/ACADEMIC/Overview';
+import TabInnerSection from "@/components/00-Kahe/Components/TabInnerSection";
+import { subMenu } from "@/JSON/ACADEMIC/Overview";
 import data from "@/JSON/ACADEMIC/Engineering/dept_of_science_huminity.json";
-import InnerBanner from '@/components/00-Kahe/common-components/InnerBanner';
-import Sidebar from '../../common-components/Sidebar';
-import { base } from '@/utils/constant.util';
-import Sidebar2 from '../../common-components/Sidebar2';
-import { Provider } from 'react-redux';
-import Context from '@/context/Context';
-import Store from '@/redux/store';
+import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
+import Sidebar from "../../common-components/Sidebar";
+import { base } from "@/utils/constant.util";
+import Sidebar2 from "../../common-components/Sidebar2";
+import { Provider } from "react-redux";
+import Context from "@/context/Context";
+import Store from "@/redux/store";
 
-console.log('data', data);
+console.log("data", data);
 
 const DepartmentOfScienceHumanities = () => {
   const breadcrumbItems = [
-    { label: 'Academics', href: `academics` },
+    { label: "Academics", href: `academics` },
     {
-      label: 'Engineering',
+      label: "Engineering",
       href: `academics/engineering/`,
     },
 
-    { label: 'Department of Mechanical Engineering' },
+    { label: "Department of Science And Humanities" },
   ];
 
   return (
@@ -35,10 +35,10 @@ const DepartmentOfScienceHumanities = () => {
           <InnerBanner data={data} />
           <BreadCrumb items={breadcrumbItems} />
 
-          <main className='d-flex pt-5 px-0 mx-0'>
-            <div className='rbt-course-details-area w-100'>
-              <div className='row mx-0 px-0'>
-                <div className='col-lg-12 px-0'>
+          <main className="d-flex pt-5 px-0 mx-0">
+            <div className="rbt-course-details-area w-100">
+              <div className="row mx-0 px-0">
+                <div className="col-lg-12 px-0">
                   <TabInnerSection
                     tabSections={data.tabs}
                     tabContent={data.tabContent}

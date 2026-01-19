@@ -21,11 +21,11 @@ const DepartmentOfArtificialIntelligence = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: "academics" },
     {
-      label: 'Arts, Science, Commerce and Management',
-      href: `academics/arts-science-and-humanities/`,
+      label: 'Engineering',
+      href: `academics/engineering`,
     },
 
-    { label: 'Department of Biochemistry' },
+    { label: 'Department of Artificial Intelligence And Data Science' },
   ];
 
   return (

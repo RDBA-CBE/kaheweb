@@ -57,13 +57,13 @@
             "To give a broad education to the students on recent areas of development through well-established laboratory facilities, collaborative projects with academic research and industrial exposure."
           ]
         },
-                {
+        {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Professional Practice to Improve the Performances Through Ideas and Proposals",
-                
+
                 "caption": "Professor and Head",
                 "content": "Department of civil engineering under Faculty of Engineering in Karpagam Academy of Higher Education, Coimbatore has established a full-fledged Consultancy and testing wing since January 2018 and experts in this section provide consultancy in the area of structural design, guidance related to building construction, Planning, documentation, etc., Local planning authority Coimbatore certified five of our staff members as registered engineers in various categories like Structural Design work, Developer, Geo-Technical Engineering, Registered Engineer, and Construction Engineer. We have been conducting Geotechnical investigation, material, and water sample testing work for many of the Smart City projects proposed by Coimbatore, Tiruppur city Municipal Corporation, Nilgiris Horticulture department, and Kaur Govt. Medical College works. Our Department experts are authorized for issuing Third Party Inspection Certificate to town panchayat road works of Sulur, Vellalore, Kinathukadavu, and Madhukarai. We are also providing the above-mentioned consultancy & testing service to various private construction works like Multistorey buildings, Commercial complex, and Industrial shed.",
                 "src": "/images/Kahe/team-13.png"
@@ -88,7 +88,7 @@
           {
             "key": "pg",
             "title": "Post Graduate Programme",
-           "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "items": ["M.E. Structural Engineering (Strength: 6)"],
             "type": "programme"
           },
@@ -107,7 +107,7 @@
           {
             "key": "be",
             "title": "BE Civil Engineering",
-           "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -187,7 +187,7 @@
           {
             "key": "me",
             "title": "M.E. Water Resources and Environmental Engineering – PT",
-          "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -203,7 +203,7 @@
           {
             "key": "me",
             "title": "Ph.D.Civil Engineering",
-           "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -238,7 +238,7 @@
       "basic": {
         "title": "Faculty",
         "description": "The faculty of the Department of Civil Engineering focuses on building technical competence in planning, design, and sustainable infrastructure development. With an emphasis on practical exposure, field-based learning, and modern construction practices, the faculty prepares students to contribute effectively to society and the built environment.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
@@ -398,7 +398,24 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-chemical-engineering",
+          "slug": "department-of-civil-engineering",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Civil Engineering",
+              "href": "/academics/engineering/department-of-civil-engineering"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ci1-348x460.png",
@@ -451,7 +468,24 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-chemical-engineering",
+      "slug": "department-of-civil-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Civil Engineering",
+          "href": "/academics/engineering/department-of-civil-engineering"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -473,7 +507,24 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-chemical-engineering",
+      "slug": "department-of-civil-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Civil Engineering",
+          "href": "/academics/engineering/department-of-civil-engineering"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Guest Lecture",

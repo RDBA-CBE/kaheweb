@@ -69,27 +69,21 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": [
-              "B.E. Mechanical Engineering (Strength: 120)"
-            ],
+            "items": ["B.E. Mechanical Engineering (Strength: 120)"],
             "type": "programme"
           },
           {
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": [
-              "M.E. CAD / CAM Robotics (Strength: 6)"
-            ],
+            "items": ["M.E. CAD / CAM Robotics (Strength: 6)"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programme",
-           "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": [
-              "Ph.D. in Mechanical Engineering"
-            ],
+            "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
+            "items": ["Ph.D. in Mechanical Engineering"],
             "type": "programme"
           }
         ]
@@ -100,7 +94,7 @@
           {
             "key": "be-ft",
             "title": "BE Mechanical Engineering – FT",
-           "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -132,7 +126,7 @@
           {
             "key": "be-pt",
             "title": "BE Mechanical Engineering – PT",
-           "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -156,7 +150,7 @@
           {
             "key": "me-cad",
             "title": "ME – CAD / CAM Robotics",
-           "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
+            "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -210,13 +204,7 @@
     },
     {
       "tab": "Faculty",
-      "slug": "department-of-mechanical-engineering",
-      "basic": {
-        "title": "Faculty",
-        "description": "The faculty of the Department of Mechanical Engineering focuses on the design, analysis, and manufacturing of mechanical systems. Through practical experimentation, research guidance, and industry-oriented projects, they equip students with the skills to innovate in automotive, thermal, and manufacturing technologies.",
-       "src": "/images/Kahe/academics/faculty.webp",
-        "buttonText": "View All Faculty"
-      },
+      "slug": "mechanical-sciences-engineering",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -228,12 +216,19 @@
         },
         {
           "label": "Department of Mechanical Engineering",
-          "href": "/academics/engineering/department-of-mechanical-engineering"
+          "href": "/academics/engineering/mechanical-sciences-engineering"
         },
         {
           "label": "Faculty"
         }
       ],
+      "basic": {
+        "title": "Faculty",
+        "description": "The faculty of the Department of Mechanical Engineering focuses on the design, analysis, and manufacturing of mechanical systems. Through practical experimentation, research guidance, and industry-oriented projects, they equip students with the skills to innovate in automotive, thermal, and manufacturing technologies.",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+
       "faculty": [
         {
           "name": "Dr.S.Marimuthu",
@@ -503,7 +498,24 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-mechanical-engineering",
+          "slug": "mechanical-sciences-engineering",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Mechanical Engineering",
+              "href": "/academics/engineering/mechanical-sciences-engineering"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/23-756x426.png",
@@ -606,7 +618,24 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-mechanical-engineering",
+      "slug": "mechanical-sciences-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Mechanical Engineering",
+          "href": "/academics/engineering/mechanical-sciences-engineering"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -694,7 +723,24 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-mechanical-engineering",
+      "slug": "mechanical-sciences-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Mechanical Engineering",
+          "href": "/academics/engineering/mechanical-sciences-engineering"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Others",

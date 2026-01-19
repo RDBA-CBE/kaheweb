@@ -117,12 +117,12 @@ const Sidebar2 = ({ subMenu }) => {
   const pathname = usePathname();
   const { sidebar, setSidebar } = useAppContext();
   const [openIndex, setOpenIndex] = useState(null);
+  const [openSubIndex, setOpenSubIndex] = useState({});
 
   const normalize = (path = "") => path.replace(/\/+$/, "");
   const currentPath = normalize(pathname);
 
-  const isActive = (link = "") =>
-    currentPath === normalize(`/kahe${link}`);
+  const isActive = (link = "") => currentPath === normalize(`/kahe${link}`);
 
   const toggleAccordion = (index) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -131,9 +131,21 @@ const Sidebar2 = ({ subMenu }) => {
   /* ✅ AUTO OPEN ACTIVE ACCORDION */
   useEffect(() => {
     subMenu?.content?.forEach((item, index) => {
+      // first level
       if (item.items?.some((sub) => isActive(sub.link))) {
         setOpenIndex(index);
       }
+
+      // second level (Science & Humanities children)
+      item.items?.forEach((sub, subIndex) => {
+        if (sub.item?.some((child) => isActive(child.link))) {
+          setOpenIndex(index); // open parent
+          setOpenSubIndex((p) => ({
+            ...p,
+            [`${index}-${subIndex}`]: true, // open second level
+          }));
+        }
+      });
     });
   }, [currentPath, subMenu]);
 
@@ -155,7 +167,6 @@ const Sidebar2 = ({ subMenu }) => {
         <div className="inner-top">
           <div className="content-item-content in-sidebar">
             <div className="rbt-widget-details has-show-more">
-
               <div className="content">
                 {subMenu?.title && (
                   <h6 className="sidebar-title">{subMenu.title}</h6>
@@ -176,10 +187,7 @@ const Sidebar2 = ({ subMenu }) => {
                   const isOpen = openIndex === index;
 
                   return (
-                    <li
-                      key={index}
-                      className="my-0 py-0 d-flex flex-column"
-                    >
+                    <li key={index} className="my-0 py-0 d-flex flex-column">
                       {/* HEADER */}
                       {hasSubmenu ? (
                         <button
@@ -189,7 +197,7 @@ const Sidebar2 = ({ subMenu }) => {
                           }`}
                           onClick={() => toggleAccordion(index)}
                         >
-                          <span style={{color:"#333"}}>{item.category}</span>
+                          <span style={{ color: "#333" }}>{item.category}</span>
                           <span className="research-acc-icon">
                             <i className="feather-chevron-down" />
                           </span>
@@ -216,22 +224,88 @@ const Sidebar2 = ({ subMenu }) => {
                           style={{ display: isOpen ? "block" : "none" }}
                         >
                           <ul className="ms-2">
-                            {item.items.map((sub, subIndex) => (
-                              <li key={subIndex} className="my-0 py-0">
-                                <span
-                                  className={`d-block px-3 py-4 w-100 ${
-                                    isActive(sub.link) ? "active" : ""
-                                  }`}
+                            {item.items.map((sub, subIndex) => {
+                              const hasSubChild = sub.item?.length > 0;
+                              const subKey = `${index}-${subIndex}`;
+                              const isSubOpen = openSubIndex[subKey];
+
+                              return (
+                                <li
+                                  key={subIndex}
+                                  className="my-0 py-0 d-flex flex-column"
                                 >
-                                  <Link
-                                    href={`/kahe${sub.link}`}
-                                    onClick={() => setSidebar(false)}
-                                  >
-                                    {sub.name}
-                                  </Link>
-                                </span>
-                              </li>
-                            ))}
+                                  {hasSubChild ? (
+                                    <button
+                                      type="button"
+                                      className={`research-acc-header bg-none w-100 px-3 ${
+                                        isSubOpen ? "active" : ""
+                                      }`}
+                                      onClick={() =>
+                                        setOpenSubIndex((p) => ({
+                                          ...p,
+                                          [subKey]: !p[subKey],
+                                        }))
+                                      }
+                                    >
+                                      <span style={{ color: "#333" }}>
+                                        {sub.name}
+                                      </span>
+                                      <span className="research-acc-icon">
+                                        <i className="feather-chevron-down" />
+                                      </span>
+                                    </button>
+                                  ) : (
+                                    <span
+                                      className={`d-block px-3 py-4 w-100 ${
+                                        isActive(sub.link) ? "active" : ""
+                                      }`}
+                                    >
+                                      <Link
+                                        href={`/kahe${sub.link}`}
+                                        onClick={() => setSidebar(false)}
+                                      >
+                                        {sub.name}
+                                      </Link>
+                                    </span>
+                                  )}
+
+                                  {hasSubChild && (
+                                    <div
+                                      className="research-acc-body p-0"
+                                      style={{
+                                        display: isSubOpen ? "block" : "none",
+                                      }}
+                                    >
+                                      <ul className="ms-3">
+                                        {sub.item.map((child, cIndex) => (
+                                          <li
+                                            key={cIndex}
+                                            className="my-0 py-0"
+                                          >
+                                            <span
+                                              className={`d-block px-3 py-3 w-100 ${
+                                                isActive(child.link)
+                                                  ? "active"
+                                                  : ""
+                                              }`}
+                                            >
+                                              <Link
+                                                href={`/kahe${child.link}`}
+                                                onClick={() =>
+                                                  setSidebar(false)
+                                                }
+                                              >
+                                                {child.name}
+                                              </Link>
+                                            </span>
+                                          </li>
+                                        ))}
+                                      </ul>
+                                    </div>
+                                  )}
+                                </li>
+                              );
+                            })}
                           </ul>
                         </div>
                       )}
@@ -239,7 +313,6 @@ const Sidebar2 = ({ subMenu }) => {
                   );
                 })}
               </ul>
-
             </div>
           </div>
         </div>
@@ -249,4 +322,3 @@ const Sidebar2 = ({ subMenu }) => {
 };
 
 export default Sidebar2;
-

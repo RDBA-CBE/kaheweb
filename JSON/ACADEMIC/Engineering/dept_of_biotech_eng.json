@@ -158,7 +158,7 @@
       "basic": {
         "title": "Faculty",
         "description": "The faculty of the Engineering Biotechnology program comprises experienced academicians and research-oriented professionals dedicated to excellence in teaching and innovation. They integrate engineering principles with biological sciences to provide strong theoretical foundations and hands-on training, preparing students for careers in biotechnology, healthcare, research, and industry.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
@@ -376,7 +376,24 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-biochemistry",
+          "slug": "department-of-biotechnology",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Biotechnology",
+              "href": "/academics/engineering/department-of-biotechnology"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs1-350x339.png",
@@ -425,6 +442,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-biotechnology",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Biotechnology",
+          "href": "/academics/engineering/department-of-biotechnology"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -470,6 +504,23 @@
     {
       "tab": "Events",
       "slug": "department-of-biotechnology",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Biotechnology",
+          "href": "/academics/engineering/department-of-biotechnology"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Seminar",
@@ -570,22 +621,22 @@
           "title": "Workshop / Skill based training",
           "content": [
             "Two day skill development program on “Beyond the Label: Uncovering the Technology of your Food” from 25.09.2025 to 26.09.2025.",
-"Online workshop on “Entrepreneurship and Innovation as Career Opportunity” organized on 09.12.2020 in association with IIC KAHE. Guest Speaker: Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
-"Webinar cum hands-on-training: Computational Approaches for Anti-microbial Drug Development on 21.08.2020. Guest Speakers: Sanjeev Kumar Singh, Professor, Department of Bioinformatics, Alagappa University, Karaikudi, and Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
-"Hands-on Training on Homology modeling & Flexible Docking organized on 03.02.2020. Guest Speaker: Dr.T.Sivaraman, Professor, Department of Biotechnology (FASH), KAHE.",
-"Two days skill based training programme was organized from August 26, 2019 to August 27, 2019 on “Micro RNA prediction & protein structure modeling and Chromatographic technique & nanoparticle synthesis”",
-"Two days workshop was conducted from January 07, 2019 to January 08, 2019 on “Computational Genomics, Molecular docking and Biomolecular Visualization Tools”",
-"Two days Hands on training on “Application of bioinformatics tools techniques for Drug Designing & Understanding the key benefits of core biotechniques” was held during September 28, 2018 and September 29, 2018.",
-"Two days National Workshop on “Basic tools & techniques in Biotechnology” was organized during on February 15, 2018 and February 16, 2018.",
-"Three days Hands on training in “Basic Bioinformatics tools and Techniques” was held from December 07, 2017 to December 09, 2017.",
-"Workshop on “Emerging Nanomaterials for Healthcare Applications” was conducted on February 16, 2017."
+            "Online workshop on “Entrepreneurship and Innovation as Career Opportunity” organized on 09.12.2020 in association with IIC KAHE. Guest Speaker: Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
+            "Webinar cum hands-on-training: Computational Approaches for Anti-microbial Drug Development on 21.08.2020. Guest Speakers: Sanjeev Kumar Singh, Professor, Department of Bioinformatics, Alagappa University, Karaikudi, and Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
+            "Hands-on Training on Homology modeling & Flexible Docking organized on 03.02.2020. Guest Speaker: Dr.T.Sivaraman, Professor, Department of Biotechnology (FASH), KAHE.",
+            "Two days skill based training programme was organized from August 26, 2019 to August 27, 2019 on “Micro RNA prediction & protein structure modeling and Chromatographic technique & nanoparticle synthesis”",
+            "Two days workshop was conducted from January 07, 2019 to January 08, 2019 on “Computational Genomics, Molecular docking and Biomolecular Visualization Tools”",
+            "Two days Hands on training on “Application of bioinformatics tools techniques for Drug Designing & Understanding the key benefits of core biotechniques” was held during September 28, 2018 and September 29, 2018.",
+            "Two days National Workshop on “Basic tools & techniques in Biotechnology” was organized during on February 15, 2018 and February 16, 2018.",
+            "Three days Hands on training in “Basic Bioinformatics tools and Techniques” was held from December 07, 2017 to December 09, 2017.",
+            "Workshop on “Emerging Nanomaterials for Healthcare Applications” was conducted on February 16, 2017."
           ]
         },
         {
           "title": "Others",
           "content": [
             "Alumni Talk on “Scope of Clinical Data Management” by our 2019 batch Alumni Mr. Harish Subramanian, Founder of Gene Z Learning LLP, Karur, Tamil Nadu, on 18.12.2025 for the beneficiaries of third year B.Tech Biotechnology students.",
-"Awareness Programme on “World Nature Conservation Day on 28.07.2025"
+            "Awareness Programme on “World Nature Conservation Day on 28.07.2025"
           ]
         }
       ]

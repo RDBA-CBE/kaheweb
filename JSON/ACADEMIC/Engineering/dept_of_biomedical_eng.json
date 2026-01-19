@@ -119,7 +119,7 @@
       "basic": {
         "title": "Faculty",
         "description": "The faculty of the Department of Biomedical Engineering comprises experienced academicians and interdisciplinary researchers committed to excellence in teaching, research, and innovation. They integrate engineering principles with medical and biological sciences to mentor students in developing technologies that advance healthcare, diagnostics, and biomedical applications.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
@@ -307,10 +307,10 @@
             "Centre for Biophotonics and Technology Lab"
           ]
         },
-          {
+        {
           "type": "library",
           "title": "Laboratory Facilities:",
-          "desc":"Department of Biomedical Engineering have well equipped laboratories which are used for academic, research established projects.",
+          "desc": "Department of Biomedical Engineering have well equipped laboratories which are used for academic, research established projects.",
 
           "content": [
             "Department of BME believes in imparting strong practical exposure to students.",
@@ -323,10 +323,69 @@
         {
           "type": "gallery",
           "slug": "department-of-biomedical-engineering",
-           "breadcrumbItems": [
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Engineering",
+              "href": "academics/engineering/"
+            },
+            {
+              "label": "Department of Biomedical Engineering",
+              "href": "/academics/engineering/department-of-biomedical-engineering"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio4-150x150.png",
+              "alt": "b com accounting and finance colleges in tamilnadu"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio5-150x150.png",
+              "alt": "b com finance colleges in tamilnadu"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio3-1-150x150.png",
+              "alt": "Top BCom Professional Accounting Colleges in Coimbatore"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio1-1-150x150.png",
+              "alt": "pharm d colleges in coimbatore fees structure"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab8-150x150.jpg",
+              "alt": "b com finance colleges in tamilnadu"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab7-150x150.jpg",
+              "alt": "b com finance colleges in tamilnadu"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab6-150x150.jpg",
+              "alt": "b com finance colleges in tamilnadu"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab5-150x150.jpg",
+              "alt": "b com finance colleges in tamilnadu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Publications",
+      "slug": "department-of-biomedical-engineering",
+      "title": "Best Five Papers Faculty wise:",
+      "subtitle": "Paper publications by the Faculty Members",
+      "breadcrumbItems": [
         {
           "label": "Academics",
-          "href": "/academics"
+          "href": "academics"
         },
         {
           "label": "Engineering",
@@ -337,51 +396,9 @@
           "href": "/academics/engineering/department-of-biomedical-engineering"
         },
         {
-          "label": "Infrastructure Gallery"
+          "label": "Publications"
         }
       ],
-          "images":[
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio4-150x150.png",
-    "alt": "b com accounting and finance colleges in tamilnadu"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio5-150x150.png",
-    "alt": "b com finance colleges in tamilnadu"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio3-1-150x150.png",
-    "alt": "Top BCom Professional Accounting Colleges in Coimbatore"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/bio1-1-150x150.png",
-    "alt": "pharm d colleges in coimbatore fees structure"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab8-150x150.jpg",
-   "alt": "b com finance colleges in tamilnadu"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab7-150x150.jpg",
-    "alt": "b com finance colleges in tamilnadu"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab6-150x150.jpg",
-    "alt": "b com finance colleges in tamilnadu"
-  },
-  {
-    "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/lab5-150x150.jpg",
-    "alt": "b com finance colleges in tamilnadu"
-  }
-]
-        }
-      ]
-    },
-    {
-      "tab": "Publications",
-      "slug": "department-of-biomedical-engineering",
-      "title": "Best Five Papers Faculty wise:",
-      "subtitle": "Paper publications by the Faculty Members",
       "content": [
         {
           "faculty_name": "Dr. Kamalraj Subramaniam",
@@ -436,113 +453,129 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-biochemistry",
+      "slug": "department-of-biomedical-engineering",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Biomedical Engineering",
+          "href": "/academics/engineering/department-of-biomedical-engineering"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
-       {
-    "title": "Conferences / Seminar / Symposium",
-    "content": [
-      "Seminar on “Smart and systematic strategies for cracking Civil Service exam” on 12.12.2025.",
-      "3rd National Conference on Intelligent Biosystems for Healthcare Analytics on 06.03.2026.",
-      "Seminar on “Application of STFT in Non Stationary Biomedical Signal Processing” on 22.03.2024 by Dr. P. Sivakumar, Professor, Department of Electronics and Communication Engineering, Dr. N.G.P Institute of Technology, Coimbatore.",
-      "5th National Level Technical Fest Medicnik-2024 on 09.02.2024 by Mr. Boopathi Sakthivel, CEO, Prashan Medical Technologies, Coimbatore.",
-      "National Conference on “Intelligent Biosystems for Healthcare Analytics (IBHA’24)” on 02.02.2024 by Dr. Sathish Muthu, MBBS, MS, Ph.D., Orthopedic Surgeon, Assistant Professor, Government Medical College & Hospital, Karur.",
-      "Seminar on “Pros and Cons of Incubation for Startups” on 11.01.2024 by Mrs. Sathya Raja, Founder & CEO, Protowiz Private Limited, Coimbatore.",
-      "Seminar on Opportunities for Engineering Grads in Civil Services on 13.12.2023 by Mr. K.S. Gokul Prasadh, Founder and Director, Noyyal IAS Academy, Coimbatore.",
-      "Seminar on “Intellectual Property for Biomedical Engineers” on 20.11.2023 by Dr. C. Ramkumar, Professor, Department of ECE, Sri Krishna College of Technology, Coimbatore.",
-      "Seminar on “Developing Soft Skills and Personality” on 03.10.2023 by Mr. Mohammed Rafiq M A, Soft Skill Trainer, Coimbatore.",
-      "Seminar on “Innovation and Start up Ecosystem” on 25.08.2023 by Mr. Karthik Rengarajan, Business Development Manager, Bluestone Consultants, Coimbatore.",
-      "Three Days Tech Fest on “Embedded Systems for Biomedical Applications” from 08.08.2023 to 10.08.2023 by Mr. Boopathi Sakthivel, CEO, Prashan Medical Technologies, Coimbatore.",
-      "Seminar on “Overseas Education Opportunities and Challenges” on 19.07.2023 by Mr. Karthik Rengarajan, Institutional Head, Bluestone Overseas Consultants, Coimbatore.",
-      "Seminar on “Opportunities for the Embryonic Startups” on 16.03.2023 by Mr. K. Santhosh Kumar, Accent Techno Soft, Coimbatore.",
-      "Seminar on “Clinical Effectiveness of Plethysmography” on 27.02.2023 by Dr. Smily Jeya Jothi, Assistant Professor, Avinashilingam Institute, Coimbatore.",
-      "4th National Level Technical Symposium Medicnik on 20.02.2023.",
-      "Seminar on “Robotic Assisted Surgery for Brain Stroke” on 16.02.2023 by Mr. Abhijith Yenikekaluva, Skill-Lync, Bangalore.",
-      "Seminar on “Siddha Diet and Nutrition for Healthy Life” on 09.01.2023 by Dr. K. Shanmugam, Consultant, Chendoor Siddham & Varmam Hospital, Coimbatore.",
-      "Seminar on “Guidelines for Bio Startups” on 24.11.2022 by Mr. U. Uma Maheswaran, Spectrum Infotech, Virudhunagar.",
-      "Seminar on “Innovation in Artificial Organs and Implants” on 23.11.2022 by Dr. Ram Kumar C, Dr. N.G.P Institute of Technology, Coimbatore.",
-      "Seminar on Recent Trends in Medical Electronics on Orthopedic Applications on 23.01.2020.",
-      "One Day Seminar on “Telehealth Technology” on 19.02.2020.",
-      "National Level Technical Symposium & Workshop Medicnik 2020 on 12.02.2020.",
-      "Seminar on Healthcare and Hospital Management on 29.01.2020.",
-      "National Level Technical Symposium Medicnik 2019 on 20.02.2019.",
-      "ICMR Sponsored National Seminar on Awareness of Uterine Fibroids from 26.09.2017 to 27.09.2019."
-    ]
-  },
-  {
-    "title": "Skill Development Program",
-    "content": [
-      "Skill training program on “Medical Coding” from 25.08.2025 to 26.08.2025.",
-      "Two Days Skill Development Program on Medical Coding on 29.01.2024 and 30.01.2024 by Mr. Vijay Rajendran, Technical Consultant, BioXplora, Coimbatore."
-    ]
-  },
-  {
-    "title": "Guest Lecture / Webinars",
-    "content": [
-      "Guest Lecture on “Advancements in Image Processing for Biomedical Applications” on 31.03.2023.",
-      "Guest Lecture on “Competitive Exams: Opportunities and Scope” on 04.11.2022.",
-      "Guest Lecture on “Career Guidance and Career Counseling” on 11.10.2022.",
-      "Guest Lecture on “Innovations in Image Processing” on 29.09.2022.",
-      "Guest Lecture on “Novel Characteristics of Biopolymers as Implants” on 29.09.2022.",
-      "Guest Lecture on “Role and Scope of Biomedical Engineers” on 27.09.2022.",
-      "Guest Lecture on “AI Revolution in Healthcare Application” on 26.09.2022.",
-      "Guest Lecture on “Thermography in Biomedical Application” on 22.09.2022.",
-      "Guest Lecture on “Design of Combinational Circuits” on 20.09.2022.",
-      "Guest Lecture on “Bio Innovation and IPR” on 30.08.2022.",
-      "Guest Lecture on “Career Opportunities in Hospital Sector” on 29.08.2022.",
-      "Guest Lecture on “IoT Based Non-Invasive Wearable Vital Parameter Monitoring” on 25.08.2022.",
-      "Webinars conducted during 2020–2019 on healthcare, biometrics, virtual reality, and medical instrumentation."
-    ]
-  },
-  {
-    "title": "Workshops",
-    "content": [
-      "Five-Day Workshop on “Translational Research in Medical Textiles for Healthcare Management” from 05.01.2026 to 09.01.2026.",
-      "One-Day Workshop on “Corporate Edge: Essential Skills for Success” on 19.09.2025.",
-      "Workshop on “Medical Device Design and Development” on 26.06.2023.",
-      "National Level Workshop on “Medical Equipment Troubleshooting and Service” on 11.01.2023.",
-      "Workshops conducted on Biosignal Analysis, 3D Printing, Bio Signal Conditioning, IoT Healthcare Systems, Artificial Neural Networks, and Motion Capturing VFX."
-    ]
-  },
-  {
-    "title": "Professional Development Programme",
-    "content": [
-      "One Week Online National Level Professional Development Programme on “Neuro Rehabilitation and Stroke Management” from 20.11.2023 to 25.11.2023.",
-      "One Week Online National Level Professional Development Programme from 12.12.2022 to 17.12.2022."
-    ]
-  },
-  {
-    "title": "Extension Activity",
-    "content": [
-      "Extension Activity “Women Health Awareness Programme & Camp” on 18.10.2023."
-    ]
-  },
-  {
-    "title": "STTPs",
-    "content": [
-      "AICTE Sponsored One Week Short Term Training Programme on Data Analytics in Biomedical Engineering (Slot I) from 23.11.2020 to 29.11.2020.",
-      "AICTE Sponsored One Week Short Term Training Programme on Data Analytics in Biomedical Engineering (Slot II) from 14.12.2020 to 19.12.2020."
-    ]
-  },
-  {
-    "title": "Seminar",
-    "content": [
-      "Seminar on “Assistive Technologies for Rehabilitation” on 24.12.2025.",
-      "Seminar on “AI in Healthcare” on 19.12.2025.",
-      "Seminar on “A Systematic Roadmap for Cracking the Indian Engineering Service” on 18.12.2025.",
-      "Seminar on “Fluid Behavior in Biology” on 09.12.2025.",
-      "Seminars conducted during 2025 on AI, Healthcare, Wearable Sensors, IOMT, Pharma Research, and Banking Exams."
-    ]
-  },
-  {
-    "title": "Others",
-    "content": [
-      "National Level Technical Fest MEDICNIK-2026 cum Biomedical Project Expo on 06.02.2026.",
-      "Alumni Interaction Session on Data Analytics in Biomedical Engineering on 23.12.2025.",
-      "Faculty Development Program on AI and Robotics from 24.11.2025 to 28.11.2025.",
-      "Orientation Programme for First Year Biomedical Engineering students on 29.07.2025."
-    ]
-  }
-
+        {
+          "title": "Conferences / Seminar / Symposium",
+          "content": [
+            "Seminar on “Smart and systematic strategies for cracking Civil Service exam” on 12.12.2025.",
+            "3rd National Conference on Intelligent Biosystems for Healthcare Analytics on 06.03.2026.",
+            "Seminar on “Application of STFT in Non Stationary Biomedical Signal Processing” on 22.03.2024 by Dr. P. Sivakumar, Professor, Department of Electronics and Communication Engineering, Dr. N.G.P Institute of Technology, Coimbatore.",
+            "5th National Level Technical Fest Medicnik-2024 on 09.02.2024 by Mr. Boopathi Sakthivel, CEO, Prashan Medical Technologies, Coimbatore.",
+            "National Conference on “Intelligent Biosystems for Healthcare Analytics (IBHA’24)” on 02.02.2024 by Dr. Sathish Muthu, MBBS, MS, Ph.D., Orthopedic Surgeon, Assistant Professor, Government Medical College & Hospital, Karur.",
+            "Seminar on “Pros and Cons of Incubation for Startups” on 11.01.2024 by Mrs. Sathya Raja, Founder & CEO, Protowiz Private Limited, Coimbatore.",
+            "Seminar on Opportunities for Engineering Grads in Civil Services on 13.12.2023 by Mr. K.S. Gokul Prasadh, Founder and Director, Noyyal IAS Academy, Coimbatore.",
+            "Seminar on “Intellectual Property for Biomedical Engineers” on 20.11.2023 by Dr. C. Ramkumar, Professor, Department of ECE, Sri Krishna College of Technology, Coimbatore.",
+            "Seminar on “Developing Soft Skills and Personality” on 03.10.2023 by Mr. Mohammed Rafiq M A, Soft Skill Trainer, Coimbatore.",
+            "Seminar on “Innovation and Start up Ecosystem” on 25.08.2023 by Mr. Karthik Rengarajan, Business Development Manager, Bluestone Consultants, Coimbatore.",
+            "Three Days Tech Fest on “Embedded Systems for Biomedical Applications” from 08.08.2023 to 10.08.2023 by Mr. Boopathi Sakthivel, CEO, Prashan Medical Technologies, Coimbatore.",
+            "Seminar on “Overseas Education Opportunities and Challenges” on 19.07.2023 by Mr. Karthik Rengarajan, Institutional Head, Bluestone Overseas Consultants, Coimbatore.",
+            "Seminar on “Opportunities for the Embryonic Startups” on 16.03.2023 by Mr. K. Santhosh Kumar, Accent Techno Soft, Coimbatore.",
+            "Seminar on “Clinical Effectiveness of Plethysmography” on 27.02.2023 by Dr. Smily Jeya Jothi, Assistant Professor, Avinashilingam Institute, Coimbatore.",
+            "4th National Level Technical Symposium Medicnik on 20.02.2023.",
+            "Seminar on “Robotic Assisted Surgery for Brain Stroke” on 16.02.2023 by Mr. Abhijith Yenikekaluva, Skill-Lync, Bangalore.",
+            "Seminar on “Siddha Diet and Nutrition for Healthy Life” on 09.01.2023 by Dr. K. Shanmugam, Consultant, Chendoor Siddham & Varmam Hospital, Coimbatore.",
+            "Seminar on “Guidelines for Bio Startups” on 24.11.2022 by Mr. U. Uma Maheswaran, Spectrum Infotech, Virudhunagar.",
+            "Seminar on “Innovation in Artificial Organs and Implants” on 23.11.2022 by Dr. Ram Kumar C, Dr. N.G.P Institute of Technology, Coimbatore.",
+            "Seminar on Recent Trends in Medical Electronics on Orthopedic Applications on 23.01.2020.",
+            "One Day Seminar on “Telehealth Technology” on 19.02.2020.",
+            "National Level Technical Symposium & Workshop Medicnik 2020 on 12.02.2020.",
+            "Seminar on Healthcare and Hospital Management on 29.01.2020.",
+            "National Level Technical Symposium Medicnik 2019 on 20.02.2019.",
+            "ICMR Sponsored National Seminar on Awareness of Uterine Fibroids from 26.09.2017 to 27.09.2019."
+          ]
+        },
+        {
+          "title": "Skill Development Program",
+          "content": [
+            "Skill training program on “Medical Coding” from 25.08.2025 to 26.08.2025.",
+            "Two Days Skill Development Program on Medical Coding on 29.01.2024 and 30.01.2024 by Mr. Vijay Rajendran, Technical Consultant, BioXplora, Coimbatore."
+          ]
+        },
+        {
+          "title": "Guest Lecture / Webinars",
+          "content": [
+            "Guest Lecture on “Advancements in Image Processing for Biomedical Applications” on 31.03.2023.",
+            "Guest Lecture on “Competitive Exams: Opportunities and Scope” on 04.11.2022.",
+            "Guest Lecture on “Career Guidance and Career Counseling” on 11.10.2022.",
+            "Guest Lecture on “Innovations in Image Processing” on 29.09.2022.",
+            "Guest Lecture on “Novel Characteristics of Biopolymers as Implants” on 29.09.2022.",
+            "Guest Lecture on “Role and Scope of Biomedical Engineers” on 27.09.2022.",
+            "Guest Lecture on “AI Revolution in Healthcare Application” on 26.09.2022.",
+            "Guest Lecture on “Thermography in Biomedical Application” on 22.09.2022.",
+            "Guest Lecture on “Design of Combinational Circuits” on 20.09.2022.",
+            "Guest Lecture on “Bio Innovation and IPR” on 30.08.2022.",
+            "Guest Lecture on “Career Opportunities in Hospital Sector” on 29.08.2022.",
+            "Guest Lecture on “IoT Based Non-Invasive Wearable Vital Parameter Monitoring” on 25.08.2022.",
+            "Webinars conducted during 2020–2019 on healthcare, biometrics, virtual reality, and medical instrumentation."
+          ]
+        },
+        {
+          "title": "Workshops",
+          "content": [
+            "Five-Day Workshop on “Translational Research in Medical Textiles for Healthcare Management” from 05.01.2026 to 09.01.2026.",
+            "One-Day Workshop on “Corporate Edge: Essential Skills for Success” on 19.09.2025.",
+            "Workshop on “Medical Device Design and Development” on 26.06.2023.",
+            "National Level Workshop on “Medical Equipment Troubleshooting and Service” on 11.01.2023.",
+            "Workshops conducted on Biosignal Analysis, 3D Printing, Bio Signal Conditioning, IoT Healthcare Systems, Artificial Neural Networks, and Motion Capturing VFX."
+          ]
+        },
+        {
+          "title": "Professional Development Programme",
+          "content": [
+            "One Week Online National Level Professional Development Programme on “Neuro Rehabilitation and Stroke Management” from 20.11.2023 to 25.11.2023.",
+            "One Week Online National Level Professional Development Programme from 12.12.2022 to 17.12.2022."
+          ]
+        },
+        {
+          "title": "Extension Activity",
+          "content": [
+            "Extension Activity “Women Health Awareness Programme & Camp” on 18.10.2023."
+          ]
+        },
+        {
+          "title": "STTPs",
+          "content": [
+            "AICTE Sponsored One Week Short Term Training Programme on Data Analytics in Biomedical Engineering (Slot I) from 23.11.2020 to 29.11.2020.",
+            "AICTE Sponsored One Week Short Term Training Programme on Data Analytics in Biomedical Engineering (Slot II) from 14.12.2020 to 19.12.2020."
+          ]
+        },
+        {
+          "title": "Seminar",
+          "content": [
+            "Seminar on “Assistive Technologies for Rehabilitation” on 24.12.2025.",
+            "Seminar on “AI in Healthcare” on 19.12.2025.",
+            "Seminar on “A Systematic Roadmap for Cracking the Indian Engineering Service” on 18.12.2025.",
+            "Seminar on “Fluid Behavior in Biology” on 09.12.2025.",
+            "Seminars conducted during 2025 on AI, Healthcare, Wearable Sensors, IOMT, Pharma Research, and Banking Exams."
+          ]
+        },
+        {
+          "title": "Others",
+          "content": [
+            "National Level Technical Fest MEDICNIK-2026 cum Biomedical Project Expo on 06.02.2026.",
+            "Alumni Interaction Session on Data Analytics in Biomedical Engineering on 23.12.2025.",
+            "Faculty Development Program on AI and Robotics from 24.11.2025 to 28.11.2025.",
+            "Orientation Programme for First Year Biomedical Engineering students on 29.07.2025."
+          ]
+        }
       ]
     }
   ]

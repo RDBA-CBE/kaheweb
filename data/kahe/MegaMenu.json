@@ -242,7 +242,7 @@
             },
             {
               "title": "Department of Mechanical Engineering",
-              "link": "/kahe/academics/engineering/department-of-mechanical-engineering/"
+              "link": "/kahe/academics/engineering/mechanical-sciences-engineering/"
             },
             {
               "title": "Supportive Department",
@@ -304,11 +304,11 @@
         {
           "id": 7,
           "title": "Nep",
-          "link": "/kahe/academics/nep/overview",
+          "link": "#",
           "children": [
             {
               "title": "Overview",
-              "link": "/kahe/academics/nep/overview"
+              "link": "/kahe/academics/nep"
             },
             {
               "title": "Professor of Practice",
