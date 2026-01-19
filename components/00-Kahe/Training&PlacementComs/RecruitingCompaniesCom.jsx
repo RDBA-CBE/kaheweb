@@ -6,6 +6,7 @@ import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import Sidebar from "../common-components/Sidebar";
 
 import { FirstLetterUp } from "@/utils/functions.utils";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
@@ -15,9 +16,13 @@ export const metadata = {
 const RecruitingCompaniesCom = () => {
   const Training = data;
 
+   const breadcrumbItems = [
+      { label: "Placements", href: "placement" },{ label: "Key Recruiters" }];
+
   return (
     <>
       <InnerBanner data={Training?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

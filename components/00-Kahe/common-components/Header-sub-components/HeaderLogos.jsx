@@ -65,6 +65,7 @@ const HeaderLogos = ({ gapSpaceBetween, sticky, navigationEnd, container }) => {
                 height={50}
                 priority={true}
                 alt="Education Logo Images"
+                className="naac-img"
               />
             </div>
             <div className=" d-none d-xl-block">

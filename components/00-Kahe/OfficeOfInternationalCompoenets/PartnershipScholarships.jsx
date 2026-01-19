@@ -17,8 +17,9 @@ const PartnershipScholarships = () => {
   const InterAdmin = data;
 
   const breadcrumbItems = [
-    { label: "Research", href: `research` },
-    { label: "Research Publications", href: `publications` },
+    
+     { label: "Office of International Affairs" , href:"office-of-international-affairs"},
+    { label: "Partnerships & Scholarships" },
   ];
 
   return (

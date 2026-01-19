@@ -15,11 +15,12 @@ import SliderContent from "../Components/SliderContent";
 const StudentsExProCom = () => {
   const InterAdmin = data;
 
-  const breadcrumbItems = [
-    { label: "Research", href: `research` },
-    { label: "Research Publications", href: `publications` },
+ const breadcrumbItems = [
+    
+     { label: "Office of International Affairs" , href:"office-of-international-affairs"},
+    { label: "Collaboration And Exchanges", href:"office-of-international-affairs/collaboration-and-exchanges/" },
+    {label:"Students Exchange Program"}
   ];
-
   return (
     <>
       <Provider store={Store}>

@@ -476,7 +476,7 @@
 .sidebar-pg li span.active a {
   font-weight: 600;
   color: #1b5e20;
-  }
+}
 
 .sidebar-pg .research-acc-header {
   background: transparent;
@@ -487,6 +487,12 @@
   .rbt-header .logo a img {
     height: fit-content;
     width: 180px;
+    padding: 5px 0;
+  }
+
+  .naac-img {
+    width: 60px;
+    height: auto;
     padding: 5px 0;
   }
 }
@@ -686,11 +692,12 @@
 }
 
 .lab-item {
-  background: #F4E9E7;
+  background: #f4e9e7;
   border-radius: 12px;
   //   padding: 15px 15px 25px;
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
-  transition: 0.3s ease; color:#000;
+  transition: 0.3s ease;
+  color: #000;
 }
 
 .lab-item:hover {
@@ -2626,7 +2633,7 @@
   gap: 14px;
 }
 
-.kahe-list-item .icon{
+.kahe-list-item .icon {
   width: 25px;
 }
 
@@ -2656,15 +2663,24 @@
   border: 1px solid #e6e4e4;
   border-radius: 20px;
   padding: 30px;
-  transition: background-color 0.4s ease, transform 0.4s ease;
-  background: #F4E9E7;
+  transition:
+    background-color 0.4s ease,
+    transform 0.4s ease;
+  background: #f4e9e7;
   height: 100%; /* allows grid stretch */
   max-height: 280px; /* cap only */
-  overflow: auto; /* scroll if content exceeds */ 
+  overflow: auto; /* scroll if content exceeds */
 }
-.omb-item1:hover {  background: #e0fff1;}
-.omb-item1 h3{color:#000;}
-.omb-item1 a{color: #66170E; text-decoration: underline;}
+.omb-item1:hover {
+  background: #e0fff1;
+}
+.omb-item1 h3 {
+  color: #000;
+}
+.omb-item1 a {
+  color: #66170e;
+  text-decoration: underline;
+}
 .mom .omb-item1 {
   max-height: fit-content;
   background: #e0fff1;
@@ -2810,7 +2826,9 @@
   border-radius: 12px;
   padding: 22px 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
-  transition: background-color 0.4s ease, transform 0.4s ease;
+  transition:
+    background-color 0.4s ease,
+    transform 0.4s ease;
   cursor: pointer;
 }
 
@@ -2908,10 +2926,12 @@
 }
 
 .hospital-overview .item2 {
-  background: #F4E9E7;
+  background: #f4e9e7;
   padding: 10px;
   width: 60%;
-  border-radius: 15px;  color:#000; font-weight: 500;
+  border-radius: 15px;
+  color: #000;
+  font-weight: 500;
 }
 
 .po-list-grid {
@@ -3378,8 +3398,6 @@
   color: #ffffff;
 }
 
-
-
 /* PAGINATION WRAPPER */
 .rbt-dashboard-table .pagination-wrap {
   display: flex;
@@ -3550,7 +3568,7 @@
 }
 
 .ncc-section h2 {
- font-size: 25px;
+  font-size: 25px;
   font-weight: 500;
   color: #000;
 }
@@ -3573,8 +3591,6 @@
   margin-bottom: 6px;
 }
 
-
-
 .ncc-image {
   margin: 12px 0;
 }
@@ -3584,8 +3600,6 @@
   height: auto;
   border-radius: 4px;
 }
-
-
 
 .opac-title {
   font-weight: 600;

@@ -59,7 +59,7 @@ const StickyBreadcrumb = ({
         })}
       </ol>
       {quickLink && (
-        <span className="mobile-menu-bar d-none d-lg-block sidebar">
+        <span className="mobile-menu-bar d-none d-lg-block sidebar" style={{cursor:"pointer"}}>
           <div
             href="#"
             className="hamberger"

@@ -712,10 +712,16 @@
         {
           "id": 3,
           "title": "Partnerships & Scholarships",
-          "link": "/kahe/office-of-international-affairs/partnerships-scholarships/",
+          "link": "#",
           "desc": "Promoting excellence through global partnerships and merit-based scholarships.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg",
           "children": [
+            {
+              "title": "Partnerships & Scholarships",
+              "link": "/kahe/office-of-international-affairs/partnerships-scholarships/",
+              "desc": "Promoting excellence through global partnerships and merit-based scholarships.",
+              "src": "/images/Kahe/menu/office-of-international-affairs.svg"
+            },
             {
               "title": "Bon Voyage Scholarship",
               "link": "/kahe/office-of-international-affairs/bon-voyage-scholarship/",
@@ -731,6 +737,12 @@
           "desc": "Enabling international collaboration and student-faculty mobility programs.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg",
           "children": [
+            {
+              "title": "Overview",
+              "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/",
+              "desc": "Enabling international collaboration and student-faculty mobility programs.",
+              "src": "/images/Kahe/menu/office-of-international-affairs.svg"
+            },
             {
               "title": "Students Exchange Program",
               "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/students-exchange-program/",

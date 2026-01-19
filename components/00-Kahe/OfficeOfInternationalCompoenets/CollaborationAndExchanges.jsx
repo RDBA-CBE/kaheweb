@@ -20,7 +20,12 @@ export const metadata = {
 const CollaborationAndExchanges = (props) => {
   const { table = true } = props;
   const Examination = data;
-  const breadcrumbItems = [{ label: "Research", href: `research` }];
+ 
+   const breadcrumbItems = [
+    
+     { label: "Office of International Affairs" , href:"office-of-international-affairs"},
+    { label: "Collaboration And Exchanges" },
+  ];
 
   return (
     <Provider store={Store}>

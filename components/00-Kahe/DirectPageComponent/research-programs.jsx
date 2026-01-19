@@ -21,7 +21,7 @@ const ResearchPrograms = () => {
   const breadcrumbItems = [
     { label: "Admissions", href: `admissions` },
     { label: "Admission Details", href: `admission-details` },
-    { label: "Post Graduate Programmes", href: `pg-programs` },
+    { label: "Research Programmes", href: `pg-programs` },
   ];
 
   return (

@@ -5,6 +5,7 @@ import data from "../../../JSON/Examination/Form.json";
 import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import Sidebar from "../common-components/Sidebar";
 import IconCard from "../Components/IconCard";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
@@ -13,11 +14,23 @@ export const metadata = {
 
 const FormCom = () => {
   const Examination = data;
+ const breadcrumbItems = [
+    { label: "Home", href: `/` },
+    {
+      label: "Examinations",
+      href: `/examinations/`,
+    },
+    {
+      label: "Forms",
+   
+    },
+  ];
 
 
   return (
     <>
       <InnerBanner data={Examination?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

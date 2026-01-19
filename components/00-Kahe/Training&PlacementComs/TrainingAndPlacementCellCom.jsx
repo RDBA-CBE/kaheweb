@@ -7,6 +7,7 @@ import Sidebar from "../common-components/Sidebar";
 
 import TrainingTabInnerSec from "../Components/TrainingTabInnerSec";
 import ImageLink from "../Components/ImageLink";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
@@ -16,9 +17,12 @@ export const metadata = {
 const TrainingAndPlacementCellCom = () => {
   const Training = data;
 
+  const breadcrumbItems = [  { label: "Placements", href: "placement" },{ label: "Training And Placement Cell" }];
+
   return (
     <>
       <InnerBanner data={Training?.bannerCon} />
+       <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

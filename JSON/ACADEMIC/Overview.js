@@ -386,8 +386,8 @@ export const Admissions = {
   title: "Admissions",
   content: [
     {
-      category: "Study in India",
-      link: "/admissions/study-in-india/",
+      category: "Overview",
+      link: "/admissions/",
     },
     {
       category: "Admission Details",
@@ -423,12 +423,20 @@ export const Admissions = {
       category: "Downloads",
       link: "/admissions/downloads/",
     },
+    {
+      category: "Study in India",
+      link: "/admissions/study-in-india/",
+    },
   ],
 };
 
 export const Research = {
   title: "Research",
   content: [
+     {
+      category: "Overview",
+      link: "/research/",
+    },
     {
       category: "Timeline Presentation",
       link: "/research/timeline-presentation/",
@@ -498,6 +506,10 @@ export const Examinations = {
   title: "Examinations",
   content: [
     {
+      category: "Overview",
+      link: "/examinations/",
+    },
+    {
       category: "ESE",
       link: "/examinations/ese-test/",
     },
@@ -555,8 +567,12 @@ export const OfficeOfInternationalAffairsJson = {
     },
     {
       category: "Partnerships & Scholarships",
-      link: "/office-of-international-affairs/partnerships-scholarships/",
+     
       items: [
+         {
+          name: "Partnerships & Scholarships",
+           link: "/office-of-international-affairs/partnerships-scholarships/",
+        },
         {
           name: "Bon Voyage Scholarship",
           link: "/office-of-international-affairs/bon-voyage-scholarship/",
@@ -599,6 +615,10 @@ export const OfficeOfInternationalAffairsJson = {
 export const CampusLife = {
   title: "Campus Life",
   content: [
+    {
+      category: "Overview",
+      link: "/campus-life",
+    },
     {
       category: "Campus Events",
       link: "/campus-life/campus-events/",

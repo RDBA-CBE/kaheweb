@@ -7,18 +7,22 @@ import Sidebar from "../common-components/Sidebar";
 import ImageLink from "../Components/ImageLink";
 import YoutubeVideoSection from "../Components/YoutubeVideoSection";
 import ImageSlider from "../Components/ImageSlider";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
-  description: "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
+  description:
+    "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
 };
 
 const PlacementCom = () => {
   const Training = data;
+  const breadcrumbItems = [{ label: "Placements" }];
 
   return (
     <>
       <InnerBanner data={Training?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">
@@ -31,14 +35,12 @@ const PlacementCom = () => {
               />
 
               <section className="section-bg1">
-                <ImageSlider data={Training?.recruiters}/>
+                <ImageSlider data={Training?.recruiters} />
               </section>
 
               <section className="section-bg1">
-                 <YoutubeVideoSection data={Training?.testimonials}/>
+                <YoutubeVideoSection data={Training?.testimonials} />
               </section>
-
-             
             </div>
 
             <div className="col-lg-3 px-0 d-none d-lg-block sidebar-pg">

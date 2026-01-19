@@ -33,7 +33,7 @@ const VivaVoceExamination = () => {
         
 
          
-          <section className="section-wid">
+          <section className="section-bg1 section-wid">
             <PaginationTable data={InterAdmin?.StudentsList} />
           </section>
 

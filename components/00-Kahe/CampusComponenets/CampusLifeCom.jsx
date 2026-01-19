@@ -5,6 +5,7 @@ import data from "../../../JSON/campus/campusLife.json";
 import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import Sidebar from "../common-components/Sidebar";
 import ImageLink from "../Components/ImageLink";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
@@ -14,9 +15,13 @@ export const metadata = {
 const CampusLifeCom = () => {
   const Campus = data;
 
+  const breadcrumbItems = [{ label: "Campus Life" }];
+
   return (
     <>
       <InnerBanner data={Campus?.bannerCon} />
+
+        <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

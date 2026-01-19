@@ -11,6 +11,7 @@ import { FirstLetterUp } from "@/utils/functions.utils";
 import { useRouter } from "next/navigation";
 import ImageGrid from "../common-components/ImageGrid";
 import CampusEveIn from "./CAmpusEveIn";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
@@ -20,11 +21,13 @@ export const metadata = {
 const CampusEvents = () => {
   const Campus = data;
   const router = useRouter();
+  const breadcrumbItems = [{ label: "Campus Life" }];
 
 
   return (
     <>
       <InnerBanner data={Campus?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

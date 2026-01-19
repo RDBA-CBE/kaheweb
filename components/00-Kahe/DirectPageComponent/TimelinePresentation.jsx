@@ -13,13 +13,16 @@ import StickyBreadcrumb from "../common-components/StickyNavBan";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
-  description: "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
+  description:
+    "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
 };
 
 const TimelinePresentationPage = (props) => {
   const { table = true } = props;
   const Examination = data;
-  const breadcrumbItems = [{ label: "Research", href: `research` }];
+  const breadcrumbItems = [{ label: "Research", href: `research` },
+    { label: "Timeline Presentation"}
+  ];
 
   return (
     <>
@@ -29,7 +32,7 @@ const TimelinePresentationPage = (props) => {
           <section className="bg-white breadcrumb sticky-top">
             <StickyBreadcrumb items={breadcrumbItems} />
           </section>
-         
+
           <main className="section-wid d-flex section-bg1 ">
             <div className="rbt-course-details-area w-100">
               <div className="row g-5">
@@ -41,8 +44,6 @@ const TimelinePresentationPage = (props) => {
                   )}
                 </div>
                 <Sidebar2 subMenu={Research} />
-
-                
               </div>
             </div>
           </main>

@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { Examinations } from "@/JSON/ACADEMIC/Overview";
 import data from "../../../JSON/Examination/EseArchive.json";
@@ -7,36 +7,37 @@ import Sidebar from "../common-components/Sidebar";
 
 import TableCom from "../Components/TableCom";
 import Commitee from "../Components/About/Commitee";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed University",
-  description: "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
+  description:
+    "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
 };
 
-const EseArchives = (props) => {
-  const {table = true}=props
-  const Examination = data;
+const EseArchives = () => {
+  const breadcrumbItems = [
+    { label: "Home", href: "/" },
 
+    { label: "Examination", href: "/examinations" },
+    { label: "ESE Archives", href: "/academic/examination/ese-archives" },
+  ];
+  const Examination = data;
 
   return (
     <>
-      <InnerBanner data={table?Examination?.bannerCon:Examination?.examinations?.bannerCon} />
+      <InnerBanner data={Examination?.bannerCon} />
+
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">
           <div className="row g-5">
             <div className="col-lg-9">
-              {table?
               <>
-              <TableCom data={Examination?.examiNotify} />
-              <TableCom data={Examination?.examTimeTable} />
-             
-
+                <TableCom data={Examination?.examiNotify} />
+                <TableCom data={Examination?.examTimeTable} />
               </>
-
-              :
-              <Commitee data={Examination?.examinations} />
-}
             </div>
 
             <div className="col-lg-3 px-0 d-none d-lg-block sidebar-pg">

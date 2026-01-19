@@ -2,13 +2,11 @@
 
 import InnerBanner from "../common-components/InnerBanner";
 import data from "../../../JSON/Research/ExaminationReforms.json";
-import StickyBreadcrumb from "../common-components/StickyNavBan";
-import { Provider } from "react-redux";
-import Context from "@/context/Context";
-import Store from "@/redux/store";
-import Sidebar2 from "../common-components/Sidebar2";
+
 import { Examinations } from "@/JSON/ACADEMIC/Overview";
 import ContentCard from "../Components/ContentCard";
+import Breadcrumb from "../common-components/BreadCrumb";
+import Sidebar from "../common-components/Sidebar";
 
 const ExaminationReforms = () => {
   const research = data;
@@ -28,20 +26,31 @@ const ExaminationReforms = () => {
 
   return (
     <>
-      <Provider store={Store}>
-        <Context>
-          <InnerBanner data={research?.bannerCon} />
-          <section className="bg-white breadcrumb sticky-top">
-            <StickyBreadcrumb items={breadcrumbItems} />
-          </section>
+      <InnerBanner data={research?.bannerCon} />
 
-          <section className="section-wid section-bg1 sta-commitee">
-            <ContentCard data={research?.fundedResearch} />
-          </section>
+      <Breadcrumb items={breadcrumbItems} />
 
-          <Sidebar2 subMenu={Examinations} />
-        </Context>
-      </Provider>
+      <main className="section-wid d-flex section-bg1 ">
+        <div className="rbt-course-details-area w-100">
+          <div className="row g-5">
+            <div className="col-lg-9">
+              <section className="sta-commitee">
+                <ContentCard data={research?.fundedResearch} />
+              </section>
+            </div>
+
+            <div className="col-lg-3 px-0 d-none d-lg-block sidebar-pg">
+              <div className="course-sidebar sticky-top">
+                <div className="inner">
+                  <div className="content-item-content">
+                    <Sidebar subMenu={Examinations} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
     </>
   );
 };
