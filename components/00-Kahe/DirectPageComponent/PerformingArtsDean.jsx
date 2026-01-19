@@ -33,7 +33,7 @@ const PerformingArtsDean = (props) => {
       label: "Academics",
       href: `/academics/`,
     },
-    { label: "Arts, Science, Commerce and Management", href: `` },
+    { label: "Dean-Performing Arts" },
   ];
 
   const missionData = [
@@ -74,7 +74,11 @@ const PerformingArtsDean = (props) => {
           </section>
 
           <div className="section-wid ">
-            <ImageLink data={InterAdmin?.PerformingArtsDean} firstParaLimit={9999} firstParaSplit={9999} />
+            <ImageLink
+              data={InterAdmin?.PerformingArtsDean}
+              firstParaLimit={9999}
+              firstParaSplit={9999}
+            />
           </div>
           <section className="bg-lgreen section-bg1">
             <Mission title="Accomplishments" missionItems={missionData} />
@@ -101,7 +105,7 @@ const PerformingArtsDean = (props) => {
 
           <section className="section-wid ">
             <div className="decor-ti">
-            Research Responsibilities – Board Member
+              Research Responsibilities – Board Member
             </div>
 
             <ImageCard2

@@ -108,11 +108,11 @@ export const subMenu = {
     },
     {
       category: "Engineering",
-     
+
       items: [
         {
           name: "Overview",
-           link: "/academics/engineering/",
+          link: "/academics/engineering/",
         },
         {
           name: "Department of Biotechnology",
@@ -183,7 +183,6 @@ export const subMenu = {
 
     {
       category: "Faculty of Architecture, Design and Planning",
-      
 
       items: [
         {
@@ -201,7 +200,7 @@ export const subMenu = {
       link: "/academics/pharmacy/",
 
       items: [
-         {
+        {
           name: "Overview",
           link: "/academics/pharmacy/",
         },
@@ -214,10 +213,9 @@ export const subMenu = {
 
     {
       category: "Library",
-      
-
+      link: "/academics/library/",
       items: [
-         {
+        {
           name: "Overview",
           link: "/academics/library/",
         },
@@ -234,13 +232,7 @@ export const subMenu = {
     },
     {
       category: "NEP",
-     
-      items: [
-        {
-          name: "Overview",
-          link: "/academics/nep/",
-        },
-      ],
+      link: "/academics/nep/",
     },
     {
       category: "Regulations",
@@ -248,9 +240,12 @@ export const subMenu = {
     },
     {
       category: "Dean-Performing Arts",
-      link: "/academics/dean-performing-arts/",
 
       items: [
+        {
+          name: "Overview",
+          link: "/academics/dean-performing-arts",
+        },
         {
           name: "Faculty of Performing Arts",
           link: "/academics/dean-performing-arts/faculty-of-performing-arts/",
@@ -260,9 +255,8 @@ export const subMenu = {
 
     {
       category: "Discipline",
-      link: "/academics/reports/",
+      link: "/academics/discipline/",
     },
-    { name: "Discipline", link: "/academics/discipline/" },
   ],
 };
 

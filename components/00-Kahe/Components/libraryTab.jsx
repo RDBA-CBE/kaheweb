@@ -35,25 +35,25 @@ const LibraryTab = ({ tabSections, tabContent }) => {
     <>
       <div className="course-details-content tab-in ">
         <div
-          className="section-wid rbt-inner-onepage-navigation sticky-top"
+          className=" rbt-inner-onepage-navigation sticky-top"
           id="Library"
         >
           <TabMenu sections={tabSections} />
         </div>
-        <section className=" section-bg1" id="Library">
+        <section className="section-bg1" id="Library">
           <About data={LlbraryContent?.about} />
         </section>
-        <section className="section-wid section-bg1" id="Library">
+        <section className=" section-bg1" id="Library">
           <div className="">
             <h4 className="decor-ti">{"Library Timings & Transaction"}</h4>
           </div>
 
           <ImageCard2 data={LlbraryContent?.timing} />
         </section>
-        <section className="section-wid " id="Library">
+        <section className=" " id="Library">
           <IconCard data={LlbraryContent?.membership} />
         </section>
-        <section className="section-wid" id="Library">
+        <section className="mt-5" id="Library">
           <div className="">
             <h4 className="decor-ti">{"Classification System"}</h4>
           </div>
@@ -70,10 +70,10 @@ const LibraryTab = ({ tabSections, tabContent }) => {
           />
         </div>
 
-        <div className="section-bg1 section-wid" id="Library">
+        <div className="section-bg1 " id="Library">
           <ListStyle data={LlbraryContent?.NscCommittees} />
         </div>
-        <section className="section-wid section-bg1" id="Library">
+        <section className="section-bg1 " id="Library">
           <IconCard data={LlbraryContent?.PeriodicalSection} />
         </section>
 
@@ -86,7 +86,7 @@ const LibraryTab = ({ tabSections, tabContent }) => {
           />
         </div>
 
-        <section className="container section-bg1" id="Library">
+        <section className=" section-bg1" id="Library">
           <div className="row">
             <div className="">
               <div className="card library-card shadow-sm border-0">
@@ -150,7 +150,7 @@ const LibraryTab = ({ tabSections, tabContent }) => {
             </div>
           </div>
         </section>
-        <section className="section-wid " id="Library">
+        <section className="" id="Library">
           <div className="">
             <h4 className="decor-ti">{"E-Library"}</h4>
           </div>
@@ -159,7 +159,7 @@ const LibraryTab = ({ tabSections, tabContent }) => {
         </section>
         {/* <section className="section-wid "> */}
         <div
-          className="section-wid rbt-instructor  intructor-wrapper section-bg1"
+          className=" rbt-instructor  intructor-wrapper section-bg1"
           id="e_resources"
         >
           {/* {e_source && */}
@@ -168,7 +168,7 @@ const LibraryTab = ({ tabSections, tabContent }) => {
         </div>
 
         <div
-          className="section-wid rbt-instructor  intructor-wrapper section-bg1"
+          className="rbt-instructor  intructor-wrapper section-bg1"
           id="Newsletter"
         >
           {/* {e_source && */}

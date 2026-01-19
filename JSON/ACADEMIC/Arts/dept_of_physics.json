@@ -155,28 +155,21 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
-            "items": [
-              "B.Sc. Physics"
-            ],
+            "items": ["B.Sc. Physics"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Post Programme",
-             "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
-            "items": [
-              "M.Sc. Physics (Strength: 60)"
-            ],
+            "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
+            "items": ["M.Sc. Physics (Strength: 60)"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programmes",
-             "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
-            "items": [
-              "M.Phil in Physics",
-              "Ph.D. in Physics"
-            ],
+            "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
+            "items": ["M.Phil in Physics", "Ph.D. in Physics"],
             "type": "programme"
           }
         ]
@@ -187,7 +180,7 @@
           {
             "key": "bsc-physics",
             "title": "B.Sc. Physics",
-              "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -282,12 +275,12 @@
           "href": "/academics"
         },
         {
-          "label": "Engineering",
-          "href": "academics/engineering/"
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
         },
         {
-          "label": "Department of Biotechnology",
-          "href": "/academics/engineering/department-of-physics"
+          "label": "Department of Physics",
+          "href": "/academics/arts-science-and-humanities/department-of-physics"
         },
         {
           "label": "Faculty"
@@ -457,13 +450,28 @@
         {
           "type": "library",
           "title": "Department Library",
-          "content": [
-            "Department library: 135 Books"
-          ]
+          "content": ["Department library: 135 Books"]
         },
         {
           "type": "gallery",
           "slug": "department-of-physics",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Arts, Science, Commerce and Management",
+              "href": "academics/arts-science-and-humanities/"
+            },
+            {
+              "label": "Department of Physics",
+              "href": "/academics/arts-science-and-humanities/department-of-physics"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Eqiupments1.jpg",
@@ -531,7 +539,24 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-phsics",
+      "slug": "department-of-physics",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Physics",
+          "href": "/academics/arts-science-and-humanities/department-of-physics"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper Publications by the Faculty Members",
       "content": [
@@ -661,6 +686,23 @@
     {
       "tab": "Events",
       "slug": "department-of-physics",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Physics",
+          "href": "/academics/arts-science-and-humanities/department-of-physics"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Events Conducted from January 2020 – October 2025",
@@ -792,139 +834,154 @@
     },
     {
       "tab": "Laboratory",
-      "slug": "department-of-phsics",
+      "slug": "department-of-physics",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Physics",
+          "href": "/academics/arts-science-and-humanities/department-of-physics"
+        },
+        {
+          "label": "Laboratory Gallery"
+        }
+      ],
       "title": "PG laboratory",
       "subtitle": "Paper Publications by the Faculty Members",
       "type": "gallery",
       "images": [
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture1-1.jpg",
-            "alt": "Picture1",
-            "title": "Workspace for the Synthesis of Nanomaterials"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture2-1.jpg",
-            "alt": "Picture2",
-            "title": "Workspace for Research Work"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture3-1.jpg",
-            "alt": "Picture3",
-            "title": "Solar Thermal Device Fabrication in the Research Laboratory"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture4-1.jpg",
-            "alt": "Picture4",
-            "title": "Workspace for the Fabrication of Dye Sensitized Solar Cell and Synthesis of Functional Energy Materials"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture5-1024x576.jpg",
-            "alt": "Picture5",
-            "title": "Zeeman Effect"
-          },
-        
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture6-1.png",
-            "alt": "Picture6",
-            "title": "Thermal Evaporation Unit"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture7.png",
-            "alt": "Picture7",
-            "title": "Ball Milling – Nanomaterial synthesis"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture8-1.png",
-            "alt": "Picture8",
-            "title": "Solar Radiation Monitor and Sunshine Recorder"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture9-1.jpg",
-            "alt": "Picture9",
-            "title": "Indigenous Dip Coating Unit"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture10-1-1024x576.jpg",
-            "alt": "Picture10",
-            "title": "Four-Probe Apparatus"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture11.png",
-            "alt": "Picture11",
-            "title": "Workspace for Wet lab"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture12.png",
-            "alt": "Picture12",
-            "title": "Workspace for Wet lab"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture13.png",
-            "alt": "Picture13",
-            "title": "Four-Probe Apparatus"
-          },
-          {
-            "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture71.png",
-            "alt": "",
-            "title": "Electrochemical Workstation"
-          },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture14.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture51.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture16.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture1.png",
-              "alt": "",
-              "title": "Vacuum Oven, Photocatalytic Reactor (Visible and UV) and Muffle Furnace"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture4-1.png",
-              "alt": "Picture4",
-              "title": "Double Distillation Unit"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture10.png",
-              "alt": "",
-              "title": "ASTRONOMY CLUB"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture5.png",
-              "alt": "",
-              "title": "LCR Meter"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture6-2.png",
-              "alt": "",
-              "title": "Weighing Balance and Pelletizer"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture7-1.png",
-              "alt": "",
-              "title": "UV-Visible Spectrophotometer"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture8-2-1024x576.jpg",
-              "alt": "",
-              "title": "CENTER FOR COMPUTATIONAL PHYSICS"
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture9-2-1024x576.jpg",
-              "alt": "",
-              "title": "CENTER FOR COMPUTATIONAL PHYSICS"
-            }
-          
-        
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture1-1.jpg",
+          "alt": "Picture1",
+          "title": "Workspace for the Synthesis of Nanomaterials"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture2-1.jpg",
+          "alt": "Picture2",
+          "title": "Workspace for Research Work"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture3-1.jpg",
+          "alt": "Picture3",
+          "title": "Solar Thermal Device Fabrication in the Research Laboratory"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture4-1.jpg",
+          "alt": "Picture4",
+          "title": "Workspace for the Fabrication of Dye Sensitized Solar Cell and Synthesis of Functional Energy Materials"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture5-1024x576.jpg",
+          "alt": "Picture5",
+          "title": "Zeeman Effect"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture6-1.png",
+          "alt": "Picture6",
+          "title": "Thermal Evaporation Unit"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture7.png",
+          "alt": "Picture7",
+          "title": "Ball Milling – Nanomaterial synthesis"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture8-1.png",
+          "alt": "Picture8",
+          "title": "Solar Radiation Monitor and Sunshine Recorder"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture9-1.jpg",
+          "alt": "Picture9",
+          "title": "Indigenous Dip Coating Unit"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture10-1-1024x576.jpg",
+          "alt": "Picture10",
+          "title": "Four-Probe Apparatus"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture11.png",
+          "alt": "Picture11",
+          "title": "Workspace for Wet lab"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture12.png",
+          "alt": "Picture12",
+          "title": "Workspace for Wet lab"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture13.png",
+          "alt": "Picture13",
+          "title": "Four-Probe Apparatus"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture71.png",
+          "alt": "",
+          "title": "Electrochemical Workstation"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture14.png",
+          "alt": "",
+          "title": ""
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture51.png",
+          "alt": "",
+          "title": ""
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture16.png",
+          "alt": "",
+          "title": ""
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture1.png",
+          "alt": "",
+          "title": "Vacuum Oven, Photocatalytic Reactor (Visible and UV) and Muffle Furnace"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture4-1.png",
+          "alt": "Picture4",
+          "title": "Double Distillation Unit"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture10.png",
+          "alt": "",
+          "title": "ASTRONOMY CLUB"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture5.png",
+          "alt": "",
+          "title": "LCR Meter"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture6-2.png",
+          "alt": "",
+          "title": "Weighing Balance and Pelletizer"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture7-1.png",
+          "alt": "",
+          "title": "UV-Visible Spectrophotometer"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture8-2-1024x576.jpg",
+          "alt": "",
+          "title": "CENTER FOR COMPUTATIONAL PHYSICS"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture9-2-1024x576.jpg",
+          "alt": "",
+          "title": "CENTER FOR COMPUTATIONAL PHYSICS"
+        }
       ],
       "section1": {
         "items": [
@@ -962,27 +1019,10 @@
             "desc": "Our faculty members have published extensively in high-impact journals, contributing to advancements in materials science, renewable energy, and nanotechnology. The department maintains active collaborations with international research institutions",
             "content": []
           },
-          
+
           {
             "type": "gallery",
-            "slug": "department-of-microbiology",
-            "breadcrumbItems": [
-              {
-                "label": "Academics",
-                "href": "academics"
-              },
-              {
-                "label": "Arts, Science, Commerce and Management",
-                "href": "academics/arts-science-and-humanities/"
-              },
-              {
-                "label": "Department of Microbiology",
-                "href": "/academics/arts-science-and-humanities/department-of-microbiology"
-              },
-              {
-                "label": "Gallery"
-              }
-            ],
+
             "images": [
               {
                 "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Fermentor-1024x576.jpg",

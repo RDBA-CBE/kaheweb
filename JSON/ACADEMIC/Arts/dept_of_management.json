@@ -62,28 +62,21 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
-            "items": [
-              "BBA (Strength: 120)"
-            ],
+            "items": ["BBA (Strength: 120)"],
             "type": "programme"
           },
           {
             "key": "pg",
             "title": "Post Graduate Programme",
-           "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
-            "items": [
-              "MBA (Strength: 120)"
-            ],
+            "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
+            "items": ["MBA (Strength: 120)"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programmes",
-          "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
-            "items": [
-              "M.Phil in Management",
-              "Ph.D. in Management"
-            ],
+            "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
+            "items": ["M.Phil in Management", "Ph.D. in Management"],
             "type": "programme"
           }
         ]
@@ -94,7 +87,7 @@
           {
             "key": "bba",
             "title": "BBA",
-          "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -126,7 +119,7 @@
           {
             "key": "mba",
             "title": "MBA",
-           "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -162,7 +155,7 @@
           {
             "key": "phd",
             "title": "Ph.D. Management",
-           "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/management/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -193,12 +186,6 @@
     {
       "tab": "Faculty",
       "slug": "department-of-management",
-      "basic": {
-        "title": "Faculty",
-        "description": "Our faculty members are the major cause for our sustained capacity to impart vivacious and value-based education for the student community. This platform paves a pathway to our faculty members to progress their knowledge and to carry the observed concepts to the classrooms and laboratories, thus, serving the students in the department",
-        "src": "/images/Kahe/academics/faculty.webp",
-        "buttonText": "View All Faculty"
-      },
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -216,6 +203,13 @@
           "label": "Faculty"
         }
       ],
+      "basic": {
+        "title": "Faculty",
+        "description": "Our faculty members are the major cause for our sustained capacity to impart vivacious and value-based education for the student community. This platform paves a pathway to our faculty members to progress their knowledge and to carry the observed concepts to the classrooms and laboratories, thus, serving the students in the department",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+
       "faculty": [
         {
           "name": "Dr. R. Manju Shree",
@@ -436,10 +430,7 @@
         {
           "type": "equipment",
           "title": "IT Infrastructure –Lab Details",
-          "content": [
-            "Name of the Lab: MBA;",
-            " No. of Systems: 73"
-          ]
+          "content": ["Name of the Lab: MBA;", " No. of Systems: 73"]
         },
         {
           "type": "library",
@@ -464,7 +455,24 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-microbiology",
+          "slug": "department-of-management",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "academics"
+            },
+            {
+              "label": "Arts, Science, Commerce and Management",
+              "href": "academics/arts-science-and-humanities/"
+            },
+            {
+              "label": "Department of Management",
+              "href": "/academics/arts-science-and-humanities/department-of-management"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Fermentor-1024x576.jpg",
@@ -591,6 +599,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-management",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Management",
+          "href": "/academics/arts-science-and-humanities/department-of-management"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper Publications by the Faculty Members",
       "content": [
@@ -729,6 +754,23 @@
     {
       "tab": "Events",
       "slug": "department-of-management",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Management",
+          "href": "/academics/arts-science-and-humanities/department-of-management"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "Symposium / Conference",

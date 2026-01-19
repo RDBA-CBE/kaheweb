@@ -117,8 +117,7 @@
               }
             ]
           }
-        }
-        ,
+        },
         {
           "type": "programcoordinator",
           "items": {
@@ -151,14 +150,14 @@
           {
             "key": "pg",
             "title": "Post Graduate Programmes",
-             "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
             "items": ["M.Com"],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programmes",
-             "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
             "items": ["Ph.D"],
             "type": "programme"
           }
@@ -170,7 +169,7 @@
           {
             "key": "bsc",
             "title": "B.Com.",
-              "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
             "type": "curriculum",
             "items": [
               {
@@ -297,6 +296,31 @@
 
     {
       "tab": "Faculty",
+      "slug": "department-of-commerce",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Commerce",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce"
+        },
+        {
+          "label": "Faculty"
+        }
+      ],
+      "basic": {
+        "title": "Faculty",
+        "description": "The Department of Commerce is led by a team of dedicated, experienced, and research-driven faculty members who bring academic excellence, real-world business insights, and professional expertise into the classroom. Our faculty blend strong subject knowledge with a commitment to effective teaching, ensuring that students gain a balanced understanding of theory, practical applications, and current trends in commerce, finance, and industry. We emphasize outcome-based education, personalized mentoring, and continuous faculty development to enrich the academic experience. Through research guidance, skill training, and value-based instruction, our faculty strive to nurture competent, confident, and industry-ready commerce professionals.",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+
       "faculty": [
         {
           "name": "Dr. V. K. Gopalakrishnan",
@@ -464,7 +488,24 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-biochemistry",
+          "slug": "department-of-commerce",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Arts, Science, Commerce and Management",
+              "href": "academics/arts-science-and-humanities/"
+            },
+            {
+              "label": "Department of Commerce",
+              "href": "/academics/arts-science-and-humanities/department-of-commerce"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Ultra-Violet-Visible-Spectrometer-150x150.png",
@@ -538,6 +579,23 @@
     {
       "tab": "Publications",
       "slug": "department-of-commerce",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Commerce",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
@@ -673,6 +731,23 @@
     {
       "tab": "Events",
       "slug": "department-of-commerce",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Commerce",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce"
+        },
+        {
+          "label": "Events"
+        }
+      ],
       "items": [
         {
           "title": "MoU",

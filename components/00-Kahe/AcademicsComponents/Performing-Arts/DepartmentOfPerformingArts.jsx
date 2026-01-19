@@ -21,11 +21,11 @@ const DepartmentOfPerformingArts = () => {
   const breadcrumbItems = [
     { label: 'Academics', href: `academics` },
     {
-      label: 'Performing-Arts',
-      href: `academics/performing-arts/`,
+      label: 'Dean-Performing Arts',
+      href: `academics/dean-performing-arts/`,
     },
 
-    { label: 'Department of Performing Arts' },
+    { label: 'Faculty of Performing Arts' },
   ];
 
   return (
