@@ -541,13 +541,13 @@ const Footer = () => {
                 &nbsp; Sitemap
               </a>
             </div>
-            <div>© 2019 All Rights Reserved.</div>
+            <div>© 2026 All Rights Reserved.</div>
           </div>
 
           <div className="col-12 col-md-4 mb-2 text-md-end">
             <div>
               Concept By <br className="d-none d-md-block" />{" "}
-              <a className="text-white" href="https://irepute.in/">
+              <a className="text-white" target="_blank" href="https://irepute.in/">
                 Repute
               </a>
             </div>
