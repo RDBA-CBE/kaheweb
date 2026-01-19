@@ -114,7 +114,91 @@
         }
       ]
     },
-    
+    {
+      "tab": "Programme",
+      "programmes": {
+        "title": "Programmes",
+        "content": [
+          {
+            "key": "ug",
+            "title": "B.A. Music",
+            "img": "",
+            "multiItems": [
+              {
+                "title": "Programme",
+                "desc": ""
+              }
+            ],
+            "type": "programme"
+          },
+          {
+            "key": "ug",
+            "title": "M.A. Music",
+            "img": "",
+            "multiItems": [
+              {
+                "title": "Programme",
+                "desc": ""
+              }
+            ],
+            "type": "programme"
+          },
+          {
+            "key": "ug",
+            "title": "Ph.D. in Music",
+            "img": "",
+            "multiItems": [
+              {
+                "title": "Programme",
+                "desc": ""
+              }
+            ],
+            "type": "programme"
+          }
+        ]
+      },
+      "curriculum": {
+        "title": "Curriculum",
+        "content": [
+          {
+            "key": "bsc-ct",
+            "title": "B.A. Music",
+            "img": "",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/B.-A.-Syllabus-Merged.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc-cs-cognitive",
+            "title": "M.A. Music",
+            "img": "",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/M.-A.-Syllabus-Merged.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc-cs-cyber",
+            "title": "Ph.D. in Music",
+            "img": "",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Ph.DRegulations-Syllabus-27.11.25.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "tab": "Events",
       "slug": "department-of-performing-arts",
