@@ -32,7 +32,7 @@ const HeaderLogos = ({ gapSpaceBetween, sticky, navigationEnd, container }) => {
   return (
     <>
       <div
-        className={`rbt-header-wrapper py-2 ${gapSpaceBetween} 
+        className={`rbt-header-wrapper logo-menu py-2 ${gapSpaceBetween} 
         }`}
       >
         <div className={`${container}`}>

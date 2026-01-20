@@ -582,6 +582,13 @@
   display: block !important;
 }
 
+@media (max-width: 1200px) {
+  .logo-menu.rbt-header-wrapper {
+    position: fixed;
+    width: 100%;
+  }
+}
+
 .iitm-footer {
   //   background-color: #2f0f0f;
   font-size: 14px;
