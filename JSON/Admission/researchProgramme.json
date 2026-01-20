@@ -1,6 +1,6 @@
 {
   "bannerCon": {
-    "bannerImg": "/images/Kahe/research/researchprogramme-banner.webp",
+    "bannerImg": "/images/Kahe/admissions/ph.dprogrammes-banner.png",
     "title": "Ph.D Programmes",
     "bannerCon": "Exploring ideas, discovering solutions, and shaping the future through research.",
     "applyLink": "/"
@@ -14,47 +14,47 @@
         "title": "Faculty of Arts, Science, Commerce and Management",
         "items1": [
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/1.webp",
             "content": "Biochemistry"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/2.webp",
             "content": "Biotechnology"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/3.webp",
             "content": "Microbiology"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/4.webp",
             "content": "Chemistry"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/5.webp",
             "content": "Physics"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/6.webp",
             "content": "Mathematics"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+              "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/7.webp",
             "content": "Computer Science"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/8.webp",
             "content": "Commerce"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/9.webp",
             "content": "Management"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/10.webp",
             "content": "Tamil"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/artsandscience/11.webp",
             "content": "English"
           }
         ]
@@ -66,31 +66,31 @@
         "title": "Faculty of Engineering",
         "items": [
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/1.webp",
             "content": "Biotechnology"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/2.webp",
             "content": "Civil Engineering"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/3.webp",
             "content": "Computer Science and Engineering"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/4.webp",
             "content": "Electrical and Electronics Engineering"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/5.webp",
             "content": "Electronics and Communication Engineering"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/6.webp",
             "content": "Mechanical Engineering"
           },
           {
-            "src": "/images/category/image/web-design.jpg",
+             "src": "/images/Kahe/admissions/small-img/phd-programmes/engineering/7.webp",
             "content": "Food Technology"
           }
         ]
@@ -102,7 +102,7 @@
         "title": "Faculty of Pharmacy",
         "items": [
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/pharmacy/1.webp",
             "content": "Pharmacy"
           }
           
@@ -114,7 +114,7 @@
         "title": "Faculty of Performing Arts",
         "items": [
           {
-            "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/performingart/1.webp",
             "content": "Music"
           }
         ]
