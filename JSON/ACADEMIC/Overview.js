@@ -630,6 +630,10 @@ export const CampusLife = {
       link: "/campus-life/yugadya-swachh-bharat-ncc-nss/",
       items: [
         {
+          name: "Overview",
+          link: "/campus-life/yugadya-swachh-bharat-ncc-nss/",
+        },
+        {
           name: "National Cadet Corps",
           link: "/campus-life/yugadya-swachh-bharat-ncc-nss/national-cadet-corps/",
         },

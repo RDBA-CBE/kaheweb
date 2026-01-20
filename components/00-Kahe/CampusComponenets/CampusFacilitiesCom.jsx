@@ -16,6 +16,7 @@ import TableCom from "../Components/TableCom";
 import { FirstLetterUp } from "@/utils/functions.utils";
 import Link from "next/link";
 import AddContentCard from "../Components/AddContentCard";
+import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed to be University",
@@ -24,10 +25,15 @@ export const metadata = {
 
 const CampusFacilitiesCom = () => {
   const Campus = data;
+   const breadcrumbItems = [
+    { label: "Campus Life", href: "campus-life" },
+    { label: "Campus Facilities" },
+  ];
 
   return (
     <>
       <InnerBanner data={Campus?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">

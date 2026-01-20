@@ -15,14 +15,17 @@ import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
   title: "Karpagam Academy of Higher Education - Deemed to be University",
-  description: "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
+  description:
+    "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
 };
 
 const CampusEvents = () => {
   const Campus = data;
   const router = useRouter();
-  const breadcrumbItems = [{ label: "Campus Events" }];
-
+  const breadcrumbItems = [
+    { label: "Campus Life", href:"campus-life" },
+    { label: "Campus Events" },
+  ];
 
   return (
     <>
@@ -33,11 +36,9 @@ const CampusEvents = () => {
         <div className="rbt-course-details-area w-100">
           <div className="row g-5">
             <div className="col-lg-9">
-              {Campus?.galleryItmes?.map((item, i)=>(
-                 <CampusEveIn data={item} key={i}/>
+              {Campus?.galleryItmes?.map((item, i) => (
+                <CampusEveIn data={item} key={i} />
               ))}
-
-              
             </div>
 
             <div className="col-lg-3 px-0 d-none d-lg-block sidebar-pg">

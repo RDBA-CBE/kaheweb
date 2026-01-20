@@ -19,19 +19,19 @@
             "icon":"feather-phone-call",
             "clsname":"justify-content-center fs-1  py-2",
             "text": "9384049305",
-            "url": "tell:9384049305"
+            "url": "tel:9384049305"
           },
           {
             "icon":"feather-phone-call",
             "clsname":"justify-content-center fs-1  py-2",
             "text": "9384049307",
-            "url": "tell:9384049307"
+            "url": "tel:9384049307"
           },
           {
             "icon":"feather-phone-call",
             "clsname":"justify-content-center fs-1  py-2",
             "text": "9384049309",
-            "url": "tell:9384049309"
+            "url": "tel:9384049309"
           }
         ]
       },
@@ -56,7 +56,7 @@
           {
             "icon":"feather-phone-call",
             "text": "9384049305",
-            "url": "tell:9384049305"
+            "url": "tel:9384049305"
           },
           {
             "icon":"feather-mail",
