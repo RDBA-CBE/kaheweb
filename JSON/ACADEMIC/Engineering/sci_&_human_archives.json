@@ -1,0 +1,851 @@
+{
+  "PublicationsArchives": {
+    "bannerCon": {
+      "bannerImg": "/images/Kahe/general/publications-banner.webp",
+      "title": "Publications Archives"
+    },
+    "breadcrumbItems": [
+      {
+        "label": "Academics",
+        "href": "/academics"
+      },
+      {
+        "label": "Engineering",
+        "href": "academics/engineering/"
+      },
+      {
+        "label": "Science And Humanities",
+        "href": "/academics/engineering/science-and-humanities"
+      },
+      {
+        "label": "Publication Archives"
+      }
+    ],
+
+    "tab": "Publications",
+    "slug": "science-and-humanities",
+
+    "title": "Best Five Papers Faculty wise:",
+    "subtitle": "Best Five Publication Archives",
+
+    "content": [
+      {
+        "faculty_name": "Dr.P.T.Hemamalini",
+        "multiContent": [
+          {
+            "contentList": [
+              "Hemamalini, P.T. 2018, Kelvin-Helmholtz instability of superimposed Ferrofluids in the presence of periodic tangential magnetic field.International journal of Mechanical Engineering and Technology . 9:.674-685",
+              "Hemamalini, P.T. Deivanayaki, M. 2017, Viscous dissipation and heat transfer effects in MHD Rayleigh problem. International Journal of Advanced Research. 5:1314 – 1320.",
+              "Deivanayaki, M. and Hemamalini, PT. 2015, Magnetohydrodynamic Rayleigh Problem in a Porous Plate, International Journal of Science and Research . 4(4) : 1601-1604.",
+              "Deivanayaki, M. and Hemamalini, PT. 2017, Effects of Mass and Chemical Reaction in Magnetohydrodynamic Rayleigh Problem.International Journal of Advanced Scientific and Technical Research.1(7) :214-226.",
+              "Deivanayaki, M. and Hemamalini, PT. 2017, Viscous Dissipation and Heat Transfer Effects in MHD Rayleigh Problem.International Journal of advanced research. 5(2) :1314-1320."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr.C.Selvamani",
+        "multiContent": [
+          {
+            "contentList": [
+              "C.Loganathan,C.Selvamani 2 (2008).Global Extension of Solutions of Controllability of Functional Integro-differential Equations in Banach Space in Global Journal of Applied Mathematics & Mathematical sciences , 83 – 94.",
+              "C.Loganathan,C.Selvamani. 5 (2009) Controllability of Semilinear Nonlocal Functional Differential Equation in Banach Spaces in International Review of Pure and Applied Mathematics, 29 – 36.",
+              "M Raju and C Selvamani.  1964 (2021) 022020, Fixed Solutions of Second Order Nonlinear Difference Equations in Journal of Physics: Conference Series.",
+              "C.Selvamani, C.Loganathan. 1964 (2021) 022008, Nonlocal Problems For Controllability of Functional Differential Equation in Journal Of Physics: Conference Series."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. M.Deivanayaki",
+        "multiContent": [
+          {
+            "contentList": [
+              "Deivanayaki, M. and Hemamalini, PT. (2013) Magnetohydrodynamic Rayleigh Problem with Hall Effect and Rotation, International Journal of Engineering.2(12): 3042-3046.",
+              "Deivanayaki, M. and Hemamalini, PT. (2015) Magneto hydrodynamic Rayleigh Problem with Hall Effect and Rotation in the Presence of Heat Transfer, International Journal Of Modern Engineering Research. 5(8): 59-64, 2015.",
+              "Deivanayaki, M. and Hemamalini, PT. (2017) Effects of Mass and Chemical Reaction in Magnetohydrodynamic Rayleigh Problem, International Journal of Advanced Scientific and Technical Research.1(7):214-226.",
+              "Deivanayaki, M. and Jannathbegum, M (2019) The Pulsatile flow of Eyring-Powell Nnofluid with Hall effect through a aporous medium, Journal of Research in Dynamical and control systems, 4(11):1400-1406.",
+              "Deivanayaki, M. and Jannathbegum, M (2019) An Unsteady Pulsatile flow of some MHD Non-Newtonian Nanofluid with Hall Current and Ion slip through a Porous Medium. International Journal of Mechanical and Production Engineering Research and Development, 9(4): 111-118."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr.B.DEEPA",
+        "multiContent": [
+          {
+            "contentList": [
+              "Deepa,B. and K. Kalidass, 2018.An M/M/1/N Queue with Working Breakdowns and Vacations.International Journal of Pure and Applied Mathematics, Volume 119, No. 10, 859-873.",
+              "Deepa,B. and K. Kalidass, 2018.The Markovian Vacation Queues with a Waiting Server and Geometric Abandonments. International Journal of Pure and Applied Mathematics, Volume 118, No. 20, 1903-1910.",
+              "B Deepa, K Kalidass, V Vijayalakshmi, 2021. An M/M/1/N Queue with Working Breakdowns and Vacations-An Approach to Cost Analysis. Journal of Physics: Conference Series ,Volume 1850 (1), 012069.",
+              "K Tamilvanan, B Deepa, R Prakash, RS Kumar, 2021. Intuitionistic fuzzy stability results of additive functional equation by two different approaches. Journal of Physics: Conference Series Volume 1964 (2), 022024.",
+              "V Vijayalakshmi, K Kalidass, B Deepa, 2021  Cost Analysis of M/M/1/N queue with working breakdowns and a two-phase services. Journal of Physics: Conference Series, Volume1850 (1), 012026."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr.V.Vijayalakshmi",
+        "multiContent": [
+          {
+            "contentList": [
+              "V.Vijayalakshmi, K.Kalidass and B.Deepa, Cost Analysis of M/M/1/N queue with working breakdowns and a two-phase service. Journal of Physics: Conference Series 1850 (2021) 012026 IOP Publishing doi:10.1088/1742-6596/1850/1/012026",
+              "B.Deepa, K.Kalidass and V.Vijayalakshmi, An M/M/1/N queue with working breakdowns and vacations-an approach to cost analysis. Journal of Physics: Conference Series 1850 (2021) 012069 IOP Publishing doi:10.1088/1742-6596/1850/1/012069",
+              "V.Vijayalakshmi and K.Kalidass., The single server vacation queue with geometric abandonments and Bernoulli’s feedbacks. International Journal of Engineering and Technology, 7 (2.21) (2018) 172-179.",
+              "V.Vijayalakshmi, K.Kalidass and K.Pavithra, An M/M/1/N queue with working breakdowns and a two phase service. International Journal of Pure and Applied Mathematics,15 (119) (2018) 2285-2297.",
+              "R.Devi, V.Vijayalakshmi and V.Kokilavani, a generalized µ-closed sets in topological spaces, Bulletin of Pure and Applied Sciences, Vol. 26 E (No. 2), 2007, p 217-224."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Mr.B.Arun",
+        "multiContent": [
+          {
+            "contentList": [
+              "Gnanambal Ilango, B.Arun and K.Saravanakumar, Some Properties of Soft alpha–open Sets in Soft Topological Space, IOSR-JM, Vol.9, Issue 6 (Jan 2014), pp20-24.",
+              "Mrudula Ravindran, B. Arun, Gnanambal Ilango, Soft Pre Seperation Axioms and Soft Pre Compact Spaces, Advances in Mathematics: Scientific Journal 9 (2020), no.2, 549–559 ISSN: 1857-8365 (printed); 1857-8438"
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Ms. P. Usha",
+        "multiContent": [
+          {
+            "contentList": [
+              "L. Gowrisankar, J. Ganesh Murali, P. Usha, 2018, Natural Biomaterials for Skin Tissue Engineering: Repair and Regeneration – A Short Review, Asian Journal of pharmaceutical and Clinical Research, 11(11), 16-20.",
+              "L. Gowrisankar, H. Dhanalakshmi, P. Usha, D.Sudha, L. Mary Jency, 2020, Selective recovery of copper from the waste printed circuit boards by anodic dissolution method, AIP Conference Proceedings, 2270, 060004-1-060004-7.",
+              "D.Sudha, L. Mary Jency, P. Usha, H. Dhanalakshmi, L. Gowrisankar. Experimental studies of indoloimidazole derivative as corrosion on mild steel in acidic media, AIP Conference Proceedings, 2270, 050003-1-050003-7."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr.N.Nithya devi",
+        "multiContent": [
+          {
+            "contentList": [
+              "N.Nithya devi, D. Vijayalakshmi, On Achromatic number of Central, Middle and Total graph of Bistar graph and Corona of some graphs and its Complement, International Journal of Pure and Applied Mathematics, Volume 118, No 20, 2018, pp. 213-227.",
+              "N.Nithya devi, D. Vijayalakshmi , On Achromatic Coloring in Transformation Graph G-+- Journal of Physics: Conf. Series, 1139(2018)012042.",
+              "N.Nithya devi, D. Vijayalakshmi , On Achromatic Number of Central graph of Some Graphs, Communications Faculty of Sciences, University of Ankara-Series A1 Mathematics and Statistics, 2019, 68(1), pp. 1265-1275.",
+              "N.Nithya devi, D. Vijayalakshmi, On Achromatic Coloring of Derived graph of Wheel graph families, Journal of Advanced Research in Dynamical & Control Systems, 2020, Vol. 11, Number 12.",
+              "K. Loganathan, N.Nithya devi, P. Boopathi, K. Mohana, T.A. Altahona,.Inquiry of inclined magnetic field effects on walter-B nano fluid flow with heateneration /absorption, IOP Conference Series: Materials Science and Engineering, 872(2020)012097, 2020."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Mr. R. Janagaraj",
+        "multiContent": [
+          {
+            "contentList": [
+              "A. George Maria Selvam, R. Janagaraj and Alaa Hlafta, Bifurcation Behaviour of a Discrete Differential Algebraic Prey – Predator System with Holling Type II Functional Response and Prey Refuge, AIP Conference Proceedings (Scopus & Web of Science –Conference Proceedings Citation Index – CPCI), 2282, 020011, (2020), Pages 1 – 13.",
+              "George. E. Chatzarakis, A. George Maria Selvam, R. Janagaraj and G. N. Miliaras, Oscillation Criteria For A Class Of Nonlinear Discrete Fractional Order Equations With Damping Term, Mathematica Slovaca (Scopus & Web of Science – Science Citation Index Expended – SCIE), Volume 70, Issue 5, (2020), Pages 1165 – 1182.",
+              "A. George Maria Selvam and R. Janagaraj, New Oscillation Criteria for Discrete Fractional Order Forced Nonlinear Equations, IOP Conference Series: Journal of Physics (Scopus & Web of Science – Conference Proceedings Citation Index – CPCI), Volume 1597, 012057, (2020), Pages 1 – 8.",
+              "A. George Maria Selvam, Mary Jacintha and R. Janagaraj, Existence of NonoscillatorySolutions of Nonlinear Neutral Delay Difference Equation of Fractional Order, Advances in Mathematics: Scientific Journal, (Scopus), Volume 9, Issue 7, (2020), Pages 4971 – 4983.",
+              "A. George Maria Selvam, J. Alzabut, R. Janagaraj and H. Adiguzel, Oscillation Analysis for Nonlinear Discrete Fractional Order Delay and Neutral Equations with Forcing Term, Dynamic Systems and Applications (Web of Science – Science Citation Index Expended – SCIE), Volume 29, Issue 2, (2020), Pages 327 – 342."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. K.Shankar",
+        "multiContent": [
+          {
+            "contentList": [
+              "Prabhu, A. Shankar, K. Muthukrishnan P. 2016. Electrochemical Studies of Biosynthesized Silver Nanoparticles by using Setaria verticillata Plant. Journal of Advanced Chemical Sciences. 302-304.",
+              "Prabhu, A. Shankar, K. Muthukrishnan P. 2016. An Investigation on the Cytotoxicity and Apoptotic Effect of Biologically Synthesized Silver Nanoparticles on MCF-7 and A549 Cell Lines using Weed Setaria Verticillata L. Indo American Journal Of Pharmaceutical Sciences 3 (1): 37-43.",
+              "Muthukrishnan,P. Prakash, P. Ilayaraja, M. Jeyaprabha, B. Shankar, K. 2015. Effect of Acidified Feronia elephantum Leaf Extract on the Corrosion Behavior of Mild Steel. Metallurgical and Materials Transactions B 46 (3): 1448-1460.",
+              "Muthukrishnan, P. Prakash, P. Ilayaraja, M. Jeyaprabha, B. Shankar, K. 2015. Stigmasterol extracted from Ficus hispida leaves as a green inhibitor for the mild steel corrosion in 1 M HCl solution. Arabian Journal of Chemistry. https://doi.org/10.1016/j.arabjc.2015.09.005.",
+              "Prabhu, A. Shankar, K. Muthukrishnan P. 2015. Synthesis and Characterization of Green Metallic Silver Nanoparticles using Aqueous Extract of Setaria Verticillata and Assessing its Antimicrobial Activity. International Journal of Pharma and Bio Sciences 6 (4): 423-429."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. P.Muthukrishnan",
+        "multiContent": [
+          {
+            "contentList": [
+              "Muthukrishnan, P. Jeyaprabha, B. P.Prakash. 2013. Corrosion Inhibition and Adsorption Behavior of Setaria verticillata Leaf Extract in 1M Sulphuric Acid, Journal of Materials Engineering and Performance, 22: 3792-3800.",
+              "Muthukrishnan, P. Saravana Kumar.K. Jeyaprabha, B. Prakash, P. 2014. Anticorrosive Activity of KigeliaPinnata Leaves extract on Mild steel in Acidic Media Metallurgical and Materials Transactions A, 45: 4510 – 4524.",
+              "Muthukrishnan, P. Jeyaprabha, B. Tharmaraj, P. Prakash, P. 2015. The corrosion inhibition of mild steel in acidic media by a new antipyridine derivative Research on Chemical Intermediates, 41: 5961 – 5984.",
+              "Kanagamani, K. Muthukrishnan, P. Ilayaraja, M. Vinothkumar, J. Shankar, K. Kathiresan.A. 2017. Synthesis of Leucaena mediated silver nanoparticles: Assessing their photocatalytic degradation of Cr (VI) and in vitro cytotoxicity against DLA cells, Journal of Photochemistry and Photobiology A: Chemistry, 346: 470-478.",
+              "Kanagamani, K. Muthukrishnan, P. Ilayaraja, M. Shankar, K. Kathiresan.A. 2018. Synthesis, Characterisation and DFT studies of Stigmasterol mediated Silver Nanoparticles and their Anticancer Activity, Journal of Inorganic and Organometallic Polymers and Materials, 28: 702-710."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Mr. M. Kumaresan",
+        "multiContent": [
+          {
+            "contentList": [
+              "G. Tamil Selvan, M. Kumaresan, R. Sivaraj, Israel V.M.V. Enoch, P. MosaeSelvakumar, Isomeric 4-aminoantipyrine derivatives as fluorescent chemosensors of Al3+ ions and their molecular logic behaviour, Sensors and Actuators B: Chemical, 2016, 229, 181-189.",
+              "KumaresanMurugesan ,Vanthana Jeyasingh, SudhaLakshminarayanana, Tamil SelvanGovindaraj, MosaeSelvakumarPaulraj, SelvapalamNarayanan Lakshminarayanan Piramuthu. Electron-deficient tripodal amide based receptor: An exclusive turn-on fluorescent and colorimetric chemo sensor for cyanide ion, SpectrochimicaActaPart A : Molecular and Biomolecular Spectroscopy, 198 (2018)309-314.",
+              "KumaresanMurugesan†, VanthanaJeyasingh, SudhaLakshminarayanan, Narayanan Selvapallam,R.Sivaraj, Israel V.M.V.Enoch,LakshminarayananPiramuthu*†.Simple and Highly Electron deficient based Schiff-base host for Anions: First Turn-on colorimetric bifluride sensor. SpectrochimicaActa Part A : Molecular and Biomolecular Spectroscopy, 209 (2019) 165-169.",
+              "Murugesan Kumaresan, Jeyasingh Vanthana & Selvapalam, Narayanan & Das, Geetha & Piramuthu, Lakshminarayanan. (2020). Aryl- C H and aryl-π•••hole supported selective colourimetric sensing of cyanide. Effect of ‘on- the – ring /off- the-ring’ π•••hole functionality in cyanide selectivity. International Journal of Environmental Analytical Chemistry. 1-10. 10.1080/03067319.2020.1785440.",
+              "KumaresanMurugesan ,VanthanaJeyasingh, Sudha Lakshminarayanana, Selvapalam NarayananLakshminarayananPiramuthu.Traditional hydrogen bonding donors controlled colorimetric selective anion sensing in  tripodal receptors: First-naked-eye detection of cyanide by a tripodal receptor via fluoride displacement assay,   SpectrochimicaActaPart A : Molecular and Biomolecular Spectroscopy, 223 (2019) 117238."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. T. BRINDHA",
+        "multiContent": [
+          {
+            "contentList": [
+              "T. Brindha and J. Mallika, Corrosion protection of mild steel by a new binary  inhibitor system in hydrochloric acid solution, Egyptian Journal of Petroleum, 25(2016) 423.",
+              "T. Brindha and J. Mallika, Adsorption and Corrosion inhibition of Azadirachta indica  Gum with Zn 2+/ Ni 2+ cations on Mild Steel in 1 mol L -1 HCl, Oriental Journal of   Chemistry, 31 (2015) 741.",
+              "M.Malarvizhi and T. Brindha, Corrosion Inhibition of Mild Steel in 1 M HCl Using  Gum Exudates of Azadirachta indica  Advances in Physical Chemistry Volume 2016,Article ID 5987528, 12 pages",
+              "T.Brindha and K.Parimalagandhi, Thermodynamic and Electrochemical Analysis of   Synergistic Corrosion Inhibition Performance of Natural Polysaccharides with Metal  Halides on Mild Steel in Hydrochloric Acid Solution, Journal of Bio- and Tribo-Corrosion (2020) 6:3.",
+              "T.Brindha, R.Rathinam and V.Dheenadayalan, Antibacterial, Antifungal and   Anticorrosion Properties of Green Tea Polyphenols Extracted Using Different   Solvents, Asian Journal of Biological and Life Sciences, Vol 10, Issue 1, Apr 2021"
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. P.Sakthivel",
+        "multiContent": [
+          {
+            "contentList": [
+              "P.Sakthivel, K.Kavirasu, GKD.Prasanna Venkatesan, A.Viloria, 2020. Influence of Ag+ and Mn2+ ions on structural, optical and photoluminescence features of ZnS quantum dots, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,241: 118666.",
+              "I.Devadoss, P.Sakthivel, S.Muthukumaran, N.Sudhakar, 2019. Enhanced blue-light emission on Cd0. 9-x Zn0. 1CrxS (0≤ x≤ 0.05) quantum dots, Ceramics International, 45 (3): 3833-3838.",
+              "P.Sakthivel, S.Muthukumaran, 2018. Structural, photoluminescence and magnetic properties of Mn, Cr dual-doped ZnS quantum dots: Influence of Cr concentration, Journal of Physics and Chemistry of Solids, 120: 183-189.",
+              "P.Sakthivel, S.Muthukumaran, 2018. Influence of Co2+ on electrical and optical behavior of Mn2+-doped ZnS quantum dots, Optics & Laser Technology,103: 109-117.",
+              "P.Sakthivel, S.Muthukumaran, M.Ashokkumar, 2015. Structural, band gap and photoluminescence behaviour of Mn-doped ZnS quantum dots annealed under Ar atmosphere, Journal of Materials Science: Materials in Electronics, 26: 1533 -1542."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. K.KaviRasu",
+        "multiContent": [
+          {
+            "contentList": [
+              "K.Kavi Rasu, S.Moorthy Babu, 2019. Impact of Eu3+ concentration on the fluorescence properties of the LiGd (W0. 5Mo0. 5O4) 2 novel red phosphors, Solid State Sciences, 98: 106028.",
+              "S.Rajkumar, K.Kavi Rasu , K.Vijayarangamuthu, 2019. A type – II MoS2/Zno heterostructure with enhanced photocatalytic activity,  Materials Letters,  243: 183-186.",
+              "K.Kavi Rasu, P.Sakthivel, P.Muthukrishnan, GKD. Prasanna Venkatesan, 2021. Investigation on the structural and optical properties of Mn2+ doped MgS nanoparticles synthesized by hydrothermal method, Optik, 225:165774.",
+              "K.Kavi Rasu, P.Sakthivel,  GKD. PrasannaVenkatesan,2020.  Effect of Pd2+ co-doping on the structural and optical properties of Mn2+: ZnS nanoparticles, Optics & Laser Technology, 130: 106365.",
+              "K.Kavi Rasu, S.Moorthy Babu, K.Vijayarangamuthu, 2020. Synthesis and photoluminescence properties of Sm3+ doped LiGd (WO4)2 phosphors with high color purity, Optical Materials, 102: 109804."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Ms.V.Gokila",
+        "multiContent": [
+          {
+            "contentList": [
+              "Sakthivel. P, Gokila.V, Saranya.V, and Kavi Rasu.K 2021, Infuence of Cu2+ and Sn2+ ions on optical properties of MgS Nanoparticles: A comparative analysis. Journal of Physics.062101"
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Ms.V.Saranya",
+        "multiContent": [
+          {
+            "contentList": [
+              "Sakthivel. P, Gokila.V, Saranya.V, and Kavi Rasu.K 2021, Infuence of Cu2+ and Sn2+ ions on optical properties of MgS Nanoparticles: A comparative analysis. Journal of Physics.062101"
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Mr. D. Ramsingh Prabhu",
+        "multiContent": [
+          {
+            "contentList": [
+              "Ramsingh Prabhu, 2019, Equality in Treating Feminine and Masculine gender in Chetan Bhagat’s Novel, Langlit – An International Peer Reviewed Open Access Journal, 310 – 314. 5.61.",
+              "Ramsingh Prabhu, 2019, A Study on Effects of Undeveloped Super-Ego with Illustration in Selected Novels of Chetan Bhagat, Journal of Interdisciplinary Cycle Research, 1369 – 1378. 6.2.",
+              "Ramsingh Prabhu, 2020, Students’ Culture in Present Educational Scenario with reference of the Novel “Five Point Someone” by Chetan Bhagat, Pune Research World – An International Journal of Interdisciplinary Studies, 3.02.",
+              "Ramsingh Prabhu, 2020, Premarital Sex Has to Be or not to Be in our Society, with Instance of Chetan Bhagat’s Selected Novels, Pune Research World – An International Journal in English, 3.02."
+            ]
+          }
+        ]
+      },
+      {
+        "faculty_name": "Dr. K. JAYA",
+        "multiContent": [
+          {
+            "contentList": [
+              "Jaya, 2017, The Theme of Displacement: A Study of Anita Desai’s Bye- Bye Blackbird, Research Journal of English Language and Literature, 135 – 139, 5.002.",
+              "Jaya, 2019, Cross-Cultural Identity of Second-Generation Immigrants in JumphaLahiri’s The Namesake, Research Journal of English Language and Literature, Research Journal of English Language and Literature, 161 – 163, 6.8992.",
+              "Jaya, 2019, Causes and Effects of Displacement on Bharati Mukherjee – A Diasporic Course, International Journal of Research in Social Sciences, 19 – 23, 5.002."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "EventsArchives": {
+    "bannerCon": {
+      "bannerImg": "/images/Kahe/general/publications-banner.webp",
+      "title": "Guest Lecture/Seminar Archives"
+    },
+    "breadcrumbItems": [
+      {
+        "label": "Academics",
+        "href": "/academics"
+      },
+      {
+        "label": "Engineering",
+        "href": "academics/engineering/"
+      },
+      {
+        "label": "Science And Humanities",
+        "href": "/academics/engineering/science-and-humanities"
+      },
+      {
+        "label": "Guest Lecture/Seminar Archives"
+      }
+    ],
+    "tab": "Guest Lecture/Seminar/Workshop Archives",
+    "slug": "science-and-humanities",
+
+    "items": [
+      {
+        "multiContent": [
+          {
+            "title": "Academic Year: 2021-2022",
+            "table": {
+              "content": [
+                {
+                  "head": [
+                    {
+                      "id": "col1",
+                      "label": "Sl No"
+                    },
+                    {
+                      "id": "col2",
+                      "label": "Event Date"
+                    },
+                    {
+                      "id": "col3",
+                      "label": "Academic Year"
+                    },
+                    {
+                      "id": "col4",
+                      "label": "Title of the Event"
+                    },
+                    {
+                      "id": "col5",
+                      "label": "Programme"
+                    },
+                    {
+                      "id": "col6",
+                      "label": "Resource Person"
+                    },
+                    {
+                      "id": "col7",
+                      "label": "No. of Participants"
+                    }
+                  ],
+                  "data": [
+                    {
+                      "col1": {
+                        "text": "1."
+                      },
+                      "col2": {
+                        "text": "28.02.2022"
+                      },
+                      "col3": {
+                        "text": "2021-2022"
+                      },
+                      "col4": {
+                        "text": "Nature inspired science and Technology"
+                      },
+                      "col5": {
+                        "text": "Guest Lecture"
+                      },
+                      "col6": {
+                        "text": "Dr.Arivuoli Dakshanamoorthy,CChem FRSC FICS,Professor, Crystal Growth Centre,Anna University,Chennai."
+                      },
+                      "col7": {
+                        "text": "99"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "2."
+                      },
+                      "col2": {
+                        "text": "28.05.2022"
+                      },
+                      "col3": {
+                        "text": "2021-2022"
+                      },
+                      "col4": {
+                        "text": "Applications of Mathematics in Engineering"
+                      },
+                      "col5": {
+                        "text": "Guest Lecture"
+                      },
+                      "col6": {
+                        "text": "Dr.KP.Uma, Professor and Head, HICET, Coimbatore."
+                      },
+                      "col7": {
+                        "text": "96"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "3."
+                      },
+                      "col2": {
+                        "text": "20.06.2022"
+                      },
+                      "col3": {
+                        "text": "2021-2022"
+                      },
+                      "col4": {
+                        "text": "Communication skills in the age of Global Hegemony"
+                      },
+                      "col5": {
+                        "text": "Guest Lecture"
+                      },
+                      "col6": {
+                        "text": "Dr. Jai Singh ,Associate Professor, Department of Literature,The English and Foreign Languages University,Hyderabad."
+                      },
+                      "col7": {
+                        "text": "140"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "4."
+                      },
+                      "col2": {
+                        "text": "05.08.2022"
+                      },
+                      "col3": {
+                        "text": "2022-2023"
+                      },
+                      "col4": {
+                        "text": "Early-stage Entrepreneur-An opportunities for students"
+                      },
+                      "col5": {
+                        "text": "Workshop"
+                      },
+                      "col6": {
+                        "text": "Mr.Sunil Gowtham Raj,Proprietor, Dept. of Science and Humanities, Karpagam Academy of Higher Education, Coimbatore."
+                      },
+                      "col7": {
+                        "text": "61"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Academic Year: 2020-2021",
+            "table": {
+              "content": [
+                {
+                  "head": [
+                    {
+                      "id": "col1",
+                      "label": "Sl No"
+                    },
+                    {
+                      "id": "col2",
+                      "label": "Event Date"
+                    },
+                    {
+                      "id": "col3",
+                      "label": "Academic Year"
+                    },
+                    {
+                      "id": "col4",
+                      "label": "Title of the Event"
+                    },
+                    {
+                      "id": "col5",
+                      "label": "Programme"
+                    },
+                    {
+                      "id": "col6",
+                      "label": "Resource Person"
+                    },
+                    {
+                      "id": "col7",
+                      "label": "No. of Participants"
+                    }
+                  ],
+                  "data": [
+                    {
+                      "col1": {
+                        "text": "1"
+                      },
+                      "col2": {
+                        "text": "03.02.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Why need Mathematics for Engineers"
+                      },
+                      "col5": {
+                        "text": "Guest lecture"
+                      },
+                      "col6": {
+                        "text": "Dr.A.George Maria Selvam,Associate Professsor and head PG& Research Department of Mathematics Sacred Heart College ,Tirupattur."
+                      },
+                      "col7": {
+                        "text": "200"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "2"
+                      },
+                      "col2": {
+                        "text": "27.02.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Need of Science"
+                      },
+                      "col5": {
+                        "text": "Endowment Guest Lecture"
+                      },
+                      "col6": {
+                        "text": "Dr.T.V.Venkateswaran, Scientist (F),Vigyan Prasar,National Institute for Science Communication,Department of Science and Technology.New Delhi."
+                      },
+                      "col7": {
+                        "text": "150"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "3"
+                      },
+                      "col2": {
+                        "text": "31.03.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Voter’s awareness activities in Seerapalayam village"
+                      },
+                      "col5": {
+                        "text": "Awareness program"
+                      },
+                      "col6": {
+                        "text": "Smt. Kareena B Thengamam,Assistant Director , Field Ouutreach Bureau,Coimbatore."
+                      },
+                      "col7": {
+                        "text": "200"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "4."
+                      },
+                      "col2": {
+                        "text": "16.04.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Startup to Startup"
+                      },
+                      "col5": {
+                        "text": "Webinar"
+                      },
+                      "col6": {
+                        "text": "Mr.S.Meenakshi Sunaram,Assistant General Manager,Schaeffler India Ltd."
+                      },
+                      "col7": {
+                        "text": "84"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "4"
+                      },
+                      "col2": {
+                        "text": "13.05.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Verbal skills and technical skills-An analogy"
+                      },
+                      "col5": {
+                        "text": "Workshop"
+                      },
+                      "col6": {
+                        "text": "Mr.Vasant Raghavan,Head International Recruitment Allec Technologies Limited."
+                      },
+                      "col7": {
+                        "text": "270"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "5"
+                      },
+                      "col2": {
+                        "text": "13.05.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Tackling the contemporary issues- The mission for 21st century engineers"
+                      },
+                      "col5": {
+                        "text": "Workshop"
+                      },
+                      "col6": {
+                        "text": "Mr.R.Sathishraj CEO E-Crusaders"
+                      },
+                      "col7": {
+                        "text": "270"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "6"
+                      },
+                      "col2": {
+                        "text": "17.05.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Emerging Trends in Engineering sciences 2021"
+                      },
+                      "col5": {
+                        "text": "National conference"
+                      },
+                      "col6": {
+                        "text": ""
+                      },
+                      "col7": {
+                        "text": ""
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "7"
+                      },
+                      "col2": {
+                        "text": "30.06.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Research Funding Opportunities and Proposal Preparation"
+                      },
+                      "col5": {
+                        "text": "National webinar"
+                      },
+                      "col6": {
+                        "text": "Dr. A.Mahamani, Professor & dean,R&D Vemu Institute Of Technology Chitoor."
+                      },
+                      "col7": {
+                        "text": "100"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "8"
+                      },
+                      "col2": {
+                        "text": "17.05.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Emerging Trends in Engineering Sciences"
+                      },
+                      "col5": {
+                        "text": "National conference"
+                      },
+                      "col6": {
+                        "text": ""
+                      },
+                      "col7": {
+                        "text": "103"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "9"
+                      },
+                      "col2": {
+                        "text": "05.07.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Recent Advances on Energy Storage and Conversion Materials"
+                      },
+                      "col5": {
+                        "text": "Global webinar"
+                      },
+                      "col6": {
+                        "text": "Dr. M.V.Reddy, Senoir Researcher Centre of Excellence In Transportation Electrification AND energy Storage ,Institute Of Research Hydro Quedbec Varennes,Canada."
+                      },
+                      "col7": {
+                        "text": "100"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "10"
+                      },
+                      "col2": {
+                        "text": "11.08.2021"
+                      },
+                      "col3": {
+                        "text": "2020-2021"
+                      },
+                      "col4": {
+                        "text": "Research Innovation and Ranking"
+                      },
+                      "col5": {
+                        "text": "National Webinar"
+                      },
+                      "col6": {
+                        "text": "Dr. K.VijayRaghavan,Principal Scientific Advisor,Government of India."
+                      },
+                      "col7": {
+                        "text": "25"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "title": "Academic Year: 2019-2020",
+            "table": {
+              "content": [
+                {
+                  "head": [
+                    {
+                      "id": "col1",
+                      "label": "Sl No"
+                    },
+                    {
+                      "id": "col2",
+                      "label": "Event Date"
+                    },
+                    {
+                      "id": "col3",
+                      "label": "Academic Year"
+                    },
+                    {
+                      "id": "col4",
+                      "label": "Title of the Event"
+                    },
+                    {
+                      "id": "col5",
+                      "label": "Programme"
+                    },
+                    {
+                      "id": "col6",
+                      "label": "Resource Person"
+                    },
+                    {
+                      "id": "col7",
+                      "label": "No. of Participants"
+                    }
+                  ],
+                  "data": [
+                    {
+                      "col1": {
+                        "text": "1"
+                      },
+                      "col2": {
+                        "text": "23.11.2020"
+                      },
+                      "col3": {
+                        "text": "2019-2020"
+                      },
+                      "col4": {
+                        "text": "Need of Research and Innovation for Social Welfare"
+                      },
+                      "col5": {
+                        "text": "Webinar"
+                      },
+                      "col6": {
+                        "text": "Dr.Vijayashankar Asokan,Electron Microsopy Reasercher,Chalmers University,Sweden."
+                      },
+                      "col7": {
+                        "text": "152"
+                      }
+                    },
+                    {
+                      "col1": {
+                        "text": "2"
+                      },
+                      "col2": {
+                        "text": "28.11.2020"
+                      },
+                      "col3": {
+                        "text": "2019-2020"
+                      },
+                      "col4": {
+                        "text": "Physics for Engineers"
+                      },
+                      "col5": {
+                        "text": "Guest Lecture"
+                      },
+                      "col6": {
+                        "text": "Dr. Chandramohan Rathinam, Professor of Physics,Former Principal Sree Savugan Annamalai College,Devakottai."
+                      },
+                      "col7": {
+                        "text": "387"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "contentList": [
+              "Guest Lecture on “Why Engineers need Mathematics?” organised on February 3, 2021 with the chief guest Dr. George Maria Sevam.A, Associate Professor and Head, PG and Research Department of Mathematics, Sacred Heart College (Autonomous), Tirupattur",
+              "Guest Lecture on Effective Communication skill organised on January 4, 2021 with the chief guest Dr. Anbazhagan Vijay. J, Professor, Department of English, Government College of Technology, Coimbatore.",
+              "Guest Lecture on Physics for Engineers on December 28, 2020 with the chief guest Dr. Chandramohan. R, Professor, Department of Physics, Sri Vidyagiri Arts and Science College, Karaikudi, Former Principal Sree Sevugan Annamalai College, Devakottai.",
+              "One day International Webinar on “Need of Research and Innovation for Social Welfare” on December 23, 2020 with the resource persons Dr. Vijayashankar Asokan, Electron Microscopy Researcher, Chalmers University of Technology, Sweden.",
+              "One day International Webinar on “Need of Research and Innovation for Social Welfare” on December 23, 2020 with the resource persons Dr. Vijayashankar Asokan, Electron Microscopy Researcher, Chalmers University of Technology, Sweden.",
+              "Department of Science and Humanities organised National Conference on Emerging Trends in Engineering Sciences- 2020” on March 28, 2020 with the resource persons (i) Dr. R.Sivaraj, Associate Professor of Mathematics, Fluid Dynamics Division, School of Advanced Sciences, VIT University, Vellore. (ii) Dr. K.S.Rajini, Associate Professor of Physics, School of Engineering, Amrita Vishwa Vidyapeetham Coimbatore and (iii) Dr. R.T.Yamuna, Professor of Chemistry, Kalaignar Karunanidhi Institute of Technology, Coimbatore.",
+              "Guest Lecture on Introduction to Quantum Physics on March 9, 2020 with the chief guest Dr. Senthilkumar. L, Professor, Department of Physics, Bharathiar University Coimbatore.",
+              "Department of Science and Humanities organised Mathematical workshop for BE/B.Tech students on January 30, 2020.",
+              "Department of Science and Humanities organised Facets of Nanoscience and Technology on March 01, 2019 with the resource person Dr. V. Rajendran, Professor and Principal, NGP Arts and Science College, Pollachi.",
+              "Department of Science and Humanities organised One day National Level seminar on Current Scenario of Applied Mathematics on December 14, 2018 with the resource persons (i) Dr. K.S. Subrahamaniam Moosath, Professor and Head, Department of Mathematics, Indian Institute of Space Science and Technology, Kerala (ii) Dr. T. Palanisamy, Associate Professor, Department of Mathematics, Amrita Institute of Technology, Coimbatore (iii) Dr. K. S. Ramaswami, Professor and Head, Department of Mathematics, Coimbatore Institute of Technology, Coimbatore.",
+              "Guest Lecture on Fine Tune to Effective Communication organised on November 14, 2018 with the chiefguest Mr. Jibin Francis, Assistant Professor, Department of English, Cochin Institute of Science and Technology, Cochin",
+              "One day Seminar on “Application of Mathematical Modeling In Engineering and Technology” on October 04, 2018 with the resource persons Dr. L. Mary Louis, Former Head of Department of Science and Humanities, Faculty of Engineering, Avinashilingam Institute for Women, Coimbatore and Dr. N. Nagaveni, Associate Professor, Department of Mathematics, Coimbatore Institute of Technology, Coimbatore.",
+              "Department of Science and Humanities organised One day seminar “Nano Bio-materials and its Technological Applications” on January 05, 2018 with the chief guest Dr. R. Arunkumar, Center Head, GRD Centre for Material Research, PSG College of Technology.",
+              "Department of Science and Humanities organised Workshop on onVedic Mathematics by Dr.A.Kathiresan, Professor, Chemistry on September 11, 2017 – September 19, 2017.",
+              "Department of Science and Humanities organised Organ Donation Awareness Programme on April 04, 2016 with the Chief Guest Dr. Varun Rajan, Urologist, Karpagam Medical college Hospital, Coimbatore",
+              "Department of Science and Humanities organised Workshop on Vedic Mathematics for all the first year B E / B Tech for 2 hours, during February 15, 2016 – February 22, 2016 enabling them to do the basic numerical operations easily and quickly.",
+              "Department of Science and Humanities organised guest lecture on Polymer Technology- Novel Polymeric Materials in February 23, 2016 with the resource person Dr. M.V. Suresh Kumar, Dean Basic Sciences, KPR Institute of Engineering and Technology, Coimbatore.",
+              "Workshop on Surface Chemistry conducted by Dr. A. Kathiresan, Professor of Chemistry on July 10, 2015."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

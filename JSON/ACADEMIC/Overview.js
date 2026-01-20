@@ -162,14 +162,14 @@ export const subMenu = {
               link: "/academics/engineering/science-and-humanities/",
             },
 
-            // {
-            //   name: "Guest Lecture/Seminar Archives",
-            //   link: "/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
-            // },
-            // {
-            //   name: "Publication Archives",
-            //   link: "/academics/engineering/science-and-humanities/publication-archives/",
-            // },
+            {
+              name: "Guest Lecture/Seminar Archives",
+              link: "/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
+            },
+            {
+              name: "Publication Archives",
+              link: "/academics/engineering/science-and-humanities/publication-archives/",
+            },
           ],
         },
       ],
