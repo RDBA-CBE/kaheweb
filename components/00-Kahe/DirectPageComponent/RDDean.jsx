@@ -4,7 +4,7 @@ import ImageLink from "../Components/ImageLink";
 import Breadcrumb from "../common-components/BreadCrumb";
 
 export const metadata = {
-  title: "Karpagam Academy of Higher Education - Deemed University",
+  title: "Karpagam Academy of Higher Education - Deemed to be University",
   description:
     "Karpagam Academy of Higher Education (KAHE) offers a wide range of UG, PG &amp; research programs in Engineering, Arts &amp; Science, Management, Architecture, and Pharmacy.",
 };

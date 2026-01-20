@@ -9,12 +9,12 @@ export default function HomeFeatureCard({ image, title, text, link }) {
       </div>
 
       <div className={styles.content}>
-        <h3>
+        <h4>
           <span className={styles.bar}></span>
           <a href={link} className={styles.titleLink}>
             {title}
           </a>
-        </h3>
+        </h4>
 
         <p>{text}</p>
       </div>

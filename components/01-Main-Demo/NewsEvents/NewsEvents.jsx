@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 import styles from "./NewsEvents.module.css";
 import NewsCard from "./NewsCard";
+import Link from "next/link";
 
 // News Data
 const newsData = [
@@ -120,8 +121,10 @@ export default function NewsEvents() {
       </div>
 
       <div className={styles.centerBtn}>
-        <button className={styles.knowMore}>KNOW MORE</button>
+       <Link href={"/kahe/news-events-archives"}><button className={styles.knowMore}>News & Events Archives</button></Link> 
       </div>
+
+      
     </section>
   );
 }

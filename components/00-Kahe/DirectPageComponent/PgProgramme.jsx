@@ -20,7 +20,7 @@ const PgProgramme = () => {
 
   const breadcrumbItems = [
     { label: "Admissions", href: `admissions` },
-    { label: "Admission Details", href: `admission-details` },
+    { label: "Admission Details", href: `admissions/admission-details` },
     { label: "Post Graduate Programmes", href: `pg-programs` },
   ];
 

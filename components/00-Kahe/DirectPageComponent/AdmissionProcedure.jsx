@@ -21,7 +21,7 @@ const AdmissionProcedure = () => {
 
   const breadcrumbItems = [
     { label: "Admissions", href: `admissions` },
-    { label: "Admission Details", href: `admission-details` },
+    { label: "Admission Details", href: `admissions/admission-details` },
     { label: "Admissions Procedure", href: `admission-procedure` },
   ];
 

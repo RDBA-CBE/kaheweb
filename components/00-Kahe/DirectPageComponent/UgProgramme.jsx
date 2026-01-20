@@ -20,7 +20,7 @@ const UgProgramme = () => {
 
   const breadcrumbItems = [
     { label: "Admissions", href: `admissions` },
-    { label: "Admission Details", href: `admission-details` },
+    { label: "Admission Details", href: `admissions/admission-details` },
     { label: "Under Graduate Programmes", href: `ug-programs` },
   ];
 

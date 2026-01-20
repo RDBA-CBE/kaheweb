@@ -330,6 +330,10 @@ export const Administration = {
   title: "Administration",
   content: [
     {
+      category: "Overview",
+      link: "/administration/",
+    },
+    {
       category: "Board of Trustees",
       // link: "/administration/board-of-trustees/",
       items: [

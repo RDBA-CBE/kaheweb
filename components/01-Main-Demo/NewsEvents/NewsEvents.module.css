@@ -7,7 +7,7 @@
 .heading {
   text-align: left;
   margin-bottom: 40px;
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .wrapper {
@@ -72,13 +72,13 @@
 }
 
 .knowMore {
-  padding: 10px 30px;
+ padding: 14px 36px;
+  font-size: 16px;
   background: #2b9e97;
   color: #fff;
   border: none;
   cursor: pointer;
-  font-size: 16px;
-  border-radius: 4px;
+ 
 }
 
 /* Responsive: Mobile full-width cards */
