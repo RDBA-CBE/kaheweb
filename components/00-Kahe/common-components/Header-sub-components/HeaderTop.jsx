@@ -32,7 +32,7 @@ const HeaderTop = ({
                 <div className="header-info">
                   <ul className="rbt-information-list">
                     <li>
-                      <Link href="tellto:04222980011">
+                      <Link href="tel:04222980011">
                         <i className="feather-phone"></i>+91-422 – 2980011 – 14
                       </Link>
                     </li>

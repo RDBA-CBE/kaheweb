@@ -233,7 +233,7 @@
 
     {
       "tab": "Faculty",
-      "slug": "department-of-computer-science-and-engineering",
+      "slug": "computer-science-engineering",
       "basic": {
         "title": "Faculty",
         "description": "The Department of Computer Science and Engineering faculty emphasizes computational thinking, software design, and emerging digital technologies. Through project-based learning, research mentoring, and continuous skill development, the faculty prepares students to create efficient, scalable, and innovative computing solutions.",
@@ -251,7 +251,7 @@
         },
         {
           "label": "Department of Computer Science and Engineering",
-          "href": "/academics/engineering/department-of-computer-science-and-engineering"
+          "href": "/academics/engineering/computer-science-engineering/"
         },
         {
           "label": "Faculty"
@@ -589,7 +589,7 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-computer-science-and-engineering",
+          "slug": "computer-science-engineering",
           "breadcrumbItems": [
             { "label": "Academics", "href": "academics" },
             {
@@ -598,7 +598,7 @@
             },
             {
               "label": "Department of Computer Science and Engineering",
-              "href": "/academics/engineering/department-of-computer-science-and-engineering"
+              "href": "/academics/engineering/computer-science-engineering/"
             },
             { "label": "Infrastructure Gallery" }
           ],
@@ -654,7 +654,7 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-computer-science-and-engineering",
+      "slug": "computer-science-engineering",
       "breadcrumbItems": [
         { "label": "Academics", "href": "academics" },
         {
@@ -663,7 +663,7 @@
         },
         {
           "label": "Department of Computer Science and Engineering",
-          "href": "/academics/engineering/department-of-computer-science-and-engineering"
+          "href": "/academics/engineering/computer-science-engineering/"
         },
         { "label": "Publications" }
       ],
@@ -2028,7 +2028,7 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-computer-science-and-engineering",
+      "slug": "computer-science-engineering",
       "breadcrumbItems": [
         { "label": "Academics", "href": "academics" },
         {
@@ -2037,7 +2037,7 @@
         },
         {
           "label": "Department of Computer Science and Engineering",
-          "href": "/academics/engineering/department-of-computer-science-and-engineering"
+          "href": "/academics/engineering/computer-science-engineering/"
         },
         { "label": "Events" }
       ],

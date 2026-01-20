@@ -61,7 +61,7 @@
       {
         "src":"/images/Kahe/icons/about/committees/non-statutory-committees/cells.svg",
         "title": "Cells",
-        "url": "/kahe/non-statutory-committees/nsc-cells/cells"
+        "url": "/kahe/non-statutory-committees/nsc-cells/"
       }
     ]
   },
@@ -182,11 +182,11 @@
   "NscCells": {
     "bannerCon": {
       "bannerImg": "/images/Kahe/about/commitee/statutorycommitee-banner.png",
-      "title": "Committee",
+      "title": "Cells",
       "bannerCon": "To be a leading institution in the field of education, providing quality education and training to students and professionals.",
       "applyLink": "/"
     },
-    "title": "Commitee",
+    "title": "Cells",
 
     "content": [
       {

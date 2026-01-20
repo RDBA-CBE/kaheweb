@@ -26,7 +26,7 @@ const programs = [
   },
   {
     title: "Faculty Of Performing Arts",
-    link: "kahe/academics/performing-arts",
+    link: "kahe/academics/dean-performing-arts/faculty-of-performing-arts/",
     image: "/images/Kahe/home/course-5.jpg",
   },
 ];;

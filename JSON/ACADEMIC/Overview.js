@@ -48,10 +48,7 @@ export const subMenu = {
           name: "Department of Physics",
           link: "/academics/arts-science-and-humanities/department-of-physics/",
         },
-        {
-          name: "Department of Physics new",
-          link: "/academics/arts-science-and-humanities/department-of-physics-new/",
-        },
+        
         {
           name: "Department of Chemistry",
           link: "/academics/arts-science-and-humanities/department-of-chemistry/",
@@ -68,10 +65,7 @@ export const subMenu = {
           name: "Department of Biotechnology",
           link: "/academics/arts-science-and-humanities/department-of-biotechnology/",
         },
-        {
-          name: "Department of Biotechnology new",
-          link: "/academics/arts-science-and-humanities/department-of-biotechnology-new/",
-        },
+        
         {
           name: "Department of Biochemistry",
           link: "/academics/arts-science-and-humanities/department-of-biochemistry/",
@@ -100,10 +94,10 @@ export const subMenu = {
           name: "Department of Management",
           link: "/academics/arts-science-and-humanities/department-of-management/",
         },
-        {
-          name: "Department of Astrology",
-          link: "/academics/arts-science-and-humanities/department-of-astrology/",
-        },
+        // {
+        //   name: "Department of Astrology",
+        //   link: "/academics/arts-science-and-humanities/department-of-astrology/",
+        // },
       ],
     },
     {

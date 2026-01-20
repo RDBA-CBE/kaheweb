@@ -234,7 +234,7 @@
 
     {
       "tab": "Faculty",
-      "slug": "department-of-civil-engineering",
+      "slug": "civil-engineering",
       "basic": {
         "title": "Faculty",
         "description": "The faculty of the Department of Civil Engineering focuses on building technical competence in planning, design, and sustainable infrastructure development. With an emphasis on practical exposure, field-based learning, and modern construction practices, the faculty prepares students to contribute effectively to society and the built environment.",
@@ -252,7 +252,7 @@
         },
         {
           "label": "Department of Civil Engineering",
-          "href": "/academics/engineering/department-of-civil-engineering"
+          "href": "/academics/engineering/civil-engineering"
         },
         {
           "label": "Faculty"
@@ -398,7 +398,7 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-civil-engineering",
+          "slug": "civil-engineering",
           "breadcrumbItems": [
             {
               "label": "Academics",
@@ -410,7 +410,7 @@
             },
             {
               "label": "Department of Civil Engineering",
-              "href": "/academics/engineering/department-of-civil-engineering"
+              "href": "/academics/engineering/civil-engineering"
             },
             {
               "label": "Infrastructure Gallery"
@@ -468,7 +468,7 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-civil-engineering",
+      "slug": "civil-engineering",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -480,7 +480,7 @@
         },
         {
           "label": "Department of Civil Engineering",
-          "href": "/academics/engineering/department-of-civil-engineering"
+          "href": "/academics/engineering/civil-engineering"
         },
         {
           "label": "Publications"
@@ -507,7 +507,7 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-civil-engineering",
+      "slug": "civil-engineering",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -519,7 +519,7 @@
         },
         {
           "label": "Department of Civil Engineering",
-          "href": "/academics/engineering/department-of-civil-engineering"
+          "href": "/academics/engineering/civil-engineering"
         },
         {
           "label": "Events"

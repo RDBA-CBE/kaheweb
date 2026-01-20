@@ -172,7 +172,7 @@
         },
         {
           "label": "Department of Biotechnology",
-          "href": "/academics/engineering/department-of-biotechnology"
+          "href": "/academics/engineering/biotechnology"
         },
         {
           "label": "Faculty"
@@ -376,7 +376,7 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-biotechnology",
+          "slug": "biotechnology",
           "breadcrumbItems": [
             {
               "label": "Academics",
@@ -388,7 +388,7 @@
             },
             {
               "label": "Department of Biotechnology",
-              "href": "/academics/engineering/department-of-biotechnology"
+              "href": "/academics/engineering/biotechnology"
             },
             {
               "label": "Infrastructure Gallery"
@@ -441,7 +441,7 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-biotechnology",
+      "slug": "biotechnology",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -453,7 +453,7 @@
         },
         {
           "label": "Department of Biotechnology",
-          "href": "/academics/engineering/department-of-biotechnology"
+          "href": "/academics/engineering/biotechnology"
         },
         {
           "label": "Publications"
@@ -503,7 +503,7 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-biotechnology",
+      "slug": "biotechnology",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -515,7 +515,7 @@
         },
         {
           "label": "Department of Biotechnology",
-          "href": "/academics/engineering/department-of-biotechnology"
+          "href": "/academics/engineering/biotechnology"
         },
         {
           "label": "Events"

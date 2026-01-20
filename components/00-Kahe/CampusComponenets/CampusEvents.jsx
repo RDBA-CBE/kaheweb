@@ -21,7 +21,7 @@ export const metadata = {
 const CampusEvents = () => {
   const Campus = data;
   const router = useRouter();
-  const breadcrumbItems = [{ label: "Campus Life" }];
+  const breadcrumbItems = [{ label: "Campus Events" }];
 
 
   return (

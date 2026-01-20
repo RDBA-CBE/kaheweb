@@ -167,7 +167,7 @@
     },
     {
       "tab": "Faculty",
-      "slug": "department-of-electronics-communication-engineering",
+      "slug": "electronics-communication-engineering",
       "basic": {
         "title": "Faculty",
         "description": "The faculty of the Department of Electronics and Communication Engineering brings expertise in communication systems, signal processing, and embedded technologies. With a focus on design-oriented learning and emerging communication platforms, the faculty equips students to innovate in areas such as wireless networks, VLSI, and smart communication solutions.",
@@ -185,7 +185,7 @@
         },
         {
           "label": "Department of Electronics and Communication Engineering",
-          "href": "/academics/engineering/department-of-electronics-communication-engineering"
+          "href": "/academics/engineering/electronics-communication-engineering/"
         },
         {
           "label": "Faculty"
@@ -390,7 +390,7 @@
         },
         {
           "type": "gallery",
-          "slug": "department-of-electronics-communication-engineering",
+          "slug": "electronics-communication-engineering",
           "breadcrumbItems": [
             {
               "label": "Academics",
@@ -402,7 +402,7 @@
             },
             {
               "label": "Department of Electronics and Communication Engineering",
-              "href": "/academics/engineering/department-of-electronics-communication-engineering"
+              "href": "/academics/engineering/electronics-communication-engineering/"
             },
             {
               "label": "Infrastructure Gallery"
@@ -455,7 +455,7 @@
     },
     {
       "tab": "Publications",
-      "slug": "department-of-electronics-communication-engineering",
+      "slug": "electronics-communication-engineering",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -467,7 +467,7 @@
         },
         {
           "label": "Department of Electronics and Communication Engineering",
-          "href": "/academics/engineering/department-of-electronics-communication-engineering"
+          "href": "/academics/engineering/electronics-communication-engineering/"
         },
         {
           "label": "Publications"
@@ -521,7 +521,7 @@
     },
     {
       "tab": "Events",
-      "slug": "department-of-electronics-communication-engineering",
+      "slug": "electronics-communication-engineering",
       "breadcrumbItems": [
         {
           "label": "Academics",
@@ -533,7 +533,7 @@
         },
         {
           "label": "Department of Electronics and Communication Engineering",
-          "href": "/academics/engineering/department-of-electronics-communication-engineering"
+          "href": "/academics/engineering/electronics-communication-engineering/"
         },
         {
           "label": "Events"

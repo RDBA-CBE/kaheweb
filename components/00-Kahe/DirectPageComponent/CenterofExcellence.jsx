@@ -18,7 +18,7 @@ const CenterofExcellence = () => {
 
   const breadcrumbItems = [
     { label: "Research", href: `research` },
-    { label: "Center of Excellence", href: `centerofexcellence` },
+    { label: "Center of Excellence", href: `research/center-of-excellence` },
   ];
 
   return (

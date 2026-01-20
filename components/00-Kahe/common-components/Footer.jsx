@@ -508,7 +508,7 @@ const Footer = () => {
               </p>
               <p className="footer-add">
                 Phone :{" "}
-                <a className="text-white" href="tellto:+91-422 – 2980011 – 14">
+                <a className="text-white" href="tell:+91-422 – 2980011 – 14">
                   +91-422 – 2980011 – 14
                 </a>
               </p>
