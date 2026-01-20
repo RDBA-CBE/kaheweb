@@ -42,7 +42,7 @@ const MobileMenu = () => {
             
           </div>
 
-          <MobileMenuNav />
+          <MobileMenuNav onNavigate={() => setMobile(!mobile)}/>
 
           
         </div>

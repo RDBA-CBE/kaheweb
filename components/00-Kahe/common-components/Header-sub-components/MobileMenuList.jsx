@@ -1,7 +1,7 @@
 import Link from "next/link";
 import React from "react";
 
-const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 }) => {
+const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 , onNavigate}) => {
   return (
     <ul className={`mobile-level-${level}`}>
       {items.map((item, i) => (
@@ -13,6 +13,10 @@ const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 }) => {
               if (item.children) {
                 e.preventDefault();
                 toggleKey(item.title);
+              }
+              else {
+                // Real navigation → close mobile menu
+                onNavigate && onNavigate();
               }
             }}
             className={activeKeys.includes(item.title) ? "open" : ""}
@@ -34,6 +38,7 @@ const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 }) => {
                 activeKeys={activeKeys}
                 toggleKey={toggleKey}
                 level={level + 1}
+                onNavigate={onNavigate}
               />
             </div>
           )}
