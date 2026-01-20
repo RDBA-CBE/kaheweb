@@ -73,7 +73,7 @@ const PerformingArtsDean = (props) => {
             <StickyBreadcrumb items={breadcrumbItems} />
           </section>
 
-          <div className="section-wid ">
+          <div className="section-wid section-bg1">
             <ImageLink
               data={InterAdmin?.PerformingArtsDean}
               firstParaLimit={9999}
@@ -86,14 +86,14 @@ const PerformingArtsDean = (props) => {
           <section className="section-wid section-bg1">
             <IconCard data={InterAdmin?.PerformingArtsDean?.merits} />
           </section>
-          <section className="section-wid ">
+          <section className="section-wid section-bg1">
             <Commitee
               data={InterAdmin?.PerformingArtsDean?.awards}
               paddingtop={true}
             />
           </section>
 
-          <section className="section-wid section-bg1">
+          <section className="section-wid ">
             <div className="decor-ti">
               External Research Responsibilities - Adjudicator for Ph.D.{" "}
             </div>
@@ -103,7 +103,7 @@ const PerformingArtsDean = (props) => {
             />
           </section>
 
-          <section className="section-wid ">
+          <section className="section-wid section-bg1">
             <div className="decor-ti">
               Research Responsibilities – Board Member
             </div>

@@ -6,7 +6,7 @@ import { useState, useEffect } from "react";
 import MenuData from "../../../../data/kahe/MegaMenu.json";
 import MobileMenuList from "./MobileMenuList";
 
-const MobileMenuNav = () => {
+const MobileMenuNav = ({ onNavigate }) => {
   const [activeMenuItem, setActiveMenuItem] = useState(null);
   const [activeSub, setActiveSub] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
@@ -88,6 +88,7 @@ const MobileMenuNav = () => {
                         items={menu.menuItems}
                         activeKeys={activeKeys}
                         toggleKey={toggleKey}
+                        onNavigate={onNavigate}
                       />
                     </div>
                   </div>
