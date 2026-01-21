@@ -20,7 +20,6 @@ const Nav = () => {
   const [isClosing, setIsClosing] = useState(false);
   const [disableHover, setDisableHover] = useState(false);
 
-
   const pathname = usePathname();
 
   const isActive = (href) => pathname.startsWith(href);
@@ -112,6 +111,21 @@ const Nav = () => {
     }
   };
 
+  const logMenuClick = (level, item) => {
+    console.log("🟢 MENU CLICKED");
+    console.log("Level :", level); // main | sub | child | grandchild
+    console.log("Title :", item?.title || item?.menuTitle);
+    console.log("Link  :", item?.link);
+    console.log("Full Data :", item);
+   
+   if (item?.title === "Department of Cyber Security") {
+    localStorage.setItem("activeMenu", "cyber");
+
+    // 🔥 notify same-page listeners
+    window.dispatchEvent(new Event("activeMenuChanged"));
+  }
+  };
+
   const showThreeCols =
     activeSub && activeSub.children && activeSub.children.length > 0;
 
@@ -130,251 +144,271 @@ const Nav = () => {
         }
       `}</style>
       <nav className="mainmenu-nav">
-      <ul className="mainmenu">
-        {MenuData.menuData.map((menu, index) => {
-          const isOpen = activeMenuItem === menu.menuType;
-          const currentMenuItems = menu.menuItems || [];
+        <ul className="mainmenu">
+          {MenuData.menuData.map((menu, index) => {
+            const isOpen = activeMenuItem === menu.menuType;
+            const currentMenuItems = menu.menuItems || [];
 
-          return (
-            <li
-              key={index}
-              className={`with-megamenu ${
-                menu.hasMenuChild ? "has-menu-child-item" : ""
-              } ${menu.hasPositionStatic ? "position-static" : ""} ${
-                isOpen ? "force-open" : ""
-              } ${disableHover ? "disable-hover" : ""}`}
-              onMouseEnter={() => {
-                if (!isMobile && !disableHover) {
-                  setActiveMenuItem(menu?.menuType);
-              
-                  // 🔥 RESET PREVIOUS MENU STATES
-                  setActiveSub(null);
-                  setActiveChild(null);
-                  setActiveChildMenu(null);
-                }
-              }}
-              
-              onMouseLeave={() => {
-                if (!isMobile && !disableHover) {
-                  setActiveMenuItem(null);
-                  setActiveSub(null);
-                  setActiveChild(null);
-                  setActiveChildMenu(null);
-                }
-              }}
-            >
-              {/* TOP LEVEL BUTTON */}
-              <Link
-                className={`${isOpen ? "open" : ""}`}
-                href={menu.link ? menu.link : "#"}
-                target={menu.target ? menu.target : "_self"}
-                onClick={() => isMobile && toggleMenuItem(menu.menuType)}
+            return (
+              <li
+                key={index}
+                className={`with-megamenu ${
+                  menu.hasMenuChild ? "has-menu-child-item" : ""
+                } ${menu.hasPositionStatic ? "position-static" : ""} ${
+                  isOpen ? "force-open" : ""
+                } ${disableHover ? "disable-hover" : ""}`}
+                onMouseEnter={() => {
+                  if (!isMobile && !disableHover) {
+                    setActiveMenuItem(menu?.menuType);
+
+                    // 🔥 RESET PREVIOUS MENU STATES
+                    setActiveSub(null);
+                    setActiveChild(null);
+                    setActiveChildMenu(null);
+                  }
+                }}
+                onMouseLeave={() => {
+                  if (!isMobile && !disableHover) {
+                    setActiveMenuItem(null);
+                    setActiveSub(null);
+                    setActiveChild(null);
+                    setActiveChildMenu(null);
+                  }
+                }}
               >
-                {menu.menuTitle}
-                {menu.hasMenuChild && <i className="feather-chevron-down"></i>}
-              </Link>
-
-              {/* MEGA MENU WRAPPER */}
-              {menu.hasMegamenu && (
-                <div
-                  className={`rbt-megamenu ${
-                    menu?.desc && menu?.src
-                      ? showThreeCols
-                        ? "grid-item-3"
-                        : "grid-item-2"
-                      : showThreeCols
-                        ? "grid-item-3"
-                        : "grid-item-1"
-                  } ${isOpen ? "active d-block" : ""}`}
-                  onMouseLeave={() => {}}
-                  onClick={(e) => {
-                    if (e.target.tagName === 'A' || e.target.closest('a')) {
-                      closeAllMenus();
-                    }
+                {/* TOP LEVEL BUTTON */}
+                <Link
+                  className={`${isOpen ? "open" : ""}`}
+                  href={menu.link ? menu.link : "#"}
+                  target={menu.target ? menu.target : "_self"}
+                  onClick={() => {
+                    logMenuClick("MAIN MENU", menu);
+                    isMobile && toggleMenuItem(menu.menuType);
                   }}
                 >
-                  <div className="wrapper">
-                    <div className="row row--15">
-                      {/* COLUMN 1 — MAIN ITEMS */}
-                      <div
-                        className={`single-mega-item ${
-                          menu?.desc && menu?.src ?
-                          showThreeCols
-                            ? "col-lg-4 col-xl-4 col-xxl-4"
-                            : "col-lg-6 col-xl-6 col-xxl-6"
-                          : showThreeCols 
-                            ? "col-lg-6 col-xl-6 col-xxl-6"
-                            : "col-lg-12 col-xl-12 col-xxl-12"
-                        }`}
-                      >
-                        <ul className="mega-menu-item">
-                          {currentMenuItems.map((item, i) => (
-                            <li
-                              key={i}
-                              className={
-                                item.children
-                                  ? "has-submenu has-menu-child-item"
-                                  : ""
-                              }
-                              onMouseEnter={() => handleSubMenuHover(item)}
-                            >
-                              <Link
-                                className={`${showThreeCols ? "open" : ""} ${
-                                  activeSub === item ? "active" : ""
-                                }`}
-                                href={item.link}
-                                target={item.target ? item.target : "_self"}
-                                onClick={(e) => {
-                                  if (isMobile && item.children) {
-                                    e.preventDefault();
-                                    toggleSubMenu(item);
-                                  } else {
-                                    closeAllMenus();
-                                  }
-                                }}
-                              >
-                                {item.title}
-                                {item.children && (
-                                  <i className="feather-chevron-right ms-2"></i>
-                                )}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
+                  {menu.menuTitle}
+                  {menu.hasMenuChild && (
+                    <i className="feather-chevron-down"></i>
+                  )}
+                </Link>
 
-                      {/* COLUMN 2 — SUBMENU LIST */}
-                      <div
-                        className={`single-mega-item ${
-                          menu?.desc && menu?.src ?
-                          showThreeCols
-                            ? "col-lg-4 col-xl-4 col-xxl-4 active d-block"
-                            : "d-none"
-                          : showThreeCols
-                            ? "col-lg-6 col-xl-6 col-xxl-6 active d-block"
-                            : "d-none"
-                        }`}
-                      >
-                        {activeSub?.children && (
-                          <ul className="mega-menu-item submenu-list">
-                            {activeSub.children.map((child, idx) => (
+                {/* MEGA MENU WRAPPER */}
+                {menu.hasMegamenu && (
+                  <div
+                    className={`rbt-megamenu ${
+                      menu?.desc && menu?.src
+                        ? showThreeCols
+                          ? "grid-item-3"
+                          : "grid-item-2"
+                        : showThreeCols
+                          ? "grid-item-3"
+                          : "grid-item-1"
+                    } ${isOpen ? "active d-block" : ""}`}
+                    onMouseLeave={() => {}}
+                    onClick={(e) => {
+                      if (e.target.tagName === "A" || e.target.closest("a")) {
+                        closeAllMenus();
+                      }
+                    }}
+                  >
+                    <div className="wrapper">
+                      <div className="row row--15">
+                        {/* COLUMN 1 — MAIN ITEMS */}
+                        <div
+                          className={`single-mega-item ${
+                            menu?.desc && menu?.src
+                              ? showThreeCols
+                                ? "col-lg-4 col-xl-4 col-xxl-4"
+                                : "col-lg-6 col-xl-6 col-xxl-6"
+                              : showThreeCols
+                                ? "col-lg-6 col-xl-6 col-xxl-6"
+                                : "col-lg-12 col-xl-12 col-xxl-12"
+                          }`}
+                        >
+                          <ul className="mega-menu-item">
+                            {currentMenuItems.map((item, i) => (
                               <li
-                                key={idx}
+                                key={i}
                                 className={
-                                  (child.children || child.sub_children)
-                                    ? "has-submenu has-menu-child-item position-relative"
+                                  item.children
+                                    ? "has-submenu has-menu-child-item"
                                     : ""
                                 }
-                                onMouseEnter={() => handleChildHover(child)}
+                                onMouseEnter={() => handleSubMenuHover(item)}
                               >
                                 <Link
-                                  className={`${child.title} ${
-                                    activeChildMenu === child.title
-                                      ? "open"
-                                      : ""
+                                  className={`${showThreeCols ? "open" : ""} ${
+                                    activeSub === item ? "active" : ""
                                   }`}
-                                  href={child.link}
-                                  target={child.target ? child.target : "_self"}
+                                  href={item.link}
+                                  target={item.target ? item.target : "_self"}
                                   onClick={(e) => {
-                                    if (child?.children || child?.sub_children) {
+                                    logMenuClick("SUB MENU", item);
+                                    if (isMobile && item.children) {
                                       e.preventDefault();
-                                      toggleChildMenu(child.title);
+                                      toggleSubMenu(item);
                                     } else {
                                       closeAllMenus();
                                     }
                                   }}
                                 >
-                                  {child.title}
-                                  {(child.children || child.sub_children) && (
+                                  {item.title}
+                                  {item.children && (
                                     <i className="feather-chevron-right ms-2"></i>
                                   )}
                                 </Link>
-
-                                {/* CHILD SUBMENU */}
-                                {(child.children || child.sub_children) && (
-                                  <ul
-                                    className={`mega-menu-item submenu-list child-submenu ${
-                                      activeChildMenu === child.title
-                                        ? "active d-block"
-                                        : "d-none"
-                                    }`}
-                                  >
-                                    {(child.children || child.sub_children)?.map((grand, g) => (
-                                      <li key={g}>
-                                        <Link
-                                          href={grand.link}
-                                          onClick={() => {
-                                            setActiveChild(grand);
-                                            closeAllMenus();
-                                          }}
-                                          target={
-                                            grand.target
-                                              ? grand.target
-                                              : "_self"
-                                          }
-                                        >
-                                          {grand.title}
-                                        </Link>
-                                      </li>
-                                    ))}
-                                  </ul>
-                                )}
                               </li>
                             ))}
                           </ul>
-                        )}
-                      </div>
-
-                      {/* COLUMN 3 — IMAGE & CONTENT */}
-                      {(menu?.desc && menu?.src) ? 
-                      <div
-                        className={`single-mega-item ${
-                          showThreeCols
-                            ? "col-lg-4 col-xl-4 col-xxl-4"
-                            : "col-lg-6 col-xl-6 col-xxl-6"
-                        }`}
-                      >
-                        <div className="rbt-ads-wrapper fade-smooth">
-                          <h6 className="sub-dd-ti">
-                            {activeChild?.title ||
-                              activeSub?.title ||
-                              menu.menuTitle}
-                          </h6>
-
-                          <p className="sub-dd-p">
-                            {activeChild?.desc ||
-                              activeSub?.desc ||
-                              menu.desc || "Explore more details related to this section."}
-                          </p>
-
-                          <Link
-                            className="d-block"
-                            href={activeChild?.link || activeSub?.link || "#"}
-                          >
-                            <Image
-                              src={
-                                activeChild?.src ||
-                                activeSub?.src ||
-                                menu.src || addImage
-                              }
-                              alt="Menu Banner"
-                              width={400}
-                              height={300}
-                            />
-                          </Link>
                         </div>
+
+                        {/* COLUMN 2 — SUBMENU LIST */}
+                        <div
+                          className={`single-mega-item ${
+                            menu?.desc && menu?.src
+                              ? showThreeCols
+                                ? "col-lg-4 col-xl-4 col-xxl-4 active d-block"
+                                : "d-none"
+                              : showThreeCols
+                                ? "col-lg-6 col-xl-6 col-xxl-6 active d-block"
+                                : "d-none"
+                          }`}
+                        >
+                          {activeSub?.children && (
+                            <ul className="mega-menu-item submenu-list">
+                              {activeSub.children.map((child, idx) => (
+                                <li
+                                  key={idx}
+                                  className={
+                                    child.children || child.sub_children
+                                      ? "has-submenu has-menu-child-item position-relative"
+                                      : ""
+                                  }
+                                  onMouseEnter={() => handleChildHover(child)}
+                                >
+                                  <Link
+                                    className={`${child.title} ${
+                                      activeChildMenu === child.title
+                                        ? "open"
+                                        : ""
+                                    }`}
+                                    href={child.link}
+                                    target={
+                                      child.target ? child.target : "_self"
+                                    }
+                                    onClick={(e) => {
+                                      logMenuClick("CHILD MENU", child);
+                                      if (
+                                        child?.children ||
+                                        child?.sub_children
+                                      ) {
+                                        e.preventDefault();
+                                        toggleChildMenu(child.title);
+                                      } else {
+                                        closeAllMenus();
+                                      }
+                                    }}
+                                  >
+                                    {child.title}
+                                    {(child.children || child.sub_children) && (
+                                      <i className="feather-chevron-right ms-2"></i>
+                                    )}
+                                  </Link>
+
+                                  {/* CHILD SUBMENU */}
+                                  {(child.children || child.sub_children) && (
+                                    <ul
+                                      className={`mega-menu-item submenu-list child-submenu ${
+                                        activeChildMenu === child.title
+                                          ? "active d-block"
+                                          : "d-none"
+                                      }`}
+                                    >
+                                      {(
+                                        child.children || child.sub_children
+                                      )?.map((grand, g) => (
+                                        <li key={g}>
+                                          <Link
+                                            href={grand.link}
+                                            onClick={() => {
+                                              logMenuClick(
+                                                "GRAND CHILD",
+                                                grand,
+                                              );
+                                              setActiveChild(grand);
+                                              closeAllMenus();
+                                            }}
+                                            target={
+                                              grand.target
+                                                ? grand.target
+                                                : "_self"
+                                            }
+                                          >
+                                            {grand.title}
+                                          </Link>
+                                        </li>
+                                      ))}
+                                    </ul>
+                                  )}
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+
+                        {/* COLUMN 3 — IMAGE & CONTENT */}
+                        {menu?.desc && menu?.src ? (
+                          <div
+                            className={`single-mega-item ${
+                              showThreeCols
+                                ? "col-lg-4 col-xl-4 col-xxl-4"
+                                : "col-lg-6 col-xl-6 col-xxl-6"
+                            }`}
+                          >
+                            <div className="rbt-ads-wrapper fade-smooth">
+                              <h6 className="sub-dd-ti">
+                                {activeChild?.title ||
+                                  activeSub?.title ||
+                                  menu.menuTitle}
+                              </h6>
+
+                              <p className="sub-dd-p">
+                                {activeChild?.desc ||
+                                  activeSub?.desc ||
+                                  menu.desc ||
+                                  "Explore more details related to this section."}
+                              </p>
+
+                              <Link
+                                className="d-block"
+                                href={
+                                  activeChild?.link || activeSub?.link || "#"
+                                }
+                              >
+                                <Image
+                                  src={
+                                    activeChild?.src ||
+                                    activeSub?.src ||
+                                    menu.src ||
+                                    addImage
+                                  }
+                                  alt="Menu Banner"
+                                  width={400}
+                                  height={300}
+                                />
+                              </Link>
+                            </div>
+                          </div>
+                        ) : null}
                       </div>
-                      : null}
-                      
                     </div>
                   </div>
-                </div>
-              )}
-            </li>
-          );
-        })}
-      </ul>
-    </nav>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
     </>
   );
 };

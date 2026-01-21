@@ -1,62 +1,179 @@
 "use client";
 
 import { useAppContext } from "@/context/Context";
-import { useState, useEffect } from "react";
-import { Link as ScrollLink } from "react-scroll";
+import { useState, useEffect, useRef } from "react";
+import { Link as ScrollLink, scroller } from "react-scroll";
 
-const TabMenu = ({ sections , DontshowNav}) => {
-  const [currentSection, setCurrentSection] = useState(sections?.[0]?.id);
+const TabMenu = ({ sections, DontshowNav }) => {
+  const [currentSection, setCurrentSection] = useState(null);
   const [isScrolled, setIsScrolled] = useState(false);
   const { sidebar, setSidebar } = useAppContext();
+
+  const didAutoScroll = useRef(false);
+  const enableSpy = useRef(false);
+
+  /* ---------------------------------------------------
+   * HANDLE ACTIVE MENU CHANGES FROM LOCAL STORAGE
+   * --------------------------------------------------- */
   useEffect(() => {
-    const sectionIds = sections.map((sec) => sec.id);
+    const handleActiveMenuChange = () => {
+      const activeMenu = localStorage.getItem("activeMenu");
+
+      let targetId = activeMenu === "cyber" ? "programme" : activeMenu;
+
+      if (targetId && sections?.some((sec) => sec.id === targetId)) {
+        // Scroll to the target section
+        setTimeout(() => {
+          scroller.scrollTo(targetId, {
+            smooth: true,
+            duration: 500,
+            offset: -70,
+          });
+          setCurrentSection(targetId);
+          enableSpy.current = true;
+        }, 300);
+      }
+    };
+
+    // Listen for the custom event
+    window.addEventListener("activeMenuChanged", handleActiveMenuChange);
+
+    return () => {
+      window.removeEventListener("activeMenuChanged", handleActiveMenuChange);
+    };
+  }, [sections]);
+
+  /* ---------------------------------------------------
+   * INITIAL AUTO SCROLL (localStorage)
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (!sections?.length || didAutoScroll.current) return;
+
+    const activeMenu = localStorage.getItem("activeMenu");
+
+    let targetId = activeMenu === "cyber" ? "programme" : activeMenu;
+
+    if (targetId && sections.some((sec) => sec.id === targetId)) {
+      didAutoScroll.current = true;
+
+      setTimeout(() => {
+        scroller.scrollTo(targetId, {
+          smooth: true,
+          duration: 500,
+          offset: -70,
+        });
+        setCurrentSection(targetId);
+        enableSpy.current = true; // enable spy after auto scroll
+      }, 300);
+    } else {
+      // No auto scroll → allow manual scroll spy
+      enableSpy.current = true;
+    }
+  }, [sections]);
+
+  /* ---------------------------------------------------
+   * MANUAL SCROLL SPY (For manual scrolling detection)
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (!enableSpy.current) return;
+
+    const sectionIds = sections?.map((sec) => sec.id) || [];
 
     const handleScroll = () => {
-      const scrollPosition = window.scrollY + 200;
+      const scrollPosition = window.scrollY + 150;
 
-      // Determine current section
       for (const sectionId of sectionIds) {
         const element = document.getElementById(sectionId);
-        if (element && scrollPosition >= element.offsetTop) {
+        if (
+          element &&
+          scrollPosition >= element.offsetTop &&
+          scrollPosition < element.offsetTop + element.offsetHeight
+        ) {
           setCurrentSection(sectionId);
+          break;
         }
       }
 
-      // Check if scrolled past top
       setIsScrolled(window.scrollY > 0);
     };
 
     window.addEventListener("scroll", handleScroll);
+    
+    // Initial check on mount
+    setTimeout(handleScroll, 500);
+    
     return () => window.removeEventListener("scroll", handleScroll);
   }, [sections]);
+
+  // Optional: Also listen for localStorage changes directly
+  useEffect(() => {
+    const handleStorageChange = (e) => {
+      if (e.key === "activeMenu") {
+        const targetId = e.newValue === "cyber" ? "programme" : e.newValue;
+        
+        if (targetId && sections?.some((sec) => sec.id === targetId)) {
+          setTimeout(() => {
+            scroller.scrollTo(targetId, {
+              smooth: true,
+              duration: 500,
+              offset: -70,
+            });
+            setCurrentSection(targetId);
+          }, 300);
+        }
+      }
+    };
+
+    window.addEventListener("storage", handleStorageChange);
+    return () => window.removeEventListener("storage", handleStorageChange);
+  }, [sections]);
+
+  // Handle manual clicks on tabs
+  const handleClick = (sectionId) => {
+    setCurrentSection(sectionId);
+    // Clear any activeMenu from localStorage when manually clicking tabs
+    if (localStorage.getItem("activeMenu") === "cyber") {
+      localStorage.removeItem("activeMenu");
+    }
+  };
 
   return (
     <nav className={`mainmenu-nav onepagenav ${isScrolled ? "scrolled" : ""}`}>
       <ul className="mainmenu">
         {sections?.map((sec, i) => (
-          <li className={currentSection === sec.id ? "current" : ""} key={i}>
+          <li 
+            className={currentSection === sec.id ? "current" : ""} 
+            key={i}
+          >
             <ScrollLink
               to={sec.id}
               spy={true}
               smooth={true}
               duration={500}
-              offset={-70}
+              offset={-150}
+              onSetActive={(id) => {
+                console.log("📌 ScrollLink onSetActive:", id);
+                setCurrentSection(id);
+              }}
+              onSetInactive={() => {
+                // Optional: Handle when section becomes inactive
+              }}
+              onClick={() => handleClick(sec.id)}
               style={{ cursor: "pointer" }}
+              activeClass="active"
             >
               {sec.label}
             </ScrollLink>
           </li>
         ))}
 
-        {!DontshowNav && <span className="mobile-menu-bar d-none d-lg-block">
-          <div
-            href="#"
-            className="hamberger"
-            onClick={() => setSidebar(!sidebar)}
-          >
-            <i className="feather-menu"></i>
-          </div>
-        </span>}
+        {!DontshowNav && (
+          <span className="mobile-menu-bar d-none d-lg-block">
+            <div className="hamberger" onClick={() => setSidebar(!sidebar)}>
+              <i className="feather-menu"></i>
+            </div>
+          </span>
+        )}
       </ul>
     </nav>
   );
