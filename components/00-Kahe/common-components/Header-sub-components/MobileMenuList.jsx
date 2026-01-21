@@ -1,51 +1,54 @@
 import Link from "next/link";
 import React from "react";
 
-const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1 , onNavigate}) => {
+const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1, onNavigate }) => {
   return (
     <ul className={`mobile-level-${level}`}>
-      {items.map((item, i) => (
-        <li key={i} className={item.children ? "has-submenu has-menu-child-item" : ""}>
-          {/* Menu title */}
-          <Link
-            href={item.link || "#"}
-            onClick={(e) => {
-              if (item.children) {
-                e.preventDefault();
-                toggleKey(item.title);
-              }
-              else {
-                // Real navigation → close mobile menu
-                onNavigate && onNavigate();
-              }
-            }}
-            className={activeKeys.includes(item.title) ? "open" : ""}
+      {items.map((item, i) => {
+        const hasSubMenu = item.children || item.sub_children;
+
+        return (
+          <li
+            key={i}
+            className={hasSubMenu ? "has-submenu has-menu-child-item" : ""}
           >
-            {item.title}
-
-            {item.children && <i className="feather-chevron-down"></i>}
-          </Link>
-
-          {/* Submenu */}
-          {item.children && (
-            <div
-              className={`submenu-wrapper ${
-                activeKeys.includes(item.title) ? "d-block" : "d-none"
-              }`}
+            <Link
+              href={item.link || "#"}
+              onClick={(e) => {
+                if (hasSubMenu) {
+                  e.preventDefault();
+                  toggleKey(item.title);
+                } else {
+                  onNavigate && onNavigate();
+                }
+              }}
+              className={activeKeys.includes(item.title) ? "open" : ""}
             >
-              <MobileMenuList
-                items={item.children}
-                activeKeys={activeKeys}
-                toggleKey={toggleKey}
-                level={level + 1}
-                onNavigate={onNavigate}
-              />
-            </div>
-          )}
-        </li>
-      ))}
+              {item.title}
+              {hasSubMenu && <i className="feather-chevron-down"></i>}
+            </Link>
+
+            {hasSubMenu && (
+              <div
+                className={`submenu-wrapper ${
+                  activeKeys.includes(item.title) ? "d-block" : "d-none"
+                }`}
+              >
+                <MobileMenuList
+                  items={item.sub_children || item.children}
+                  activeKeys={activeKeys}
+                  toggleKey={toggleKey}
+                  level={level + 1}
+                  onNavigate={onNavigate}
+                />
+              </div>
+            )}
+          </li>
+        );
+      })}
     </ul>
   );
 };
+
 
 export default MobileMenuList;
