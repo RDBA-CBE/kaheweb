@@ -133,14 +133,82 @@
               "title": "Dean",
               "link": "/kahe/academics/arts-science-and-humanities/"
             },
+
             {
-              "title": "Department of Biochemistry",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-biochemistry/"
+              "title": "Department of Artificial Intelligence and Data Science",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science/"
             },
+
+            {
+              "title": "Department of Computer Technology",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/",
+              "sub_children": [
+                {
+                  "title": "Department of Cyber Security",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/"
+                },
+                {
+                  "title": "Department of Cognitive Systems",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/"
+                }
+              ]
+            },
+
+            {
+              "title": "Department of Computer Applications",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-application/"
+            },
+
+            {
+              "title": "Department of Information Technology",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-information-technology/"
+            },
+
+            {
+              "title": "Department of Computer Science",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-science/"
+            },
+
+            {
+              "title": "Department of Commerce",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/",
+              "sub_children": [
+                {
+                  "title": "Department of Commerce with Computer Applications",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                },
+                {
+                  "title": "Department of Commerce with IT",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                },
+                {
+                  "title": "Department of Professional Accounting",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                },
+                {
+                  "title": "Department of Business Process Services",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                },
+                 {
+                  "title": "Department of International Accounting and Finance",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                },
+                 {
+                  "title": "Department of Financial Analytics",
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
+                }
+              ]
+            },
+            {
+              "title": "Department of Management",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-management/"
+            },
+
             {
               "title": "Department of Biotechnology",
               "link": "/kahe/academics/arts-science-and-humanities/department-of-biotechnology/"
             },
+
             {
               "title": "Department of Microbiology",
               "link": "/kahe/academics/arts-science-and-humanities/department-of-microbiology/"
@@ -158,36 +226,13 @@
               "link": "/kahe/academics/arts-science-and-humanities/department-of-mathematics/"
             },
             {
-              "title": "Department of Computer Applications",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-application/"
-            },
-            {
-              "title": "Department of Artificial Intelligence and Data Science",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science/"
-            },
-            {
-              "title": "Department of Computer Science",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-science/"
-            },
-            {
-              "title": "Department of Computer Technology",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/"
-            },
-            {
-              "title": "Department of Information Technology",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-information-technology/"
-            },
-            {
-              "title": "Department of Commerce",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
-            },
-            {
-              "title": "Department of Management",
-              "link": "/kahe/academics/arts-science-and-humanities/department-of-management/"
-            },
-            {
               "title": "Department of Languages",
               "link": "/kahe/academics/arts-science-and-humanities/department-of-languages/"
+            },
+
+            {
+              "title": "Department of Biochemistry",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-biochemistry/"
             }
           ]
         },
@@ -413,7 +458,6 @@
           "id": 23,
           "title": "Reports",
           "link": "/kahe/academics/reports"
-
         }
       ]
     },
@@ -482,7 +526,7 @@
               "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/fee-refund-policy.pdf",
               "desc": "Clear and fair fee refund procedures for students.",
               "src": "/images/Kahe/menu/admissions.svg",
-              "target":"_blank"
+              "target": "_blank"
             }
           ]
         },
@@ -676,7 +720,7 @@
           "title": "Annual Research Congress",
           "link": "/kahe/research/annual-research-congress/"
         },
-         {
+        {
           "id": 15,
           "title": "Research Database",
           "link": "https://kaherdb.in/",
@@ -701,7 +745,6 @@
       "desc": "Connecting KAHE with global opportunities in education, research, and collaboration.",
       "src": "/images/Kahe/menu/office-of-international-affairs.svg",
       "menuItems": [
-       
         {
           "id": 1,
           "title": "Overview",
