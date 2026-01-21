@@ -13,17 +13,17 @@
     "src": [
       {
         "id": 1,
-        "src": "/images/Kahe/team-13.png",
+       "src": "/images/Kahe/campus-life/mou1.webp",
         "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
       },
       {
         "id": 2,
-        "src": "/images/Kahe/team-13.png",
+      "src": "/images/Kahe/campus-life/mou2.webp",
         "alt": "Karpagam Academy of Higher Education | top engineering colleges in coimbatore,India"
       },
       {
         "id": 3,
-        "src": "/images/Kahe/team-13.png",
+       "src": "/images/Kahe/campus-life/mou1.webp",
         "alt": "Karpagam Academy of Higher Education | b sc computer science colleges in coimbatore"
       }
     ]
@@ -37,7 +37,7 @@
         "title1": "Computer Science and Engineering",
         
         "content": "The college has signed a MoU with Infosys Technologies, to train its students and create an IT exposure to students of various departments. Courses are organized to both IT and non IT students regularly under the guidance and support of Infosys. Our faculty members are trained by Infosys and they in turn train the students. All students will be certified on successful completion of the course modules",
-        "src": "/images/Kahe/team-13.png"
+       "src": "/images/Kahe/campus-life/mou2.webp"
       }
     ]
   }
