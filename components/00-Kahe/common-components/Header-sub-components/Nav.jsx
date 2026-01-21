@@ -111,14 +111,14 @@ const Nav = () => {
     }
   };
 
-  const logMenuClick = (level, item) => {
+  const logMenuClick = (level, item,isStore=false) => {
     console.log("🟢 MENU CLICKED");
     console.log("Level :", level); // main | sub | child | grandchild
     console.log("Title :", item?.title || item?.menuTitle);
     console.log("Link  :", item?.link);
     console.log("Full Data :", item);
    
-   if (item?.title === "Department of Cyber Security") {
+   if (item?.title === "Department of Cyber Security" && !isStore) {
     localStorage.setItem("activeMenu", "cyber");
 
     // 🔥 notify same-page listeners
@@ -297,16 +297,16 @@ const Nav = () => {
                                       child.target ? child.target : "_self"
                                     }
                                     onClick={(e) => {
-                                      logMenuClick("CHILD MENU", child);
-                                      if (
-                                        child?.children ||
-                                        child?.sub_children
-                                      ) {
-                                        e.preventDefault();
-                                        toggleChildMenu(child.title);
-                                      } else {
+                                      logMenuClick("CHILD MENU", child,true);
+                                      // if (
+                                      //   child?.children ||
+                                      //   child?.sub_children
+                                      // ) {
+                                      //   e.preventDefault();
+                                      //   toggleChildMenu(child.title);
+                                      // } else {
                                         closeAllMenus();
-                                      }
+                                      // }
                                     }}
                                   >
                                     {child.title}
@@ -333,7 +333,7 @@ const Nav = () => {
                                             onClick={() => {
                                               logMenuClick(
                                                 "GRAND CHILD",
-                                                grand,
+                                                grand
                                               );
                                               setActiveChild(grand);
                                               closeAllMenus();
