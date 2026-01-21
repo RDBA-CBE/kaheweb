@@ -6,7 +6,7 @@ import { FirstLetterUp } from "@/utils/functions.utils";
 import Link from "next/link";
 
 const Programmes = ({ programmeContent }) => {
-  const router = useRouter();
+   const router = useRouter();
 
   const programmeTabs = programmeContent?.programmes?.content || [];
   const curriculumTabs = programmeContent?.curriculum?.content || [];
@@ -15,7 +15,6 @@ const Programmes = ({ programmeContent }) => {
     programmeTabs?.length > 0 ? programmeTabs[0] : null,
   );
   const [isInitialized, setIsInitialized] = useState(false);
-  
 
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
@@ -31,22 +30,20 @@ const Programmes = ({ programmeContent }) => {
       if (programmeTabs?.length > 0) {
         const find = programmeTabs.find((item) => item.key === "cyber");
         
-        if (find && (!activeData || activeData.key !== "cyber")) {
+        if (find) {
           setActiveData(find);
-          
           return true;
         }
       }
     }
     return false;
-  }, [programmeTabs, activeData]);
+  }, [programmeTabs]);
 
   /* ---------------------------------------------------
    * INITIAL SETUP - Run only once when component mounts and data is ready
    * --------------------------------------------------- */
   useEffect(() => {
     if (programmeTabs.length > 0 && !isInitialized) {
-      
       // Check if there's already an activeMenu in localStorage
       const activeMenu = localStorage.getItem("activeMenu");
       
@@ -65,6 +62,7 @@ const Programmes = ({ programmeContent }) => {
     if (!isInitialized || programmeTabs.length === 0) return;
 
     const handleActiveMenuChange = () => {
+      console.log("🔄 Programmes: ActiveMenu changed event received");
       setActiveDataFromStorage();
     };
 
@@ -90,44 +88,22 @@ const Programmes = ({ programmeContent }) => {
   }, [isInitialized, programmeTabs, setActiveDataFromStorage]);
 
   /* ---------------------------------------------------
-   * FALLBACK: Polling mechanism for reliability
+   * HANDLE TAB CLICKS
    * --------------------------------------------------- */
-  useEffect(() => {
-    if (!isInitialized || programmeTabs.length === 0) return;
-
-    let timeoutId;
+  const handleTabClick = (item) => {
+    console.log("🖱️ Tab clicked:", item.key, item.title);
     
-    const checkAndSetActiveData = () => {
-      const activeMenu = localStorage.getItem("activeMenu");
-      
-      if (activeMenu === "cyber") {
-        if (!activeData || activeData.key !== "cyber") {
-          console.log("⏰ Polling: Setting active data for cyber");
-          setActiveDataFromStorage();
-        }
-      }
-      
-      // Check again in 100ms (shorter interval for better responsiveness)
-      timeoutId = setTimeout(checkAndSetActiveData, 100);
-    };
+    // Set the active data
+    setActiveData(item);
     
-    // Start polling after a brief delay
-    timeoutId = setTimeout(checkAndSetActiveData, 500);
+    // Track the manually selected tab (optional)
+    // This helps if you want to persist the selection across page reloads
+    localStorage.setItem("selectedTab", item.key);
     
-    return () => {
-      if (timeoutId) clearTimeout(timeoutId);
-    };
-  }, [isInitialized, programmeTabs, activeData, setActiveDataFromStorage]);
-
-  /* ---------------------------------------------------
-   * Handle manual clicks on tabs - clear the localStorage flag
-   * --------------------------------------------------- */
-  // const handleTabClick = (item) => {
-  //   setActiveData(item);
-  //   if (localStorage.getItem("activeMenu") === "cyber") {
-  //     localStorage.removeItem("activeMenu");
-  //   }
-  // };
+    // DON'T remove the activeMenu - we want to keep it
+    // This allows the auto-selection to work when needed
+    console.log("✅ Tab set to:", item.key);
+  }
 
   // Don't render until initialized with data
   if (!activeData || programmeTabs.length === 0) {
@@ -149,6 +125,7 @@ const Programmes = ({ programmeContent }) => {
       </section>
     );
   }
+
 
   return (
     <section className="kahe-transfer-wrapper d-none d-md-grid" id="programme">

@@ -27,7 +27,7 @@ const TabMenu = ({ sections, DontshowNav }) => {
           scroller.scrollTo(targetId, {
             smooth: true,
             duration: 500,
-            offset: -70,
+            offset: -180,
           });
           setCurrentSection(targetId);
           enableSpy.current = true;
@@ -60,7 +60,7 @@ const TabMenu = ({ sections, DontshowNav }) => {
         scroller.scrollTo(targetId, {
           smooth: true,
           duration: 500,
-          offset: -70,
+          offset: -150,
         });
         setCurrentSection(targetId);
         enableSpy.current = true; // enable spy after auto scroll
@@ -116,7 +116,7 @@ const TabMenu = ({ sections, DontshowNav }) => {
             scroller.scrollTo(targetId, {
               smooth: true,
               duration: 500,
-              offset: -70,
+              offset: -180,
             });
             setCurrentSection(targetId);
           }, 300);
