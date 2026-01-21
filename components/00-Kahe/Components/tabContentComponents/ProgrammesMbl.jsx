@@ -1,4 +1,6 @@
-import React, { useState } from "react";
+"use client";
+
+import React, { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { FirstLetterUp } from "@/utils/functions.utils";
 
@@ -8,16 +10,120 @@ const ProgrammesMbl = ({ programmeContent }) => {
   const [activeMain, setActiveMain] = useState("programmes");
   const [activeProgramme, setActiveProgramme] = useState("ug");
   const [openAccordion, setOpenAccordion] = useState(null);
+  const [isInitialized, setIsInitialized] = useState(false);
+
+  const programmeTabs = programmeContent?.programmes?.content || [];
+  const curriculumTabs = programmeContent?.curriculum?.content || [];
 
   const navigateToBatch = (yearLink) => {
     window.open(yearLink, "_blank");
   };
 
-  const programmeTabs = programmeContent.programmes?.content;
+  // Function to find and set the active data based on localStorage
+  const setActiveDataFromStorage = useCallback(() => {
+    const activeMenu = localStorage.getItem("activeMenu");
 
-  const curriculumTabs = programmeContent.curriculum?.content;
+    if (activeMenu === "cyber") {
+      if (programmeTabs?.length > 0) {
+        const find = programmeTabs.find((item) => item.key === "cyber");
+        
+        if (find) {
+          // Set active programme to "cyber"
+          setActiveProgramme("cyber");
+          
+          // If the cyber tab has multiItems, open its accordion
+          if (find.multiItems) {
+            const programmeIndex = programmeTabs.findIndex(item => item.key === "cyber");
+            if (programmeIndex !== -1) {
+              setOpenAccordion(programmeIndex);
+            }
+          }
+          return true;
+        }
+      }
+    }
+    return false;
+  }, [programmeTabs]);
 
-  console.log("programmeTabs", programmeTabs);
+  /* ---------------------------------------------------
+   * INITIAL SETUP - Run only once when component mounts and data is ready
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (programmeTabs.length > 0 && !isInitialized) {
+      // Check if there's already an activeMenu in localStorage
+      const activeMenu = localStorage.getItem("activeMenu");
+      
+      if (activeMenu === "cyber") {
+        setActiveDataFromStorage();
+      }
+      
+      setIsInitialized(true);
+    }
+  }, [programmeTabs, isInitialized, setActiveDataFromStorage]);
+
+  /* ---------------------------------------------------
+   * HANDLE ACTIVE MENU CHANGE FROM LOCAL STORAGE EVENT
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (!isInitialized || programmeTabs.length === 0) return;
+
+    const handleActiveMenuChange = () => {
+      console.log("🔄 ProgrammesMbl: ActiveMenu changed event received");
+      setActiveDataFromStorage();
+    };
+
+    // Listen for the custom event
+    window.addEventListener("activeMenuChanged", handleActiveMenuChange);
+
+    // Also listen for direct storage changes
+    const handleStorageChange = (e) => {
+      if (e.key === "activeMenu") {
+        console.log("💾 Storage changed for activeMenu:", e.newValue);
+        if (e.newValue === "cyber") {
+          handleActiveMenuChange();
+        }
+      }
+    };
+    
+    window.addEventListener("storage", handleStorageChange);
+
+    return () => {
+      window.removeEventListener("activeMenuChanged", handleActiveMenuChange);
+      window.removeEventListener("storage", handleStorageChange);
+    };
+  }, [isInitialized, programmeTabs, setActiveDataFromStorage]);
+
+  /* ---------------------------------------------------
+   * HANDLE TAB CLICKS
+   * --------------------------------------------------- */
+  const handleTabClick = (itemKey) => {
+    console.log("🖱️ Mobile Tab clicked:", itemKey);
+    
+    // Set the active programme
+    setActiveProgramme(itemKey);
+    
+    // Track the manually selected tab
+    localStorage.setItem("selectedTab", itemKey);
+    
+    // Open accordion for the selected programme if it has multiItems
+    const programmeIndex = programmeTabs.findIndex(item => item.key === itemKey);
+    if (programmeIndex !== -1 && programmeTabs[programmeIndex].multiItems) {
+      setOpenAccordion(programmeIndex);
+    } else {
+      setOpenAccordion(null);
+    }
+    
+    console.log("✅ Mobile Tab set to:", itemKey);
+  }
+
+  const handleMainTabClick = (tabType) => {
+    setActiveMain(tabType);
+    // Clear accordion when switching main tabs
+    setOpenAccordion(null);
+  }
+
+  // Find the active data based on activeProgramme
+  const activeData = programmeTabs.find((p) => p.key === activeProgramme);
 
   return (
     <div className="mobile-wrapper d-md-none">
@@ -28,7 +134,7 @@ const ProgrammesMbl = ({ programmeContent }) => {
           className={`main-sub-ti ${
             activeMain === "programmes" ? "active-main-btn" : "main-btn"
           }`}
-          onClick={() => setActiveMain("programmes")}
+          onClick={() => handleMainTabClick("programmes")}
         >
           Programmes
         </button>
@@ -37,7 +143,7 @@ const ProgrammesMbl = ({ programmeContent }) => {
           className={`main-sub-ti ${
             activeMain === "curriculum" ? "active-main-btn" : "main-btn"
           }`}
-          onClick={() => setActiveMain("curriculum")}
+          onClick={() => handleMainTabClick("curriculum")}
         >
           Curriculum
         </button>
@@ -58,7 +164,7 @@ const ProgrammesMbl = ({ programmeContent }) => {
                         ? "active-inner-btn"
                         : "inner-btn"
                     }
-                    onClick={() => setActiveProgramme(item.key)}
+                    onClick={() => handleTabClick(item.key)}
                   >
                     {item.title}
                   </button>
@@ -66,36 +172,27 @@ const ProgrammesMbl = ({ programmeContent }) => {
               </div>
 
               {/* FILTERED ITEM DISPLAY */}
-              {(() => {
-                const activeData = programmeTabs.find(
-                  (p) => p.key === activeProgramme
-                );
+              {activeData && (
+                <div className="program-overlay-container">
+                  <div
+                    className="program-bg-image"
+                    style={{
+                      backgroundImage: `url(${activeData.img})`,
+                    }}
+                  />
 
-                if (!activeData) return null;
-
-                return (
-                  <div className="program-overlay-container">
-                    <div
-                      className="program-bg-image"
-                      style={{
-                        backgroundImage: `url(${activeData.img})`,
-                      }}
-                    />
-
-                    <div className="program-overlay-box">
-                      {activeData?.items?.map((program, idx) => (
-                        <div className="program-overlay-row" key={idx}>
-                          <i class="feather-chevron-right me-3 "></i>
-
-                          <span className="main-sub-ti ">
-                            {program}
-                          </span>
-                        </div>
-                      ))}
-                    </div>
+                  <div className="program-overlay-box">
+                    {activeData?.items?.map((program, idx) => (
+                      <div className="program-overlay-row" key={idx}>
+                        <i className="feather-chevron-right me-3 "></i>
+                        <span className="main-sub-ti ">
+                          {program}
+                        </span>
+                      </div>
+                    ))}
                   </div>
-                );
-              })()}
+                </div>
+              )}
             </>
           ) : programmeTabs?.some((item) => item.multiItems) ? (
             <>
@@ -104,13 +201,17 @@ const ProgrammesMbl = ({ programmeContent }) => {
                   <div className="curriculum-item" key={programme.key}>
                     <div
                       className="curriculum-header"
-                      onClick={() =>
+                      onClick={() => {
+                        const isOpening = openAccordion !== programmeIndex;
                         setOpenAccordion(
-                          openAccordion === programmeIndex
-                            ? null
-                            : programmeIndex
-                        )
-                      }
+                          isOpening ? programmeIndex : null
+                        );
+                        
+                        // When opening an accordion, set it as active programme
+                        if (isOpening) {
+                          handleTabClick(programme.key);
+                        }
+                      }}
                     >
                       <p className="text-black acc-ti">{programme.title}</p>
                       <span>
