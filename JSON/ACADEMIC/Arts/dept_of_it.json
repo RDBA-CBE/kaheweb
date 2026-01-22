@@ -516,7 +516,7 @@
           "data1": {
             "type": "vision",
             "subTitle": "Value-Added Training & Certifications",
-            "src": "/images/Kahe/icons/academics/vision.svg",
+            "src": "/images/Kahe/icons/academics/information-technology/certification.svg",
             "content": [
               "AWS, Azure, Google Cloud",
               "Python, R, Machine Learning",
@@ -528,7 +528,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Placement",
-            "src": "/images/Kahe/icons/academics/mission.svg",
+            "src": "/images/Kahe/icons/academics/information-technology/placement.svg",
             "content": [
               "Students placed in: TCS, Wipro, Infosys, Cognizant, HCL, Accenture, Tech Mahindra",
               "Pre-placement training, aptitude guidance",
@@ -540,7 +540,7 @@
           "data1": {
             "type": "mission",
             "subTitle": "Student Achievements",
-            "src": "/images/Kahe/icons/academics/mission.svg",
+            "src": "/images/Kahe/icons/academics/information-technology/student-achievements.svg",
             "content": [
               "Hackathon winners",
               "Internship selections",
@@ -551,7 +551,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Faculty Achievements",
-            "src": "/images/Kahe/icons/academics/mission.svg",
+              "src": "/images/Kahe/icons/academics/information-technology/faculty-achievements.svg",
             "content": [
               "Research publications",
               "Patents",
