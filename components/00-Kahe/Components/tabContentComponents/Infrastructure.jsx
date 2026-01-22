@@ -284,8 +284,8 @@ const Infrastructure = ({ infrastructureContent }) => {
                   {library?.content?.map((item, i) => (
                     <div key={i} className="dept-card bg-lblue-1">
                       <div className="dept-inner">
-                        <BooksIcon className="dept-icon" color={"#fff"} />
-                         {/* <img src="/images/Kahe/icons/academics/department-library.svg" /> */}
+                        {/* <BooksIcon className="dept-icon" color={"#fff"} /> */}
+                         <img src="/images/Kahe/icons/academics/department-library.svg" />
                         <p className="dept-title">{item}</p>
                       </div>
                     </div>

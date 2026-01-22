@@ -101,31 +101,31 @@
         "title" : "MHRD",
         "caption" : "Approved",
         "content" : "Approved by the Ministry of Human Resource Development, Government of India.",
-        "src" : "/images/Kahe/Innerpages/wreath.png"
+        "src" : "/images/Kahe/icons/about/overview/mhrd.webp"
       },
       {
         "title" : "UGC-AICTE",
         "caption" : "Approved",
         "content" : "Approved by UGC-AICTE, New Delhi",
-        "src" : "/images/Kahe/Innerpages/wreath.png"
+        "src" : "/images/Kahe/icons/about/overview/ugc-aicte.webp"
       },
       {
         "title" : "Council of Architecture",
         "caption" : "Approved",
         "content" : "Approved by Council of Architecture, New Delhi",
-        "src" : "/images/Kahe/Innerpages/wreath.png"
+        "src" : "/images/Kahe/icons/about/overview/coa.webp"
       },
       {
         "title" : "Pharmacy Council of India",
         "caption" : "Approved",
         "content" : "Approved by Pharmacy Council of India (PCI), New Delhi",
-        "src" : "/images/Kahe/Innerpages/wreath.png"
+        "src" : "/images/Kahe/icons/about/overview/pcoi.webp"
       },
       {
         "title" : "MoMSME",
         "caption" : "Approved",
         "content" : "MoMSME, Govt. of India Approved Host Institution/ Business Incubator",
-        "src" : "/images/Kahe/Innerpages/wreath.png"
+        "src" : "/images/Kahe/icons/about/overview/msme.webp"
       }
     ]
   }

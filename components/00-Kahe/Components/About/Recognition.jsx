@@ -28,7 +28,7 @@ const Recognition = ({ data }) => {
                 <div key={index} className="col-md-4">
                   <div className="overview-stat">
                     <span className="stat-icon">
-                      <img src={item.src} alt={item?.title} width={50} />
+                      <img src={item.src} alt={item?.title} width={60} />
                     </span>
                     <h4 className="main-sub-ti">{item?.title}</h4>
                     <p>{item?.content}</p>

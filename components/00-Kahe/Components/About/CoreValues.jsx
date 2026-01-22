@@ -11,7 +11,7 @@ const CoreValues = ({values, title}) => {
         {values.map((val, i) => (
           <div className="cv-item" key={i}>
             <div className="cv-circle" style={{ backgroundColor: val.color }}>
-              <span className="cv-icon">{val.icon}</span>
+              <span className="cv-icon"><img src={val.src}/></span>
             </div>
 
             <h3 className="main-sub-ti">{FirstLetterUp(val.title)}</h3>
