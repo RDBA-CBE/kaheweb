@@ -1,7 +1,7 @@
 {
 
    "bannerCon": {
-    "bannerImg": "/images/Kahe/examination/CIA/cia-banner.webp",
+    "bannerImg": "/images/Kahe/academics/regulation/regulation-banner.webp",
     "title": "Regulation",
     "bannerCon": "Measuring understanding continuously, ensuring academic growth.",
     "applyLink": "/"
@@ -9,7 +9,7 @@
     "vision": {
       "title": "Regulations",
       "description": "The moulding of character is the top agenda of the institution. As the behaviour of the students will make or mark the reputation of the institution. Thus the students are advised to scrupulously abide by the following rules and regulations. It is mandatory for all the students to possess their identity card always which should be duly attested by the Registrar. Identity cards will be issued to the students soon after their admission. The students have to produce the ID Cards on demand by the authorities of Karpagam Academy of Higher Education.",
-      "src": "/images/Kahe/general/g-overview.webp",
+      "src": "/images/Kahe/academics/regulation/regulation.webp",
       "alt": "Vision Image"
     },
   
@@ -19,22 +19,22 @@
         {
           "title": "The attendance of the students is marked every hour.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+          "src": "/images/Kahe/icons/regulation/attendence.svg"
         },
         {
           "title": "To appear for the examinations conducted by Karpagam Academy of Higher Education, a student has to earn 75% of attendance for each semester and satisfy the institution by his / her conduct and progress.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/regulation/attendence.svg"
         },
         {
           "title": "If the student has secured attendance between 64% and 50%, the student shall not be permitted to appear for the current semester examinations. However the candidate is permitted to appear for his/her arrear examinations if any, and continue the programme.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+           "src": "/images/Kahe/icons/regulation/attendence.svg"
         },
         {
           "title": "If the student has secured less than 50% of attendance, the student has to redo the course. However the student will be permitted to appear for arrear examinations.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+           "src": "/images/Kahe/icons/regulation/attendence.svg"
         }
       ]
     },
@@ -44,12 +44,12 @@
         {
           "title": "Students involved in Co & Extra-Curricular activities and hence missing regular classes should contact the respective authorities (Physical Director/NSS Officers/NCC Officers/ HODs/Faculty-in-charge for various activities) who will recommend the case to the Registrar for attendance within four working days. After four working days, the request will not be considered.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+           "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
         },
         {
           "title": "Students must obtain written permission from the Registrar before undertaking these activities, and on the completion of the activities, they must submit a prescribed application form to the Registrar to claim the on duty attendance.",
           "btnText": "View",
-          "src": "/images/Kahe/Innerpages/group.png"
+          "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
         }
       ]
     },
@@ -119,12 +119,12 @@
       "items": [
         {
           "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/regulation/leave/1.webp",
           "content": "Students should apply for leave to the respective class tutor / advisor and the HoD before availing leave."
         },
         {
           "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+         "src": "/images/Kahe/academics/regulation/leave/2.webp",
           "content": "If leave is requested for reasons of illness for more than two days, the leave application along with a medical certificate should be submitted by the parents / local guardian on or within 3 days of the illness. A fitness certificate from the Doctor who treated the student should be submitted on the day of rejoining."
         }
       ]
@@ -134,12 +134,12 @@
       "items": [
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/regulation/fee-regulations/1.webp",
           "content": "Every student is liable to pay the whole fees for each semester. The fees should be paid within the indicated date."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+         "src": "/images/Kahe/academics/regulation/fee-regulations/2.webp",
           "content": "Students who do not pay the fee on or before the last date indicated shall pay a fine as imposed by Karpagam Academy of Higher Education."
         }
       ]
@@ -149,12 +149,12 @@
       "items": [
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+         "src": "/images/Kahe/academics/regulation/certificates/1.webp",
           "content": "Any student who wishes to obtain a Transfer or Conduct Certificate shall apply to the Registrar, Karpagam Academy of Higher Education."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/regulation/certificates/2.webp",
           "content": "Students representing Karpagam Academy of Higher Education in various activities should get bonafide certificates from the Registrar."
         }
       ]

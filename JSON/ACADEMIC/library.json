@@ -1,7 +1,7 @@
 {
   "title": "Library",
   "bannerCon": "A gateway to knowledge, research, and academic excellence, supporting learning across all disciplines.",
-  "bannerImg": "/images/Kahe/academics/arts-and-science/biochemistry/biochemistry-banner.png",
+  "bannerImg": "/images/Kahe/academics/library/library-banner.webp",
   "tabs": [
     {
       "id": "Library",
@@ -95,56 +95,56 @@
           {
             "title": "UG Students",
             "content": "UG & PG Students Research scholars (M.Phil & Ph.D.) and Staff members",
-            "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/academics/library/membership/1.svg"
           },
           {
             "title": "UG Students",
             "content": "UG Students are issued 2 books",
-            "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/academics/library/membership/2.svg"
           },
           {
             "title": "PG Student",
             "content": "PG Students are issued 4 books",
-            "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/academics/library/membership/3.svg"
           },
           {
             "title": "Research Scholars",
             "content": "Research Scholars are issued 4 books",
-            "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/academics/library/membership/4.svg"
           },
           {
             "title": "Staff Members",
             "content": "Staff members are issued 9 books",
-            "src": "/images/Kahe/Innerpages/group.png"
+            "src": "/images/Kahe/icons/academics/library/membership/5.svg"
           }
         ]
       },
       "ClassificationSystem": [
         {
           "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/library/classification-system/1.webp",
           "content": "The library books are classified according to the Dewey Decimal Classification (DDC) System."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+            "src": "/images/Kahe/academics/library/classification-system/2.webp",
           "content": "OPAC helps in locating the books on the shelves."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+           "src": "/images/Kahe/academics/library/classification-system/3.webp",
           "content": "Books are arranged on the shelves in numerical order."
         }
       ],
       "E_Library": [
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/library/e-library/1.webp",
           "content": "Library functions from 8.00 A.M. – 8.00 P.M."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/library/e-library/2.webp",
           "content": "Transaction timings are from 9.00 A.M. – 4.30 P.M."
         }
       ],
@@ -196,12 +196,12 @@
       "timing": [
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+          "src": "/images/Kahe/academics/library/ltt/1.webp",
           "content": "Library functions from 8.00 A.M. – 8.00 P.M."
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/category/image/web-design.jpg",
+         "src": "/images/Kahe/academics/library/ltt/2.webp",
           "content": "Transaction timings are from 9.00 A.M. – 4.30 P.M."
         }
       ],
