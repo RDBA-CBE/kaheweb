@@ -1,19 +1,20 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { FirstLetterUp } from "@/utils/functions.utils";
 import Link from "next/link";
 
 const Programmes = ({ programmeContent }) => {
-  const router = useRouter();
+   const router = useRouter();
 
   const programmeTabs = programmeContent?.programmes?.content || [];
   const curriculumTabs = programmeContent?.curriculum?.content || [];
 
   const [activeData, setActiveData] = useState(
-    programmeTabs?.length > 0 ? programmeTabs[0] : null
+    programmeTabs?.length > 0 ? programmeTabs[0] : null,
   );
+  const [isInitialized, setIsInitialized] = useState(false);
 
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
@@ -21,7 +22,110 @@ const Programmes = ({ programmeContent }) => {
     setSidebarOpen(false);
   }, [activeData]);
 
-  if (!activeData) return <>No Data Found</>;
+  // Function to find and set the active data based on localStorage
+  const setActiveDataFromStorage = useCallback(() => {
+    const activeMenu = localStorage.getItem("activeMenu");
+
+    if (activeMenu === "cyber") {
+      if (programmeTabs?.length > 0) {
+        const find = programmeTabs.find((item) => item.key === "cyber");
+        
+        if (find) {
+          setActiveData(find);
+          return true;
+        }
+      }
+    }
+    return false;
+  }, [programmeTabs]);
+
+  /* ---------------------------------------------------
+   * INITIAL SETUP - Run only once when component mounts and data is ready
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (programmeTabs.length > 0 && !isInitialized) {
+      // Check if there's already an activeMenu in localStorage
+      const activeMenu = localStorage.getItem("activeMenu");
+      
+      if (activeMenu === "cyber") {
+        setActiveDataFromStorage();
+      }
+      
+      setIsInitialized(true);
+    }
+  }, [programmeTabs, isInitialized, setActiveDataFromStorage]);
+
+  /* ---------------------------------------------------
+   * HANDLE ACTIVE MENU CHANGE FROM LOCAL STORAGE EVENT
+   * --------------------------------------------------- */
+  useEffect(() => {
+    if (!isInitialized || programmeTabs.length === 0) return;
+
+    const handleActiveMenuChange = () => {
+      console.log("🔄 Programmes: ActiveMenu changed event received");
+      setActiveDataFromStorage();
+    };
+
+    // Listen for the custom event
+    window.addEventListener("activeMenuChanged", handleActiveMenuChange);
+
+    // Also listen for direct storage changes
+    const handleStorageChange = (e) => {
+      if (e.key === "activeMenu") {
+        console.log("💾 Storage changed for activeMenu:", e.newValue);
+        if (e.newValue === "cyber") {
+          handleActiveMenuChange();
+        }
+      }
+    };
+    
+    window.addEventListener("storage", handleStorageChange);
+
+    return () => {
+      window.removeEventListener("activeMenuChanged", handleActiveMenuChange);
+      window.removeEventListener("storage", handleStorageChange);
+    };
+  }, [isInitialized, programmeTabs, setActiveDataFromStorage]);
+
+  /* ---------------------------------------------------
+   * HANDLE TAB CLICKS
+   * --------------------------------------------------- */
+  const handleTabClick = (item) => {
+    console.log("🖱️ Tab clicked:", item.key, item.title);
+    
+    // Set the active data
+    setActiveData(item);
+    
+    // Track the manually selected tab (optional)
+    // This helps if you want to persist the selection across page reloads
+    localStorage.setItem("selectedTab", item.key);
+    
+    // DON'T remove the activeMenu - we want to keep it
+    // This allows the auto-selection to work when needed
+    console.log("✅ Tab set to:", item.key);
+  }
+
+  // Don't render until initialized with data
+  if (!activeData || programmeTabs.length === 0) {
+    return (
+      <section className="kahe-transfer-wrapper d-none d-md-grid" id="programme">
+        <div className="kahe-transfer-left">
+          <div className="kahe-transfer-img-overlay">
+            <div className="kahe-transfer-text-box">
+              <p>Loading...</p>
+            </div>
+          </div>
+        </div>
+        <div className="kahe-transfer-right">
+          <h2 className="kahe-transfer-yellow w-decor-ti">Student Programmes</h2>
+          <div className="kahe-transfer-link-box">
+            <p>Loading programmes...</p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
 
   return (
     <section className="kahe-transfer-wrapper d-none d-md-grid" id="programme">
@@ -44,77 +148,77 @@ const Programmes = ({ programmeContent }) => {
                     </div>
                   ))
                 : activeData.multiItems
-                ? activeData?.multiItems?.map((item, i) => (
-                    <div key={i} className="pb-4">
-                      {item.title && (
-                        <div className="program-overlay-row d-flex">
-                          <i className="feather-chevron-right mt-2 me-3 text-white"></i>
-                          <span className="main-sub-ti text-white mb-2">
-                            {FirstLetterUp(item.title)}
-                          </span>
-                        </div>
-                      )}
+                  ? activeData?.multiItems?.map((item, i) => (
+                      <div key={i} className="pb-4">
+                        {item.title && (
+                          <div className="program-overlay-row d-flex">
+                            <i className="feather-chevron-right mt-2 me-3 text-white"></i>
+                            <span className="main-sub-ti text-white mb-2">
+                              {FirstLetterUp(item.title)}
+                            </span>
+                          </div>
+                        )}
 
-                      {item.desc && (
-                        <p className=" text-white ps-5">
-                          {FirstLetterUp(item.desc)}
-                        </p>
-                      )}
-                      {item?.url && (
-                        <Link
-                          target={item?.target || "_blank"}
-                          className="read-more-btn mt-auto"
-                          href={item?.url || "#"}
-                        >
-                          <span className="rbt-btn-link px-5  text-white">
-                            {item?.btnText}{" "}
-                            <i className="feather-arrow-up-right"></i>
-                          </span>
-                        </Link>
-                      )}
+                        {item.desc && (
+                          <p className=" text-white ps-5">
+                            {FirstLetterUp(item.desc)}
+                          </p>
+                        )}
+                        {item?.url && (
+                          <Link
+                            target={item?.target || "_blank"}
+                            className="read-more-btn mt-auto"
+                            href={item?.url || "#"}
+                          >
+                            <span className="rbt-btn-link px-5  text-white">
+                              {item?.btnText}{" "}
+                              <i className="feather-arrow-up-right"></i>
+                            </span>
+                          </Link>
+                        )}
 
-                      {item?.url2 && (
-                        <Link
-                          target={item?.target || "_blank"}
-                          className="read-more-btn mt-auto"
-                          href={item?.url2 || "#"}
-                        >
-                          <span className="rbt-btn-link px-5  text-white">
-                            {item?.btnText2}{" "}
-                            <i className="feather-arrow-up-right"></i>
-                          </span>
-                        </Link>
-                      )}
+                        {item?.url2 && (
+                          <Link
+                            target={item?.target || "_blank"}
+                            className="read-more-btn mt-auto"
+                            href={item?.url2 || "#"}
+                          >
+                            <span className="rbt-btn-link px-5  text-white">
+                              {item?.btnText2}{" "}
+                              <i className="feather-arrow-up-right"></i>
+                            </span>
+                          </Link>
+                        )}
 
-                      {item?.url3 && (
-                        <Link
-                          target={item?.target || "_blank"}
-                          className="read-more-btn mt-auto"
-                          href={item?.url3 || "#"}
-                        >
-                          <span className="rbt-btn-link px-5  text-white">
-                            {item?.btnText3}{" "}
-                            <i className="feather-arrow-up-right"></i>
-                          </span>
-                        </Link>
-                      )}
+                        {item?.url3 && (
+                          <Link
+                            target={item?.target || "_blank"}
+                            className="read-more-btn mt-auto"
+                            href={item?.url3 || "#"}
+                          >
+                            <span className="rbt-btn-link px-5  text-white">
+                              {item?.btnText3}{" "}
+                              <i className="feather-arrow-up-right"></i>
+                            </span>
+                          </Link>
+                        )}
 
-                      {item.list && (
-                        <ul className="rbt-list-style-1 ps-5">
-                          {item.list.map((v, i) => (
-                            <li key={i} className=" mt-0 pt-0">
-                              <i className="feather-check"></i>
-                              <span
-                                className="text-start text-white"
-                                dangerouslySetInnerHTML={{ __html: v }}
-                              ></span>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  ))
-                : null)}
+                        {item.list && (
+                          <ul className="rbt-list-style-1 ps-5">
+                            {item.list.map((v, i) => (
+                              <li key={i} className=" mt-0 pt-0">
+                                <i className="feather-check"></i>
+                                <span
+                                  className="text-start text-white"
+                                  dangerouslySetInnerHTML={{ __html: v }}
+                                ></span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </div>
+                    ))
+                  : null)}
 
             {/* CURRICULUM TITLE */}
             {activeData.type === "curriculum" && (
@@ -190,7 +294,7 @@ const Programmes = ({ programmeContent }) => {
               <li
                 key={item.key}
                 className={activeData.key === item.key ? "active" : ""}
-                onClick={() => setActiveData(item)}
+                onClick={() => handleTabClick(item)}
               >
                 {item.title}
               </li>
@@ -205,7 +309,7 @@ const Programmes = ({ programmeContent }) => {
               <li
                 key={item.key}
                 className={activeData.key === item.key ? "active" : ""}
-                onClick={() => setActiveData(item)}
+                onClick={() => handleTabClick(item)}
               >
                 {item.title}
               </li>

@@ -11,7 +11,7 @@ const StudentsCom = ({ data }) => {
     <div className="row row--15 mt_dec--30 align-items-stretch">
       <div className="section-wid section-title mt-5">
         <h2
-          className="decor-ti"
+          className="w-decor-ti text-center"
           dangerouslySetInnerHTML={{
             __html: FirstLetterUp(data?.title),
           }}

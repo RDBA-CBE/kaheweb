@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import BreadCrumb from "@/components/00-Kahe/common-components/BreadCrumb";
 // import MenuData from "@/data/kahe/MegaMenu.json";
@@ -12,10 +12,14 @@ import SidebarCopy from "../../common-components/Sidebar2";
 import { Provider } from "react-redux";
 import Context from "@/context/Context";
 import Store from "@/redux/store";
+import { useEffect, useRef } from "react";
 
 console.log("data", data);
 
 const DepartmentOfComputerTechnology = () => {
+
+  const isRefreshing = useRef(false);
+
   const breadcrumbItems = [
     { label: "Academics", href: `academics` },
     {
@@ -25,6 +29,23 @@ const DepartmentOfComputerTechnology = () => {
 
     { label: "Department of Computer Technology" },
   ];
+
+  useEffect(() => {
+    return () => {
+      // Detect page reload
+      const navigation = performance.getEntriesByType("navigation")[0];
+
+      const isReload = navigation?.type === "reload";
+
+      if (!isReload) {
+        console.log("🧹 Page left (route change) → clearing localStorage");
+        localStorage.removeItem("activeMenu");
+      } else {
+        console.log("🔄 Page refreshed → keeping localStorage");
+      }
+    };
+  }, []);
+
   return (
     <>
       <Provider store={Store}>

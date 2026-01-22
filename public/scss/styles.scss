@@ -2053,11 +2053,15 @@
   .vm-card {
     width: 380px;
   }
+ 
 }
 
 @media (max-width: 870px) {
   .vm-card {
     width: 340px;
+  }
+   .vm-container {
+    flex-wrap: wrap;
   }
 }
 

@@ -20,14 +20,8 @@
       "id": "infrastructure",
       "label": "Infrastructure"
     },
-    {
-      "id": "students",
-      "label": "Students"
-    },
-    {
-      "id": "patents",
-      "label": "Patents/MoUs"
-    },
+    
+    
     {
       "id": "publications",
       "label": "Publications"
@@ -102,7 +96,7 @@
             "type": "programme"
           },
           {
-            "key": "ug",
+            "key": "cognitive",
             "title": "B.Sc. Cognitive Systems",
             "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
             "multiItems": [
@@ -114,7 +108,7 @@
             "type": "programme"
           },
           {
-            "key": "ug",
+            "key": "cyber",
             "title": "B.Sc. Cyber Security",
             "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
             "multiItems": [
@@ -428,33 +422,41 @@
         }
       ]
     },
-    {
-      "tab": "patents",
-      "title": "Highlights & Strengths",
-      "items": {
-        "qualityPolicyTitle": "Program Highlights",
-        "qualityPolicyText": "The following patents were awarded to the faculty members of the department",
-        "list": [
-          "Industry-Aligned Curriculum: Structured around current trends such as AI, Cloud Computing, Data Science, Cyber Security, and Full-Stack Development.",
-          "State-of-the-Art Laboratories: Equipped with advanced tools, software, and high-performance systems to support practical learning.",
-          "Value-Added Courses & Certifications: Students receive training in AWS, Microsoft Azure, Google Cloud, Python, Power BI, TensorFlow, Ethical Hacking, and more.",
-          "Project-Based Learning: Every semester includes real-time projects, mini-projects, and innovative problem-solving tasks.",
-          "Strong Placement Support: Pre-placement training, mock interviews, aptitude coaching, and exclusive industry tie-ups ensure excellent placement outcomes.",
-          "MoUs & Collaborations: Partnerships with leading IT companies for internships, research, and skill development."
-        ],
-        "mottoTitle": "Department Strengths",
-        "mottContnet": [
-          "Experienced and research-driven faculty members",
-          "Consistently high academic performance",
-          "Dedicated Research & Innovation Cell",
-          "Hackathons, coding challenges, and tech fests every semester",
-          "Regular workshops, seminars, guest lectures, and industry expert sessions",
-          "Active department clubs: Coding Club, Cyber Security Club, AI & Data Science Forum, Creative Media Cell",
-          "Student mentoring system for academic and career guidance",
-          "Community outreach and digital literacy initiatives"
-        ]
-      }
+
+     {
+      "tab": "Infrastructure",
+      "items": [
+        {
+          "type": "para",
+        
+          "content": "The Department of Computer Technology offers well-structured academic and laboratory facilities that support effective teaching and hands-on learning."
+        },
+        {
+          "type": "laboratory",
+          "title": "Center of Excellence in Cyber Security",
+          "desc": "The department hosts a dedicated Center of Excellence (CoE) in Cyber Security, providing advanced training in ethical hacking, network security, digital forensics, and related emerging technologies. The CoE equips students with industry-relevant tools and practical exposure to real-world cybersecurity challenges."
+        },
+
+         {
+          "type": "equipment",
+          "title": "Computer Laboratory",
+          "desc": "A modern computer laboratory with high-performance systems, licensed software, and secure network access enables students to gain practical experience in programming, cloud computing, artificial intelligence, and cybersecurity."
+        },
+        {
+          "type": "LibrarySections",
+          "title": "Smart Classrooms",
+          "desc": "Classrooms are equipped with ceiling-mounted projectors to facilitate clear and effective instructional delivery."
+        },
+        {
+          "type": "library",
+          "title": "Secure Network Infrastructure",
+          "desc": "The department maintains a reliable and secure internal network to support laboratory operations, academic work, and faculty requirements."
+        }
+
+       
+      ]
     },
+    
     {
       "tab": "Publications",
       "slug": "department-of-computer-technology",

@@ -199,8 +199,61 @@
             ]
           },
           {
-            "key": "msc",
-            "title": "B.Com. (Professional Accounting)",
+            "key": "bsc",
+            "title": "B.Com. Computer Applications",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.-Com.-CA-2020-2021.pdf"
+              },
+              {
+                "year": "2021-2022",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B-Com-CA-2021-22.pdf"
+              },
+              {
+                "year": "2022-2023",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/B-Com-CA-2022-23-05.04.22.pdf"
+              },
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-CA.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-CA.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B.Com-CA-2025-2026-Final-2.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc",
+            "title": "B.Com. Information Technology",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-IT.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-IT.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B.Com-IT-Syllabus-2025-2026.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc",
+            "title": "B.Com. Professional Accounting",
             "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
             "type": "curriculum",
             "items": [
@@ -227,6 +280,98 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B-Com-Pa-Syllabus.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc",
+            "title": "B.Com. Business Process Services",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.COM-PA-2020-2021.pdf"
+              },
+              {
+                "year": "2021-2022",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.-Com-PA-Syllabus-2021-2022.pdf"
+              },
+              {
+                "year": "2022-2023",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/SYLLABUS-2022-B.-Com-PA-.pdf"
+              },
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-PA.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-PA.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B-Com-Pa-Syllabus.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc",
+            "title": "B.Com. International Accounting and Finance",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/B.-Com.IAF-2020-2021-Syllabus-final.pdf"
+              },
+              {
+                "year": "2021-2022",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B-Com-IAF-2021-22-.pdf"
+              },
+              {
+                "year": "2022-2023",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/B-Com-IAF-2022-23-11.04.22.pdf"
+              },
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-IAF.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-IAF.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B.-Com-IAF-Syllabus-2025-2026.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc",
+            "title": "B.Com. Financial Analytics",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2021-2022",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.Com-FA-2021-2022.pdf"
+              },
+              {
+                "year": "2022-2023",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/B.Com_.-Financial-Analytics.pdf"
+              },
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-FA.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-FA.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/B.Com-FA.pdf"
               }
             ]
           },
@@ -433,6 +578,45 @@
           "target": "_blank"
         }
       ]
+    },
+
+    {
+      "tab": "patents",
+      "title": "Department Highlight",
+      "items": {
+        "qualityPolicyTitle": "Department Highlight",
+
+        "list": [
+          "A team of accomplished and dedicated faculty with extensive expertise in computer science.",
+          "State-of-the-art computer labs featuring the latest technologies, licensed software, and high-speed internet to support an engaging learning environment.",
+          "Adoption of innovative ICT-enabled teaching methods to ensure interactive and effective learning experiences.",
+          "Wi-Fi-enabled classrooms that promote flexible and accessible learning from any location.",
+          "A well-rounded curriculum combining theoretical knowledge with practical skills tailored to industry needs.",
+          "Core computer science courses enriched with real-time problem-solving for a deeper understanding of real-world applications.",
+          "Project-based learning programs, conducted in partnership with industries, emphasize emerging technologies.",
+          "Extensive internship opportunities that provide hands-on industry experience and practical exposure.",
+          "A comprehensive placement program led by dedicated trainers, designed to equip students with the skills to secure positions in leading multinational corporations. This program ensures thorough preparation for interviews and assessments conducted by top MNCs.",
+          "International internship opportunities that align with students’ interests, providing hands-on global experience and enriching their academic journey with diverse perspectives.",
+          "Start-up opportunities through the Karpagam Innovation and Incubation Council (KIIC), empowering aspiring entrepreneurs to transform their ideas into successful ventures."
+        ],
+        "mottoTitle": "Achievements",
+        "motolist": [
+          "Kavitha M of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "SuryaKumar V of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Gunaselan V of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Pavithra S of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Parathosh S of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "SathyaPriya S of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "BalaPragadeesan A of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Kowsalya C of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Sivakavinesh N of III B.Sc Computer Science has successfully completed the NPTEL Course on Software Testing.",
+          "Pechiyammal P of II B.Sc Computer Science has successfully completed the NPTEL Course on Data Science for Engineers.",
+          "Saranya S of II B.Sc Computer Science has successfully completed the NPTEL Course on Data Science for Engineers.",
+          "Pethuraja M of II B.Sc Computer Science has successfully completed the NPTEL Course on Data Science for Engineers.",
+          "Sandhiya A of II B.Sc Computer Science has successfully completed the NPTEL Course on Data Science for Engineers.",
+          "Harshavardhan J of II B.Sc Computer Science has successfully completed the NPTEL Course on Data Science for Engineers."
+        ]
+      }
     },
 
     {
