@@ -57,16 +57,18 @@ export default function KaheMediaCentreStudio360() {
             <h3 className="decor-ti mb-4">
               {mediaCentreData.subHeading}
             </h3>
-            <p className="lead mb-4">{mediaCentreData.description}</p>
+            <p>{mediaCentreData.description}</p>
+            
             <Link
               target={mediaCentreData.link.target}
               href={mediaCentreData.link.url}
-              className="btn btn-primary btn-lg px-4 py-2"
+              className="rbt-moderbt-btn"
             >
               {mediaCentreData.link.text}{" "}
               <i className="fas fa-arrow-right ms-2"></i>
             </Link>
           </div>
+          
         </div>
       </div>
     </>

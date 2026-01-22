@@ -1170,16 +1170,19 @@
         "title": "NIRF 2025",
         "content": [
           {
+            "src":"/images/Kahe/IQAC/nirf/overall.svg",
             "title": "Overall",
             "url": "https://karpagam.com/fpdf/kahe/nirf-overall-2025/mobile/index.html",
             "target": "_blank"
           },
           {
+            "src":"/images/Kahe/IQAC/nirf/innovation.svg",
             "title": "Innovation",
             "url": "https://karpagam.com/fpdf/kahe/nirf-innovation-2025/mobile/index.html",
             "target": "_blank"
           },
           {
+             "src":"/images/Kahe/IQAC/nirf/sdg.svg",
             "title": "SDG",
             "url": "https://karpagam.com/fpdf/kahe/nirf-sdg-2025/mobile/index.html",
             "target": "_blank"
@@ -1291,7 +1294,7 @@
           {
             "bgcolor": "bg-lblue shadow-none",
             "gridCls": " col-md-6 col-sm-6 col-12",
-            "src": "/images/Kahe/Innerpages/customer-service.png",
+            "src": "/images/Kahe/IQAC/contact.svg",
             "ConClsName": "text-start",
             "subtitle": "Director",
             "content": "IQAC",
