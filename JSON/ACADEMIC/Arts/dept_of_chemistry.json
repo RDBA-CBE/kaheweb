@@ -66,7 +66,7 @@
           "type": "highlights",
           "items": {
             "title": "Highlights",
-             "src": "/images/Kahe/general/research-highlights.webp",
+            "src": "/images/Kahe/general/research-highlights.webp",
             "content": [
               {
                 "icon": "rs-icon-book",
@@ -134,9 +134,7 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": [
-                  "B.Sc. Chemistry"
-                ]
+                "list": ["B.Sc. Chemistry"]
               }
             ],
             "type": "programme"
@@ -148,9 +146,7 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": [
-                  "M.Sc. Chemistry (Strength: 60)"
-                ]
+                "list": ["M.Sc. Chemistry (Strength: 60)"]
               }
             ],
             "type": "programme"
@@ -162,9 +158,7 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": [
-                  "Ph.D. Chemistry"
-                ]
+                "list": ["Ph.D. Chemistry"]
               }
             ],
             "type": "programme"
@@ -177,7 +171,7 @@
           {
             "key": "bsc",
             "title": "B.Sc. Chemistry",
-          "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -233,7 +227,7 @@
           {
             "key": "phd",
             "title": "Ph.D. Chemistry",
-          "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -800,6 +794,13 @@
           "title": "Faculty Development Programme",
           "content": [
             "Five-Day Faculty Development Programme on Advanced Functional Materials and Energy Systems for Faculty Members and Ph.D. Research Scholars from December 08 to December 12, 2025."
+          ]
+        },
+        {
+          "title": "Seminar",
+          "content": [
+            "Seminar on “Exploration of Entrepreneurship in Chemical Sciences” for M.SC., Chemistry students on 23.01.2026.",
+            "Seminar on “Research Methodology in Chemistry “ for M.SC.,Chemistry students  on 22.01.2026. "
           ]
         }
       ]
