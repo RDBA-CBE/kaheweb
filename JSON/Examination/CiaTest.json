@@ -9,6 +9,18 @@
     "title": "Time Table",
     "content": [
       {
+        "subtitle": "CIA-I Time table I UG, II UG, II PG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/CIA-I-Time-table-I-UG-II-UG-II-PG.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
         "subtitle": "III UG CIA-1",
         "id": 1,
         "list": [
@@ -61,6 +73,18 @@
   "circular": {
     "title": "Circular",
     "content": [
+      {
+        "subtitle": "CIA I Circular",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/CIA-I-Circular.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
       {
         "subtitle": "Circular for CIA I Examination III UG",
         "id": 1,
