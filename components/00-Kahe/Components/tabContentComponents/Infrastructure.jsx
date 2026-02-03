@@ -111,7 +111,7 @@ const Infrastructure = ({ infrastructureContent }) => {
                 <div className="simple-counter-grid">
                   {infraCon?.content?.map((item, i) => (
                     <div key={i} className="simple-counter-card">
-                      <p className="simple-counter-number">{item?.count}</p>
+                      <span className="simple-counter-number">{item?.count}</span>
                       <span>
                         <StudentsIcon className="dept-icon" />
                         <p className="simple-counter-title">{item?.title}</p>
@@ -231,7 +231,7 @@ const Infrastructure = ({ infrastructureContent }) => {
                 {LibrarySections.desc && (
                   <div className="row ">
                     <p
-                      className="mb-5 ms-2"
+                      className="mb-2 ms-2"
                       dangerouslySetInnerHTML={{
                         __html: FirstLetterUp(LibrarySections.desc),
                       }}
