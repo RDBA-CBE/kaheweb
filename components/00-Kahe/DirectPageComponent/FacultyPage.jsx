@@ -44,7 +44,9 @@ const FacultyPage = ({ facultyContent }) => {
             </div>
           </div>
         </div>
-        {facultyContent?.faculty_1 && <p className="main-sub-ti fw-semibold my-2 pt-5">Tamil</p>}
+        {facultyContent?.faculty_1 && (
+          <p className="main-sub-ti fw-semibold my-2 pt-5">Tamil</p>
+        )}
         {facultyContent?.faculty?.map((data, index) => (
           <div
             className="col-xl-3 col-lg-4  col-sm-6 col-12 mt--30 d-flex"
@@ -104,6 +106,29 @@ const FacultyPage = ({ facultyContent }) => {
                           <i className="feather-arrow-up-right"></i>
                         </span>
                       </Link>
+                    </div>
+                  )}
+
+                  {data.keyvalueCon && (
+                    <div className="kv-card">
+                      <ul className="kv-list">
+                        {data?.keyvalueCon?.map((item, index) => (
+                          <li key={index} className="kv-row">
+                            <span className="kv-label">{item.label}:</span>
+
+                            {item.type === "email" ? (
+                              <a
+                                href={`mailto:${item.value}`}
+                                className="kv-value kv-link"
+                              >
+                                {item.value}
+                              </a>
+                            ) : (
+                              <span className="kv-value">{item.value}</span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
                     </div>
                   )}
                 </div>
@@ -204,7 +229,9 @@ const FacultyPage = ({ facultyContent }) => {
                       </div>
 
                       <div className="content p-3 py-5 ">
-                        <p className="main-sub-ti fw-semibold mb-2">{item.name}</p>
+                        <p className="main-sub-ti fw-semibold mb-2">
+                          {item.name}
+                        </p>
 
                         {item.designation && <p>{item.designation}</p>}
 

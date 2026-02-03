@@ -476,114 +476,320 @@
 
       "faculty": [
         {
-          "name": "Dr. V. K. Gopalakrishnan",
-          "qualification": "",
+          "name": "Dr. R. Velmurugan",
+          "designation": "Programme Coordinator & Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., Ph.D., NET., MBA., PGDCA"
+            },
+            { "label": "Teaching Experience", "value": "19 Years" },
+            { "label": "Research Experience", "value": "16 Years" },
+            { "label": "Specialization", "value": "Finance and Marketing" },
+            {
+              "label": "Publication",
+              "value": "Scopus: 122; Peer Reviewed: 90"
+            },
+            { "label": "Ph.D. Produced", "value": "25; Under Guidance: 8" },
+            {
+              "label": "Email",
+              "value": "velmurugancom@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Dr. B. Geethabai",
           "designation": "Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
-          "src": "/images/Kahe/general/faculty.webp",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-B.-GEETHABAI.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., Ph.D., NET., MBA., PGDCA"
+            },
+            { "label": "Teaching Experience", "value": "35 Years" },
+            { "label": "Research Experience", "value": "20 Years" },
+            { "label": "Specialization", "value": "Economic" },
+            { "label": "Publication", "value": "Scopus: 4; Peer Reviewed: 21" },
+            { "label": "Ph.D. Produced", "value": "3; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "drgeethabhojan@gmail.com",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.M.Sridhar Muthusami",
-          "qualification": "M.Sc., M.Phil., Ph.D., SET.",
+          "name": "Dr. V. Mathan Kumar",
+          "designation": "HOD & Associate Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-V.-MATHAN-KUMAR.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., M.Phil., Ph.D." },
+            { "label": "Teaching Experience", "value": "13 Years" },
+            { "label": "Research Experience", "value": "13 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            {
+              "label": "Publication",
+              "value": "Scopus: 30; Peer Reviewed: 32"
+            },
+            { "label": "Ph.D. Produced", "value": "3; Under Guidance: 6" },
+            {
+              "label": "Email",
+              "value": "Mathan.v@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Dr. R. Judith Priya",
           "designation": "Associate Professor",
-          "email": "sridhar.m@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in//bio-data/arts/biochemistry/DR%20M%20SRIDHAR%20MUTHUSAMI.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-R.-JUDITH-PRIYA.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., M.Phil., Ph.D." },
+            { "label": "Teaching Experience", "value": "18 Years" },
+            { "label": "Research Experience", "value": "13 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 1; Peer Reviewed: 86" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 6" },
+            {
+              "label": "Email",
+              "value": "judithpriya.rajamanickam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. S. Rajamanikandan",
-          "qualification": "M. Sc., M. phil., Ph. D.",
-          "designation": "Associate Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr.A.Ramakrishnan",
-          "qualification": "M.Sc., Ph.D",
+          "name": "Dr. S. Jegadeeswari",
           "designation": "Assistant Professor",
-          "email": "ramakrishnan.a@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/bio-data/arts/biochemistry/Dr.%20A.%20Ramakrishnan.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/DR.-S.-JEGADEESWARI.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.B.A., M.Phil., Ph.D." },
+            { "label": "Teaching Experience", "value": "9 Years" },
+            { "label": "Research Experience", "value": "9 Years" },
+            { "label": "Specialization", "value": "Human Resources" },
+            {
+              "label": "Publication",
+              "value": "Scopus: 18; Peer Reviewed: 40"
+            },
+            { "label": "Ph.D. Produced", "value": "3; Under Guidance: 4" },
+            {
+              "label": "Email",
+              "value": "drjegadeeswari.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+
+        {
+          "name": "Dr. D. Vishnu Vardhan",
+          "designation": "Assistant Professor",
+          "src": "",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., M.Com (FCA)., M.Phil., Ph.D."
+            },
+            { "label": "Teaching Experience", "value": "9 Years" },
+            { "label": "Research Experience", "value": "9 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 6; Peer Reviewed: 2" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 4" },
+            {
+              "label": "Email",
+              "value": "vishnuvardhan.duraisamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.Kongkona Saikia",
-          "qualification": "M.Sc.,Ph.D.",
+          "name": "Dr. B. Rathinapriya",
           "designation": "Assistant Professor",
-          "email": "kongkonasaikia.sobhasaikia@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/One-page-biodata_Kongkona.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.B.-RATHINAPRIYA.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., M.Phil., Ph.D." },
+            { "label": "Teaching Experience", "value": "7 Years" },
+            { "label": "Research Experience", "value": "7 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 3; Peer Reviewed: 5" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 4" },
+            {
+              "label": "Email",
+              "value": "rathnapriya.balakrishnan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.Rathi M.A",
-          "qualification": "M.Phil.,Ph.D.",
+          "name": "Dr. J. Jenifer",
           "designation": "Assistant Professor",
-          "email": "rathi.muthaiyan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/rathi-26.7.23.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.J.-JENIFER.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com (CA), Ph.D." },
+            { "label": "Teaching Experience", "value": "6 Years" },
+            { "label": "Research Experience", "value": "3.5 Years" },
+            { "label": "Specialization", "value": "Human Resource Management" },
+            { "label": "Publication", "value": "Scopus: 1; Peer Reviewed: 4" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 4" },
+            {
+              "label": "Email",
+              "value": "jenifer.jayakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.Femil Selta D",
-          "qualification": "M.Sc., M.Phil.,",
+          "name": "Dr. M. Sivaprakasam",
           "designation": "Assistant Professor",
-          "email": "femilselta.danielraja@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/femil-26.7.23.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-M.-SIVAPRAKASAM.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., M.Phil., Ph.D." },
+            { "label": "Teaching Experience", "value": "9 Years" },
+            { "label": "Research Experience", "value": "9 Years" },
+            { "label": "Specialization", "value": "Finance" },
+            { "label": "Publication", "value": "Scopus: 1; Peer Reviewed: 9" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "sivaprakash51990@gmail.com",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.K.Surekha",
-          "qualification": "M.Sc.,M.Phil.,Ph.D.,B.Ed.,",
+          "name": "Dr. P. G. Priyadarsini",
           "designation": "Assistant Professor",
-          "email": "surekha.kannan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Surekha-K-17.07.2023.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.P.G.-PRIYADARSINI.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., Ph.D., NET., TNSET, M.Sc. (Yoga)"
+            },
+            { "label": "Teaching Experience", "value": "6 Months" },
+            { "label": "Research Experience", "value": "3.5 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 1; Peer Reviewed: 5" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "priyadarsini.govindaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr.M.Bharathi",
-          "qualification": "Ph.D",
+          "name": "Mr. E. Arulprakasam",
           "designation": "Assistant Professor",
-          "email": "bharathi.m@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Bharathi-M-17.07.2023.pdf",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Mr.E.-ARULPRAKASAM.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., M.Phil., PGDCA., (Ph.D.)"
+            },
+            { "label": "Teaching Experience", "value": "10 Years" },
+            { "label": "Research Experience", "value": "10 Years" },
+            { "label": "Specialization", "value": "Finance" },
+            { "label": "Publication", "value": "Scopus: 5; Peer Reviewed: 0" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "arulprakasam.eswaran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mrs.P. Nirmala Devi",
-          "qualification": "",
+          "name": "Ms. V. Haripriya",
           "designation": "Assistant Professor",
-          "email": "nirmaladevi.panneerselvam@kahedu.edu.in",
-          "profile": "",
-          "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Ms.-V.-HARIPRIYA.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., PGDCA., (Ph.D.)" },
+            { "label": "Teaching Experience", "value": "4 Years" },
+            { "label": "Research Experience", "value": "Nil" },
+            { "label": "Specialization", "value": "Human Resource Management" },
+            { "label": "Publication", "value": "Scopus: 2; Peer Reviewed: 3" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "haripriya.varadharaj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Mr. B. Sujith",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Mr.B.SUJITH.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Com., M.Phil., NET, (Ph.D.)"
+            },
+            { "label": "Teaching Experience", "value": "7 Years" },
+            { "label": "Research Experience", "value": "Nil" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 6; Peer Reviewed: 2" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "sujith.balakrishnan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Mrs. G. Sowbarani",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Mrs.-G.-SOWBARANI.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., M.Phil., (Ph.D.)" },
+            { "label": "Teaching Experience", "value": "6 Years" },
+            { "label": "Research Experience", "value": "2 Years" },
+            { "label": "Specialization", "value": "Marketing" },
+            { "label": "Publication", "value": "Scopus: 3; Peer Reviewed: 5" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "sowbarani.govindasamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Ms. N. R. Poojasree",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Ms.N.R.POOJASREE.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., NET" },
+            { "label": "Teaching Experience", "value": "6 Months" },
+            { "label": "Research Experience", "value": "Nil" },
+            { "label": "Specialization", "value": "Finance" },
+            { "label": "Publication", "value": "Scopus: 0; Peer Reviewed: 0" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "poojasree.ravi@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Ms. N. Cylladavis",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Ms.N.-CYLLADAVIS.png",
+          "keyvalueCon": [
+            { "label": "Qualification", "value": "M.Com., NET" },
+            { "label": "Teaching Experience", "value": "6 Months" },
+            { "label": "Research Experience", "value": "Nil" },
+            { "label": "Specialization", "value": "Finance" },
+            { "label": "Publication", "value": "Scopus: 0; Peer Reviewed: 9" },
+            { "label": "Ph.D. Produced", "value": "0; Under Guidance: 0" },
+            {
+              "label": "Email",
+              "value": "cylladavis.ncdavis@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -1108,6 +1314,138 @@
         }
       ],
       "items": [
+        {
+          "title": "EVENT REPORT FROM June to September 2025",
+
+          "multiContent": [
+            {
+              "title": "PROGRAMME: SEMINAR <br/> Date: 19.06.2025",
+              "content": "The Department of Commerce, Faculty of Arts, Science, Commerce & Management, Karpagam Academy of Higher Education organized a seminar on “IPR in Academia – From Research to Commercialization” on 19th June 2025 at Room V208. The session began with a welcome address by Dr. S. Jegadeeswari, Assistant Professor of Commerce. Dr. S. Karthik, Associate Professor, Kalasalingam Academy of Research and Education, served as the resource person. He provided insights into the fundamentals and types of Intellectual Property Rights (IPR), patent filing, IP management, and commercialization of academic inventions. The seminar emphasized innovation, technology transfer, and government policies supporting startups and patent filing. A total of 79 students and 13 staff members participated. The event concluded with a vote of thanks by Dr. V. Mathankumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-1.jpg",
+                    "alt": "Seminar Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-2.jpg",
+                    "alt": "Seminar Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: SPECIAL LECTURE SERIES <br/> Date: 28.06.2025",
+              "content": "The Department of Commerce organized a Special Lecture Series on “Recent Reforms in GST” on 28th June 2025. The session was inaugurated by Dr. R. Velmurugan. The lecture was delivered by Dr. P. Rajan, Deputy General Manager (Finance), NLC India Limited. He discussed GST reforms including rate rationalization, e-invoicing, Input Tax Credit mechanisms, and simplified return filing. The lecture witnessed active participation from 38 faculty members and concluded with a vote of thanks by Dr. V. Mathankumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/lecture-1.jpg",
+                    "alt": "Lecture Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/lecture-2.jpg",
+                    "alt": "Lecture Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: SEMINAR <br/> Date: 02.07.2025",
+              "content": "A seminar on Social Entrepreneurship was conducted on 2nd July 2025 by the Department of Commerce. The welcome address was delivered by Dr. R. Velmurugan. The session was led by Dr. G. Raju, Senior Professor, University of Kerala, who explained the principles of social entrepreneurship, funding models, and real-world examples like SELCO India and Grameen Bank. The seminar concluded with a vote of thanks by Dr. V. Mathan Kumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/seminar-1.png",
+                    "alt": "Seminar Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/seminar-2.jpg",
+                    "alt": "Seminar Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: SEMINAR <br/> Date: 03–04.07.2025",
+              "content": "The Department of Commerce conducted a two-day workshop on “Role of Artificial Intelligence in Investment Strategies” on 3rd and 4th July 2025. The sessions were handled by Dr. S. Vanitha, SEBI and NISM certified trainer. Topics included AI-driven investment tools, robo-advisors, and ethical challenges in financial technology. Around 41 students actively participated. The event concluded with a vote of thanks by Dr. V. Mathan Kumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/seminar-3.jpg",
+                    "alt": "AI Workshop Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/seminar-4.jpg",
+                    "alt": "AI Workshop Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: WORKSHOP <br/> Date: 09–10.07.2025",
+              "content": "A two-day workshop titled “Mastering Financial Literacy – Empowering Students with Key Skills” was conducted on 9th and 10th July 2025. Dr. S. Balusamy, SEBI and NISM certified trainer, covered budgeting, investment options, investor protection, and digital financial tools. The workshop concluded with a vote of thanks by Dr. V. Mathan Kumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/workshop-1.jpg",
+                    "alt": "Workshop Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/workshop-1.jpg",
+                    "alt": "Workshop Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: GUEST LECTURE <br/> Date: 11.07.2025",
+              "content": "A Guest Lecture on “Financial Inclusion: Bridging the Gap in Emerging Markets” was organized on 11th July 2025. The session was delivered by Dr. R. Ganapathi, Associate Professor, Alagappa University. Topics included microfinance, fintech, government schemes, and challenges in financial inclusion. The event concluded with a vote of thanks by Dr. V. Mathan Kumar.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/guest-lect-1.jpg",
+                    "alt": "Guest Lecture Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/guest-lect-2.jpg",
+                    "alt": "Guest Lecture Image 2"
+                  }
+                ]
+              }
+            },
+            {
+              "title": "PROGRAMME: TRADE FAIR <br/> Date: 13–14.08.2025",
+              "content": "The Department of Commerce conducted a two-day Trade Fair on 13th and 14th August 2025 to promote entrepreneurship among students. Fifty student-run stalls showcased various products, attracting over 600 participants. The event emphasized leadership, teamwork, and real-world business exposure and concluded successfully under faculty guidance.",
+              "images": {
+                "images": [
+                  {
+                    "id": 1,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/trade-1.jpg",
+                    "alt": "Trade Fair Image 1"
+                  },
+                  {
+                    "id": 2,
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/trade-2.jpg",
+                    "alt": "Trade Fair Image 2"
+                  }
+                ]
+              }
+            }
+          ]
+        },
         {
           "title": "MoU",
           "content": [
