@@ -19,7 +19,17 @@ const TabMenu = ({ sections, DontshowNav }) => {
     const handleActiveMenuChange = () => {
       const activeMenu = localStorage.getItem("activeMenu");
 
-      let targetId = activeMenu === "cyber" ? "programme" : activeMenu;
+      let targetId =
+        activeMenu === "cyber" ||
+        activeMenu === "cognitive" ||
+        activeMenu === "bcomCA" ||
+        activeMenu === "bcomIT" ||
+        activeMenu === "bcomPA" ||
+        activeMenu === "bcomBPS" ||
+        activeMenu === "bcomIAF" ||
+        activeMenu === "bcomFA"
+          ? "programme"
+          : activeMenu;
 
       if (targetId && sections?.some((sec) => sec.id === targetId)) {
         // Scroll to the target section
@@ -51,7 +61,17 @@ const TabMenu = ({ sections, DontshowNav }) => {
 
     const activeMenu = localStorage.getItem("activeMenu");
 
-    let targetId = activeMenu === "cyber" ? "programme" : activeMenu;
+    let targetId =
+      activeMenu === "cyber" ||
+      activeMenu === "cognitive" ||
+      activeMenu === "bcomCA" ||
+      activeMenu === "bcomIT" ||
+      activeMenu === "bcomPA" ||
+      activeMenu === "bcomBPS" ||
+      activeMenu === "bcomIAF" ||
+      activeMenu === "bcomFA"
+        ? "programme"
+        : activeMenu;
 
     if (targetId && sections.some((sec) => sec.id === targetId)) {
       didAutoScroll.current = true;
@@ -98,10 +118,10 @@ const TabMenu = ({ sections, DontshowNav }) => {
     };
 
     window.addEventListener("scroll", handleScroll);
-    
+
     // Initial check on mount
     setTimeout(handleScroll, 500);
-    
+
     return () => window.removeEventListener("scroll", handleScroll);
   }, [sections]);
 
@@ -109,8 +129,18 @@ const TabMenu = ({ sections, DontshowNav }) => {
   useEffect(() => {
     const handleStorageChange = (e) => {
       if (e.key === "activeMenu") {
-        const targetId = e.newValue === "cyber" ? "programme" : e.newValue;
-        
+        const targetId =
+          e.newValue === "cyber" ||
+          e.newValue === "cognitive" ||
+          e.newValue === "bcomCA" ||
+          e.newValue === "bcomIT" ||
+          e.newValue === "bcomPA" ||
+          e.newValue === "bcomBPS" ||
+          e.newValue === "bcomIAF" ||
+          e.newValue === "bcomFA"
+            ? "programme"
+            : e.newValue;
+
         if (targetId && sections?.some((sec) => sec.id === targetId)) {
           setTimeout(() => {
             scroller.scrollTo(targetId, {
@@ -132,7 +162,16 @@ const TabMenu = ({ sections, DontshowNav }) => {
   const handleClick = (sectionId) => {
     setCurrentSection(sectionId);
     // Clear any activeMenu from localStorage when manually clicking tabs
-    if (localStorage.getItem("activeMenu") === "cyber") {
+    if (
+      localStorage.getItem("activeMenu") === "cyber" ||
+      localStorage.getItem("activeMenu") === "cognitive" ||
+      localStorage.getItem("activeMenu") === "bcomCA" ||
+      localStorage.getItem("activeMenu") === "bcomIT" ||
+      localStorage.getItem("activeMenu") === "bcomPA" ||
+      localStorage.getItem("activeMenu") === "bcomBPS" ||
+      localStorage.getItem("activeMenu") === "bcomIAF" ||
+      localStorage.getItem("activeMenu") === "bcomFA"
+    ) {
       localStorage.removeItem("activeMenu");
     }
   };
@@ -141,10 +180,7 @@ const TabMenu = ({ sections, DontshowNav }) => {
     <nav className={`mainmenu-nav onepagenav ${isScrolled ? "scrolled" : ""}`}>
       <ul className="mainmenu">
         {sections?.map((sec, i) => (
-          <li 
-            className={currentSection === sec.id ? "current" : ""} 
-            key={i}
-          >
+          <li className={currentSection === sec.id ? "current" : ""} key={i}>
             <ScrollLink
               to={sec.id}
               spy={true}

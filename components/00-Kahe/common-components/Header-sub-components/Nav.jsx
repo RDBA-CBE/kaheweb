@@ -111,19 +111,54 @@ const Nav = () => {
     }
   };
 
-  const logMenuClick = (level, item,isStore=false) => {
+  const logMenuClick = (level, item, isStore = false) => {
     console.log("🟢 MENU CLICKED");
     console.log("Level :", level); // main | sub | child | grandchild
     console.log("Title :", item?.title || item?.menuTitle);
     console.log("Link  :", item?.link);
     console.log("Full Data :", item);
-   
-   if (item?.title === "Department of Cyber Security" && !isStore) {
-    localStorage.setItem("activeMenu", "cyber");
 
-    // 🔥 notify same-page listeners
-    window.dispatchEvent(new Event("activeMenuChanged"));
-  }
+    if (item?.title === "Department of Cyber Security" && !isStore) {
+      localStorage.setItem("activeMenu", "cyber");
+
+      // 🔥 notify same-page listeners
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+    if (item?.title === "Department of Cognitive Systems" && !isStore) {
+      localStorage.setItem("activeMenu", "cognitive");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+    if (item?.title === "Department of Commerce with Computer Applications" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomCA");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+     if (item?.title === "Department of Commerce with IT" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomIT");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+     if (item?.title === "Department of Professional Accounting" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomPA");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+     if (item?.title === "Department of Business Process Service" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomBPS");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+     if (item?.title === "Department of International Accounting and Finance" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomIAF");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
+
+    if (item?.title === "Department of Financial Analytics" && !isStore) {
+      localStorage.setItem("activeMenu", "bcomFA");
+      window.dispatchEvent(new Event("activeMenuChanged"));
+    }
   };
 
   const showThreeCols =
@@ -297,7 +332,7 @@ const Nav = () => {
                                       child.target ? child.target : "_self"
                                     }
                                     onClick={(e) => {
-                                      logMenuClick("CHILD MENU", child,true);
+                                      logMenuClick("CHILD MENU", child, true);
                                       // if (
                                       //   child?.children ||
                                       //   child?.sub_children
@@ -305,7 +340,7 @@ const Nav = () => {
                                       //   e.preventDefault();
                                       //   toggleChildMenu(child.title);
                                       // } else {
-                                        closeAllMenus();
+                                      closeAllMenus();
                                       // }
                                     }}
                                   >
@@ -333,7 +368,7 @@ const Nav = () => {
                                             onClick={() => {
                                               logMenuClick(
                                                 "GRAND CHILD",
-                                                grand
+                                                grand,
                                               );
                                               setActiveChild(grand);
                                               closeAllMenus();
