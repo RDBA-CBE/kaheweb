@@ -9,6 +9,43 @@
     "title": "Time Table",
     "content": [
       {
+        "subtitle": "CIA-I Time Table I PG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/CIA-I-_-I-PG-_Time-table-.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA-II Time Table III UG Arts",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/CIA-II_-III-UG-Arts-_Time-table-.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA-II Time Table III UG Science Streams",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/CIA-II_-III-UG-Science-Streams_Time-table-.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+
+      {
         "subtitle": "CIA-I Time table I UG, II UG, II PG",
         "id": 1,
         "list": [
@@ -73,6 +110,18 @@
   "circular": {
     "title": "Circular",
     "content": [
+      {
+        "subtitle": "Time Table Circular",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/Time-table-Circular-.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
       {
         "subtitle": "CIA I Circular",
         "id": 1,
