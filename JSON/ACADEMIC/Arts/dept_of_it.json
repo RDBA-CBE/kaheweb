@@ -119,7 +119,7 @@
               {
                 "title1": "Head of the Department (HOD)",
                 "title": "Dr. P Tamil Selvan",
-                "caption": "Professor and Head",
+                "caption": "Associate Professor & Head",
                 "content": "The Department of Information Technology has always been driven by a clear purpose — to create a learning environment where knowledge meets innovation, and students grow into confident, competent, and industry-ready professionals. In today’s fast-evolving digital era, it is essential not only to understand technology but to adapt, innovate, and lead with it.Our department strives to bridge the gap between classroom learning and real-world applications by integrating modern tools, hands-on labs, industry collaborations, value-added training, and research-driven teaching practices. We encourage our students to think critically, explore emerging technologies such as Artificial Intelligence, Cyber Security, Cloud Computing, Data Analytics, and develop solutions that contribute to society.With a team of dedicated faculty members, advanced laboratory facilities, and a student-centric learning ecosystem, we ensure that every learner is guided, mentored, and motivated throughout their academic journey. We take pride in nurturing holistic growth — academically, professionally, and personallyI warmly welcome you to the Department of Information Technology and invite you to explore the opportunities, resources, and vibrant learning culture we offer. Together, let us build a future driven by innovation, integrity, and excellence.",
                 "src": "/images/Kahe/team-13.png"
               }
@@ -131,7 +131,7 @@
     {
       "tab": "Programme",
       "programmes": {
-        "title": "Programmes",
+        "title": "Programme",
         "content": [
           {
             "key": "ug",
@@ -480,6 +480,89 @@
         }
       ]
     },
+
+     {
+      "tab": "Infrastructure",
+      "items": [
+        {
+          "type": "table",
+          "title": "Facilities / Infrastructure List",
+
+          "table": {
+            "content": [
+              {
+                "head": [
+                  { "id": "col1", "label": "S.NO" },
+                  { "id": "col2", "label": "Block Name" },
+                  { "id": "col3", "label": "Lab Name" },
+                  { "id": "col4", "label": "Description" },
+                  { "id": "col5", "label": "Qty" }
+                ],
+                "data": [
+                  {
+                    "col1": { "text": "1" },
+                    "col2": { "text": "S" },
+                    "col3": { "text": "S1" },
+                    "col4": {
+                      "text": "DELL OPTIPLEX 7020 Intel Core i7-12700 @ 2.10GHz DDR5 32 GB RAM, M.2 NVME 512 HDD"
+                    },
+                    "col5": { "text": "60" }
+                  },
+                  {
+                    "col1": { "text": "2" },
+                    "col2": { "text": "N" },
+                    "col3": { "text": "N Lab -3" },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (HP PRODESK G7 400)"
+                    },
+                    "col5": { "text": "70" }
+                  },
+                  {
+                    "col1": { "text": "3" },
+                    "col2": { "text": "N" },
+                    "col3": { "text": "N Lab -5" },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (DELL OPTIPLEX 5000)"
+                    },
+                    "col5": { "text": "70" }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "infrastructure",
+          "title": "Department Infrastructure",
+          "content": [
+            {
+              "title": "LCD Projector ",
+              "count": "5"
+            },
+            {
+              "title": "Printers ",
+              "count": "6"
+            },
+            {
+              "title": "Computers ",
+              "count": "6"
+            }
+
+          ]
+        },
+        {
+          "type": "library",
+          "title": "Department Library",
+
+          "content": [
+            "In Department Library 110 reference books are available for faculty and student reference."
+          ]
+        }
+        
+      ]
+    },
+
+
     {
       "tab": "patents",
       "title": "Highlights & Strengths",
@@ -693,6 +776,7 @@
         {
           "title": "Event Organized",
           "multiContent": [
+            
             {
               "title": "",
               "content": [
@@ -846,7 +930,7 @@
             {
               "title": "",
               "content": [
-                "Dr. S. Ravi, Vice Chancellor of Karpagam Academy of Higher Education delivering the inaugural address at the Department of IT Association Function on August 23, 2025."
+                "Dr. V.Ragavi, Dean FASCM of Karpagam Academy of Higher Education delivering the Presidential  address at the Department of IT Association Function on August 23, 2025"
               ],
               "images": {
                 "images": [
