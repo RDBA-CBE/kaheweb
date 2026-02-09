@@ -1615,6 +1615,52 @@
                 "Student exchanges"
               ]
             }
+          },
+          {
+            "col1": {
+              "text": "71"
+            },
+            "col2": {
+              "text": "Batangas State University"
+            },
+            "col3": {
+              "text": "Philippines"
+            },
+            "col4": {
+              "text": "All"
+            },
+            "col5": {
+              "list": [
+                "Strengthening collaboration between the parties through impactful joint research and development in the field of artificial intelligence,renewable energy,smart manufacturing,robotics,and data science.",
+                "Establishment of Joint research Clusters.",
+                "Promotion of capacity building and professional development initiatives by jointly offering dual -degrees or twinning in selected engineering and allied disciplines to enhance global exposure and intercultural competence for students and faculty.",
+                "Faculty Exchanges",
+                "Students Exchanges."
+              ]
+            }
+          },
+          {
+            "col1": {
+              "text": "72"
+            },
+            "col2": {
+              "text": "Chang Gung University"
+            },
+            "col3": {
+              "text": "Taiwan"
+            },
+            "col4": {
+              "text": "All"
+            },
+            "col5": {
+              "list": [
+                "Exchange of faculty,staff and researchers",
+                "Exchange of students",
+                "To foster the exchange of academic publications and Scholarly information.",
+                "To Collaborate on possible sustainable Development goals.",
+                "To promote other academic activities which enhance the aforementioned goals."
+              ]
+            }
           }
         ]
       }
@@ -2716,6 +2762,29 @@
                 "Exchange of Academic materials and publications",
                 "Special short and long term programs",
                 "Promotion of joint academic publications"
+              ]
+            }
+          },
+          {
+            "col1": {
+              "text": "47"
+            },
+            "col2": {
+              "text": "Technical University of Varna"
+            },
+            "col3": {
+              "text": "Bulgaria"
+            },
+            "col4": {
+              "text": "All"
+            },
+            "col5": {
+              "list": [
+                "Exchange of students",
+                "Promoting Joint Research Projects",
+                "Exchanging and dissemination of academic research data,technical material and publications.",
+                "Collaboration for publication and /or cultural activities.",
+                "Organizing joint academic and scientific activities such as conferences,seminars,Symposiums and congresses,etc."
               ]
             }
           }
