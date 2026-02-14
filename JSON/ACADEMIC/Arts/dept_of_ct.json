@@ -20,8 +20,7 @@
       "id": "infrastructure",
       "label": "Infrastructure"
     },
-    
-    
+
     {
       "id": "publications",
       "label": "Publications"
@@ -159,7 +158,7 @@
           {
             "key": "bsc-cs-cognitive",
             "title": "B.Sc. Computer Science (Cognitive Systems)",
-             "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -191,7 +190,7 @@
           {
             "key": "bsc-cs-cyber",
             "title": "B.Sc. Computer Science (Cyber Security)",
-             "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/computertechnology/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -237,15 +236,9 @@
         {
           "name": "Dr K Devasenapathy",
           "designation": "HOD & Associate Professor",
-          "qualification": [
-            "MCA",
-            "M.Phil",
-            "Ph.D"
-          ],
+          "qualification": ["MCA", "M.Phil", "Ph.D"],
           "specialization": [],
-          "email": [
-            "ct.hod@kahedu.edu.in"
-          ],
+          "email": ["ct.hod@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.K.Devasenapathy.pdf",
           "target": "_blank"
@@ -253,16 +246,9 @@
         {
           "name": "Dr A Faritha Banu",
           "designation": "Assistant Professor",
-          "qualification": [
-            "MCA",
-            "M.Phil",
-            "M.E",
-            "Ph.D"
-          ],
+          "qualification": ["MCA", "M.Phil", "M.E", "Ph.D"],
           "specialization": [],
-          "email": [
-            "farithabanu.ahamedsheriff@kahedu.edu.in"
-          ],
+          "email": ["farithabanu.ahamedsheriff@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.A.Faritha-banu.pdf",
           "target": "_blank"
@@ -270,14 +256,9 @@
         {
           "name": "Mr K Prabu",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc",
-            "M.Phil"
-          ],
+          "qualification": ["M.Sc", "M.Phil"],
           "specialization": [],
-          "email": [
-            "kkprabu21@gmail.com"
-          ],
+          "email": ["kkprabu21@gmail.com"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/K.Prabhu.pdf",
           "target": "_blank"
@@ -285,13 +266,9 @@
         {
           "name": "Ms P Archana",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc Computer Science"
-          ],
+          "qualification": ["M.Sc Computer Science"],
           "specialization": [],
-          "email": [
-            "archana.periasamy@kahedu.edu.in"
-          ],
+          "email": ["archana.periasamy@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/P.ARCHANA.pdf",
           "target": "_blank"
@@ -299,15 +276,9 @@
         {
           "name": "Mrs H Gunavathi",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc (CS)",
-            "M.Phil (CS)",
-            "(Ph.D)"
-          ],
+          "qualification": ["M.Sc (CS)", "M.Phil (CS)", "(Ph.D)"],
           "specialization": [],
-          "email": [
-            "gunavathy.sakthivel@kahedu.edu.in"
-          ],
+          "email": ["gunavathy.sakthivel@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/H.GUNAVATHY.pdf",
           "target": "_blank"
@@ -315,14 +286,9 @@
         {
           "name": "Ms R Sivaranjani",
           "designation": "Assistant Professor",
-          "qualification": [
-            "BCA",
-            "MCA"
-          ],
+          "qualification": ["BCA", "MCA"],
           "specialization": [],
-          "email": [
-            "sivaranjani.rajakumar@kahedu.edu.in"
-          ],
+          "email": ["sivaranjani.rajakumar@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/R-SIVARANJANI.pdf",
           "target": "_blank"
@@ -330,14 +296,9 @@
         {
           "name": "Ms A S Deeppana",
           "designation": "Assistant Professor",
-          "qualification": [
-            "MCA",
-            "Ph.D"
-          ],
+          "qualification": ["MCA", "Ph.D"],
           "specialization": [],
-          "email": [
-            "deeppana.asubramaniam@kahedu.edu.in"
-          ],
+          "email": ["deeppana.asubramaniam@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/A.S.-DEEPPANA.pdf",
           "target": "_blank"
@@ -345,15 +306,9 @@
         {
           "name": "Dr K Lakshmipriya",
           "designation": "Associate Professor",
-          "qualification": [
-            "M.Sc (CS)",
-            "M.Phil",
-            "Ph.D"
-          ],
+          "qualification": ["M.Sc (CS)", "M.Phil", "Ph.D"],
           "specialization": [],
-          "email": [
-            "lakshmipriya.krishnan@kahedu.edu.in"
-          ],
+          "email": ["lakshmipriya.krishnan@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-K.-LAKSHMI-PRIYA.pdf",
           "target": "_blank"
@@ -361,14 +316,9 @@
         {
           "name": "Mrs R Poongodi",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc",
-            "M.Phil"
-          ],
+          "qualification": ["M.Sc", "M.Phil"],
           "specialization": [],
-          "email": [
-            "poongodi.rajan@kahedu.edu.in"
-          ],
+          "email": ["poongodi.rajan@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/R-.Poongodi.pdf",
           "target": "_blank"
@@ -376,15 +326,9 @@
         {
           "name": "Mr G Santhana Krishnan",
           "designation": "Assistant Professor",
-          "qualification": [
-            "MCA",
-            "SET",
-            "(Ph.D)"
-          ],
+          "qualification": ["MCA", "SET", "(Ph.D)"],
           "specialization": [],
-          "email": [
-            "santhanakrishnan.gurusaminathan@kahedu.edu.in"
-          ],
+          "email": ["santhanakrishnan.gurusaminathan@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/G.SANTHANAKRISHNAN.pdf",
           "target": "_blank"
@@ -392,14 +336,9 @@
         {
           "name": "Mrs R Menaka",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc (SS)",
-            "M.Phil"
-          ],
+          "qualification": ["M.Sc (SS)", "M.Phil"],
           "specialization": [],
-          "email": [
-            "menaka.rasan@kahedu.edu.in"
-          ],
+          "email": ["menaka.rasan@kahedu.edu.in"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/R.-MENAKA.pdf",
           "target": "_blank"
@@ -407,15 +346,9 @@
         {
           "name": "Ms V Kiruthiga",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Sc (IT)",
-            "B.Ed",
-            "(Ph.D)"
-          ],
+          "qualification": ["M.Sc (IT)", "B.Ed", "(Ph.D)"],
           "specialization": [],
-          "email": [
-            "kiruthigavenkateshp@gmail.com"
-          ],
+          "email": ["kiruthigavenkateshp@gmail.com"],
           "src": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Kiruthiga.V.pdf",
           "target": "_blank"
@@ -423,12 +356,12 @@
       ]
     },
 
-     {
+    {
       "tab": "Infrastructure",
       "items": [
         {
           "type": "para",
-        
+
           "content": "The Department of Computer Technology offers well-structured academic and laboratory facilities that support effective teaching and hands-on learning."
         },
         {
@@ -437,7 +370,7 @@
           "desc": "The department hosts a dedicated Center of Excellence (CoE) in Cyber Security, providing advanced training in ethical hacking, network security, digital forensics, and related emerging technologies. The CoE equips students with industry-relevant tools and practical exposure to real-world cybersecurity challenges."
         },
 
-         {
+        {
           "type": "equipment",
           "title": "Computer Laboratory",
           "desc": "A modern computer laboratory with high-performance systems, licensed software, and secure network access enables students to gain practical experience in programming, cloud computing, artificial intelligence, and cybersecurity."
@@ -452,11 +385,9 @@
           "title": "Secure Network Infrastructure",
           "desc": "The department maintains a reliable and secure internal network to support laboratory operations, academic work, and faculty requirements."
         }
-
-       
       ]
     },
-    
+
     {
       "tab": "Publications",
       "slug": "department-of-computer-technology",
@@ -757,6 +688,9 @@
         {
           "title": "Seminar",
           "content": [
+            "One-day Seminar on “Emerging Technology Trends Shaping the Future of Innovation” for the students of I B.Sc. CT & I B.Sc. CS (Cyber Security) on 12.02.2026.",
+            "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
+            "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
             "Two-day seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” on 18.09.2025 and 19.09.2025.",
             "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025.",
             "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
@@ -765,6 +699,7 @@
         {
           "title": "Others",
           "content": [
+            "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",
             "Two days’ Workshop on “Design of Cloud Infrastructure and Optimization” on 20.11.2025 and 21.11.2025.",
             "Association Inauguration on 19.08.2025.",
             "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025.",
