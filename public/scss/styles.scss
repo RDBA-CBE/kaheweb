@@ -2053,14 +2053,13 @@
   .vm-card {
     width: 380px;
   }
- 
 }
 
 @media (max-width: 870px) {
   .vm-card {
     width: 340px;
   }
-   .vm-container {
+  .vm-container {
     flex-wrap: wrap;
   }
 }
@@ -3638,4 +3637,42 @@
   color: #2563eb;
   font-size: 22px;
   line-height: 1;
+}
+
+.kv-card {
+  text-align: start;
+  padding: 0 10px;
+}
+
+
+.kv-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  margin: 0;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.kv-row {
+  margin: 5px 0;
+}
+
+.kv-label {
+  font-weight: 600;
+  color: #000;
+  padding-right: 5px;
+}
+
+.kv-value {
+  color: #333;
+}
+
+.kv-link {
+  color: #333;
+  text-decoration: none;
+}
+
+.kv-link:hover {
+  text-decoration: #000;
 }
