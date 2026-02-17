@@ -56,6 +56,22 @@ const TableCom = ({ data }) => {
           </div>
         )}
 
+
+        {data?.desc && (
+          <div className="row">
+            <div className="col-lg-12">
+              <div >
+                <p
+                  className="text-black"
+                  dangerouslySetInnerHTML={{
+                    __html: FirstLetterUp(data.desc),
+                  }}
+                />
+              </div>
+            </div>
+          </div>
+        )}
+
         {/* TABLES */}
         <div className="row gy-5 my-4">
           <div className="col-lg-12 mt-0">

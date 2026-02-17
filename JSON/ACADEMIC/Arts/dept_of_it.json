@@ -16,7 +16,7 @@
       "id": "faculty",
       "label": "Faculty"
     },
-    
+
     {
       "id": "students",
       "label": "Students"
@@ -72,7 +72,7 @@
           "type": "highlights",
           "items": {
             "title": "Highlights",
-           "src": "/images/Kahe/general/research-highlights.webp",
+            "src": "/images/Kahe/general/research-highlights.webp",
             "content": [
               {
                 "icon": "rs-icon-book",
@@ -219,13 +219,8 @@
             "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
             "M.Phil. – Karpagam Academy of Higher Education, Coimbatore"
           ],
-          "specialization": [
-            "Data Mining"
-          ],
-          "email": [
-            "tamilselvancs@kahedu.edu.in",
-            "it.hod@kahedu.edu.in"
-          ],
+          "specialization": ["Data Mining"],
+          "email": ["tamilselvancs@kahedu.edu.in", "it.hod@kahedu.edu.in"],
           "src": "",
           "target": "_blank"
         },
@@ -237,13 +232,8 @@
             "M.E – Karpagam Academy of Higher Education, Coimbatore",
             "M.Sc. – RVS Arts and Science College, Sulur, Coimbatore"
           ],
-          "specialization": [
-            "Data Mining",
-            "Image Processing"
-          ],
-          "email": [
-            "veerasamyca@kahedu.edu.in"
-          ],
+          "specialization": ["Data Mining", "Image Processing"],
+          "email": ["veerasamyca@kahedu.edu.in"],
           "src": "",
           "target": "_blank"
         },
@@ -254,12 +244,8 @@
             "Ph.D. – Bharathiyar University, Coimbatore",
             "M.Phil. – Alagappa University, Karaikudi"
           ],
-          "specialization": [
-            "AI and Data Mining"
-          ],
-          "email": [
-            "thomson.ej@kahedu.edu.in"
-          ],
+          "specialization": ["AI and Data Mining"],
+          "email": ["thomson.ej@kahedu.edu.in"],
           "src": "",
           "target": "_blank"
         },
@@ -270,12 +256,8 @@
             "Ph.D. – Bharathiyar University, Coimbatore",
             "MCA – Hindustan Institute of Science and Technology, Chennai"
           ],
-          "specialization": [
-            "Data Mining"
-          ],
-          "email": [
-            "drthangarasu.n@kahedu.edu.in"
-          ],
+          "specialization": ["Data Mining"],
+          "email": ["drthangarasu.n@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -285,13 +267,8 @@
             "Ph.D. – Periyar University, Salem",
             "M.Phil – Periyar University, Salem"
           ],
-          "specialization": [
-            "Cryptography and Network Security",
-            "MANET"
-          ],
-          "email": [
-            "ranjithsingh.koppaiyan@kahedu.edu.in"
-          ],
+          "specialization": ["Cryptography and Network Security", "MANET"],
+          "email": ["ranjithsingh.koppaiyan@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -302,12 +279,8 @@
             "M.Phil. – Karpagam University, Coimbatore",
             "MCA – IGNOU University"
           ],
-          "specialization": [
-            "Cryptography and Network Security"
-          ],
-          "email": [
-            "sumathi.srinivasan@kahedu.edu.in"
-          ],
+          "specialization": ["Cryptography and Network Security"],
+          "email": ["sumathi.srinivasan@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -318,12 +291,8 @@
             "M.Phil. – Bharathiyar University, Coimbatore",
             "MCA – Anna University"
           ],
-          "specialization": [
-            "Cryptography and Network Security"
-          ],
-          "email": [
-            "sathish.duraisamy@kahedu.edu.in"
-          ],
+          "specialization": ["Cryptography and Network Security"],
+          "email": ["sathish.duraisamy@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -333,13 +302,8 @@
             "Ph.D. – Kalasalingam Academy of Research and Education",
             "M.Phil – Anna University"
           ],
-          "specialization": [
-            "Medical Image Processing",
-            "Machine Learning"
-          ],
-          "email": [
-            "ramkumar.ashokkumar@kahedu.edu.in"
-          ],
+          "specialization": ["Medical Image Processing", "Machine Learning"],
+          "email": ["ramkumar.ashokkumar@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -349,12 +313,8 @@
             "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
             "MCA – Bharathiyar University"
           ],
-          "specialization": [
-            "Network Security"
-          ],
-          "email": [
-            "keerthipriya.sakthivel@kahedu.edu.in"
-          ],
+          "specialization": ["Network Security"],
+          "email": ["keerthipriya.sakthivel@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -365,9 +325,7 @@
             "M.Phil. – Bharathiyar University, Coimbatore",
             "MCA – Anna University"
           ],
-          "specialization": [
-            "Cryptography and Network Security"
-          ],
+          "specialization": ["Cryptography and Network Security"],
           "email": [],
           "src": ""
         },
@@ -378,13 +336,8 @@
             "Ph.D. – Bharathiyar University, Coimbatore",
             "M.Sc. – Bharathiyar University, Coimbatore"
           ],
-          "specialization": [
-            "Data Mining",
-            "Machine Learning"
-          ],
-          "email": [
-            "nivashini.ganesan@kahedu.edu.in"
-          ],
+          "specialization": ["Data Mining", "Machine Learning"],
+          "email": ["nivashini.ganesan@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -394,12 +347,8 @@
             "M.Phil – Bharathiar University, Coimbatore",
             "M.Sc. – Bharathidasan University, Trichy"
           ],
-          "specialization": [
-            "Network Security"
-          ],
-          "email": [
-            "illakiya.kuppusamy@kahedu.edu.in"
-          ],
+          "specialization": ["Network Security"],
+          "email": ["illakiya.kuppusamy@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -409,13 +358,8 @@
             "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
             "M.Phil. – Bharathiar University, Coimbatore"
           ],
-          "specialization": [
-            "IOT",
-            "Cryptography and Network Security"
-          ],
-          "email": [
-            "rutravigneshwaran.palanichamy@kahedu.edu.in"
-          ],
+          "specialization": ["IOT", "Cryptography and Network Security"],
+          "email": ["rutravigneshwaran.palanichamy@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -425,12 +369,8 @@
             "(Ph.D.) – Karpagam Academy of Higher Education, Coimbatore",
             "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
           ],
-          "specialization": [
-            "Cryptography and Network Security"
-          ],
-          "email": [
-            "preethika.chandramohan@kahedu.edu.in"
-          ],
+          "specialization": ["Cryptography and Network Security"],
+          "email": ["preethika.chandramohan@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -440,12 +380,8 @@
             "(Ph.D.) – Karpagam Academy of Higher Education, Coimbatore",
             "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
           ],
-          "specialization": [
-            "Cryptography and Network Security"
-          ],
-          "email": [
-            "jayapriya.perumal@kahedu.edu.in"
-          ],
+          "specialization": ["Cryptography and Network Security"],
+          "email": ["jayapriya.perumal@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -455,12 +391,8 @@
             "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
             "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
           ],
-          "specialization": [
-            "Data Mining"
-          ],
-          "email": [
-            "saranyadevi.kandhasamy@kahedu.edu.in"
-          ],
+          "specialization": ["Data Mining"],
+          "email": ["saranyadevi.kandhasamy@kahedu.edu.in"],
           "src": ""
         },
         {
@@ -470,18 +402,14 @@
             "Ph.D. – Bharathiar University, Coimbatore",
             "M.Phil – KG College of Arts and Science, Coimbatore"
           ],
-          "specialization": [
-            "Network Security"
-          ],
-          "email": [
-            "mythili.arumugam@kahedu.edu.in"
-          ],
+          "specialization": ["Network Security"],
+          "email": ["mythili.arumugam@kahedu.edu.in"],
           "src": ""
         }
       ]
     },
 
-     {
+    {
       "tab": "Infrastructure",
       "items": [
         {
@@ -547,7 +475,7 @@
               "title": "Computers ",
               "count": "6"
             }
-
+           
           ]
         },
         {
@@ -557,11 +485,16 @@
           "content": [
             "In Department Library 110 reference books are available for faculty and student reference."
           ]
+        },
+       {
+          "type": "laboratories",
+          "title": "Patents",
+          "content": [
+            "No.of Patents Published – 7"
+          ]
         }
-        
       ]
     },
-
 
     {
       "tab": "patents",
@@ -634,13 +567,130 @@
           "data2": {
             "type": "mission",
             "subTitle": "Faculty Achievements",
-              "src": "/images/Kahe/icons/academics/information-technology/faculty-achievements.svg",
+            "src": "/images/Kahe/icons/academics/information-technology/faculty-achievements.svg",
             "content": [
               "Research publications",
               "Patents",
               "Workshops / seminars handled"
             ]
           }
+        }
+      ]
+    },
+    {
+      "tab": "placements",
+      "slug": "department-of-computer-science",
+      "basic": {
+        "title": "Placement",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus architecto magnam, eius, labore vel enim eveniet officiis veritatis reiciendis expedita ab odit nobis, itaque aspernatur suscipit odio inventore consectetur autem",
+        "src": "/images/Kahe/general/g-overview.webp",
+        "buttonText": "View All Faculty"
+      },
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Computer Science",
+          "href": "/academics/arts-science-and-humanities/department-of-computer-science"
+        },
+        {
+          "label": "Placements"
+        }
+      ],
+      "tableContent": [
+        {
+          "title1": "OVERALL PLACEMENT DATA",
+          "desc": [
+            "B. Sc IT 2022 BATCH – 96 Offers / 289 Students",
+            "B. Sc IT 2023 BATCH – 19 Offers ( Upto Date)/ 249 Students"
+          ]
+        },
+        {
+          "title": "LIST OF COMPANIES",
+          "subTitle": "B.Sc Information Technology",
+          "content": [
+            {
+              "head": [
+                {
+                  "id": "col1",
+                  "label": "Company"
+                },
+                {
+                  "id": "col2",
+                  "label": "Students Count"
+                }
+              ],
+              "data": [
+                {
+                  "col1": { "text": "Accenture" },
+                  "col2": { "text": "27" }
+                },
+                {
+                  "col1": { "text": "EY" },
+                  "col2": { "text": "13" }
+                },
+                {
+                  "col1": { "text": "LTI" },
+                  "col2": { "text": "6" }
+                },
+                {
+                  "col1": { "text": "CTS" },
+                  "col2": { "text": "3" }
+                },
+                {
+                  "col1": { "text": "TCS" },
+                  "col2": { "text": "46" }
+                },
+                {
+                  "col1": { "text": "ENVISION" },
+                  "col2": { "text": "11" }
+                },
+                {
+                  "col1": { "text": "KGISL" },
+                  "col2": { "text": "11" }
+                },
+                {
+                  "col1": { "text": "INFOSYS" },
+                  "col2": { "text": "1" }
+                },
+                {
+                  "col1": { "text": "ANON" },
+                  "col2": { "text": "1" }
+                },
+                {
+                  "col1": { "text": "ACIDUS" },
+                  "col2": { "text": "1" }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "INTERNSHIP",
+          "content": [
+            {
+              "head": [
+                {
+                  "id": "col1",
+                  "label": "Institution / Company"
+                }
+              ],
+              "data": [
+                {
+                  "col1": { "text": "UiTM Cawangan Terengganu, Malaysia" }
+                },
+                {
+                  "col1": { "text": "National Chaung Cheng University, Taiwan" }
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -776,7 +826,6 @@
         {
           "title": "Event Organized",
           "multiContent": [
-            
             {
               "title": "",
               "content": [
@@ -959,9 +1008,7 @@
             },
             {
               "title": "",
-              "content": [
-                "Alumini Talk"
-              ],
+              "content": ["Alumini Talk"],
               "images": {
                 "images": [
                   {
@@ -994,9 +1041,7 @@
             },
             {
               "title": "",
-              "content": [
-                "One day trip"
-              ],
+              "content": ["One day trip"],
               "images": {
                 "images": [
                   {
