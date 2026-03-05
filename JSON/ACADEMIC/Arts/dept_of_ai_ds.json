@@ -16,12 +16,12 @@
       "id": "faculty",
       "label": "Faculty"
     },
-    
+
     {
       "id": "publications",
       "label": "Publications"
     },
-   
+
     {
       "id": "events",
       "label": "Events"
@@ -174,7 +174,7 @@
       "basic": {
         "title": "Faculty",
         "description": "Our faculty members are the major cause for our sustained capacity to impart vivacious and value-based education for the student community. This platform paves a pathway to our faculty members to progress their knowledge and to carry the observed concepts to the classrooms and laboratories, thus, serving the students in the department.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
@@ -584,27 +584,27 @@
               }
             }
           ]
-        },{
-              "title": "Others",
-              "content": [
-                "One day program on “Orientation Programme on TNPSC, Banking, SSC, RRB” for the UG students on 27.02.2026.",
-                "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students on 22.12.2025 and 23.12.2025.",
-                "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 via hybrid mode for Computer Science stream faculty members.",
-                "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI & DS) students on 19.12.2025.",
-                "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI & DS) students on 18.12.2025.",
-                "Skill Development Programme on “Future Forward – AI Tools Driving the Next Wave of Innovation” for II B.Sc. CS (AI & DS) students on 17.12.2025.",
-                "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
-                "One-day Orientation Program on “Awareness on Government Examinations” for the I UG students on 11.12.2025.",
-                "Association Inauguration “AI TechIgnite” on 21.08.2025.",
-                "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
-                "Extension Program on Digital Scam Awareness on 31.07.2025.",
-                "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
-                "Extension Program on Digital Scam Awareness on 31.07.2025 conducted at Seerapalayam with 2 faculty members and 65 students."
-              ]
-            }
-        
-            
-          
+        },
+        {
+          "title": "Others",
+          "content": [
+            "Hackathon on AI and Cyber Security on 04.03.2026.",
+            "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026",
+            "One day program on “Orientation Programme on TNPSC, Banking, SSC, RRB” for the UG students on 27.02.2026.",
+            "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students on 22.12.2025 and 23.12.2025.",
+            "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 via hybrid mode for Computer Science stream faculty members.",
+            "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI & DS) students on 19.12.2025.",
+            "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI & DS) students on 18.12.2025.",
+            "Skill Development Programme on “Future Forward – AI Tools Driving the Next Wave of Innovation” for II B.Sc. CS (AI & DS) students on 17.12.2025.",
+            "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
+            "One-day Orientation Program on “Awareness on Government Examinations” for the I UG students on 11.12.2025.",
+            "Association Inauguration “AI TechIgnite” on 21.08.2025.",
+            "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
+            "Extension Program on Digital Scam Awareness on 31.07.2025.",
+            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
+            "Extension Program on Digital Scam Awareness on 31.07.2025 conducted at Seerapalayam with 2 faculty members and 65 students."
+          ]
+        }
       ]
     }
   ]
