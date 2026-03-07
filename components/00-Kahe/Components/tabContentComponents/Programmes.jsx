@@ -438,7 +438,7 @@ const Programmes = ({ programmeContent }) => {
             <h4 className="kahe-curriculum-slide-title">{activeData.title}</h4>
 
             <ul className="kahe-curriculum-slide-list">
-              {activeData.items?.map((batch, i) => (
+              {activeData?.items?.map((batch, i) => (
                 <a
                   key={i}
                   href={batch.link}

@@ -1294,6 +1294,67 @@
       ]
     },
     {
+      "tab": "gallery",
+      "slug": "department-of-computer-commerce",
+      "title": "Gallery",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Commerce",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce"
+        },
+        {
+          "label": "Gallery"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-1-1024x769.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-2-1024x768.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-3-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-4-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-5-1024x682.jpg"
+          
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-6-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-7-1024x768.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-9-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-9-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-10-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-11-1024x682.jpg"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/commerce-12-1024x682.jpg"
+        }
+      ]
+    },
+    {
       "tab": "Events",
       "slug": "department-of-commerce",
       "breadcrumbItems": [
@@ -1563,3 +1624,4 @@
     }
   ]
 }
+
