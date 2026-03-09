@@ -56,7 +56,7 @@ const GalleryPage = ({ content }) => {
           </div>
         </div>
         {content?.multiImages ? (
-          content.multiImages?.map((item, i) => (
+          content?.multiImages?.map((item, i) => (
             <>
               <div>
                 <h3 className="main-ti text-black pt-4 mb-0">{item?.title}</h3>

@@ -1,4 +1,4 @@
-import DeptOfCommerce from "@/components/00-Kahe/AcademicsComponents/Arts/DeptOfCommerce.jsx";
+import DeptOfCommerceIT from "@/components/00-Kahe/AcademicsComponents/Arts/DeptOfCommerceIT";
 
 
 export const metadata = {
@@ -8,7 +8,7 @@ export const metadata = {
 const page = () => {
   return (
     <>
-      <DeptOfCommerce/>
+      <DeptOfCommerceIT/>
     </>
   );
 };

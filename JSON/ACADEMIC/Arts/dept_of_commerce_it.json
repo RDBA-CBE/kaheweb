@@ -1,0 +1,582 @@
+{
+  "title": "Department of Commerce with Information Technology",
+  "bannerCon": "Building strong foundations in business, finance, and economics, to prepare students for dynamic commercial environments.",
+  "applyLink": "#",
+  "bannerImg": "/images/Kahe/academics/arts-and-science/commerce/departmentofcommerce-banner.png",
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "programme",
+      "label": "Programme"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty"
+    },
+    {
+      "id": "infrastructure",
+      "label": "Infrastructure"
+    },
+    {
+      "id": "students",
+      "label": "Placements & Certificataion"
+    },
+    {
+      "id": "patents",
+      "label": "Highlights"
+    },
+
+    {
+      "id": "publications",
+      "label": "Publications"
+    },
+    {
+      "id": "events",
+      "label": "Events"
+    }
+  ],
+  "tabContent": [
+    {
+      "tab": "Overview",
+      "items": [
+        {
+          "type": "overview",
+          "subTitle": "Overview",
+          "contents": "The Department of Commerce with Information Technology at Karpagam Academy of Higher Education (KAHE) provides an industry-focused learning environment that integrates commerce with modern technology. It offers three specialised programmes: B.Com (BPS) in collaboration with Tata Consultancy Services (TCS), B.Com (IAF) integrated with International Skill Development Corporation (ISDC) and ACCA (UK), and B.Com (IT) focusing on programming, ERP, and digital business technologies.The department emphasizes practical learning through projects, internships, and industry interactions, equipping students with strong foundations in accounting, finance, analytics, and IT applications. Graduates are well-prepared for careers in global finance, shared services, audit, taxation, consulting, analytics, and IT-enabled business sectors.",
+          "image": "/images/Kahe/academics/arts-and-science/commerce/commerce-overview.png"
+        },
+        {
+          "type": "vision",
+          "subTitle": "Vision",
+          "src": "/images/Kahe/icons/academics/vision.svg",
+          "content": [
+            "To emerge as a centre of excellence in commerce and information technology education by nurturing globally competent, ethically strong, and industry-ready graduates who contribute meaningfully to business, technology, and society through innovation, research, and lifelong learning."
+          ]
+        },
+        {
+          "type": "mission",
+          "subTitle": "Mission",
+          "src": "/images/Kahe/icons/academics/mission.svg",
+          "content": [
+            "To provide high-quality, interdisciplinary education integrating commerce, accounting, finance, business analytics, and information technology to meet global industry standards.",
+            "To strengthen industry–academia collaboration through professional partnerships, corporate training, internships, live projects, and career-oriented programmes.",
+            "To promote research, innovation, and entrepreneurial mindset among students and faculty to address emerging business and technological challenges.",
+            "To develop competent professionals with strong analytical, leadership, communication, and ethical values.",
+            "To support holistic student development through value-added courses, skill enhancement programmes, and global certification opportunities"
+          ]
+        },
+        {
+          "type": "highlights",
+          "items": {
+            "title": "Highlights",
+            "src": "/images/Kahe/general/research-highlights.webp",
+            "content": [
+              {
+                "icon": "rs-icon-book",
+                "value": "185",
+                "label": "Scopus Publications"
+              },
+              {
+                "icon": "rs-icon-book",
+                "value": "40",
+                "label": "Ph.D Awarded"
+              },
+              {
+                "icon": "rs-icon-fund",
+                "value": "270",
+                "label": "Internship National"
+              },
+              {
+                "icon": "rs-icon-lab",
+                "value": "45",
+                "text": "NPTEL course completed"
+              },
+              {
+                "icon": "rs-icon-complete",
+                "value": "1",
+                "text": "University Research Fellowship"
+              },
+              {
+                "icon": "rs-icon-complete",
+                "value": "237",
+                "text": "Placement Offers (2024-2025)"
+              }
+            ]
+          }
+        },
+        {
+          "type": "hod",
+          "items": {
+            "content": [
+              {
+                "title1": "Head of the Department (HOD)",
+                "title": "Dr. P. Easwaran",
+                "caption": "HOD & Associate Professor",
+                "content": "It gives me great pleasure to welcome you to the Department of Commerce with Information Technology at Karpagam Academy of Higher Education. Our department is committed to providing undergraduate students with a high-quality education that blends strong foundations in commerce with cutting-edge information technology skills.Our curriculum covers essential areas such as accounting, finance, business management, business analytics, programming, database management systems, ERP applications, e-commerce, digital business technologies, and data-driven decision-making. These subjects are carefully designed to equip students with both theoretical knowledge and practical competencies required in today’s technology-driven business environment.Students gain hands-on experience through modern computer laboratories, smart classrooms, industry-oriented projects, internships, workshops, and corporate interactions. These opportunities help them develop critical thinking, technical expertise, teamwork, and professional communication skills.We prepare our students not only for successful careers in corporate organisations, financial institutions, IT-enabled services, and consulting firms, but also to pursue higher education, professional certifications, and entrepreneurial ventures. Our mission is to nurture competent, ethical, and socially responsible professionals who are ready to meet global business and technological challenges.We look forward to shaping future-ready business technologists and inspiring our students to become leaders in their chosen careers.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture1.png"
+              }
+            ]
+          }
+        },
+        {
+          "type": "programcoordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "PROGRAMME COORDINATOR",
+                "title": "Dr. R.Velmurugan",
+                "caption": "Programme coordinator, Department of Commerce",
+                "content": "The role of the Department of Commerce is not only to educate, but to guide students in discovering their strengths, refining their skills, and preparing for meaningful careers. As Programme Coordinator, my focus is on ensuring that every learner receives the right academic support, professional exposure, and personal encouragement needed to excel in today’s competitive environment.Our department consistently works toward creating a structured and supportive learning journey. From introducing students to core principles of commerce to engaging them in industry-driven training, internships, and value-added programmes, we strive to bridge the gap between academic learning and workplace expectations. Continuous interaction with industry experts, hands-on workshops, and real-time business case discussions help our students develop clarity, confidence, and competence.We also emphasise discipline, time management, communication skills, and ethical values qualities that form the foundation of any successful professional. Along with our dedicated faculty team, we monitor academic progress, mentor students individually, and ensure that every learner gets opportunities to grow at their own pace.I wholeheartedly welcome you to the Department of Commerce, where learning is supported, talents are nurtured, and students are empowered to envision their future with confidence. Together, let us build a strong academic community that inspires achievement, responsibility, and lifelong learning.",
+                "src": "/images/Kahe/team-13.png"
+              }
+            ]
+          }
+        }
+      ]
+    },
+
+    {
+      "tab": "Programme",
+      "programmes": {
+        "title": "Programmes",
+        "caption": "The Department offers three industry-oriented programmes: B.Com (BPS) with a TCS-designed curriculum, B.Com (IAF) integrated with ISDC and ACCA (UK), and B.Com (IT) combining commerce with technology and analytics. The programmes focus on practical learning, global accounting standards, IT tools, ERP systems, and analytical skills. Supported by a dedicated Placement and Training Cell, students receive aptitude training, soft-skill development, and corporate exposure.",
+        "content": [
+          {
+            "key": "ug",
+            "title": "Under Graduate Programme",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "items": [
+              "B. Com BPS - 2016",
+              "B. Com IAF - 2020",
+              "B. Com IT - 2023"
+            ],
+            "type": "programme"
+          }
+        ]
+      },
+      "curriculum": {
+        "title": "Curriculum",
+        "content": [
+          {
+            "key": "bsc",
+            "title": "B.Com. Information Technology",
+            "img": "/images/Kahe/academics/arts-and-science/commerce/commerce-studentprogrammes.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2023-2024",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Com_.-IT.pdf"
+              },
+              {
+                "year": "2024-2025",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Com_.-IT.pdf"
+              },
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/DOC-20260129-WA0043.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    },
+
+    {
+      "tab": "Faculty",
+      "slug": "department-of-commerce",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "  Department of Commerce with Information Technology",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce-with-information-technology"
+        },
+        {
+          "label": "Faculty"
+        }
+      ],
+      "basic": {
+        "title": "Faculty",
+        "description": "The Department of Commerce with Information Technology is led by Dr. P. Easwaran, Associate Professor & Head, and supported by a team of experienced and research-oriented faculty members. The team brings strong expertise in commerce, accounting, finance, business analytics, and information technology, combining academic excellence with industry relevance.With a student-centric and outcome-based approach, the faculty emphasize experiential learning, mentoring, and professional skill development. Active involvement in research, publications, and industry interaction ensures that students gain analytical ability, technical competence, ethical values, and leadership skills in a dynamic learning environment.",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+
+      "faculty": [
+        {
+          "name": "DR. P. EASWARAN",
+          "designation": "ASSOCIATE PROFESSOR & HEAD",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. J. SHANMUGANANDA VADIVEL",
+          "designation": "Professor",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. M. REVATHI BALA",
+          "designation": "PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. M.VASUHI",
+          "designation": "PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "MR. S. MATHAN KUMAR",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+
+        {
+          "name": "MR. R.THAMODIRAN",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "MS. J. SMRUTHY MOL",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "MRS. S.SWATHI NEWASHINI",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR.N.RAMYAPRABHA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. V.SUDHA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "MS. K. V. DIVYA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "MS. S. SHOBANA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. D.MOHANAMPAL",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR.M.GOKILA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. K. GEETHANJALI",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. PAVITHRA D",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR.R.ARULJOTHI",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "DR. E. RAJEESWARI",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        },
+        {
+          "name": "G. DEEPIKA",
+          "designation": "ASSISTANT PROFESSOR",
+          "src": "/images/team/team-11.png"
+        }
+      ]
+    },
+
+    {
+      "tab": "students",
+      "title": "Placements & Certificataions",
+      "className": "",
+      "content": [
+        {
+          "data1": {
+            "type": "vision",
+            "subTitle": "Placement Highlights",
+            "src": "/images/Kahe/icons/academics/information-technology/certification.svg",
+            "content": [
+              "Students have secured placements in reputed organisations such as Tata Consultancy Services (TCS) and Accenture (illustrative examples).",
+              "Strong and active alumni network supporting students with career guidance, mentoring, and placement assistance.",
+              "Regular training programmes, career development sessions, and industry interactions to improve employability skills.",
+              "Focus on making students industry-ready through practical exposure and professional skill development."
+            ]
+          },
+          "data2": {
+            "type": "vision",
+            "subTitle": "Value-Added Training & Certifications",
+            "src": "/images/Kahe/icons/academics/information-technology/certification.svg",
+            "content": [
+              "Students have successfully completed training in Digital Marketing, Tally Prime, and NPTEL Certification Courses, gaining practical and professional expertise.",
+              "Currently, learners are enrolled in and pursuing skill-based programmes such as MSME–GST Practitioner, Tally Prime with GST, and Business Analytics with Power BI, focused on industry-oriented learning and real-time business applications."
+            ]
+          }
+        },
+        {
+          "data1": {
+            "type": "mission",
+            "title": "MOU",
+            "subTitle": "",
+            "src": "/images/Kahe/icons/academics/information-technology/placement.svg",
+            "description":"The Department of Commerce with Information Technology has established strategic collaborations with reputed professional and industry bodies to enhance academic excellence, industry relevance, and student employability.",
+            "content": [
+              "<b>Memorandum of Understanding with International Skill Development Corporation (ISDC)</b> integrated with the <b>Association of Chartered Certified Accountants (ACCA), UK</b> – providing students with international exposure to professional accounting standards, global financial reporting practices, and career-oriented certification pathways.",
+              "<b>Collaboration with MSME Sector</b> for skill development and professional certification programmes"
+            ]
+          }
+        }
+      ]
+    },
+
+    {
+      "tab": "patents",
+
+      "items": {
+        "qualityPolicyTitle": "PROGRAM HIGHLIGHTS",
+
+        "multiQualityList": [
+          {
+            "title": "B. Com IT",
+            "list": [
+              "3-Year Undergraduate Programme integrating <b>Commerce and Information Technology</b>",
+              "Curriculum aligned with <b>digital business and industry requirements</b>",
+              "Practical training in: Accounting Software, Business Analytics Tools etc.,",
+              "Internship opportunities and industry interaction programs",
+              "Career-oriented value-added courses and certification support",
+              "Placement assistance through Training & Placement Cell",
+              "Preparation for higher studies such as: MBA , M.Com , Professional Courses (CA, CMA, ACCA, etc.)",
+              "Career opportunities in: Accounting & Finance, Business Analysis, IT Support & Services, E-Commerce & Digital Business, Banking & Corporate Sector"
+            ]
+          },
+          {
+            "title": "B. Com BPS",
+            "list": [
+              "Industry-integrated programme with curriculum designed and endorsed by TCS",
+              "Focused training in Business Process Management and Dynamic Work Design methodologies",
+              "Strong foundation in core commerce disciplines aligned with global service standards",
+              "Structured internship and industry exposure for experiential learning",
+              "Skill enhancement in analytical thinking, process optimization, and operational efficiency",
+              "Professional development training in business communication and corporate competencies",
+              "Intensive preparation for banking, financial services, and competitive examinations",
+              "Entrepreneurial orientation and project-based learning approach",
+              "Strong employability prospects in the fast-growing BPS industry",
+              "High employability prospects across Banking, Financial Services, Insurance, Healthcare, Tourism, and ITES sectors"
+            ]
+          },
+          {
+            "title": "B.Com (International Accounting & Finance) : (Integrated with ACCA (UK) | In association with International Skill Development Corporation (ISDC) |",
+            "list": [
+              "Globally oriented programme in International Accounting and Finance",
+              "Curriculum aligned with ACCA (UK) professional qualification structure",
+              "Opportunity to earn <b>ACCA exemptions</b> while completing the undergraduate degree, reducing time to full professional certification",
+              "Strong foundation in core commerce subjects and internationally relevant modules such as financial reporting, audit & assurance, taxation, and strategic business leadership etc.",
+              "Graduates acquire globally recognized accounting and finance skills, offering <b>international career mobility and flexibility</b>.",
+              "The ACCA qualification enhances professional credibility and increases opportunities in leading <b>multinational corporations (MNCs)</b>.",
+              "Widely accepted by global employers, similar to other premier accounting qualifications.",
+              "Strong employment potential in reputed consulting firms and large corporate organizations, including the Big Four accounting firms.",
+              "<b>Career Opportunities: </b> Chartered Accountant (subject to relevant qualification requirements),  Financial Accountant, Auditor, Tax Consultant, Management Consultant, Corporate Finance Executive, Financial Analyst"
+            ]
+          }
+        ],
+        "mottoTitle": "Department Strengths",
+        "multiMotoList": [
+          {
+            "title": "",
+            "list": [
+              "Industry-oriented curriculum integrating commerce, accounting, finance, business management, and information technology.",
+              "Strong academic–industry collaborations with organisations such as TCS, ISDC, and ACCA (UK).",
+              "Highly qualified and experienced faculty, including research-active Ph.D. holders with academic and industry expertise.",
+              "Well-equipped computer laboratories and ICT-enabled smart classrooms supporting hands-on learning.",
+              "Excellent placement record with students recruited by leading MNCs such as TCS, Cognizant, Deloitte, Accenture, and other reputed organisations.",
+              "Focus on experiential learning through internships, live projects, industrial visits, workshops, seminars, and guest lectures.",
+              "Active research culture encouraging faculty and student publications, projects, and innovations.",
+              "Holistic student development through value-added courses, soft skills training, leadership development, and career guidance.",
+              "Strong mentoring system supporting academic, professional, and personal growth of students.",
+              "Supportive academic environment that promotes ethics, social responsibility, and lifelong learning."
+            ]
+          }
+        ]
+      }
+    },
+     {
+      "tab": "gallery",
+      "slug": "department-of-commerce-with-information-technology",
+      "title": "Gallery",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Commerce with Information Technology",
+          "href": "/academics/arts-science-and-humanities/department-of-commerce-with-information-technology"
+        },
+        {
+          "label": "Gallery"
+        }
+      ],
+      "multiImages": [
+        {
+          "title": "Guest Lecture on “Sustainable Investing and its Impact on Stock Valuations” on 20.06.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture2.jpg",
+              "alt": "event-1",
+              "title": "Companies with strong ESG practices often enjoy higher stock valuations (20.6.2025)"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture3.jpg",
+              "alt": "event-2",
+              "title": "Accurate ESG reporting influences how sustainability is priced into stocks. (20.6.2025)"
+            }
+          ]
+        },
+        {
+          "title": "Future of Business: Integrating Design – Thinking and Critical Thinking on 04.07.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture4-1024x529.jpg",
+              "alt": "event-4",
+              "title": "Designer sketching product concepts on tablet"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture5-1024x529.jpg",
+              "alt": "event-5",
+              "title": "Diverse team discussing ideas in meeting"
+            }
+          ]
+        },
+        {
+          "title": "SEMINAR ON “SOCIAL ENTREPRENEURSHIP: A PATH TO SUSTAINABLE DEVELOPMENT” ON 03.09.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture6.png",
+              "alt": "event-1",
+              "title": "Expert talk – Seminar on “Social Entrepreneurship: A Path to Sustainable Development”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture7.png",
+              "alt": "event-2",
+              "title": "Student Participation Seminar on “Social Entrepreneurship: A Path to Sustainable Development”"
+            }
+          ]
+        },
+        {
+          "title": "ALUMNI INTERACTION – WALKING THE PATH: LESSONS FROM LIFE AFTER GRADUATION – ON 18.07.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture8.png",
+              "alt": "event-1",
+              "title": "Inception of “Alumni Interaction – Walking the Path: Lessons from Life after Graduation”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture9.jpg",
+              "alt": "event-2",
+              "title": "Speaker Interaction on “Alumni Interaction – Walking the Path: Lessons from Life after Graduation”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture10-1024x768.jpg",
+              "alt": "event-3",
+              "title": "Student Participation on “Alumni Interaction – Walking the Path: Lessons from Life after Graduation”"
+            }
+          ]
+        },
+        {
+          "title": "TALENT HUNT 2025 “POSTER PRESENTATION ON SUSTAINABLE BUSINESS PRACTICES” ON 24.09.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture14.png",
+              "alt": "event-6",
+              "title": "Participation of the Student – “Poster Presentation On Sustainable Business Practices”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture15.jpg",
+              "alt": "event-7",
+              "title": "Participation of the Student – “Poster Presentation On Sustainable Business Practices”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture16.jpg",
+              "alt": "event-7",
+              "title": "Talk by the Head on “Poster Presentation On Sustainable Business Practices”"
+            }
+          ]
+        },
+        {
+          "title": "“ROLE OF INCUBATORS IN TRANSFORMING IDEAS IN TO BUSINESS” ON 16.12.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture21.jpg",
+              "alt": "field-1",
+              "title": "“The Weaver Professional Certificate enhances students’ skills, improves employability, and demonstrates their expertise in the field.”"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture22.jpg",
+              "alt": "field-2",
+              "title": "“Interacting with students by asking questions”"
+            }
+          ]
+        },
+        {
+          "title": "PROTECTING IPR AND IP MANAGEMENT FOR START-UPS ON 22.12.2025",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture23.jpg",
+              "alt": "field-4",
+              "title": "“Create awareness and compliance to avoid disputes and protect business sustainability on 22.12.25"
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture24.jpg",
+              "alt": "field-3",
+              "title": "List out Practical knowledge of IP processes among students"
+            }
+          ]
+        },
+        {
+          "title": "SEMINAR ON “RESENT TRENDS IN HR AND ITS IMPACT ON EMPLOYEE WELLBEING FOR THE SUSTAINABLE BUSINESS GROWTH” ON 23.02.26",
+          "images": [
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture25.png",
+              "alt": "field-4",
+              "title": "Hybrid and flexible work arrangements improve work–life balance and boost productivity."
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/Picture26.png",
+              "alt": "field-3",
+              "title": "Employee wellness programs enhance engagement and reduce workplace stress"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
