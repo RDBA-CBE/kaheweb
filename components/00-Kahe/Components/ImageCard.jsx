@@ -29,6 +29,8 @@ const ImageCard = ({ visionItem, missionItem }) => {
               ></h3>
             )}
 
+            {visionItem.description && <p dangerouslySetInnerHTML={{__html:visionItem.description}}></p>}
+
             {visionItem.content && (
               <ul className="rbt-list-style-1">
                 {visionItem.content?.map((v, i) => (
@@ -68,6 +70,7 @@ const ImageCard = ({ visionItem, missionItem }) => {
                 }}
               ></h3>
             )}
+             {missionItem.description && <p>{missionItem.description}</p>}
             {missionItem.content && (
               <ul className="rbt-list-style-1">
                 {missionItem.content?.map((v, i) => (

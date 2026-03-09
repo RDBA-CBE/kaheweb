@@ -155,7 +155,7 @@ const Programmes = ({ programmeContent }) => {
       if (activeMenu === "bcomBPS") {
         setActiveDataFromStorage();
       }
-       if (activeMenu === "bcomIAF") {
+      if (activeMenu === "bcomIAF") {
         setActiveDataFromStorage();
       }
 
@@ -441,7 +441,7 @@ const Programmes = ({ programmeContent }) => {
               {activeData?.items?.map((batch, i) => (
                 <a
                   key={i}
-                  href={batch.link}
+                  href={batch?.link}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="kahe-curriculum-year-link"
@@ -462,6 +462,10 @@ const Programmes = ({ programmeContent }) => {
           <h3 className="main-sub-ti">
             {FirstLetterUp(programmeContent.programmes.title)}
           </h3>
+
+          {programmeContent.programmes.caption && (
+            <p className="mt-2 " style={{fontSize:"14px"}}>{programmeContent.programmes.caption}</p>
+          )}
           <ul>
             {programmeTabs.map((item) => (
               <li
