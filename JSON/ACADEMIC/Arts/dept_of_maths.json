@@ -42,7 +42,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Mathematics, established in 2009, serves as a strong academic backbone for the institution by delivering rigorous training in mathematical sciences and statistics. The Department offers full-time postgraduate and research programmes, including M.Sc. in Mathematics and Ph.D. in Mathematics, with a focus on developing both theoretical understanding and practical problem-solving skills. The Department actively supports interdisciplinary learning by providing foundational and allied courses to various departments. Through a structured curriculum, continuous assessment and research-oriented learning, students are trained to think logically, analyze complex problems and apply mathematical principles to real-world challenges.The Department has built a strong academic reputation through consistent student performance, successful alumni and active research contributions. Research activities are carried out in specialized areas such as Fuzzy Mathematics, Differential Equations, Queueing Theory, Fluid Dynamics and Fuzzy Topology, leading to publications in reputed journals. With a commitment to academic integrity, innovation and excellence, the Department of Mathematics continues to evolve as a centre for learning, research and professional development.",
+          "contents": "The Department of Mathematics, established in 2009, serves as a strong academic backbone for the institution by delivering rigorous training in mathematical sciences and statistics. The Department offers full-time postgraduate and research programmes, including M.Sc. In Mathematics and Ph.D. in Mathematics, with a focus on developing both theoretical understanding and practical problem-solving skills. The Department actively supports interdisciplinary learning by providing foundational and allied courses to various departments. Through a structured curriculum, continuous assessment and research-oriented learning, students are trained to think logically, analyze complex problems and apply mathematical principles to real-world challenges.The Department has built a strong academic reputation through consistent student performance, successful alumni and active research contributions. Research activities are carried out in specialized areas such as Fuzzy Mathematics, Differential Equations, Queueing Theory, Fluid Dynamics and Fuzzy Topology, leading to publications in reputed journals. With a commitment to academic integrity, innovation and excellence, the Department of Mathematics continues to evolve as a centre for learning, research and professional development.",
           "image": "/images/Kahe/academics/arts-and-science/mathematics/overview.webp"
         },
 
@@ -672,7 +672,6 @@
         }
       ]
     },
-
     {
       "tab": "Events",
       "slug": "department-of-mathematics",
@@ -716,9 +715,7 @@
             {
               "title": "Faculty Development Programme",
               "contentList": [
-                "Faculty Development Programme on “Mathematical Statistics, Probability and Simulation Techniques” was handled by Dr. G. Uma, Head & Associate Professor, Department of Statistics, PSG College of Arts & Science, Coimbatore on November 27, 2025, Dr.K.Ramakrishnan, Professor of Mathematics, Department of Science and Humanities, Karpagam College of Engineering, Coimbatore on November 28, 2025, Dr. M. Vijila, Assistant Professor, Department of Statistics, Loyola College, Chennai on November 29, 2025.",
-                "Faculty Orientation Programme on “Building Your Research Identity: Creating and Managing Author Profiles in Scopus, Web of Science and Google Scholar” was handled by Dr. A. Thangamani, Associate Professor and Head, Department of Chemistry, FASCM at Karpagam Academy of Higher Education, Coimbatore on October 29, 2025.",
-                "Faculty Orientation Programme on “Transforming the Mathematics Classroom: Active Learning for All Levels of Learners” was handled by Dr. R. Thiyagarajan, Department of Management, Head and Programme Coordinator at Karpagam Academy of Higher Education, Coimbatore on September 9, 2025."
+                "Faculty Development Programme on “Mathematical Statistics, Probability and Simulation Techniques” was handled by Dr. G. Uma, Head & Associate Professor, Department of Statistics, PSG College of Arts & Science, Coimbatore on November 27, 2025, Dr.K.Ramakrishnan, Professor of Mathematics, Department of Science and Humanities, Karpagam College of Engineering, Coimbatore on November 28, 2025, Dr. M. Vijila, Assistant Professor, Department of Statistics, Loyola College, Chennai on November 29, 2025."
               ],
               "images": {
                 "images": [
@@ -745,7 +742,19 @@
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-event-2c.jpg",
                     "alt": "Conference Image 2",
                     "desc": "Presentation on Creating and Managing Author Profiles by Dr. M. Vijila (29-11-2025)"
-                  },
+                  }
+                ]
+              }
+              
+            },
+            {
+              
+              "contentList": [
+                "Faculty Orientation Programme on “Building Your Research Identity: Creating and Managing Author Profiles in Scopus, Web of Science and Google Scholar” was handled by Dr. A. Thangamani, Associate Professor and Head, Department of Chemistry, FASCM at Karpagam Academy of Higher Education, Coimbatore on October 29, 2025."
+              ],
+              "images": {
+                "images": [
+                  
                   {
                     "id": 5,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-2.jpg",
@@ -757,7 +766,18 @@
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-2a.jpg",
                     "alt": "Conference Image 2",
                     "desc": "Presentation on Creating and Managing Author Profiles by Dr. A. Thangamani (29-10-2025)"
-                  },
+                  }
+                ]
+              }
+              
+            },
+            {
+              
+              "contentList": [
+                "Faculty Orientation Programme on “Transforming the Mathematics Classroom: Active Learning for All Levels of Learners” was handled by Dr. R. Thiyagarajan, Department of Management, Head and Programme Coordinator at Karpagam Academy of Higher Education, Coimbatore on September 9, 2025."
+              ],
+              "images": {
+                "images": [
                   {
                     "id": 7,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-3.jpg",
@@ -772,6 +792,7 @@
                   }
                 ]
               }
+              
             },
             {
               "title": "Seminar",
