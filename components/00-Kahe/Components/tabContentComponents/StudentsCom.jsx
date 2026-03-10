@@ -8,7 +8,7 @@ import ImageCard from "../ImageCard";
 
 const StudentsCom = ({ data }) => {
   return (
-    <div className="row row--15 mt_dec--30 align-items-stretch">
+    <div className="mt_dec--30 align-items-stretch">
       <div className="section-wid section-title mt-5">
         <h2
           className="w-decor-ti text-center"

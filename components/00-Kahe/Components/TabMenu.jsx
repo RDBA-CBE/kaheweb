@@ -179,6 +179,14 @@ const TabMenu = ({ sections, DontshowNav }) => {
   return (
     <nav className={`mainmenu-nav onepagenav ${isScrolled ? "scrolled" : ""}`}>
       <ul className="mainmenu">
+        {!DontshowNav && (
+          <span className="mobile-menu-bar d-none d-lg-block">
+            <div className="hamberger" onClick={() => setSidebar(!sidebar)}>
+              <i className="feather-menu"></i>
+            </div>
+          </span>
+        )}
+
         {sections?.map((sec, i) => (
           <li className={currentSection === sec.id ? "current" : ""} key={i}>
             <ScrollLink
@@ -202,14 +210,6 @@ const TabMenu = ({ sections, DontshowNav }) => {
             </ScrollLink>
           </li>
         ))}
-
-        {!DontshowNav && (
-          <span className="mobile-menu-bar d-none d-lg-block">
-            <div className="hamberger" onClick={() => setSidebar(!sidebar)}>
-              <i className="feather-menu"></i>
-            </div>
-          </span>
-        )}
       </ul>
     </nav>
   );
