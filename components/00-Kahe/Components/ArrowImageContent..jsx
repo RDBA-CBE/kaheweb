@@ -8,7 +8,7 @@ import Link from "next/link";
 const ArrowImageContent = ({ data, imageOrder, contentOrder, className }) => {
   return (
     <section
-      className={`kahe-transfer-wrapper d-none d-md-grid ${
+      className={`ArrowImageContent kahe-transfer-wrapper d-block d-lg-grid w-100 ${
         className ? className : ""
       }`}
       id="programme"
@@ -17,7 +17,14 @@ const ArrowImageContent = ({ data, imageOrder, contentOrder, className }) => {
       <div
         className={`kahe-transfer-left`}
         style={{ backgroundImage: `url(${data.img})` }}
-      ></div>
+      >
+        <img
+          src={data?.img}
+          alt={data?.title}
+          className="d-block d-lg-none w-100"
+          style={{ height: "300px", objectFit: "cover" }}
+        />
+      </div>
 
       {/* RIGHT SIDE LISTING */}
       <div className={`kahe-transfer-right `}>
@@ -35,7 +42,7 @@ const ArrowImageContent = ({ data, imageOrder, contentOrder, className }) => {
               {data?.content?.map((item, index) => (
                 <li key={index}>
                   <i className="feather-arrow-right pt-1"></i>{" "}
-                  <Link href={item.url}>{item.title}</Link>
+                  <Link href={item.url} target="_blank">{item.title}</Link>
                 </li>
               ))}
             </ul>

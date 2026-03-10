@@ -1315,6 +1315,42 @@
   background: #fff;
 }
 
+@media (max-width: 1000px) {
+  .kahe-transfer-yellow::before{
+    display: none;
+  }
+   .kahe-transfer-link-box p{
+    margin-top: 0px;
+  }
+   .kahe-transfer-wrapper {
+    display: block;
+  }
+
+   .kahe-transfer-left {
+    min-height: 300px;
+  }
+
+   .kahe-transfer-yellow {
+    position: static;
+    width: 100%;
+    clip-path: none;
+    padding: 25px;
+    font-size: 20px;
+    text-align: left;
+    justify-content: flex-start;
+  }
+
+   .content-image .kahe-transfer-yellow {
+    clip-path: none;
+  }
+
+   .kahe-transfer-link-box {
+    margin-top: 0;
+    padding: 30px 25px;
+    min-height: auto;
+  }
+}
+
 @media (max-width: 700px) {
   .w-decor-ti {
     font-size: 25px;
