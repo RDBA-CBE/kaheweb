@@ -1661,6 +1661,29 @@
                 "To promote other academic activities which enhance the aforementioned goals."
               ]
             }
+          },
+          {
+            "col1": {
+              "text": "73"
+            },
+            "col2": {
+              "text": "Chulalongkorn University"
+            },
+            "col3": {
+              "text": "Thailand"
+            },
+            "col4": {
+              "text": "Centre of Excellence in Plant – produced Pharmaceuticals"
+            },
+            "col5": {
+              "list": [
+                "To enhance research skills and practical exposure of designated faculty,scholars,students in Biotechnology and related fields.",
+                "To promote academic and scientific collaboration between the two laboratories.",
+                "To facilitate training,joint projects and publication opportunities.",
+                "To organize short term training programs,workshops, and scientific exchanges based on the availability.",
+                "To Support Joint research activities and project development of mutual interest."
+              ]
+            }
           }
         ]
       }
@@ -2999,7 +3022,9 @@
             "col1": { "text": "1" },
             "col2": { "text": "Embry–Riddle Aeronautical University" },
             "col3": { "text": "USA" },
-            "col4": { "text": "SONG-Lab, Electrical Engineering and Computer science department, Daytone Beach Campus" },
+            "col4": {
+              "text": "SONG-Lab, Electrical Engineering and Computer science department, Daytone Beach Campus"
+            },
             "col5": {
               "list": [
                 "Faculty Exchanges",
@@ -3096,7 +3121,9 @@
           },
           {
             "col1": { "text": "8" },
-            "col2": { "text": "Universidade Federal De Ciencias Da Saude De Porto Alegre" },
+            "col2": {
+              "text": "Universidade Federal De Ciencias Da Saude De Porto Alegre"
+            },
             "col3": { "text": "Brazil" },
             "col4": { "text": "All" },
             "col5": {
@@ -3121,7 +3148,6 @@
             }
           }
         ]
-        
       }
     ]
   }

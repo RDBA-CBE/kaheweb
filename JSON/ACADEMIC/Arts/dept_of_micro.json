@@ -73,7 +73,7 @@
           "type": "highlights",
           "items": {
             "title": "Highlights",
-             "src": "/images/Kahe/general/research-highlights.webp",
+            "src": "/images/Kahe/general/research-highlights.webp",
             "content": [
               {
                 "icon": "rs-icon-book",
@@ -190,7 +190,7 @@
           {
             "key": "bsc",
             "title": "B.Sc. Microbiology",
-             "img": "/images/Kahe/academics/arts-and-science/microbiology/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/microbiology/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -222,7 +222,7 @@
           {
             "key": "msc",
             "title": "M.Sc. Microbiology",
-           "img": "/images/Kahe/academics/arts-and-science/microbiology/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/microbiology/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -468,7 +468,7 @@
 
         {
           "type": "equipment",
-          "title": "Major Research Equipments",
+          "title": "Laboratory",
           "content": [
             "Agarose Gel Electrophoresis",
             "SDS-PAGE Apparatus",
@@ -488,7 +488,7 @@
 
         {
           "type": "library",
-          "title": "Laboratory",
+          "title": "Library",
           "desc": "The department has outstanding library facilities, which comprises up-to-date editions of Books, National/International Journals and Magazines covering all fields of Microbiology",
           "content": [
             "Bacteriology",
@@ -662,7 +662,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Achievements /Awards",
-           "src": "/images/Kahe/icons/academics/microbiology/achievements.svg",
+            "src": "/images/Kahe/icons/academics/microbiology/achievements.svg",
             "content": [
               "The students of the department visited countries like Taiwan and Poland for the Internship and Student Exchange program.",
               "Best student project under Student Projects Scheme (2023 – 2024) was awarded by Tamil Nādu State Council for Science and Technology (TNSCST), Chennai."
@@ -681,7 +681,7 @@
           "data2": {
             "type": "mission",
             "subTitle": "Alumni",
-             "src": "/images/Kahe/icons/academics/microbiology/alumini.svg",
+            "src": "/images/Kahe/icons/academics/microbiology/alumini.svg",
             "content": [
               "The department alumni encompass scientists in Pharmaceutical and Biotechnology Industries, research associates and Teachers in universities and colleges in India and abroad. The department of Microbiology is organising Alumni Interaction Sessions every month for the benefit of the students in the department."
             ]
@@ -727,72 +727,73 @@
         {
           "faculty_name": "Dr. B. V. Pradeep",
           "content": [
-            "Smitha K. V., & Pradeep, B. V. (2025). Characterization of fibrinolytic enzyme from Bacillus altitudinis S-CSR 0020 and its clot-degrading capacity. Current Microbiology, 82(4), 166.",
-            "Vijayaraghavan, P., Veeramanikandan, V., Pradeep, B. V., Pothiraj, C., Alarjani, K. M., Al Farraj, D. A., Nguyen, V. H., & Balaji, P. (2024). Enhanced aerobic naphthalene degradation utilizing indigenous microbial flora as a biocatalyst in oil-contaminated wastewater. Topics in Catalysis, 67(17), 1183–1193.",
-            "Prema, P., Ali, D., Nguyen, V. H., Pradeep, B. V., Veeramanikandan, V., Daglia, M., Arciola, C. R., & Balaji, P. A. (2024). Response surface methodological approach for large-scale production of antibacterials from Lactiplantibacillus plantarum. Antibiotics, 13, 437.",
-            "Gobinath, R. M., Pothiraj, C., Arumugam, R., Periyakaruppiah, P., Ali, D., Alarifi, S., Veeramanikandan, V., Pradeep, B. V., Nguyen, V. H., & Balaji, P. (2024). Biocatalytic conversion of lignocellulosic water hyacinth biomass for sustainable ethanol production. Topics in Catalysis, 67, 1066–1076.",
-            "Aiswarya, S. L., Sudharsun, B., Veeramanikandan, V., Sasikumar, J. M., & Pradeep, B. V. (2025). Antibacterial and cytotoxic effects of bioactive compounds from halophilic actinomycetes. Microbiology and Biotechnology Letters, 53(4), 1–11."
+            "Smitha K V. and Pradeep, B.V. 2025. Characterization of Fibrinolytic Enzyme from Bacillus altitudinis S-CSR 0020 and Its Clot-Degrading Capacity. Current Microbiology. 82(4):166.",
+            "Vijayaraghavan, P., Veeramanikandan, V. Pradeep, B.V., Chinnathambi Pothiraj, Khaloud Mohammed Alarjani, Dunia A Al Farraj, Van-Huy Nguyen, Paulraj Balaji. 2024. Enhanced aerobic naphthalene degradation utilizing indigenous microbial flora as a biocatalyst in oil-contaminated wastewater. Topics in Catalysis. 67(17): 1183-1193.",
+            "Prema, P., Ali, D., Nguyen, V.-H., Pradeep, B.V., Veeramanikandan, V., Daglia, M., Arciola, C.R.. Balaji, P. A. 2024. Response Surface Methodological Approach for Large-Scale Production of Antibacterials from Lactiplantibacillus plantarum with Potential Utility against Foodborne and Orthopedic Infections. Antibiotics 13, 437.",
+            "Gobinath, R.M., Pothiraj, C., Arumugam, R. Periyasamy Periyakaruppiah, Daoud Ali, Saud Alarifi, Veeramanikandan, V., Pradeep, B.V., Van-Huy Nguyen, Paulraj Balaji. 2024. Biocatalytic Conversion of Lignocellulosic Water Hyacinth Biomass by Phanerochaete chrysosporium for Sustainable Ethanol Production. Topics in Catalysis 67, 1066–1076.",
+            "Aiswarya S L, B Sudharsun, V Veeramanikandan, J. M. Sasikumar, B. V. Pradeep. 2025. Antibacterial and cytotoxic effects of bioactive compounds from halophilic actinomycetes against multi-drug-resistant nosocomial pathogens. Microbiology and Biotechnology Letters.53(4):1-11."
           ]
         },
         {
           "faculty_name": "Dr. J. M. Sasikumar",
           "content": [
-            "Hassen, H., Yusuf, Z., & Sasikumar, J. M. (2025). Biocarbon derived from Lantana camara leaf and seed for adsorption of heavy metals. Discover Environment, 3, 51.",
-            "Veeramanikandan, V., Hema, T., Ramesh, M., Sasikumar, J. M., Prema, P., Barathinivas, A., Kumar, K. R., Mohamed, H., Multisanti, C., & Paulraj, B. In vivo assessment of zinc-doped cadmium sulphide nanoparticles toxicity in zebrafish. Environmental Pollution, 381, 127026.",
-            "Sasikumar, J. M., Abdella, S., Egigu, M. C., Balakrishnan, S., & Raja, P. R. J. (2025). Partial characterization and antibacterial activity of silver nanoparticles using Verbena officinalis. Plant Science Today, 12(2), 1–9.",
-            "Sasikumar, J. M., & Subramanyam, S. (2025). Under-exploited wild edible fruits of Western Ghats – A review. Springer Nature, Switzerland, 287–303.",
-            "Sinshaw, G., Jeyaramraja, P. R., Sasikumar, J. M., & Ayele, A. (2024). Isolation of polygalacturonase producing Aspergillus niger. Journal of Experimental Biology and Agricultural Sciences, 12(3), 379–389."
+            "Hussen Hassen, Zekeria Yusuf, Sasikumar J. M. 2025. Biocarbon Derived from Lantana camara L. Leaf and seed adsorption of heavy metals from floriculture wastewater. Discover Environment. 3: 51.",
+            "Veeramanikandan V., Hema T., Mathan Ramesh, Sasikumar J. M., Paulpandian Prema, Ayyanar Barathinivas, K. Ramesh Kumar, Mohamed H., Cristiana, Roberta Multisanti, Caterina F., Paulraj B. In vivo assessment on effects of zinc-doped cadmium sulphide nanoparticles synthesized using Hypsizygus ulmarius mushroom extract on toxicity of paclobutrazol in Zebrafish (Danio rerio) early-life stages. Environmental Pollution. 381 – 127026.",
+            "Sasikumar J. M., Salahadin Abdella, Meseret C. Egigu, Senthilkumar Balakrishnan, Jeyaram Raja P. R. 2025. Partial characterization and antibacterial activity of silver nanoparticles using Verbena officinalis L Plant Science Today.12(2): 1-9.",
+            "Sasikumar J. M and Sibbala Subramanyam, 2025. Under-exploited wild edible fruits of Western Ghats – A review on antioxidant potential and phytochemistry. In: Pomotherapeutic Insights on Wild Edible Fruits. Edited by Dr. Parimelazhagan Thangaraj. Springer Nature, Switzerland AG. Pp. 287-303.",
+            "Gebiru Sinshaw, Jeyaramraja P. R., Sasikumar J. M., Abate Ayele, 2024. Isolation and characterization of polygalacturonase producing thermophilic Aspergillus niger isolated from decayed tomato fruits. Journal of Experimental Biology and Agricultural Sciences. 12(3): 379-389."
           ]
         },
         {
           "faculty_name": "Dr. R. Usha",
           "content": [
-            "Jayakala Devi, R., Usha, R., Rajkishore, S. K., & Raveendran. (2025). Development of value-added products from tea waste. Biomass Conversion and Biorefinery, 15, 5111–5140.",
-            "Suchithra, M. R., Muniswami, D. M., Suba Sri, M., Usha, R., Rasheeq, A. A., Preethi, B. A., & Dineshkumar, R. (2022). Green microalgae as biostimulants for tomato cultivation. South African Journal of Botany, 146, 740–750.",
-            "Arya, S., & Usha, R. (2024). Phytochemicals as quorum sensing inhibitors against dental biofilm. Journal of Pure and Applied Microbiology, 18(1), 100–117.",
-            "Danaraj, J., Rajiv, P., Usha, R., Venil, C. K., & Shami, A. (2022). Mycogenic nanoparticles: synthesis and applications. Elsevier, 357–373.",
-            "Venil, C. K., Usha, R., & Renuka Devi, P. (2020). Biotechnological potential of microbial pigments from mangrove ecosystems. Academic Press, 303–313."
+            "Jayakala Devi R., Usha R., Rajkishore S.K. and Raveendran. 2025. Development of economic value-added products from tea waste by thermal and microbial process for environmental sustainability. Biomass Conv. Bioref. 15, 5111–5140.",
+            "Suchithra, M.R., Durai Murugan Muniswami, M. Suba Sri, R. Usha, A. Ahamed Rasheeq, B. Antrose Preethi, R. Dineshkumar, 2022. Effectiveness of green microalgae as biostimulants and biofertilizer through foliar spray and soil drench method for tomato cultivation, South African Journal of Botany, 146: 740-750.",
+            "Arya, S., Usha, R. 2024. Bioprospecting and Exploration of Phytochemicals as Quorum Sensing Inhibitors against Cariogenic Dental Biofilm. Journal of Pure and Applied Microbiology, 18 (1): 100-117.",
+            "Danaraj, J., Rajiv P., R. Usha, C.K. Venil, Ashwag Shami, 2022. Chapter 15 – Mycogenic nanoparticles: Synthesis, characterizations and applications, Editor(s): Kamel A. Abd-Elsalam, Rajiv Periakaruppan, S. Rajeshkumar, In Nanobiotechnology for Plant Protection, Agri-Waste and Microbes for Production of Sustainable Nanomaterials, Elsevier. 357-373.",
+            "Venil, C. K., Usha, R., Renuka Devi. P. 2020. Chapter 13 – Biotechnological potential of microbial pigments from mangrove ecosystems: a review, Editor(s): Jayanta Kumar Patra, Rashmi Ranjan Mishra, Hrudayanath Thatoi, Biotechnological Utilization of Mangrove Resources, Academic Press. 303-313."
           ]
         },
         {
           "faculty_name": "Dr. M. Kulandhaivel",
           "content": [
-            "Preethi Rathna, R., & Kulandhaivel, M. (2025). Advancements in wound healing therapeutics. Archives of Microbiology, 206(4), 199.",
-            "Kulandhaivel, M. (2024). Enhanced quinalphos degradation using Enterobacter cloacae. Journal of Applied Biology and Biotechnology, 12(6), 96–104.",
-            "Preethi Rathna, R., & Kulandhaivel, M. (2024). Optimization of PHB production using sugarcane. Journal of Polymers and the Environment, 1–16.",
-            "Sahila, M. M., Govindan, M. S., Shainy, N. K., Nubla, P., & Kulandhaivel, M. (2025). Dye-degrading bacteria for bioremediation. Nature Environment and Pollution Technology, 24(1), 1–12."
+            "R. Preethi Rathna and M. Kulandhaivel. 2025. Advancements in wound healing: integrating biomolecules, drug delivery carriers, and targeted therapeutics for enhanced tissue repair. Archives of Microbiology. 206(4):199.",
+            "Kulandhaivel, M. 2024. Enhanced Quinalphos Degradation Using Immobilized Cells of Enterobacter Cloacae Isolated from Farm Land Soil of Vazhayur Panchayath, Malappuram District, Kerala. Journal of Applied Biology and Biotechnology. 12(6): 96-104.",
+            "Preethi Rathna R. and M. Kulandhaivel. 2024. Statistical Design-Driven Optimization of Polyhydroxy-Butyrate (PHB) Production Using Sugarcane by Brevibacterium sp. (PP989436) Strain. Journal of Polymers and the Environment. 1-16.",
+            "Sahila, M.M., M. Shonima Govindan, N. K. Shainy, P. Nubla and M. Kulandhaivel. 2025. Isolation, Identification, and Characterization of Putative Dye-Degrading Bacteria from Polluted Soil: Bioremediation Investigations. Nature Environment and Pollution Technology. 24(1):1-12."
           ]
         },
         {
           "faculty_name": "Dr. M. Kalpana Devi",
           "content": [
-            "Dhunaa, K., Flory, S. M., Kavithaa, K., Geetha, M., Kalpana Devi, M., Panimalar, A. K., Roselin, G., & Arul, N. (2025). Selenium nanoparticles and hepatoprotective activity. Nanochemistry Research, 10(3), 280–292.",
-            "Nikesh, B., & Kalpana Devi, M. (2024). Insecticidal activity of green tea dust extract. Proceedings of ICRAMST, 503–514.",
-            "Vijaya Lakshmi, E., & Kalpana Devi, M. (2024). Development of edible pectin film from orange peel waste. Proceedings of ICRAMST, 515–526."
+            "Dhunaa K., Flory S. M., Kavithaa K., Geetha M., Kalpana Devi M., Panimalar A. K., Roselin G., Arul N. 2025. Biosynthesis of Selenium Nanoparticles from Plant Extract Majidea Zanguebarica and Investigation of their hepatoprotective Activity. Nanochemistry Research. 10(3): 280-292.",
+            "Bharat Nikesh and Kalpana Devi M. 2024. Exploring the Potential Insecticidal Activity of Green Tea Dust Extract Against Phyllocnistis Magnoliella. Proceedings of the Ist International Conference on Recent Advances in Materials Science and Technology. I (503-514).",
+            "Vijaya Lakshmi E and Kalpana Devi M. 2024. Development of Edible Pectin Film from Orange Peel Waste and Its Characterization for Food Industry Application. Proceedings of the Ist International Conference on Recent Advances in Materials Science and Technology. I (515-526)."
           ]
         },
         {
           "faculty_name": "M. Subasri",
           "content": [
-            "Suba Sri, M., & Usha, R. (2025). Osteogenic potential of nano hydroxyapatite. Cell Tissue Bank, 26, 13.",
-            "Suba Sri, M., Subhashini, M., Devi, M. K., Devi, R. J., & Usha, R. (2024). Green synthesis of nanohydroxyapatite. Biomass Conversion and Biorefinery, 14(16), 19393–19407.",
-            "Abraham, A., Kumar, M. S., Krishna, D. A., & Suba Sri, M. (2024). Development of nano-hydroxyapatite membrane. Biomass Conversion and Biorefinery, 32289–32301.",
-            "Suba Sri, M., & Usha, R. (2025). Terminalia arjuna mediated nano-hydroxyapatite enhances osteogenesis. Research Journal of Biotechnology, 20(11), 154–173."
+            "Suba Sri M. and R. Usha. 2025. An insightful overview on osteogenic potential of nano hydroxyapatite for bone regeneration. Cell Tissue Bank. 26:13.",
+            "Suchithra, M.R., Durai Murugan Muniswami, Suba Sri M, R. Usha, A. Ahamed Rasheeq, B. Antrose Preethi, R. Dinesh kumar. 2022. Effectiveness of green microalgae as biostimulants and biofertilizer through foliar spray and soil drench method for tomato cultivation. South African Journal of Botany. 146: 740-750.",
+            "Suba Sri M, M Subhashini, MK Devi, RJ Devi, R Usha. 2024. Green synthesis of nanohydroxy apatite using Calotropis procera and Wrightia tinctoria plant latex serum extract for biomedical application. Biomass Conversion and Biorefinery 14 (16), 19393-19407.",
+            "Ayana Abraham, M. Sharan Kumar, D. Anju Krishna and Suba Sri M. 2024. Development of nano-hydroxyapatite membrane using Momordica charantia and study of its biodegradability for medical application, Biomass Conversion and Biorefinery (24), 32289-32301,",
+            "Suba Sri. M, Usha. R 2025. Green-Synthesized Nano-Hydroxyapatite using Terminalia arjuna Enhances Osteogenesis in MG-63 Cells: A Promising Approach for Bone Regeneration. Research Journal of Biotechnology 20 (11):154-173."
           ]
         },
         {
           "faculty_name": "Dr. R. Priyadharshini",
           "content": [
-            "Priyadharshini, R., Brindha, T., & Uthandi, S. (2023). Thermophilic microbes from Manikaran geothermal springs and biomass saccharification. Biomass Conversion and Biorefinery, 13, 15161–15172.",
-            "Mani, T., Joshi, J. B., Priyadharshini, R., & Uthandi, S. (2023). Flagellin-induced defense response in tobacco. BMC Microbiology, 23, 284.",
-            "Manikandan, A., Sugitha, T., Priyadharshini, R., & Sivakumar, U. (2022). Bioxylitol production from corncob hydrolysate. Waste and Biomass Valorization."
+            "Priyadharshini, R., Brindha, T. and Uthandi, S. 2023. Thermophilic microbes producing industrially important enzymes from the Manikaran geothermal springs of Himachal Pradesh (India) and their application in biomass saccharification. Biomass Conv. Bioref. 13, 15161–15172.",
+            "Mani, T., Joshi, J.B., Priyadharshini, R. Uthandi, S. Flagellin, a plant-defense-activating protein identified from Xanthomonas axonopodis pv. Dieffenbachiae invokes defense response in tobacco. BMC Microbiol 23, 284 (2023).",
+            "Manikandan A, Sugitha T, Priyadharshini R, and Sivakumar U. Bioxylitol production from corncob hydrolysate by an engineered Escherichia coli M15 as whole-cell biocatalysts. Waste and Biomass Valorization (2022)."
           ]
         },
         {
           "faculty_name": "M. Shakila Begam",
           "content": [
-            "Shakila Begam M., E. Anusha Boorani, P. Akilandeswari and B. V. Pradeep. (2024). Bioethanol Production from Water Hyacinth (Eichhornia crassipes) using different microbial inoculants. Journal of Pure and Applied Microbiology, 18(1), 323–331.",
-            "Shakila Begam M., Boorani E. A., Akilandeswari P., & Pradeep B. V. (2024). Bioethanol Production from Water Hyacinth (Eichhornia crassipes) using Different Microbial Inoculants. Journal of Pure and Applied Microbiology, 1–9."
+            "Shakila Begam M., E. Anusha Boorani, P. Akilandeswari and B.V. Pradeep. 2024. Bioethanol Production from Water Hyacinth (Eichhornia crassipes) using different microbial inoculants. J Pure Appl Microbiol. 18 (1): 323-331.",
+            "Shakila Begam M., Boorani EA, Akilandeswari P, Pradeep BV. 2024. Bioethanol Production from Water Hyacinth (Eichhornia crassipes) using Different Microbial Inoculants. J Pure Appl Microbiol. 1-9."
           ]
         },
         {
@@ -806,8 +807,8 @@
         {
           "faculty_name": "Dr. M. Geetha",
           "content": [
-            "Geetha, M. (2024). Microbial Synthesis of Zinc Oxide Nanoparticles and Their Potential Biological Application as an Antimicrobial and Anticancer Agent. Biocatalyst and Agricultural Biotechnology, 67, 103417.",
-            "Subitha, R., Shanmugaraju, V., Nirmala Devi, N., Geetha, M., Ishwarya, R., & Brindha, G. (2025). Biosynthesis of Iron Oxide Nanoparticles Using Martynia annua Aqueous Leaf Extract, Its Antioxidant Potential and Antibacterial Ability Against Selected Wound Pathogens. International Journal of Environmental Sciences, 11(22), 5167–5177."
+            "Geetha, M. 2024. Microbial Synthesis of Zinc Oxide Nanoparticles and Their Potential Biological Application as and Antimicrobial and Anticancer Agent. Biocatalyst and Agricultural Biotechnology. 67: 103417.",
+            "Subitha R, V Shanmugaraju , Nirmala Devi N, Geetha M, Ishwarya R 5 and Brindha G. 2025. Biosynthesis Of Iron Oxide Nanoparticles Using Martynia annua Aqueous Leaf Extract, Its Antioxidant Potential And Antibacterial Ability Against Selected Wound Pathogens. International Journal of Environmental Sciences. 11(22): 5167-5177."
           ]
         }
       ],
@@ -941,7 +942,7 @@
                   },
                   {
                     "id": 2,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12…-on-Fermentor-Operation-and-Process-Control-1.jpg",
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Workshop-on-Fermentor-Operation-and-Process-Control-1.jpg",
                     "alt": "Conference Image 2"
                   },
                   {
@@ -1025,9 +1026,10 @@
         {
           "title": "Conferences",
           "content": [
-            "National Conference on “Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” held on 16.12.2025 and 17.12.2025.",
-            "Department of Microbiology organised a two-day National Conference on “Espials of Biomolecules” on February 26, 2020. Dr. Ravindrakumar, Principal Scientist, Molecular Biology and Biotechnology Division, ICAR – National Bureau of Fish Genetic Resources, Lucknow, and Dr. T. T. Ajith Kumar, Principal Scientist, NBFGR – Peninsula Marine Fish Genetic Resource Centre (ICAR), CMFRI Campus, Kochi, Kerala, presided as the Chief Guests.",
-            "Department of Microbiology and Biotechnology organised a two-day National Conference on “Microbial Biotechnology Sustainable Agriculture and Food Safety” on July 27, 2017 and July 28, 2017. Dr. N. Mathivanan, Director, CAS in Botany, Guindy Campus, University of Madras, Chennai; Dr. Murali Gopal, Principal Scientist (Microbiology), ICAR-CPCRI, Kasaragod, Kerala; and Dr. U. Sivakumar, Professor, Department of Microbiology, TNAU, Coimbatore, presided as the Chief Guests. Department of Microbiology also organised a National Conference on “Microbial Prospects for Credible Development – Scope and Outcome” on January 24, 2017 and January 25, 2017. Dr. S. Jagannathan, Senior Research Officer, Pasteur Institute of India, Coonoor, presided as the Chief Guest."
+            "National Conference on “Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” from 16.12.2025 and 17.12.2025",
+            "Department of Microbiology organised two days National Conference on Espials of Biomolecules on February 26, 2020. Dr. Ravindrakumar, Principal Scientist, Molecular Biology and Biotechnology division, ICAR, National Bureau of fish genetic resources, Lucknow and Dr. T. T. Ajith Kumar, Principal Scientist, NBFGR-Peninsula Marine Fish Genetic Resource centre (ICAR), CMFRI campus, Kochi, Kerala, presided as the Chief Guests.",
+            "Department of Microbiology and Biotechnology organised two days National Conference on Microbial Biotechnology Sustainable Agriculture and Food Safety on July 27, 2017 and July 28, 2017. Dr. N. Mathivanan, Director, CAS in Botany, Guindy Campus, University of Madras, Chennai, Dr. Murali Gopal, Principal Scientist-Microbiology, ICAR-CPCRI, Kasaragod, Kerala and Dr. U. Sivakumar, Professor, Department of Microbiology, TNAU, Coimbatore, presided as the Chief Guests.",
+            "Department of Microbiology organised National Conference on Microbial Prospects for Credible Development–Scope and Outcome on January 24, 2017 and January 25, 2017. Dr. S. Jagannathan, Senior Research Officer, Pasteur Institute of India, Coonoor, presided as the Chief Guest."
           ]
         },
         {
