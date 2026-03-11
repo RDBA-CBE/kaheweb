@@ -3,7 +3,7 @@
 ------------------------------------------*/
 .rbt-inner-onepage-navigation {
   // border-radius: 10px;
-  // background: var(--color-white);
+  background: transparent;
   overflow: hidden;
   // box-shadow: var(--shadow-1);
   // padding: 7px;
@@ -28,11 +28,13 @@
   // }
 
   .mainmenu-nav {
+     background: transparent !important;
     .mainmenu {
       display: flex;
       padding: 0cap;
       justify-content: space-between;
       margin: 0px;
+      background: transparent;
 
       gap: 10px;
       overflow-x: auto;
@@ -74,6 +76,7 @@
           padding: 8px 30px;
           font-size: 17px;
           font-weight: 500;
+          width: max-content;
           &::after {
             position: absolute;
             content: "";
