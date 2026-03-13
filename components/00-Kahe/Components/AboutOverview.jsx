@@ -7,6 +7,7 @@ const AboutOverview = ({ data }) => {
         <div className="split-wrapper">
           {data && (
             <div className="row g-0 ">
+              {data?.src &&
               <div className="col-lg-12 col-xl-6 col-12">
                 <div className="thumbnail image-left-content h-100">
                   <Image
@@ -18,6 +19,7 @@ const AboutOverview = ({ data }) => {
                   />
                 </div>
               </div>
+              }
               <div className="col-lg-12 col-xl-6 col-12 d-flex align-items-center">
                 <div className="split-inner">
                   {data.icon && (

@@ -10,8 +10,7 @@
     "content": [
       {
         "title1": "Overview",
-        "content": "Karpagam Academy of Higher Education campus exemplifies excellence in every nook and corner. From modern classrooms to hygienic canteens, the highest emphasis is laid on ensuring that student life is enriching in every sense.",
-        "src": "/images/Kahe/campus-life/campus-facilities.webp"
+        "content": "Karpagam Academy of Higher Education campus exemplifies excellence in every nook and corner. From modern classrooms to hygienic canteens, the highest emphasis is laid on ensuring that student life is enriching in every sense."
       }
     ]
   },
@@ -39,8 +38,7 @@
           }
         ]
       }
-    ],
-    "src": [{ "id": 1, "src": "/images/Kahe/campus-life/studio.webp" }]
+    ]
   },
 
   "facilities": {
@@ -81,8 +79,7 @@
           }
         ]
       }
-    ],
-    "src": [{ "id": 1, "src": "/images/Kahe/campus-life/maintenance.webp" }]
+    ]
   },
 
   "transport": {
