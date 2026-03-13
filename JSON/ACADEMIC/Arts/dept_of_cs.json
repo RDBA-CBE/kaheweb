@@ -128,8 +128,10 @@
           "subTitle": "Mission",
           "src": "/images/Kahe/icons/academics/mission.svg",
           "content": [
-            "To provide motivated faculty and state of the art facilities for education and research, both in foundational aspects and emerging computing trends.",
-            "To develop knowledgeable, industry-ready students with pertinent competencies such as problem solving, leadership, and interpersonal skills"
+            "To provide students and faculty with an environment that promotes personal growth and helps them grow professionally.",
+            "The department strives for excellence in research and teaching.",
+            "Curriculum is designed to suit the needs of the industry and research.",
+            "To help students take placement in premier Indian IT companies."
           ]
         },
         {
@@ -168,7 +170,7 @@
           {
             "key": "pg",
             "title": "Postgraduate Programmes",
-           "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
             "multiItems": [
               {
                 "title": "PG",
@@ -198,7 +200,7 @@
           {
             "key": "bsc-cs",
             "title": "B.Sc. Computer Science",
-             "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -230,7 +232,7 @@
           {
             "key": "msc-cs",
             "title": "M.Sc. Computer Science",
-           "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
+            "img": "/images/Kahe/academics/arts-and-science/computersciences/studentprogrammes.webp",
             "type": "curriculum",
             "items": [
               {
@@ -345,7 +347,7 @@
                     "col2": { "text": "E" },
                     "col3": { "text": "E Lab-II" },
                     "col4": {
-                      "text": "Dell Optiplex 7050, Intel Core I7 @3.60Ghz 7th Gen, 16GB RAM, 250GB SSD HDD"
+                      "text": "Dell Optiplex 7050,Intel Core I7 @3.60Ghz 7th Gen,16GB RAM,250GB SSD HDD"
                     },
                     "col5": { "text": "60" }
                   },
@@ -354,7 +356,7 @@
                     "col2": { "text": "S" },
                     "col3": { "text": "S Lab-I" },
                     "col4": {
-                      "text": "DELL OPTIPLEX 7020 Intel Core i7-12700 @ 2.10GHz DDR5 32 GB RAM, M.2 NVME 512 HDD"
+                      "text": "DELL OPTIPLEX 7020 Intel Core i7-12700 @ 2.10GHz DDR5 32 GB RAM,M.2 NVME 512 HDD"
                     },
                     "col5": { "text": "60" }
                   },
@@ -1013,7 +1015,7 @@
           "data1": {
             "type": "vision",
             "subTitle": "MOU’S SIGNED",
-             "src": "/images/Kahe/icons/academics/computer-science/student-achievement/1.svg",
+            "src": "/images/Kahe/icons/academics/computer-science/student-achievement/1.svg",
 
             "content": [
               "Institutional Member in National Cyber Safety and Security Standards and National Cyber Security Research and Development Centre.",
@@ -1026,7 +1028,7 @@
           "data1": {
             "type": "vision",
             "subTitle": "VAC Courses Conducted",
-              "src": "/images/Kahe/icons/academics/computer-science/student-achievement/2.svg",
+            "src": "/images/Kahe/icons/academics/computer-science/student-achievement/2.svg",
 
             "content": [
               "Conducted Business Data Analytics with 55 beneficiaries",
@@ -1226,7 +1228,7 @@
           ]
         },
         {
-          "faculty_name": "Mr.N.ArunkumarY",
+          "faculty_name": "Mr.N.Arunkumar",
           "multiContent": [
             {
               "title": "PAPER PUBLICATIONS",
@@ -1303,12 +1305,10 @@
           ]
         },
 
-       
         {
           "faculty_name": "Dr.M.Sivaraman",
           "multiContent": [
             {
-              
               "contentList": [
                 "K. Kavitha, M. Sivaraman, Y. S. Reddy, N. Amsaveni, M. Umamaheswari, R. Ganga Devi, “Cognitive AI for Precision Medicine: Integrative Drug Recommendation Through Intelligent Architectures”, 2025 8th International Conference on Computing Methodologies and Communication (ICCMC), Year: 2025, IEEE.",
                 "R. Sivakumar, V. B. Kirubanand, V. Ganesan, M. Sivaraman, A. Kumarachelvan, G. Ulaganathan, “Building Smarter Systems with Advanced Computational Techniques”, 2025 International Conference on Inventive Computation Technologies (ICICT), Year: 2025, IEEE."
@@ -1439,7 +1439,7 @@
             }
           ]
         },
-       
+
         {
           "title": "National / International Conference",
           "content": [
@@ -1532,6 +1532,9 @@
         {
           "title": "Others",
           "content": [
+            "Coding Contest using Google AI Studio on 17.03.2026.",
+            "AI Techno Fest on 06.03.2026. The three competitions: AI Arts Generations, AI Resume and Portfolio Build and AI Quiz Contest.",
+            "Hands-on-Training Programme on “Network Security with Wireshark on Kali Linux” for II B.Sc students on 05.03.2026.",
             "Workshop on “3D- MODELING USING BLENDER” on 24.02.2026 at the Inter-Collegiate Level.",
             "Inauguration of CSI Student Chapter on 11.02.2026 at 10.00 A.M.",
             "Alumni Talk on “Career Path in Digital Era” by our Alumni (2020 – 2023 batch) Mr. Prasanth Ragupathy, HR Associate and Digital Transformation, GEP Worldwide, Coimbatore on 06.02.2026.",
@@ -1552,7 +1555,7 @@
             "Alumni Talk on “Progressing along the technical pathway” on 27.09.2025 by our Alumni student Mr. K. Manikandan is working as a Director – Training & Placement in New Prince Group of Institution, Chennai.",
             "Organized a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
             "Two days IIC Workshop on “The Role of Intellectual Property Rights in Fostering Innovation in IT” on 24.09.2025 to 25.09.2025",
-            "organize a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
+            "Organize a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
             "Seminar on “TNPSC-Banking Career Boost” on 23.09.2025.",
             "Two-day workshop on “Step into Mobile Innovation: Android Development Workshop” on 16.09.2025 and 17.09.2025.",
             "Career Counselling Programme on “Smart Strategies for Cracking Bank and Competitive Examinations” on 02.09.2025.",
@@ -1777,6 +1780,659 @@
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/36-1024x462.jpeg",
           "alt": "36",
           "title": "36"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/37-1024x462.jpeg",
+          "alt": "37",
+          "title": "37"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/38-1024x462.jpeg",
+          "alt": "38",
+          "title": "38"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/39-1024x462.jpeg",
+          "alt": "39",
+          "title": "39"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/40-1024x462.jpeg",
+          "alt": "40",
+          "title": "40"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/41-462x1024.jpeg",
+          "alt": "41",
+          "title": "41"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/42-1024x462.jpeg",
+          "alt": "42",
+          "title": "42"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/43-1024x462.jpeg",
+          "alt": "43",
+          "title": "43"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/44-1024x462.jpeg",
+          "alt": "44",
+          "title": "44"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/45-1024x462.jpeg",
+          "alt": "45",
+          "title": "45"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/47-1024x462.jpeg",
+          "alt": "46",
+          "title": "46"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/48-462x1024.jpeg",
+          "alt": "48",
+          "title": "48"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/49-1024x462.jpeg",
+          "alt": "49",
+          "title": "49"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/50-1024x462.jpeg",
+          "alt": "50",
+          "title": "50"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/51-1024x462.jpeg",
+          "alt": "51",
+          "title": "51"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/52-1024x462.jpeg",
+          "alt": "52",
+          "title": "52"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/53-1024x462.jpeg",
+          "alt": "53",
+          "title": "53"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/54-1024x594.jpeg",
+          "alt": "54",
+          "title": "54"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/55-1024x584.jpeg",
+          "alt": "55",
+          "title": "55"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/56-1024x462.jpeg",
+          "alt": "56",
+          "title": "56"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/57-1024x462.jpeg",
+          "alt": "57",
+          "title": "57"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/58-1024x462.jpeg",
+          "alt": "58",
+          "title": "58"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/59-1024x462.jpeg",
+          "alt": "59",
+          "title": "59"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/60-1024x462.jpeg",
+          "alt": "60",
+          "title": "60"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/61-1024x462.jpeg",
+          "alt": "61",
+          "title": "61"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/62-1024x768.jpeg",
+          "alt": "62",
+          "title": "62"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/63-1024x462.jpeg",
+          "alt": "63",
+          "title": "63"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/64-1024x462.jpeg",
+          "alt": "64",
+          "title": "64"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/65-1024x768.jpeg",
+          "alt": "65",
+          "title": "65"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/66-1024x768.jpeg",
+          "alt": "66",
+          "title": "66"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/67-1024x768.jpeg",
+          "alt": "67",
+          "title": "67"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/68-1024x768.jpeg",
+          "alt": "68",
+          "title": "68"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/69-1024x768.jpeg",
+          "alt": "69",
+          "title": "69"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/70-1024x768.jpeg",
+          "alt": "70",
+          "title": "70"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/71-1024x768.jpeg",
+          "alt": "71",
+          "title": "71"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/72-1024x768.jpeg",
+          "alt": "72",
+          "title": "72"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/73-1024x768.jpeg",
+          "alt": "73",
+          "title": "73"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/74-1024x768.jpeg",
+          "alt": "74",
+          "title": "74"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/75-768x1024.jpeg",
+          "alt": "75",
+          "title": "75"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/76-1024x768.jpeg",
+          "alt": "76",
+          "title": "76"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/77-1024x768.jpeg",
+          "alt": "77",
+          "title": "77"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/78-1024x768.jpeg",
+          "alt": "78",
+          "title": "78"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/79-1024x768.jpeg",
+          "alt": "79",
+          "title": "79"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/80-1024x768.jpeg",
+          "alt": "80",
+          "title": "80"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/81-1024x768.jpeg",
+          "alt": "81",
+          "title": "81"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/82-1024x768.jpeg",
+          "alt": "82",
+          "title": "82"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/83-1024x768.jpeg",
+          "alt": "83",
+          "title": "83"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/84-1024x768.jpeg",
+          "alt": "84",
+          "title": "84"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/85-1024x768.jpeg",
+          "alt": "85",
+          "title": "85"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/86-1024x768.jpeg",
+          "alt": "86",
+          "title": "86"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/87-1024x768.jpeg",
+          "alt": "87",
+          "title": "87"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/88-1024x768.jpeg",
+          "alt": "88",
+          "title": "88"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/89-1024x768.jpeg",
+          "alt": "89",
+          "title": "89"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/90-1024x768.jpeg",
+          "alt": "90",
+          "title": "90"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/91-1024x768.jpeg",
+          "alt": "91",
+          "title": "91"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/92-1024x768.jpeg",
+          "alt": "92",
+          "title": "92"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/93-1024x768.jpeg",
+          "alt": "93",
+          "title": "93"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/94-1024x768.jpeg",
+          "alt": "94",
+          "title": "94"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/95-1024x768.jpeg",
+          "alt": "95",
+          "title": "95"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/96-1024x462.jpeg",
+          "alt": "96",
+          "title": "96"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/97-1024x576.jpeg",
+          "alt": "97",
+          "title": "97"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/98-1024x462.jpeg",
+          "alt": "98",
+          "title": "98"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/99-1024x462.jpeg",
+          "alt": "99",
+          "title": "99"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/100-1024x462.jpeg",
+          "alt": "100",
+          "title": "100"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/101-1024x576.jpeg",
+          "alt": "101",
+          "title": "101"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/102-1024x462.jpeg",
+          "alt": "102",
+          "title": "102"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/103-1024x462.jpeg",
+          "alt": "103",
+          "title": "103"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/104-1024x462.jpeg",
+          "alt": "104",
+          "title": "104"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/105-1024x462.jpeg",
+          "alt": "105",
+          "title": "105"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/106-1024x462.jpeg",
+          "alt": "106",
+          "title": "106"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/107-1024x462.jpeg",
+          "alt": "107",
+          "title": "107"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/108-1024x462.jpeg",
+          "alt": "108",
+          "title": "108"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/109-1024x462.jpeg",
+          "alt": "109",
+          "title": "109"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/110-1024x462.jpeg",
+          "alt": "110",
+          "title": "110"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/111-1024x462.jpeg",
+          "alt": "111",
+          "title": "111"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/112-1024x462.jpeg",
+          "alt": "112",
+          "title": "112"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/113-1024x462.jpeg",
+          "alt": "113",
+          "title": "113"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/114-1024x768.jpeg",
+          "alt": "114",
+          "title": "114"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/115-1024x576.jpeg",
+          "alt": "115",
+          "title": "115"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/116-1024x576.jpeg",
+          "alt": "116",
+          "title": "116"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/117-1024x576.jpeg",
+          "alt": "117",
+          "title": "117"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/118-1024x576.jpeg",
+          "alt": "118",
+          "title": "118"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/119-1024x462.jpeg",
+          "alt": "119",
+          "title": "119"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/120-1024x462.jpeg",
+          "alt": "120",
+          "title": "120"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/121-682x1024.jpeg",
+          "alt": "121",
+          "title": "121"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/122-682x1024.jpeg",
+          "alt": "122",
+          "title": "122"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/123-682x1024.jpeg",
+          "alt": "123",
+          "title": "123"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/124-1024x682.jpeg",
+          "alt": "124",
+          "title": "124"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/125-682x1024.jpeg",
+          "alt": "125",
+          "title": "125"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/126-1024x682.jpeg",
+          "alt": "126",
+          "title": "126"
+        },
+
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/127-1024x682.jpeg",
+          "alt": "127",
+          "title": "127"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/128-682x1024.jpeg",
+          "alt": "128",
+          "title": "128"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/129-1024x682.jpeg",
+          "alt": "129",
+          "title": "129"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/130-1024x682.jpeg",
+          "alt": "130",
+          "title": "130"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/131-1024x682.jpeg",
+          "alt": "131",
+          "title": "131"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/132-1024x682.jpeg",
+          "alt": "132",
+          "title": "132"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/133-1024x682.jpeg",
+          "alt": "133",
+          "title": "133"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/134-1024x682.jpeg",
+          "alt": "134",
+          "title": "134"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/135-1024x682.jpeg",
+          "alt": "135",
+          "title": "135"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/136-1024x682.jpeg",
+          "alt": "136",
+          "title": "136"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/137-1024x682.jpeg",
+          "alt": "137",
+          "title": "137"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/138-1024x682.jpeg",
+          "alt": "138",
+          "title": "138"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/139-1024x682.jpeg",
+          "alt": "139",
+          "title": "139"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/140-682x1024.jpeg",
+          "alt": "140",
+          "title": "140"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/141-682x1024.jpeg",
+          "alt": "141",
+          "title": "141"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/142-1024x682.jpeg",
+          "alt": "142",
+          "title": "142"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/143-1024x682.jpeg",
+          "alt": "143",
+          "title": "143"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/144-1024x682.jpeg",
+          "alt": "144",
+          "title": "144"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/145-1024x682.jpeg",
+          "alt": "145",
+          "title": "145"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/146-1024x682.jpeg",
+          "alt": "146",
+          "title": "146"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/147-1024x682.jpeg",
+          "alt": "147",
+          "title": "147"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/148-1024x682.jpeg",
+          "alt": "148",
+          "title": "148"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/149-682x1024.jpeg",
+          "alt": "149",
+          "title": "149"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/150-1024x682.jpeg",
+          "alt": "150",
+          "title": "150"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/151-1024x682.jpeg",
+          "alt": "151",
+          "title": "151"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/152-1024x682.jpeg",
+          "alt": "152",
+          "title": "152"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/153-1024x682.jpeg",
+          "alt": "153",
+          "title": "153"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/154-682x1024.jpeg",
+          "alt": "154",
+          "title": "154"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/155-682x1024.jpeg",
+          "alt": "155",
+          "title": "155"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/156-1024x682.jpeg",
+          "alt": "156",
+          "title": "156"
+        },
+
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/157-1024x682.jpeg",
+          "alt": "157",
+          "title": "157"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/158-1024x682.jpeg",
+          "alt": "158",
+          "title": "158"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/159-1024x682.jpeg",
+          "alt": "159",
+          "title": "159"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/160-1024x682.jpeg",
+          "alt": "160",
+          "title": "160"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/161-1024x682.jpeg",
+          "alt": "161",
+          "title": "161"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/162-1024x682.jpeg",
+          "alt": "162",
+          "title": "162"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/163-1024x682.jpeg",
+          "alt": "163",
+          "title": "163"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/164-1024x682.jpeg",
+          "alt": "164",
+          "title": "164"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/165-1024x682.jpeg",
+          "alt": "165",
+          "title": "165"
         }
       ]
     }
