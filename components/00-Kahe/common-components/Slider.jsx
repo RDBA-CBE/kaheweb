@@ -24,7 +24,7 @@ const Slider = ({ data, start, end }) => {
             <SwiperSlide className="swiper-slide" key={index}>
               <div className="rbt-card variation-01 rbt-hover p-0">
                 <div className="rbt-card-img">
-                  <Link href={`/course-details/${data.id}`}>
+                  {/* <Link href={`/course-details/${data.id}`}> */}
                     <img
                       src={data.src}
                       width={710}
@@ -35,7 +35,7 @@ const Slider = ({ data, start, end }) => {
                       <span>-{data.discount}%</span>
                       <span>Off</span>
                     </div> */}
-                  </Link>
+                  {/* </Link> */}
                 </div>
                 {/* <div className="rbt-card-body">
                  

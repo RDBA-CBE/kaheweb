@@ -5,7 +5,6 @@
     "bannerCon": "Engaging campus activities that foster learning, networking, and holistic development.",
     "applyLink": "/"
   },
-
   "galleryItmes": [
     {
       "title": "Convocation 2024",
@@ -19,7 +18,6 @@
           "label": "Campus Events",
           "href": "/campus-life/campus-events"
         },
-
         {
           "label": "Campus Gallery"
         },
@@ -74,7 +72,6 @@
           "label": "Campus Events",
           "href": "/campus-life/campus-events"
         },
-
         {
           "label": "Campus Gallery"
         },
@@ -145,7 +142,6 @@
           "label": "Campus Events",
           "href": "/campus-life/campus-events"
         },
-
         {
           "label": "Campus Gallery"
         },
@@ -282,7 +278,6 @@
         }
       ]
     },
-
     {
       "title": "Orientation FOE",
       "slug": "orientationFOE",
@@ -295,7 +290,6 @@
           "label": "Campus Events",
           "href": "/campus-life/campus-events"
         },
-
         {
           "label": "Campus Gallery"
         },
@@ -382,15 +376,24 @@
         }
       ]
     },
-
     {
       "title": "Independance Day",
       "slug": "independance-day",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Independance Day" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Independance Day"
+        }
       ],
       "images": [
         {
@@ -515,15 +518,24 @@
         }
       ]
     },
-
     {
       "title": "Pongal Day",
       "slug": "pongal-day",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Pongal Day" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Pongal Day"
+        }
       ],
       "images": [
         {
@@ -648,7 +660,6 @@
         }
       ]
     },
-
     {
       "title": "Pranaya 2024",
       "slug": "pranaya-2024",
@@ -895,323 +906,368 @@
       "title": "Republic day",
       "slug": "republic-day",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Republic day" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Republic day"
+        }
       ],
       "images": [
         {
           "id": 1,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/7-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/7-3.jpg"
         },
         {
           "id": 2,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/8-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/8-3.jpg"
         },
         {
           "id": 3,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/9-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/9.jpg"
         },
         {
           "id": 4,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/68-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/68.jpg"
         },
         {
           "id": 5,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/69-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/69.jpg"
         },
         {
           "id": 6,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/70-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/70.jpg"
         },
         {
           "id": 7,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/71-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/71.jpg"
         },
         {
           "id": 8,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/72-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/72.jpg"
         },
         {
           "id": 9,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/73-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/73.jpg"
         },
         {
           "id": 10,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/74-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/74.jpg"
         },
         {
           "id": 11,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/75-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/75.jpg"
         },
         {
           "id": 12,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/76-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/76.jpg"
         },
         {
           "id": 13,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/77-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/77.jpg"
         },
         {
           "id": 14,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/78-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/78.jpg"
         },
         {
           "id": 15,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/79-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/79.jpg"
         },
         {
           "id": 16,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/80-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/80.jpg"
         },
         {
           "id": 17,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/81-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/81.jpg"
         },
         {
           "id": 18,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/5-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/5-3.jpg"
         },
         {
           "id": 19,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/6-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/6-3.jpg"
         },
         {
           "id": 20,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/48-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/48.jpg"
         },
         {
           "id": 21,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/49-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/49.jpg"
         },
         {
           "id": 22,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/50-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/50.jpg"
         },
         {
           "id": 23,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/51-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/51.jpg"
         },
         {
           "id": 24,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/52-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/52.jpg"
         },
         {
           "id": 25,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/53-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/53.jpg"
         },
         {
           "id": 26,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/54-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/54.jpg"
         },
         {
           "id": 27,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/55-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/55.jpg"
         },
         {
           "id": 28,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/56-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/56.jpg"
         },
         {
           "id": 29,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/57-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/57.jpg"
         },
         {
           "id": 30,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/58-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/58.jpg"
         },
         {
           "id": 31,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/59-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/59.jpg"
         },
         {
           "id": 32,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/60-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/60.jpg"
         },
         {
           "id": 33,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/61-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/61.jpg"
         },
         {
           "id": 34,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/62-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/62.jpg"
         },
         {
           "id": 35,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/63-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/63.jpg"
         },
         {
           "id": 36,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/64-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/64.jpg"
         },
         {
           "id": 37,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/65-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/65.jpg"
         },
         {
           "id": 38,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/66-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/66.jpg"
         },
         {
           "id": 39,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/67-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/67.jpg"
         },
         {
           "id": 40,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/3-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/3-3.jpg"
         },
         {
           "id": 41,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/4-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/4-3.jpg"
         },
         {
           "id": 42,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/29-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/29.jpg"
         },
         {
           "id": 43,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/30-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/30.jpg"
         },
         {
           "id": 44,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/31-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/31.jpg"
         },
         {
           "id": 45,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/32-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/32.jpg"
         },
         {
           "id": 46,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/33-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/33.jpg"
         },
         {
           "id": 47,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/34-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/34.jpg"
         },
         {
           "id": 48,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/35-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/35.jpg"
         },
         {
           "id": 49,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/36-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/36.jpg"
         },
         {
           "id": 50,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/37-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/37.jpg"
         },
         {
           "id": 51,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/38-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/38.jpg"
         },
         {
           "id": 52,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/39-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/39.jpg"
         },
         {
           "id": 53,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/40-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/40.jpg"
         },
         {
           "id": 54,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/41-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/41.jpg"
         },
         {
           "id": 55,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/42-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/42.jpg"
         },
         {
           "id": 56,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/43-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/43.jpg"
         },
         {
           "id": 57,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/44-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/44.jpg"
         },
         {
           "id": 58,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/45-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/45.jpg"
         },
         {
           "id": 59,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/46-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/46.jpg"
         },
         {
           "id": 60,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/47-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/47.jpg"
         },
         {
           "id": 61,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/1-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/1-3.jpg"
         },
         {
           "id": 62,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/2-3-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/2-3.jpg"
         },
         {
           "id": 63,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/10-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/10.jpg"
         },
         {
           "id": 64,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/11-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/11.jpg"
         },
         {
           "id": 65,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/12-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/12.jpg"
         },
         {
           "id": 66,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/13-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/13.jpg"
         },
         {
           "id": 67,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/14-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/14.jpg"
         },
         {
           "id": 68,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/15-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/15.jpg"
         },
         {
           "id": 69,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/16-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/16.jpg"
         },
         {
           "id": 70,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/17-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/17.jpg"
         },
         {
           "id": 71,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/18-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/18.jpg"
         },
         {
           "id": 72,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/19-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/19.jpg"
         },
         {
           "id": 73,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/20-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/20.jpg"
         },
         {
           "id": 74,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/21-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/21.jpg"
         },
         {
           "id": 75,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/22-230x150.jpg"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/22.jpg"
+        },
+        {
+          "id": 76,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/23.jpg"
+        },
+        {
+          "id": 77,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/24.jpg"
+        },
+        {
+          "id": 78,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/25.jpg"
+        },
+        {
+          "id": 79,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/26.jpg"
+        },
+        {
+          "id": 80,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/27.jpg"
+        },
+        {
+          "id": 81,
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/28.jpg"
         }
+  
+       
       ]
     },
-
     {
       "title": "Republic Day 2023",
       "slug": "republic-day-2023",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Republic Day 2023" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Republic Day 2023"
+        }
       ],
       "images": [
         {
@@ -1230,35 +1286,53 @@
         }
       ]
     },
-
     {
       "title": "13th Convocation 2023",
       "slug": "13th-convocation-2023",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "13th Convocation 2023" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "13th Convocation 2023"
+        }
       ],
       "images": [
         {
           "id": 1,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/13-convocation-150x104.jpg",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/13-convocation.jpg",
           "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/13-convocation.jpg",
           "alt": "Karpagam Architecture Campus Events 2023 - 13th Convocation",
           "title": "13-convocation"
         }
       ]
     },
-
     {
       "title": "Graduation Day - 09.04.2022",
       "slug": "graduation-day-09-04-2022",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Graduation Day - 09.04.2022" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Graduation Day - 09.04.2022"
+        }
       ],
       "images": [
         {
@@ -1326,15 +1400,24 @@
         }
       ]
     },
-
     {
       "title": "Convocation - 2022",
       "slug": "convocation-2022",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Convocation - 2022" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Convocation - 2022"
+        }
       ],
       "images": [
         {
@@ -1378,10 +1461,20 @@
       "title": "Convocation - 12-02-2021",
       "slug": "convocation-12-02-2021",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Convocation - 12-02-2021" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Convocation - 12-02-2021"
+        }
       ],
       "images": [
         {
@@ -1449,91 +1542,25 @@
         }
       ]
     },
-
-    {
-      "title": "Convocation - 12-02-2021",
-      "slug": "convocation-12-02-2021",
-      "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Convocation - 12-02-2021" }
-      ],
-      "images": [
-        {
-          "id": 1,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c2-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c2-1024x478.jpeg",
-          "alt": "best m.e. power systems engineering college in coimbatore",
-          "title": "c2"
-        },
-        {
-          "id": 2,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c3-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c3-1024x531.jpeg",
-          "alt": "top engineering college in coimbatore",
-          "title": "c3"
-        },
-        {
-          "id": 3,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c13-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c13-1024x683.jpeg",
-          "alt": "best m.sc physics colleges in coimbatore",
-          "title": "c13"
-        },
-        {
-          "id": 4,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c4-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c4-1024x769.jpeg",
-          "alt": "best arts and science college in coimbatore",
-          "title": "c4"
-        },
-        {
-          "id": 5,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c12-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c12-1024x526.jpeg",
-          "alt": "Top College In Coimbatore",
-          "title": "c12"
-        },
-        {
-          "id": 6,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c10-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c10-1024x606.jpeg",
-          "alt": "private universities in coimbatore",
-          "title": "c10"
-        },
-        {
-          "id": 7,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c6-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c6-1024x769.jpeg",
-          "alt": "best biomedical engineering colleges in coimbatore",
-          "title": "c6"
-        },
-        {
-          "id": 8,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c7-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c7-1024x620.jpeg",
-          "alt": "b tech food technology colleges in coimbatore",
-          "title": "c7"
-        },
-        {
-          "id": 9,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c1-250x150.jpeg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/c1-1024x648.jpeg",
-          "alt": "Top Pharmacy Colleges in Coimbatore",
-          "title": "c1"
-        }
-      ]
-    },
-
+   
     {
       "title": "Republic Day Celebrations - 26.01.2021",
       "slug": "republic-day-celebrations-26-01-2021",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Republic Day Celebrations - 26.01.2021" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Republic Day Celebrations - 26.01.2021"
+        }
       ],
       "images": [
         {
@@ -1650,15 +1677,24 @@
         }
       ]
     },
-
     {
       "title": "Pongal Celebrations - 12.01.2021",
       "slug": "pongal-celebrations-12-01-2021",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Pongal Celebrations - 12.01.2021" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Pongal Celebrations - 12.01.2021"
+        }
       ],
       "images": [
         {
@@ -1726,14 +1762,25 @@
         }
       ]
     },
+   
     {
       "title": "Republic Day Celebrations - 26.01.2020",
       "slug": "republic-day-celebrations-26-01-2020",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Republic Day Celebrations - 26.01.2020" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Republic Day Celebrations - 26.01.2020"
+        }
       ],
       "images": [
         {
@@ -1766,56 +1813,24 @@
         }
       ]
     },
-
-    {
-      "title": "Republic Day Celebrations - 26.01.2020",
-      "slug": "republic-day-celebrations-26-01-2020",
-      "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Republic Day Celebrations - 26.01.2020" }
-      ],
-      "images": [
-        {
-          "id": 1,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0004-250x150.jpg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0004-1024x683.jpg",
-          "alt": "best pharmacy colleges in coimbatore",
-          "title": "DSC_0004"
-        },
-        {
-          "id": 2,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0007-250x150.jpg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0007-683x1024.jpg",
-          "alt": "best colleges in coimbatore for computer science engineering",
-          "title": "DSC_0007"
-        },
-        {
-          "id": 3,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0019-250x150.jpg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0019-1024x683.jpg",
-          "alt": "b tech biotechnology colleges in coimbatore",
-          "title": "DSC_0019"
-        },
-        {
-          "id": 4,
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0024-250x150.jpg",
-          "full": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/DSC_0024-1024x683.jpg",
-          "alt": "top m sc maths colleges in coimbatore",
-          "title": "DSC_0024"
-        }
-      ]
-    },
-
     {
       "title": "Pongal Celebrations - 11.01.2020",
       "slug": "pongal-celebrations-11-01-2020",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Pongal Celebrations - 11.01.2020" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Pongal Celebrations - 11.01.2020"
+        }
       ],
       "images": [
         {
@@ -1869,15 +1884,24 @@
         }
       ]
     },
-
     {
       "title": "Pranaya Celebration - 20.02.2020",
       "slug": "pranaya-celebration-20-02-2020",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Pranaya Celebration - 20.02.2020" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Pranaya Celebration - 20.02.2020"
+        }
       ],
       "images": [
         {
@@ -1945,15 +1969,24 @@
         }
       ]
     },
-
     {
       "title": "Convocation - 14-09-2019",
       "slug": "convocation-14-09-2019",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "Convocation - 14-09-2019" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Convocation - 14-09-2019"
+        }
       ],
       "images": [
         {
@@ -2021,15 +2054,24 @@
         }
       ]
     },
-
     {
       "title": "First Year Orientation Programme - 24.06.2019",
       "slug": "first-year-orientation-24-06-2019",
       "breadcrumbItems": [
-        { "label": "Campus Life", "href": "campus-life" },
-        { "label": "Campus Events", "href": "/campus-life/campus-events" },
-        { "label": "Campus Gallery" },
-        { "label": "First Year Orientation Programme - 24.06.2019" }
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "First Year Orientation Programme - 24.06.2019"
+        }
       ],
       "images": [
         {
