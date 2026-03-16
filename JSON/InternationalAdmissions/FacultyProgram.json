@@ -10,14 +10,13 @@
     "content": [
       {
         "title1": "Overview",
-        "content": "The Student Exchange Program at Karpagam Academy of Higher Education (KAHE) provides a transformative opportunity for both students and faculty members to partake in immersive academic experiences with esteemed partner institutions across the globe. Through this program, students and faculty members are afforded the chance to broaden their horizons, deepen their knowledge and foster meaningful cross-cultural exchanges. Students and faculty members keen on participating in the exchange program are encouraged to submit their applications, there by signaling their interest in embarking on this enriching journey of academic exploration. The duration of each program is meticulously delineated in the corresponding Memorandum of Understanding (MoU) with the partnering institution, ensuring clarity and coherence in program logistics. For students aspiring to partake in the exchange program, the Office of International Affairs (OIA) serves as the primary point of contact for comprehensive guidance and support. Students are encouraged to reach out to the OIA to navigate the intricacies of the exchange process, obtain pertinent information and embark on their transformative academic odyssey. Furthermore, the selection process for students participating in the inbound mobility program adheres strictly to the terms and conditions stipulated in the MoU. Through meticulous adherence to these guidelines, KAHE ensures fairness, transparency, and equity in the selection process, thereby fostering an inclusive and enriching academic environment for all participants. In essence, the Student Exchange Program embodies KAHE’s steadfast commitment to fostering global citizenship, promoting intercultural understanding, and nurturing the next generation of leaders equipped with the skills and perspectives needed to thrive in an increasingly interconnected world.",
-        "src": "/images/Kahe/team-13.png"
+        "content":"The Faculty Exchange Program at Karpagam Academy of Higher Education (KAHE) offers esteemed faculty members the opportunity to engage in reciprocal academic exchanges with partner institutions across the globe. Through this program, faculty members are invited to submit applications for participation, thereby facilitating the exchange of expertise, knowledge and teaching methodologies on an international scale.The duration of each faculty exchange program is meticulously outlined in the corresponding Memorandum of Understanding (MoU) with the partnering institution. This stipulated timeframe ensures clarity and transparency, providing participants with a structured framework for their academic endeavors abroad. Furthermore, the duration of these programs may vary depending on the nature of the collaboration and the specific objectives outlined in the MoU.The Faculty Exchange Program not only serves as a platform for professional development but also fosters cross-cultural understanding and collaboration among academic peers. By immersing themselves in diverse educational environments, participating faculty members gain invaluable insights, broaden their perspectives, and forge meaningful connections with colleagues from around the world.Overall, the Faculty Exchange Program epitomizes KAHE’s commitment to fostering academic excellence, global engagement and collaborative scholarship, thereby enriching the educational experience for both faculty members and students alike."
       }
     ]
   },
 
   "FacultyList": {
-    "title": "Faculty International Collaboration",
+    "title": "Faculty Exchange programme",
     "content": [
       {
         "head": [
@@ -33,40 +32,32 @@
           },
           {
             "col1": { "text": "Prof. Jing-Jou Tang" },
-            "col2": {
-              "text": "Southern Taiwan University of Science and Technology"
-            },
+            "col2": { "text": "Southern Taiwan University of Science and Technology" },
             "col3": { "text": "Taiwan" }
           },
           {
             "col1": { "text": "Dr. Vivekanandhan Chinnasamy" },
-            "col2": {
-              "text": "Botswana International University of Science and Technology"
-            },
+            "col2": { "text": "Botswana International University of Science and Technology." },
             "col3": { "text": "Botswana" }
           },
           {
-            "col1": { "text": "Dr. Giridharan Renganathan" },
+            "col1": { "text": "Dr.Giridharan Renganathan" },
             "col2": { "text": "University of Kent" },
             "col3": { "text": "United Kingdom" }
           },
           {
-            "col1": { "text": "Dr. Po-Ming Lee" },
-            "col2": {
-              "text": "Southern Taiwan University of Science and Technology"
-            },
+            "col1": { "text": "Dr.Po-Ming Lee" },
+            "col2": { "text": "Southern Taiwan University of Science and Technology" },
             "col3": { "text": "Taiwan" }
           },
           {
             "col1": { "text": "Dr. Md. Golam Hafez" },
-            "col2": {
-              "text": "Chittagong University of Engineering and Technology"
-            },
+            "col2": { "text": "Chittagong University of Engineering and Technology" },
             "col3": { "text": "Bangladesh" }
           },
           {
-            "col1": { "text": "Dr. Kayatri Govindaraju" },
-            "col2": { "text": "Universiti Malaya" },
+            "col1": { "text": "Dr.Kayatri Govindaraju" },
+            "col2": { "text": "Universiti malaya" },
             "col3": { "text": "Malaysia" }
           }
         ]
