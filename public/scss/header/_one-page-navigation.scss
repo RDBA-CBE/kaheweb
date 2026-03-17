@@ -28,11 +28,11 @@
   // }
 
   .mainmenu-nav {
-     background: transparent !important;
+     background: white ;
     .mainmenu {
       display: flex;
       padding: 0cap;
-      justify-content: space-between;
+      justify-content: start;
       margin: 0px;
       background: transparent;
 
@@ -61,7 +61,7 @@
         margin-bottom: 0;
         position: relative;
         // margin: 3px;
-        flex-grow: 1;
+        // flex-grow: 1;
         text-align: center;
 
         a {
@@ -125,6 +125,8 @@
 .mainmenu-nav.scrolled {
   background-color: #fff;
   padding: 7px;
-  border-radius: 25px;
+  border-radius: 15px;
   transition: all 0.3s ease;
+  padding: 5px !important;
+  // width: fit-content;
 }

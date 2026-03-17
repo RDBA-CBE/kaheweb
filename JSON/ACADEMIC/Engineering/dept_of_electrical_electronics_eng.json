@@ -36,7 +36,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Electrical and Electronics Engineering offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering. Research programmes include Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well-equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members with industry as well as academic experience.",
+          "contents": "The Department of Electrical and Electronics Engineering, offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering Research programmes: Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members who have experience in the Industry as well as Academic.",
           "image": "/images/Kahe/academics/engineering/EEE/eee-overview.png"
         },
         {
@@ -69,7 +69,8 @@
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
             "items": [
-              "B.E. Electrical and Electronics Engineering (Strength: 60)"
+              "B.E. Electrical and Electronics Engineering (Strength: 60)",
+              "BE Electrical and Electronics Engineering – PT"
             ],
             "type": "programme"
           },
@@ -77,7 +78,10 @@
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
-            "items": ["M.E. Power Systems Engineering (Strength: 6)"],
+            "items": [
+              "M.E. Power Systems Engineering (Strength: 6)",
+              "M.E Power Systems Engineering – PT"
+            ],
             "type": "programme"
           },
           {
@@ -631,7 +635,7 @@
           "multiContent": [
             {
               "contentList": [
-                "Y. Dhayaneswaran, A. Amudha, Analysis and Measurement of Supraharmonics in Real TextileIndustries using hybrid technique, J. Electrical Systems, V. 20 (7s), pp. 1-26, DOI: https://doi.org/10.52783/jes.3293 2024",
+                "Y. Dhayaneswaran, A. Amudha, Analysis and Measurement of Supraharmonics in Real Textile Industries using hybrid technique, J. Electrical Systems, V. 20 (7s), pp. 1-26, DOI: https://doi.org/10.52783/jes.3293 2024",
                 "Uma Maheswari Yuvaraj, Amudha Alagarsamy, Ashok Kumar Loganathan Mohana Sundaram Electromagnetic Interference Noise Mitigation Technique in Highspeed Signal Circuits Using Electromagnetic Band Gap Structure, AIP Conference Proceedings https://doi.org/10.1063/5.0126899, 2023",
                 "Dhayaneswaran Yuvaraj, Amudha Alagarsamy., Ashok Kumar., Loganathan Mohana Sundaram, Supraharmonics source and effects in textile industry., AIP Conference Proceedings, https://doi.org/10.1063/5.0126671, 2023",
                 "A hybrid WFS-CGO based approach for optimal allocation of EV charging spots along with capacitors in smart distribution network for congestion management, VJ Vijayalakshmi, A Amudha, K Dhayalini, A Prakash., Energy & Environment , 1673-1702. https://doi.org/10.1177/0958305X221141398, 2022",
@@ -724,11 +728,11 @@
           "multiContent": [
             {
               "contentList": [
-                "Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
-                "Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. An Efficient Battery Management System for Electric Vehicles. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
-                "Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
-                "Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
-                "Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
+                "Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
+                "An Efficient Battery Management System for Electric Vehicles Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
+                "Microgrid Energy Management and Monitoring Systems Powered by Fuzzy Logic Maximum Power Point Tracking Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
+                "Design of an Efficient Controller for an Enhanced Gain DC-DC Converter using APICs for Micro Grid Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
+                "Effective Battery Thermal Management System For Electric Vehicle Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
               ]
             }
           ]
@@ -1069,6 +1073,60 @@
             }
           ]
         },
+
+        {
+          "title": "Career Based Aptitude Test (CBAT)",
+          "multiContent": [
+            {
+              "contentList": [
+                "CBAT Aptitude test was conducted for the students of CSE, EEE &amp; ECE Departments in association with M/s. Livewire, Coimbatore on February 02,2019."
+              ]
+            }
+          ]
+        },
+
+        {
+          "title": "Energy Conservation Day Celebrations",
+          "multiContent": [
+            {
+              "contentList": [
+                "27th National Energy Conservation Day celebrated, various competitions were conducted and guest lecture delivered by Er. P. Senram/CE/TNEB on December 14, 2017."
+              ]
+            }
+          ]
+        },
+
+        {
+          "title": "Training",
+          "multiContent": [
+            {
+              "contentList": [
+                "Department of EEE was organized Six days Online Professional Development Programme on “Introduction to Programmable Logic Controllers” on 04th to 9th Jan 2021. Mr. P. Gugankumar, Managing Director, M/s. Manfree Technologies, Coimbatore was a resource person.",
+                "Organized 10 days training course on “Solar PV Technician” in association with M/s. MAS Solar Systems Private Limited, Coimbatore from January 8, 2018 to January 13, 2018.",
+                "Organized One Day Hands on Training on “AC machine windings” by July 2017 by Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
+                "Organized One Day Hands on Training on 3D Printing & E CAD by July 2017 Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
+                "Organized One Day Hands on Training on “Variable Frequency Drive and SCADA” by September 17",
+                "Organized one day Hands on Training on “Industrial Automation – SCADA” in association with M/s. Prolific Systems & Technologies Private Limited, Coimbatore on November 27, 2017.",
+                "Organized NSDC Sponsored, ESSI Qualification Level – 4 short term course on “Solar Panel Installation Technician” inassociation with M/s. MAS Solar Systems Private Limited, Coimbatore on September 06, 2016 and September 12,2016.",
+                "Organized NSDC & Govt of India Certified Six Days Short term training course on Robotics and Automation, January 02, 2016 and January 07, 2016.",
+                "Organized two days hands on training on “AC machine windings” by July 2016.",
+                "Organized two days hands on training on “IoT using Arduino” by December 2016."
+              ]
+            }
+          ]
+        },
+
+        {
+          "title": "Project Exhibition",
+          "multiContent": [
+            {
+              "contentList": [
+                "EEE department Organized National level Project Exhibition “Karpagam Innovation and Technology Exposition 2015 (KITE 2015) on February 16, 2015 and February 17, 2015."
+              ]
+            }
+          ]
+        },
+
         {
           "title": "Extension Activities",
           "multiContent": [
