@@ -29,7 +29,7 @@ const ListStyle = ({ data }) => {
 
               {item.url ? (
                 <span>
-                  <a href={item.url}>{item.title}</a>
+                  <a href={item.url} target={item?.target ? "_blank" : ""}>{item.title}</a>
                 </span>
               ) : (
                 <span>{item.title}</span>
@@ -47,7 +47,7 @@ const ListStyle = ({ data }) => {
                 </span>
                 {item.url ? (
                   <span>
-                    <a href={item.url}>{item.title}</a>
+                    <a href={item.url}  target={item?.target ? "_blank" : ""}>{item.title}</a>
                   </span>
                 ) : (
                   <span>{item.title}</span>

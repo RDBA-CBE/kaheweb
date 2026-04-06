@@ -460,25 +460,6 @@
           }
         },
         {
-          "type": "infrastructure",
-          "title": "Department Infrastructure",
-          "content": [
-            {
-              "title": "LCD Projector ",
-              "count": "5"
-            },
-            {
-              "title": "Printers ",
-              "count": "6"
-            },
-            {
-              "title": "Computers ",
-              "count": "6"
-            }
-           
-          ]
-        },
-        {
           "type": "library",
           "title": "Department Library",
 
@@ -486,12 +467,10 @@
             "In Department Library 110 reference books are available for faculty and student reference."
           ]
         },
-       {
+        {
           "type": "laboratories",
           "title": "Patents",
-          "content": [
-            "No.of Patents Published – 7"
-          ]
+          "content": ["No.of Patents Published – 7"]
         }
       ]
     },
@@ -608,7 +587,6 @@
           "title1": "OVERALL PLACEMENT DATA",
           "desc": [
             "B. Sc IT 2022 BATCH – 96 Offers / 289 Students <br/> B. Sc IT 2023 BATCH – 19 Offers ( Upto Date)/ 249 Students"
-
           ]
         },
         {
@@ -720,84 +698,84 @@
         {
           "faculty_name": "Dr P TAMIL SELVAN",
           "content": [
-            "P. Tamil Selvan, Noora C.T. (2024). Facial Expression Analysis for Academic Engagement Monitoring with Kriging Geometry and Region Proposal Network Deep Transfer Learning. Journal of Theoretical and Applied Information Technology, 102(20).",
-            "P. Tamil Selvan, Shajeni Justin (2024). Connected Health: IoT and AI-driven CNNs for Lung Cancer Early Detection. SSRG International Journal of Electronics and Communication Engineering, 11(12).",
-            "P. Tamil Selvan, Shajeni Justin (2025). A Systematic Comparative Study on the Use of Machine Learning Techniques to Predict Lung Cancer and its Metastasis to the Liver: LCLM-Predictor Model. International Journal of Computational and Experimental Science and Engineering, 11(1).",
-            "P. Tamil Selvan, C. Vivek (2025). Student Academic Performance Prediction Using Probit-Generative Restricted Deep Boltzmann Machine. Journal of Theoretical and Applied Information Technology, 103(7).",
-            "P. Tamil Selvan, Noora C.T. (2025). Leveraging CNN to Analyse Facial Expressions for Academic Engagement Monitoring with Insights from the Multi-Source Academic Affective Engagement Dataset. Journal of Harbin Institute of Technology, 32(2)."
+            "P.Tamil Selvan, Noora C.T,” Facial Expression Analysis For Academic Engagement Monitoring With Kriging Geometry And Region Proposal Network Deep Transfer Learning” Journal of Theoretical and Applied Information Technology, Vol.102, No. 20,October 2024.",
+            "P.Tamil Selvan, Shajeni Justin,” Connected Health: IoT and AI-driven CNNs for Lung Cancer Early Detection”, SSRG International Journal of Electronics and Communication Engineering, Volume 11 Issue 12, December 2024.",
+            "P.Tamil Selvan, Shajeni Justin,” A Systematic Comparative Study on the use of Machine Learning Techniques to Predict Lung Cancer and its Metastasis to the Liver: LCLM-Predictor Model”, International Journal of Computational and Experimental Science and Engineering, Vol. 11-No.1,December -2025.",
+            "Dr.P.Tamil Selvan , C.Vivek”, Student Academic Performance Prediction Using Probit-Generative Restricted Deep Boltzmann Machine”, Journal of Theoretical and Applied Information Technology, Vol.103. No.7,April 2025",
+            "P.Tamil Selvan, Noora C.T,” Leveraging CNN to Analyse Facial Expressions for Academic Engagement Monitoring with Insights from the Multi⁃Source Academic Affective Engagement Dataset”, Journal of Harbin Institute of Technology, Volume 32, Number 2,April 2025."
           ]
         },
         {
           "faculty_name": "Dr K VEERASAMY",
           "content": [
-            "K. Veerasamy, E. J. Thomson Fredrik. Intelligent Farming Based on Uncertainty Expert System with Butterfly Optimization Algorithm for Crop Recommendation. Journal of Internet Services and Information Security, 13(4), 158–169.",
-            "K. Veerasamy, E. J. Thomson Fredrik. Intelligence System to Identify Weeds in Crops Using Image Processing and Deep Learning Techniques. Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications, 14(4), 45–49.",
-            "S. Prathosh, K. Veerasamy (2025). Optimizing Crop Yield – An IoT and ML-based Soil Testing and Crop Recommendation System.",
-            "K. S. Manoj Ram et al. (2024). Addressing Scalability and Latency Issues in Blockchain-Based IoT Applications.",
-            "K. Veerasamy et al. (2022). IoT Based Supply Chain Coordination and Control Through Machine Learning. International Conference on Emerging Technologies in Computer Engineering."
+            "K. Veerasamy, E J. Thomson Fredrik., Intelligent Farming based on Uncertainty Expert System with Butterfly Optimization Algorithm for Crop Recommendation, Journal of Internet Services and Information Security 13 (4), 158-169.",
+            "K. Veerasamy, E J. Thomson Fredrik., Intelligence System towards Identify Weeds in Crops and Vegetables Plantation Using Image Processing and Deep Learning Techniques, Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications (JoWUA), 14(4), 45-49.",
+            "S Prathosh, K Veerasamy., Optimizing Crop Yield-An IoT and ML-based Soil Testing and Crop Recommendation System, 789-795, 2025.",
+            "KS Manoj Ram, K Veerasamy, Chinnem Rama Mohan, N Krishna Kumar, PB Edwin Prabhakar, Aysola Sai Chander Addressing Scalability and Latency Issues in Blockchain-Based IoT Applications, Vol 7, 1460-1465,2024.",
+            "K Veerasamy, Shouvik Sanyal, Mohammad Salameh Almahirah, Monika Saxena, Mahesh Manohar Bhanushali, An investigative analysis for IoT based supply chain coordination and control through machine learning, International Conference on Emerging Technologies in Computer Engineering, 149-159, 2022."
           ]
         },
         {
           "faculty_name": "Dr K RANJITH SINGH",
           "content": [
-            "Ranjith Singh, K., Jacqueline, C. (2024). Enriched Deep Neural Network Improved by Chaotic Harris Hawk Optimizer for Prediction of Behavioural Traits. Journal of Internet Services and Information Security, 14(4), 511–523.",
-            "Ranjith Singh, K., Jacqueline, C. (2024). A Novel Meta-Model Based Enhanced Learner for Prediction of Behavior Traits. Journal of Theoretical and Applied Information Technology, 102(19), 7016–7026.",
-            "Ranjith Singh, K., Vasuki, R. (2024). Iris Biometric Template Identification Using a Parallel Fused Encoder. Multimedia Tools and Applications.",
-            "Ranjith Singh, K., Soumya Koshy (2025). Cutting-Edge Deep Learning Strategies for Ovarian Disease Detection. Communications on Applied Nonlinear Analysis, 32(1s), 611–621.",
-            "Ranjith Singh, K., Maruthu Pandi J. (2022). Sentiment Analysis of Public Tweets on COVID-19 Vaccination. NeuroQuantology, 20(10), 1578–1589."
+            "Dr K RANJITH SINGH, JACQUELINE C “Enriched Deep Neural Network Improved by Chaotic Harris Hawk Optimizer for Prediction of Behavioural Traits of Individuals” Journal of Internet Services and Information Security, 2024, 14(4), pp. 511–523",
+            "Dr K RANJITH SINGH, JACQUELINE C “A Novel Meta-Model Based Enhanced Learner for Prediction of Behavior Traits of Individuals” Journal of Theoretical and Applied Information Technology, 2024, 102(19), pp. 7016–7026",
+            "Dr K RANJITH SINGH AND R VASUKI “Iris biometric template identification and recognition scheme using a novel parallel fused encoder” Multimedia Tools and Applications, 2024, 11(10),",
+            "Dr K RANJITH SINGH AND SOUMYA KOSHY “Cutting-Edge Deep Learning Strategies for Precise Ovarian Disease Detection: A Comprehensive Review” Communications on Applied Nonlinear Analysis, Vol 32 No. 1s (2025), pp – 611-621.",
+            "Dr K.RANJITH SINGH and MARUTHU PANDI J, “Sentiment Analysis Of Public Tweets On Covid-19 accination”, NeuroQuantology, ISSN: 1303-5150, page:1578-1589, Volume 20, Issue 10, August – 2022, DOI: 10.14704/nq.2022.20.10.NQ55123"
           ]
         },
         {
           "faculty_name": "Dr N THANGARASU",
           "content": [
-            "Optimizing Feature Extraction for Tampering Image Detection Using Deep Learning. Indonesian Journal of Electrical Engineering and Computer Science, 35(3), 1853–1864 (2024).",
-            "Optimization of CPBIS Methods for Image Segmentation in Dynamic Databases. International Journal of Electrical and Computer Engineering, 14(3), 2803–2813 (2024).",
-            "Utilizing Machine Learning for Traffic Identification Systems. International Journal of Information Management Data Insights, 4, 100218 (2024).",
-            "Blinder Oaxaca and Wilk Neutrosophic Fuzzy Set-based IoT Sensor Communication for Remote Healthcare Analysis. IEEE Access (2022).",
-            "Improved Elliptic Curve Cryptography for Sensor-Cloud Computing. Springer Cluster Computing (2019)."
+            "Optimizing feature extraction for tampering image detection using deep learning approaches, Indonesian Journal of Electrical Engineering and Computer Science, Vol. 35, No. 3, September 2024, pp. 1853~1864, ISSN: 2502-4752, DOI: 10.11591/ijeecs.v35.i3.pp1853-1864. (Scopus Indexed Journal)",
+            "Optimization of CPBIS methods applied on enhanced fibrin microbeads approach for image segmentation in dynamic databases, International Journal of Electrical and Computer Engineering (IJECE) Vol. 14, No. 3, June 2024, pp. 2803~2813 ISSN: 2088-8708, DOI: 10.11591/ijece.v14i3.pp2803-2813. (Scopus Indexed Journal)",
+            "Utilizing a machine learning algorithm to choose a significant traffic identification system, International Journal of Information Management Data Insights 4 (2024) 100218, (IJIMDI) publisher: Elsevier Ltd https://doi.org/10.1016/j.jjimei.2024.100218. (Scopus Indexed Journal)",
+            "Blinder Oaxaca and Wilk Neutrosophic Fuzzy Set-based IoT Sensor Communication for Remote Healthcare Analysis, in IEEE Access, 2022, DOI: 10.1109/ACCESS.2022.3207751 (SCI Indexed). https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9895239",
+            "Improved elliptical curve cryptography and Abelian group theory to resolve linear system problem in sensor-cloud cluster computing. ISSN 1386-7857: 1573-7543 November -2019, volume-22, issues-6 Springer (SCI Indexed). https://link.springer.com/article/10."
           ]
         },
         {
           "faculty_name": "Dr E J THOMSON FREDRIK",
           "content": [
-            "Babitha Thamby, E. J. Thomson Fredrik (2025). Improved Diagnosis of Hepatocellular Carcinoma Using Optimized Meta Classifier. Bulletin of Electrical Engineering and Informatics, 14(4).",
-            "Jeena Jose, E. J. Thomson Fredrik (2025). GRU-CapsNet Framework for Chronic Kidney Disease Detection. International Journal of Intelligent Engineering and Systems, 18(6).",
-            "Joby Jacob, E. J. Thomson Fredrik (2025). Predictive Analytics for Customer Churn in Banking. International Journal of Applied Mathematics, 38(4S).",
-            "Rajalekshmy K. D., E. J. Thomson Fredrik (2025). GAN-Based Classification for Early Detection of Cerebral Palsy. Journal of Information Systems Engineering and Management.",
-            "Askar Ali K. T., E. J. Thomson Fredrik (2024). Spinal Tuberculosis Detection Using Enhanced CSA. International Journal of Intelligent Systems and Applications in Engineering."
+            "Babitha Thamby, E.J.Thomson Fredrik, “Improved non-invasive diagnosis of hepatocellular carcinoma by optimized meta classifier with hybridized features”, Bulletin of Electrical Engineering and Informatics, Vol.14, No.4, pp. 2975–2986,2025. (Scopus Indexed)",
+            "Jeena Jose, E. J. Thomson Fredrik, “An Advanced GRU-CapsNet Framework for Accurate Chronic Kidney Disease Detection and Prediction”, International Journal of Intelligent Engineering and Systems, Vol.18, No.6, pp. 828-844, 2025. (Scopus Indexed)",
+            "Joby Jacob, E. J. Thomson Fredrik, “Predictive Analytics for Customer Churn in Banking: A Machine Learning Approach to Retention”, International Journal of Applied Mathematics, Vol.38, No. 4S, pp. 85-102, 2025. (Scopus Indexed)",
+            "Rajalekshmy K D, E.J.Thomson Fredrik, “Occlusion-Robust Pose Sequence Aware GAN based Classification using CNN for Early Detection of Cerebral Palsy in Infants”, Journal of Information Systems Engineering and Management, Vol.10, No.35,2025 (Scopus Indexed)",
+            "Askar Ali K T, E.J.Thomson Fredrik, “Segmenting and Identifying Spinal Tuberculosis Disease using An Enhanced CSA and Rider Optimization Technique”, International Journal of Intelligent Systems and Applications in Engineering, Vol.12, Issue 16,2024. (Scopus Indexed)"
           ]
         },
         {
           "faculty_name": "Dr P RUTHRAVIGNESHWARAN",
           "content": [
-            "Optimizing Gradient Boosting Machine for Alzheimer’s Disease Prediction Using CSO-GBM. Indian Journal of Science and Technology, 18(22), 2025.",
-            "Seal Optimization Driven Random Forest Framework for Alzheimer’s Classification. Journal of Theoretical and Applied Information Technology, 103(9), 2025.",
-            "Trust-Based SVR Security Mechanism in IoBT. International Journal of System Assurance Engineering and Management, 2022.",
-            "Security Model to Mitigate Black Hole Attacks in IoBT. International Journal of Computer Networks and Applications, 10(1), 2023.",
-            "Trust-Based Security Mechanisms for IoT – A Review. Journal of Physics: Conference Series, 1850, 2021."
+            "P. Rutravigneshwaran, “Optimizing Gradient Boosting Machine for Alzheimer’s Disease Prediction Using Cormorant Swarm Intelligence (CSO-GBM)”, Indian Journal of Science and Technology 18(22): 1728-1739. https://doi.org/10.17485/IJST/v18i22.863 (2025) (Indexed in Scopus)",
+            "P. Rutravigneshwaran, “Seal Optimization Driven Random Forest Framework for Enhanced Alzheimer’s Disease Classification”, Journal of Theoretical and Applied Information Technology”,(2025), Vol.103.,No.9. (Indexed in Scopus)",
+            "P. Rutravigneshwaran, “Trust Based Support Vector Regressive Security Mechanism to Identify Malicious Node in the Internet of Battlefield Things (IOBT)”, International Journal of System Assurance Engineering and Management (IJSA),(https://doi.org/10.1007/s13198-022-01719-w)Vol.13,No.3,pp.1-13,2022. (Indexed in Scopus, Web of Science and SCIE, Impact Factor:2.2).",
+            "P. Rutravigneshwaran “Security Model to Mitigate Black Hole Attack on Internet of Battlefield Things (IoBT) Using Trust and K-Means Clustering Algorithm”, International Journal of Computer Networks and Applications (IJCNA), ISSN:2395- 0455, Volume 10, Issue 1, pp.95-106, 2023 (Indexed in Scopus).",
+            "P. Rutravigneshwaran “Trust-Based Security Mechanisms for Resource-Constrained Internet of Things (IoT)-A Review”, Journal of Physics: Conference Series, ISSN: 1742-6588, Volume.1850, Issue.012042, pp.1-20, 2021. (Indexed in Scopus)."
           ]
         },
         {
           "faculty_name": "Mr A RAMKUMAR",
           "content": [
-            "Ghode, S. et al., Ramkumar, A. (2024). Healthcare Analytics Using IoT and AI. Nanotechnology Perceptions, 20(S15), 67–76.",
-            "Ramkumar, A., Arun, V. (2025). Detection of Plant Leaf Diseases Using RNN and Transfer Learning. Karpagam Journal of Computer Science, 20(4)."
+            "Ghode, S., Suneel, S., Algubelly, Y. R., Ruth Isabels, K., Ramkumar A., & Ghode, S. (2024). A Holistic Approach to Healthcare Analytics Using IoT and AI Technologies. Nanotechnology Perceptions, 20 (S15), 67–76",
+            "Ramkumar, A., & Arun, V. (2025). Detection of Plant Leaf Diseases through RNN and Transfer Learning Techniques. Karpagam Journal of Computer Science, 20(4)."
           ]
         },
         {
           "faculty_name": "Mrs S SUMATHI",
           "content": [
-            "Deep Spiking Neural Based Dolphin Echolocative Optimization for VANET Load Balancing. IEEE, August 2025.",
-            "Krill Herd Optimized Quadratic Boost Classification for VANET Load Balancing. International Journal of Electrical and Electronics Engineering, 12(5), 2025.",
-            "Rainfall Drop Resource Optimized Load Balancing in VANET. African Journal of Biological Sciences, 6(14), 2024."
+            "S.Sumathi, P.Tamilselvan – Deep Spiking Neural based Dolphin Echolocative Node Optimized Bayesian Regression For Resource-Efficient and Load-Balanced Data Transmission in VANET – IEEE, Aug 2025, pg:1017-1024. ISBN:979-8-3315-1250-7 (Scopus Indexed)",
+            "S.Sumathi, P.Tamilselvan – Stochastic Lagrangian Krill Herd Optimized Quadratic Associative Boost Classification for Load Balancing in VANET , International Journal of Electrical and Electronics Engineering, Volume-12, Issue-5. May 2025, ISSN: 2348-8379 Pg:32-44. (Scopus Indexed)",
+            "S.Sumathi, P.Tamilselvan – Multi-objective Rainfall Drop Resource Optimized Censor Regressive Load Balancing For Data Communication In Vanet – African Journal of Biological Sciences. Volume-6, Issue-14. Aug 2024. ISSN: 2663-2187, – Pg:7114-7142 (Scopus Indexed)"
           ]
         },
         {
           "faculty_name": "Dr K SARANYADEVI",
           "content": [
-            "Chronic Disease Risk Prediction Using Squirrel Search Algorithm and Hybrid KNN. NeuroQuantology, 20(8), 2022.",
-            "Hybrid SVM-KNN Classification Algorithm. Data Acquisition and Processing, 38(2), 2023.",
-            "Early Renal Risk Prediction Using Improved SSA and ANNGO. Computer Integrated Manufacturing Systems, 29(9), 2023."
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “Chronic Disease risk prediction using squirrel search algorithm and hybrid KNN” Journal of Neuroquantoogy: An Interdisciplinary Journal of Neuroscience and Quantum Physics(SCOPUS),ISSN:1303-5150,Vol:20,No:8,July 2022.",
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “Classification Hybrid Algorithm Based on SVM and KNN with Modification “Data Acquisition and processing (SCOPUS) ISSN: 1004-9037, Vol: 38, No: 02, Feb 2023.",
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “A machine Learning Approach For Early Renal Risk Prediction Using Improved SSA and ANNGO” Computer Integrated Manufacturing System(CIMS:SCOPUS)ISSN:1006- 5911,Vol;29,No:09,September2023."
           ]
         }
       ]

@@ -716,7 +716,7 @@
   width: 100%;
   height: 200px;
   object-fit: cover;
-  border-radius: 5px 5px 0 0;
+  border-radius: 5px;
 }
 
 .lab-item p {
@@ -891,6 +891,23 @@
 
 .uw-banner-text {
   line-height: 1.6;
+}
+
+@media (max-width: 1200px) {
+  .uw-banner-container{
+    top: 73px;
+  }
+  .kahe-breadcrumb{
+    margin-top: 80px !important;
+  }
+
+  
+}
+
+@media (max-width: 990px) {
+  .uw-banner-content{
+    margin-top: 50px;
+  }
 }
 
 // .banner-p {
@@ -1121,7 +1138,7 @@
   width: 100%;
   display: flex;
   align-items: flex-end;
-  padding-bottom: 30px;
+  // padding-bottom: 30px;
 }
 
 .kahe-transfer-text-box {
@@ -1131,6 +1148,7 @@
   color: #fff;
   line-height: 1.6;
   flex-direction: column;
+  background: #9e9c9c80;
 }
 
 .kahe-transfer-btn {
@@ -1459,6 +1477,10 @@
   // background: #66170ea6;
   opacity: 0;
   transition: 0.4s ease;
+}
+
+.dept-card.bg-white::after {
+   background: #66170ea6;
 }
 
 .lab .dept-card {
@@ -1855,7 +1877,7 @@
   width: 0;
   height: 100%;
   overflow: hidden;
-  z-index: 999999;
+  z-index: 1;
   pointer-events: none;
 }
 

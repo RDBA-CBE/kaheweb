@@ -6,14 +6,22 @@ import Sidebar from "../common-components/Sidebar";
 import { NonStatutoryCommitee } from "@/JSON/ACADEMIC/Overview";
 import ListStyle from "../Components/ListStyle";
 import { FirstLetterUp } from "@/utils/functions.utils";
+import Breadcrumb from "../common-components/BreadCrumb";
+
 
 const NscCells = () => {
   console.log("data", data);
 
   const commiteeData = data?.NscCells;
+  const breadcrumbItems = [
+    { label: "Non Statutory Committees", href: "non-statutory-committees" },
+    { label: "Cells" },
+  ];
   return (
     <>
       <InnerBanner data={commiteeData?.bannerCon} />
+      <Breadcrumb items={breadcrumbItems} />
+
 
       <main className="section-wid d-flex gap-4 section-bg1 sta-commitee">
         <div className="rbt-course-details-area w-100">

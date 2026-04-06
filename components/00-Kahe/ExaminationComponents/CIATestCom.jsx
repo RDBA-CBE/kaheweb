@@ -23,13 +23,12 @@ const CIATestCom = (props) => {
 
   const ExambreadcrumbItems = [
     { label: "Home", href: "/" },
-   
+
     { label: "Examination", href: "/examinations" },
     { label: "CIA Test", href: "/academic/examination/cia-test" },
   ];
   const NEPbreadcrumbItems = [
     { label: "Academics", href: `academics` },
-    
 
     { label: "NEP" },
   ];
@@ -40,7 +39,7 @@ const CIATestCom = (props) => {
         data={overview ? nepOverviewData?.bannerCon : Examination?.bannerCon}
       />
 
-      <Breadcrumb items={overview ? NEPbreadcrumbItems :  ExambreadcrumbItems} />
+      <Breadcrumb items={overview ? NEPbreadcrumbItems : ExambreadcrumbItems} />
 
       <main className="section-wid d-flex section-bg1 ">
         <div className="rbt-course-details-area w-100">
@@ -62,8 +61,16 @@ const CIATestCom = (props) => {
                   overview ? nepOverviewData?.ciaTest : Examination?.ciaTest
                 }
               />
-              {overview && <ContentCard data={nepOverviewData?.ciaTest1} />}
-              {overview && <ContentCard data={nepOverviewData?.ciaTest2} />}
+              {overview && (
+                <div className="mt-5">
+                  <ContentCard data={nepOverviewData?.ciaTest1} />
+                </div>
+              )}
+              {overview && (
+                <div className="mt-5">
+                  <ContentCard data={nepOverviewData?.ciaTest2} />
+                </div>
+              )}
             </div>
 
             <div className="col-lg-3 px-0 d-none d-lg-block sidebar-pg">

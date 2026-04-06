@@ -140,12 +140,12 @@
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
           "src": "/images/Kahe/academics/library/e-library/1.webp",
-          "content": "Library functions from 8.00 A.M. – 8.00 P.M."
+          "content": "Internet & E-Mail Facilities available"
         },
         {
           "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/Kahe/academics/library/e-library/2.webp",
-          "content": "Transaction timings are from 9.00 A.M. – 4.30 P.M."
+          "src": "/images/Kahe/academics/library/e-library/1.webp",
+          "content": "Annual reports 2019 – 2020"
         }
       ],
       "LibrarySections": {
@@ -466,7 +466,7 @@
     {
       "tab": "Newsletter",
       "Newsletter": {
-        "title": "E-LEARNING FACILITIES – ONLINE DATABASE DETAILS 2019-2020",
+        "title": "Newsletter 2024",
         "content": [
           {
             "subtitle": "Newsletter Jan – Mar 2024",
