@@ -17,13 +17,13 @@ const Gal_Pub_Event = ({
   const goToGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(InfraGallery));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/kahe/gallery/${InfraGallery.slug}`);
+    router.push(`/gallery/${InfraGallery.slug}`);
   };
 
   const goToresearch = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(researchFacilities));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/kahe/gallery/${researchFacilities.slug}`);
+    router.push(`/gallery/${researchFacilities.slug}`);
   };
 
   const goToPublication = () => {
@@ -32,31 +32,31 @@ const Gal_Pub_Event = ({
       JSON.stringify(publicationsContent)
     );
     sessionStorage.setItem("publicationsUrl", window.location.href);
-    router.push(`/kahe/publications/${publicationsContent.slug}`);
+    router.push(`/publications/${publicationsContent.slug}`);
   };
 
   const goToEvents = () => {
     sessionStorage.setItem("eventsData", JSON.stringify(eventsContent));
     sessionStorage.setItem("eventsUrl", window.location.href);
-    router.push(`/kahe/events/${eventsContent.slug}`);
+    router.push(`/events/${eventsContent.slug}`);
   };
 
   const goToDeptGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(galleryContent));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/kahe/gallery/${galleryContent.slug}`);
+    router.push(`/gallery/${galleryContent.slug}`);
   };
 
   const goToDeptLabotaory = () => {
     sessionStorage.setItem("labotoryData", JSON.stringify(laboratoryContent));
     sessionStorage.setItem("labotoryUrl", window.location.href);
-    router.push(`/kahe/labotory/${laboratoryContent.slug}`);
+    router.push(`/labotory/${laboratoryContent.slug}`);
   };
 
   const goToPlacement = () => {
     sessionStorage.setItem("placementData", JSON.stringify(placementContent));
     sessionStorage.setItem("placementUrl", window.location.href);
-    router.push(`/kahe/placements/${placementContent.slug}`);
+    router.push(`/placements/${placementContent.slug}`);
   };
 
   return (

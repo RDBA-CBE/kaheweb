@@ -38,7 +38,7 @@ console.log('✌️items --->', items);
               {!isLast && item.href ? (
                 <Link
                   href={
-                    item.label !== "Home" ? `${base}/${item.href}` : item.href
+                    item.label !== "Home" ? `/${item.href}` : item.href
                   }
                   className="fw-medium text-decoration-none text-secondary"
                 >

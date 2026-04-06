@@ -361,7 +361,7 @@ export default function NewsEvents() {
       </div>
 
       <div className={styles.centerBtn}>
-        <Link href={'/kahe/news-events-archives'}>
+        <Link href={'/news-events-archives'}>
           <button className={styles.knowMore}>News & Events Archives</button>
         </Link>
       </div>

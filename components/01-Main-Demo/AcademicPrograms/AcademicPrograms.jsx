@@ -6,27 +6,27 @@ import styles from "./AcademicPrograms.module.css";
 const programs = [
   {
     title: "Faculty Of Arts, Science, Commerce And Management",
-    link: "/kahe/academics/arts-science-and-humanities",
+    link: "/academics/arts-science-and-humanities",
     image: "/images/Kahe/home/course-1.jpg",
   },
   {
     title: "Faculty Of Engineering",
-    link: "/kahe/academics/engineering",
+    link: "/academics/engineering",
     image: "/images/Kahe/home/course-2.jpg",
   },
   {
     title: "Faculty Of Architecture",
-    link: "/kahe/academics/architecture",
+    link: "/academics/architecture",
     image: "/images/Kahe/home/course-3.jpg",
   },
   {
     title: "Faculty Of Pharmacy",
-    link: "/kahe/academics/pharmacy",
+    link: "/academics/pharmacy",
     image: "/images/Kahe/home/course-4.jpg",
   },
   {
     title: "Faculty Of Performing Arts",
-    link: "kahe/academics/dean-performing-arts/faculty-of-performing-arts/",
+    link: "/academics/dean-performing-arts/faculty-of-performing-arts/",
     image: "/images/Kahe/home/course-5.jpg",
   },
 ];;

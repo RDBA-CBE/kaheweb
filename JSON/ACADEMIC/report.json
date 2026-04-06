@@ -124,7 +124,7 @@
                  
                   "title": "IQAC Report",
                   "item": "View",
-                  "url": "/kahe/administration/iqac"
+                  "url": "/administration/iqac"
                 
                 }
               ]
@@ -147,7 +147,7 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "NIRF",
                   "item": "View",
-                  "url": "/kahe/nirf/",
+                  "url": "/nirf/",
                   "target": "_blank"
                 }
               ]
