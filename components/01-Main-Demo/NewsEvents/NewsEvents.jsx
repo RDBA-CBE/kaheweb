@@ -110,165 +110,194 @@ const eventsData = [
   [
     {
       title:
-        'National level Conference on “National conference on Advanced Technologies and Sustainable Materials in Electronics, Signal Processing and Circuit Design”',
+        '46th Faculty Development Programme (FDP) in Pedagogy and Research Methods at the Indian Institute of Management Ahmedabad (IIM-A), scheduled from April 07 to May 21, 2026.',
+      date: '07.04.2026 - 21.05.2026',
+    },
+    {
+      title:
+        'Expert talk on for the students Life Sciences on “When Society Meets Sequence: The New Era of Disease Understanding” on 09.04.2026',
+      date: '09.04.2026',
+    },
+    {
+      title:
+        'Career guidance program on “Career Opportunities in Biopharmaceutical Production and Fermentation Technology” on 07.04.2026.',
+      date: '07.04.2026',
+    },
+    {
+      title:
+        'Guest Lecture on Intellectual property rights (IPR) for B.Sc., & M.Sc., Biotechnology students on 06.04.2026.',
+      date: '06.04.2026',
+    },
+    {
+      title:
+        'Alumni Talk on “Transforming Civil Engineering Challenges into Digital Solutions” for II and III-year B.E. Civil Engineering students on 06.04.2026 in Online mode by our Alumni student Ms. D. Madhu Mithra, M.E. Structural Engineering (2023 – 2025 batch)',
+      date: '06.04.2026',
+    },
+    {
+      title:
+        'Program on “From Classroom to Career: GATE Your Way Forward” for the students of the Department of Artificial Intelligence and Data Science on 06.04.2026.',
+      date: '06.04.2026',
+    },
+    {
+      title:
+        'Career counselling Programme on “Pathway to Success: Career Empowerment Program” on 30.03.2026.',
+      date: '30.03.2026',
+    },
+    {
+      title:
+        'Extension Activity on “Awareness about the importance of testing of drinking water for its quality” at Malumichampatti on 28.03.2026.',
+      date: '28.03.2026',
+    },
+    {
+      title:
+        'One-day workshop on “Design Thinking for Developing AI-Enabled Applications” on 27.03.2026.',
+      date: '27.03.2026',
+    },
+    {
+      title: 'Slogan Writing Competition on “Rise for Equality” on 27.03.2026.',
+      date: '27.03.2026',
+    },
+    {
+      title:
+        'Seminar on “The Art of AI Exploring Generative Models” for the students of II B.E Computer Science and Engineering on 25.03.2026.',
+      date: '25.03.2026',
+    },
+    {
+      title: 'Workshop on “Glam and Drapes” on 24.03.2026 and 25.03.2026.',
+      date: '24.03.2026 - 25.03.2026',
+    },
+    {
+      title:
+        'Career Guidance Program on “Career Opportunities in Abroad” in Collaboration with SPM Study Abroad, Madurai on 25.03.2026.',
+      date: '25.03.2026',
+    },
+    {
+      title:
+        'Session on “Accelerators and Incubation Opportunities for Startups” on 24.03.2026.',
+      date: '24.03.2026',
+    },
+    {
+      title:
+        'IIC event on “Phage Therapy in Food Safety: An Innovative Strategy to Control Foodborne Bacteria” on 23.03.2026',
+      date: '23.03.2026',
+    },
+    {
+      title:
+        'Panel Discussion on “Regional startup Ecosystem on 23.03.2026 for I B. Com CA students.',
+      date: '23.03.2026',
+    },
+    {
+      title:
+        'Guest Lecture on “24BEME442/Thermal Engineering -Industrial Boiler Manufacturing Process and Advancements” on 23.03.2026.',
+      date: '23.03.2026',
+    },
+    {
+      title:
+        'Workshop on “Full Stack Web Application Development” for the students of II B.E Computer Science and Engineering on 23.03.2026.',
+      date: '23.03.2026',
+    },
+    {
+      title:
+        'Skill Development Program on “Basic Electrical Wiring” at Government ITI Coimbatore from 16.03.2026 to 21.03.2026.',
+      date: '16.03.2026 - 21.03.2026',
+    },
+    {
+      title: 'Seminar on “Kinetics of Biomechanics” on 20.03.2026.',
+      date: '20.03.2026',
+    },
+    {
+      title:
+        'Guest Lecture on “Design Thinking for AI-Driven Compiler Optimization Using Reinforcement Learning” for the students III B.E. Computer Science and Engineering students on 20.03.2026.',
+      date: '20.03.2026',
+    },
+    {
+      title:
+        'Extension Programme on Digital Literacy for Rural Communities at Malumichampatti Village on 20.03.2026 along with 50 students and 2 faculty members.',
+      date: '20.03.2026',
+    },
+    {
+      title:
+        '“One Day Orientation Training Programme for Government Examinations” in collaboration with Shankar IAS Academy, Coimbatore on 18.03.2026 for our PG students.',
+      date: '18.03.2026',
+    },
+    {
+      title:
+        'Mr.T.Balamurugesan, Assistant Professor to attend the two-day ACRL Training Programme on “Advanced Concrete Practices” on 17.04.2026 to 18.04.2026 at PSG College of Technology, Coimbatore.',
+      date: '17.04.2026 - 18.04.2026',
+    },
+    {
+      title:
+        'Guest Lecture on “Digital Twin Integration with BIM” on 18.03.2026.',
+      date: '18.03.2026',
+    },
+    {
+      title:
+        'Seminar on “3D Graphics and Rendering Technology: Hands-on Approach” for the students of B.E Computer Science and Engineering on 18.03.2026.',
+      date: '18.03.2026',
+    },
+    {
+      title:
+        'Seminar on “Neuroprosthetic Rehabilitation” for the students of Biomedical Engineering on 18.03.2026.',
+      date: '18.03.2026',
+    },
+    {
+      title:
+        'Skill Development Program on “Design of PCR Assays for Molecular Biology and Diagnostic Applications” from 17.03.2026 to 18.03.2026 for third year B.Tech Biotechnology students.',
+      date: '17.03.2026 - 18.03.2026',
+    },
+    {
+      title:
+        'International Level Conference on “செவ்வியல் இலக்கியங்களில் தமிழரின் கலை, பண்பாட்டுப் பதிவுகள்” on 18.03.2026.',
+      date: '18.03.2026',
+    },
+    {
+      title: 'Coding Contest using Google AI Studio on 17.03.2026.',
+      date: '17.03.2026',
+    },
+    {
+      title:
+        'P.Nagaveni, Assistant Professor to attend the Swayam Plus 2–Year Celebration Event and MOU Exchange at IIT Madras on 17.03.2026.',
+      date: '17.03.2026',
+    },
+    {
+      title:
+        'Guest Lecture on “Innovative Design Strategies for Cancer Diagnostics and Therapeutics” on 16.03.2026.',
+      date: '16.03.2026',
+    },
+    {
+      title:
+        'Career Counselling Program on “Career Advancements in Food Technology” on 16.03.2026.',
+      date: '16.03.2026',
+    },
+    {
+      title:
+        'One Day Workshop on “Design Thinking Boot Camp for Biomedical Engineers” on 16.03.2026.',
+      date: '16.03.2026',
+    },
+    {
+      title:
+        'Extension activity on “Electrical Safety and E-Waste Eradication” at Perur, Kinathukadavu and Thenserimalai on 14.03.2026.',
+      date: '14.03.2026',
+    },
+    {
+      title:
+        'National level Conference on “National conference on Advanced Technologies and Sustainable Materials in Electronics, Signal Processing and Circuit Design” on 13.03.2026.',
       date: '13.03.2026',
     },
     {
       title:
-        'One day Career Counselling Guidance Program on “Design Your Future and Discover High Demand Careers” for the students of final Year B.E. Computer Science and Engineering',
-      date: '09.03.2026',
+        'Alumni Talk on “Role of PLC in Modern Core Engineering Industries” on 13.03.2026 from 10.00 AM to 12.00 PM by our Alumni Mr.Ramvikesh V, (BE Electrical and Electronics Engineering – 2024) Electrical Engineer in Ausweg info Controls Pvt., Ltd., Coimbatore.',
+      date: '13.03.2026',
     },
     {
       title:
-        'One-day National level Conference on “Integrating Life Sciences and Engineering: Innovations in Biotechnology for Sustainable Development (ILE 2026)”',
-      date: '05.03.2026',
+        'Three-days workshop on “Grow Green, Live Clean – Practical Paths to Sustainable Farming” from 13.03.2026 to 16.03.2026 (excluding Sunday).',
+      date: '13.03.2026 - 16.03.2026',
     },
     {
       title:
-        'National level Hackathon and Pharma Anveshan -2026 (Pharma Expo) at Faculty of Pharmacy, Karpagam Academy of Higher Education',
-      date: '06.03.2026',
-    },
-    {
-      title: 'Bank Expo',
-      date: '05.03.2026',
-    },
-    {
-      title:
-        '2nd National Level Conference on “Innovations in Cyber Security and Information Engineering (ICSIE’26)” (Hybrid Mode)',
-      date: '06.03.2026',
-    },
-    {
-      title:
-        'One day National Conference on “Reimagining Economic Growth: Innovation and Inclusion for achieving SDGs”',
-      date: '04.03.2026',
-    },
-    {
-      title: 'Hackathon on AI and Cyber Security',
-      date: '04.03.2026',
-    },
-    {
-      title: 'Advision 2K26 Intra Department Meet',
-      date: '03.03.2026',
-    },
-    {
-      title:
-        'Seminar on “From Equations to Innovations: Mathematics in Engineering Design”',
-      date: '02.03.2026',
-    },
-    {
-      title: 'Speech competition on “Voices of Equality to Face the World”',
-      date: '02.03.2026',
-    },
-    {
-      title:
-        'Endowment lecture on “Science-Driven Innovation: Pathways to Entrepreneurship” for the academic year 2025-2026',
-      date: '28.02.2026',
-    },
-    {
-      title:
-        'Three days Poster Presentation Competition – Pitch your ideas and Innovations in Cyber Security for Second and Third-year Engineering students',
-      date: '26.02.2026 - 28.02.2026',
-    },
-    {
-      title:
-        'Orientation Programme on “TNPSC, Banking, SSC, RRB” for UG students',
-      date: '27.02.2026',
-    },
-    {
-      title:
-        'Hands-on Training Programme on “3D Printing and Galvo Laser Engraving” at IDEA Lab, Faculty of Engineering for UG students',
-      date: '25.02.2026 - 27.02.2026',
-    },
-    {
-      title:
-        'Two-days Skill Training Programme on “Medical Coding” for Biomedical Engineering students',
-      date: '26.02.2026 - 27.02.2026',
-    },
-    {
-      title:
-        'Pre-Conference Workshop on “Guidelines and Best Practices for writing a Research Paper”',
-      date: '27.02.2026',
-    },
-    {
-      title:
-        'Faculty Development Programme on “Application of AI Tools for Teaching, Research and Academic Productivity across various Disciplines”',
-      date: '27.02.2026',
-    },
-    {
-      title: 'Two Days AI – Powered Solution Expo-2K26',
-      date: '26.02.2026 - 27.02.2026',
-    },
-    {
-      title:
-        'Guest Lecture on “Banking Career Opportunities” for I MBA students',
-      date: '26.02.2026',
-    },
-    {
-      title:
-        'CSIR-NET Coaching Classes for M.Sc Biotechnology and Microbiology students',
-      date: '21.01.2026 - 26.02.2026',
-    },
-    {
-      title:
-        'Skill Training Program on “Industrial Automation Using PLC” for II EEE students',
-      date: '23.02.2026 - 26.02.2026',
-    },
-    {
-      title:
-        'Two-day Skill Development Program on “Power Up with Calculator Pro Skills” for B.E./B.Tech students',
-      date: '25.02.2026 - 26.02.2026',
-    },
-    {
-      title:
-        'Career Counselling Program on “Awareness of IELTS and International Internship Program” for Cyber Security students',
-      date: '26.02.2026',
-    },
-    {
-      title:
-        'Two days Skill Training Program on “Next-Gen Business Decision Making Using Python & AI” for I MBA students',
-      date: '24.02.2026 - 25.02.2026',
-    },
-    {
-      title: 'International Mother Languages Day Celebration',
-      date: '25.02.2026',
-    },
-    {
-      title:
-        'Alumni Talk on “Role of a Material Planner Engineer in Modern Manufacturing Industries”',
-      date: '25.02.2026',
-    },
-    {
-      title: 'Union Budget 2026 Discussion Forum for BBA and MBA students',
-      date: '25.02.2026',
-    },
-    {
-      title: 'Product Launch Program by I MBA students',
-      date: '25.02.2026',
-    },
-    {
-      title:
-        'Young Learner’s English Skill Development Programme at Government Higher Secondary School, Othakkalmandapam',
-      date: '25.02.2026 - 26.02.2026',
-    },
-    {
-      title:
-        'Demo Day on “The Ethics of AI & Data Privacy” for Engineering students',
-      date: '23.02.2026 - 25.02.2026',
-    },
-    {
-      title:
-        'Online Alumni Talk on “From Feed to Fit: Leveraging Social Media for Talent Acquisition”',
-      date: '25.02.2026',
-    },
-    {
-      title:
-        'Skill Training Program on “Edge to Cloud Data Transfer using ESP32/Arduino with Firebase Server for Robotic Application” for II-year ECE students',
-      date: '24.02.2026 - 26.02.2026',
-    },
-    {
-      title:
-        'One-day Hands-on Workshop on “Intensive Care Mechanical Ventilation Systems” for BME students',
-      date: '24.02.2026',
+        'Our volleyball players to participate in the Padmashri Dr.B. Sivanthi adityan All India Inter University Championship – 2026 at Mayor Radhakrishnan Stadium, Chennai from 06.03.2026 to 13.03.2026.',
+      date: '06.03.2026 - 13.03.2026',
     },
   ],
 ];
