@@ -3150,5 +3150,56 @@
         ]
       }
     ]
+  },
+  "AustraliaList": {
+    "subTitle": "Australia",
+    "content": [
+      {
+        "head": [
+          {
+            "id": "col1",
+            "label": "Sl No"
+          },
+          {
+            "id": "col2",
+            "label": "Partner Institution"
+          },
+          {
+            "id": "col3",
+            "label": "Country Name"
+          },
+          {
+            "id": "col4",
+            "label": "Department"
+          },
+          {
+            "id": "col5",
+            "label": "Scope of Collaboration"
+          }
+        ],
+        "data": [
+          {
+            "col1": { "text": "1" },
+            "col2": { "text": "James Cook University" },
+            "col3": { "text": "Australia" },
+            "col4": {
+              "text": "SONG-Lab, Electrical Engineering and Computer science department, Daytone Beach Campus"
+            },
+            "col5": {
+              "list": [
+                "Promote study tours, field trips and cross-culture events.",
+                "Joint research activities and publications.",
+                "Establishment of student exchange agreement fostering academic and cultural enrichment.",
+                "Establishment of study abroad agreement facilitating learning opportunities allowing students from KAHE to attend courses at JCUA and JCUS.",
+                "Explore opportunities to establish articulation arrangements for KAHE students to undertake undergraduate and postgraduate studies at JCUA and JCUS via advanced standing.",
+                "Exchange of faculty members, professors, and staff for development of all parties.",
+                "Collaboration in organising seminars, webinars, symposia or conferences.",
+                "Other similar activities as determined from time to time."
+              ]
+            }
+          }
+        ]
+      }
+    ]
   }
 }
