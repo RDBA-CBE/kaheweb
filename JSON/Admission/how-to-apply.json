@@ -16,20 +16,20 @@
         "ulcls": "d-flex flex-column align-items-center justify-content-center h-100",
         "links": [
           {
-            "icon":"feather-phone-call",
-            "clsname":"justify-content-center fs-1  py-2",
+            "icon": "feather-phone-call",
+            "clsname": "justify-content-center fs-1  py-2",
             "text": "9384049305",
             "url": "tel:9384049305"
           },
           {
-            "icon":"feather-phone-call",
-            "clsname":"justify-content-center fs-1  py-2",
+            "icon": "feather-phone-call",
+            "clsname": "justify-content-center fs-1  py-2",
             "text": "9384049307",
             "url": "tel:9384049307"
           },
           {
-            "icon":"feather-phone-call",
-            "clsname":"justify-content-center fs-1  py-2",
+            "icon": "feather-phone-call",
+            "clsname": "justify-content-center fs-1  py-2",
             "text": "9384049309",
             "url": "tel:9384049309"
           }
@@ -41,9 +41,9 @@
         "ConClsName": "text-center",
         "content": "Also Candidates can download the application form and mail the filled in form with DD drawn in favour of Karpagam Academy of Higher Education, payable at Coimbatore.",
         "btnText": "Download Application Form",
-        "btnUrl": "https://kahedu.edu.in/admissions/downloads/",
+        "btnUrl": "/admissions/downloads",
         "src": "/images/Kahe/Innerpages/job-application.png",
-        "target":"_blank"
+        "target": "_blank"
       },
       {
         "title": "Contact Information",
@@ -52,19 +52,25 @@
         "ConClsName": "text-start",
         "subtitle": "The Registrar",
         "content": "Karpagam Academy of Higher Education, <br/> Eachanari Post <br/> Pollachi Main Road, <br/> Coimbatore – 641 021, <br/>Tamil Nadu, India.",
-         "links": [
+        "links": [
           {
-            "icon":"feather-phone-call",
-            "text": "9384049305",
-            "url": "tel:9384049305"
+            "icon": "feather-phone-call",
+            "text": "+91-422 – 2980011",
+            "url": "tel:+91-422 – 2980011"
           },
           {
-            "icon":"feather-mail",
+            "icon": "feather-phone-call",
+            "text": "+91-422 – 2980014",
+            "url": "tel:+91-422 – 2980014"
+          },
+          
+          {
+            "icon": "feather-mail",
             "text": "registrar@kahedu.edu.in",
             "url": "mailto:registrar@kahedu.edu.in"
           },
           {
-            "icon":"feather-mail",
+            "icon": "feather-mail",
             "text": "info@kahedu.edu.in",
             "url": "mailto:info@kahedu.edu.in"
           }
