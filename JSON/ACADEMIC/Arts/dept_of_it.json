@@ -118,7 +118,7 @@
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. P Tamil Selvan",
+                "title": "Dr. P Tamil Selvan , Department of Information Technology",
                 "caption": "Associate Professor & Head",
                 "content": "The Department of Information Technology has always been driven by a clear purpose — to create a learning environment where knowledge meets innovation, and students grow into confident, competent, and industry-ready professionals. In today’s fast-evolving digital era, it is essential not only to understand technology but to adapt, innovate, and lead with it.Our department strives to bridge the gap between classroom learning and real-world applications by integrating modern tools, hands-on labs, industry collaborations, value-added training, and research-driven teaching practices. We encourage our students to think critically, explore emerging technologies such as Artificial Intelligence, Cyber Security, Cloud Computing, Data Analytics, and develop solutions that contribute to society.With a team of dedicated faculty members, advanced laboratory facilities, and a student-centric learning ecosystem, we ensure that every learner is guided, mentored, and motivated throughout their academic journey. We take pride in nurturing holistic growth — academically, professionally, and personallyI warmly welcome you to the Department of Information Technology and invite you to explore the opportunities, resources, and vibrant learning culture we offer. Together, let us build a future driven by innovation, integrity, and excellence.",
                 "src": "/images/Kahe/team-13.png"
@@ -459,14 +459,7 @@
             ]
           }
         },
-        {
-          "type": "library",
-          "title": "Department Library",
-
-          "content": [
-            "In Department Library 110 reference books are available for faculty and student reference."
-          ]
-        },
+      
         {
           "type": "laboratories",
           "title": "Patents",
@@ -480,7 +473,7 @@
       "title": "Highlights & Strengths",
       "items": {
         "qualityPolicyTitle": "Program Highlights",
-        "qualityPolicyText": "The following patents were awarded to the faculty members of the department",
+        
         "list": [
           "Industry-Aligned Curriculum: Structured around current trends such as AI, Cloud Computing, Data Science, Cyber Security, and Full-Stack Development.",
           "State-of-the-Art Laboratories: Equipped with advanced tools, software, and high-performance systems to support practical learning.",
@@ -489,8 +482,8 @@
           "Strong Placement Support: Pre-placement training, mock interviews, aptitude coaching, and exclusive industry tie-ups ensure excellent placement outcomes.",
           "MoUs & Collaborations: Partnerships with leading IT companies for internships, research, and skill development."
         ],
-        "mottoTitle": "Department Strengths",
-        "mottContnet": [
+         "mottoTitle": "Department Strengths",
+        "motolist": [
           "Experienced and research-driven faculty members",
           "Consistently high academic performance",
           "Dedicated Research & Innovation Cell",
@@ -500,6 +493,7 @@
           "Student mentoring system for academic and career guidance",
           "Community outreach and digital literacy initiatives"
         ]
+        
       }
     },
     {

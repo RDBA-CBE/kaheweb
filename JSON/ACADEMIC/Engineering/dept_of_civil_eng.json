@@ -490,11 +490,11 @@
           "label": "Publications"
         }
       ],
-      "title": "Best Five Papers Faculty wise:",
+      
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
         {
-          "faculty_name": "",
+          "faculty_name": "Best Five Papers Faculty wise:",
           "content": [
             "Vignesh, M. (2024). Reinventing concrete: Exploring strength and durability with Portland slag cement. Revista Materia, 27(3).",
             "Balasundaram, N. (2024). Enhancing concrete performance with e-plastic waste and fly ash: A sustainable approach. Revista Materia, 27(4).",
@@ -533,6 +533,7 @@
         {
           "title": "Guest Lecture",
           "content": [
+            "World Environment Day on 05.06.2026 organizing a Guest Lecture and Poster Presentation on “Lifestyle on Environment” for our KAHE students.",
             "Guest Lecture on “Digital Twin Integration with BIM” on 18.03.2026.",
             "Guest Lecture on “Advanced materials in Structural Engineering and its Applications” on 24.09.2025.",
             "M. Sumesh, Assistant Professor, Department of Civil Engineering, KAHE – Delivered Lecture Series (Invited Talk) on “Microstructure Characteristics of Cement and Concrete Composites” for PhD students in the Faculty of Engineering, University of Malaya, Malaysia from 13th Nov to 23rd Nov, 2020.",

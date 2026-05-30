@@ -2961,8 +2961,7 @@
                       {
                         "col1": {
                           "text": "Guest Lecture/Seminar Archives",
-                          "url": "https://kahedu.edu.in/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
-                          "target": "_blank"
+                          "url": "/engineering/science-and-humanities/guest-lecture-seminar-archives"
                         }
                       }
                     ]
@@ -3006,8 +3005,8 @@
           ]
         },
         {
-          "type": "Extension Activity",
-          "title": "Science Day",
+          "type": "content",
+          "title": "Extension Activity",
           "content": [
             "Two-day extension activity on “Young Learner’s English Skill Development Programme” from 25.02.2026 to 26.02.2026 in association with IIC, ISTE in Government Higher Secondary School, Othakkalmandapam.",
             "On 73<sup>rd</sup> Republic day Celebration Tree plantation is organised on January 26, 2021 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of Institutions",
@@ -3043,12 +3042,13 @@
           "type": "content",
           "title": "Others",
           "content": [
+            "Three-days workshop on “Grow Green, Live Clean – Practical Paths to Sustainable Farming” from 13.03.2026 to 16.03.2026 (excluding Sunday).",
             "Seminar on “From Equations to Innovations: Mathematics in Engineering Design” on 02.03.2026.",
             "Two-day Skill Development Program on “Power Up with Calculator Pro Skills” from 25.02.2026 to 26.02.2026 in association with IIC, ISTE & Skill Development Centre for B.E./B.Tech students.",
             "One day Faculty Development Programme on “Calculator Skills Training for Academic and Professional Excellence” on 24.02.2026.",
             "An Endowment lecture on “Science-Driven Innovation: Pathways to Entrepreneurship” for the academic year-2025-2026 on 28.02.2026.",
-            "One-day seminar on “Eco-Friendly Innovations from Textile Waste” on 31.01.2026. ",
-            "Seminar on “Transforming Challenges in to Opportunities: A Growth Journey for Engineers” on 28.01.2026.",
+            "One-day seminar on “Eco-Friendly Innovations from Textile Waste” on 31.01.2026.",
+            "Seminar on “Transforming Challenges in to Opportunities: A Growth Journey for Engineers” on 28.01.2026.",
             "One day Hands-on-Training in association with Skill Development Centre on “Working and Fabrication of Third Generation Solar Cells – DSSC” to be held on 27.11.2025.",
             "One-day National Conference on “Role of Technology in Environmental Sustainability”- 2026 (RTES’26) on 30.01.2026 through Hybrid mode.",
             "Guest Lecture for the I B.E/B.Tech Engineering students on 29.11.2025.",
