@@ -10,6 +10,7 @@ const Gal_Pub_Event = ({
   laboratoryContent,
   placementContent,
   researchFacilities,
+  journalContent
   
 }) => {
   const router = useRouter();
@@ -17,13 +18,13 @@ const Gal_Pub_Event = ({
   const goToGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(InfraGallery));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${InfraGallery.slug}`);
+    router.push(`/kahe/gallery/${InfraGallery.slug}`);
   };
 
   const goToresearch = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(researchFacilities));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${researchFacilities.slug}`);
+    router.push(`/kahe/gallery/${researchFacilities.slug}`);
   };
 
   const goToPublication = () => {
@@ -32,31 +33,37 @@ const Gal_Pub_Event = ({
       JSON.stringify(publicationsContent)
     );
     sessionStorage.setItem("publicationsUrl", window.location.href);
-    router.push(`/publications/${publicationsContent.slug}`);
+    router.push(`/kahe/publications/${publicationsContent.slug}`);
   };
 
   const goToEvents = () => {
     sessionStorage.setItem("eventsData", JSON.stringify(eventsContent));
     sessionStorage.setItem("eventsUrl", window.location.href);
-    router.push(`/events/${eventsContent.slug}`);
+    router.push(`/kahe/events/${eventsContent.slug}`);
   };
 
   const goToDeptGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(galleryContent));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${galleryContent.slug}`);
+    router.push(`/kahe/gallery/${galleryContent.slug}`);
   };
 
   const goToDeptLabotaory = () => {
     sessionStorage.setItem("labotoryData", JSON.stringify(laboratoryContent));
     sessionStorage.setItem("labotoryUrl", window.location.href);
-    router.push(`/labotory/${laboratoryContent.slug}`);
+    router.push(`/kahe/labotory/${laboratoryContent.slug}`);
   };
 
   const goToPlacement = () => {
     sessionStorage.setItem("placementData", JSON.stringify(placementContent));
     sessionStorage.setItem("placementUrl", window.location.href);
-    router.push(`/placements/${placementContent.slug}`);
+    router.push(`/kahe/placements/${placementContent.slug}`);
+  };
+
+   const goToJournals = () => {
+    sessionStorage.setItem("journalsData", JSON.stringify(journalContent));
+    sessionStorage.setItem("journalsUrl", window.location.href);
+    router.push(`/kahe/journals/${journalContent.slug}`);
   };
 
   return (
@@ -270,6 +277,38 @@ const Gal_Pub_Event = ({
                   </div>
                   <div className="content">
                     <h5 className="title"> Placements</h5>
+
+                    <div className="read-more-btn">
+                      <span className="rbt-btn-link">
+                        View <i className="feather-arrow-right"></i>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
+           {journalContent && (
+            <div
+            id="journals"
+              className="col-lg-4 col-md-6 col-sm-6 col-12"
+              onClick={goToJournals} // 👈 On click push to /events
+              style={{ cursor: "pointer" }} // 👈 To indicate clickable
+            >
+              <div className="rbt-cat-box rbt-cat-box-1 image-overlaping-content on-hover-content-visible">
+                <div className="inner">
+                  <div className="thumbnail">
+                    <Image
+                      src="/images/Kahe/Innerpages/infra-1.jpg"
+                      width={300}
+                      height={300}
+                      priority
+                      alt="Icons Images"
+                    />
+                  </div>
+                  <div className="content">
+                    <h5 className="title"> Journals</h5>
 
                     <div className="read-more-btn">
                       <span className="rbt-btn-link">

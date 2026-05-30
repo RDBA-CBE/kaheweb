@@ -69,7 +69,7 @@ const HeaderTop = ({
                       <Link href="http://karpagampublications.com/" target="_blank">Karpagam Publications</Link>
                     </li>
                     <li>
-                      <Link href="https://kaheodl.edu.in/" target="_blank">Center for ODL/DL</Link>
+                      <Link href="medp">MEDP</Link>
                     </li>
                     <li>
                       <Link href="/admissions/admission-details/how-to-apply/">Admission Enquiry</Link>
