@@ -37,7 +37,7 @@ const PublicationPage = ({ publicationsContent }) => {
 
   return (
     <>
-      <div className="section-wid mt-5 section-title d-flex justify-content-lg-between ">
+      <div className="section-wid section-title d-flex justify-content-lg-between ">
         <h2 className="decor-ti "></h2>
 
         <div className=" d-flex ">
