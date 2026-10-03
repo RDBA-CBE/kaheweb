@@ -96,6 +96,20 @@
           }
         },
         {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari, Computer Science Stream",
+                "caption": "Professor & Programme Coordinator",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "/images/Kahe/team-13.png"
+              }
+            ]
+          }
+        },
+        {
           "type": "hod",
           "items": {
             "content": [
@@ -164,6 +178,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/05/BCA-Syllabus-2025-2028.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/BCA-Syllabus-2026-2027.pdf"
               }
             ]
           },
@@ -204,6 +222,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/05/MCA-Syllabus-2025-2027.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/MCA-SYLLABUS-09-08-2026.pdf"
               }
             ]
           }
@@ -1257,6 +1279,10 @@
           "multiContent": [
             {
               "contentList": [
+                "Extension Programme on Awareness on Central/State Government Scheme at Malumichampatti on 16.09.2026 along with 61 students Volunteers from II BCA A and and 2 faculty members to participate in this Program.",
+                "IBM Skills Build Training Program for final-year students of the Computer Science stream from 24.08.2026 to 29.08.2026 along with 60 final year students to participate in the 30-hour training Programme.",
+                "Commence Club Inauguration on “Tech Dynamos” for all the Computer Science Streams on 17.07.2026.",
+                "Commence Association Inauguration on “Bitblaze” for the Department of Computer Applications on 16.07.2026.",
                 "State Level Symposium Infosium 2026 on 20.02.2026",
                 "Hands-on-Training Programme on “Hands-on Network Security with Wireshark” on 12.02.2026.",
                 "One Day First National Conference on 29.01.2026",
@@ -1295,6 +1321,9 @@
           "multiContent": [
             {
               "contentList": [
+                "Alumni Talk on “IT Technologies for Shaping the Future” on 01.09.2026 by our Alumni (2020 – 2023 batch) Mr.G.M.Kishor, Senior Salesforce Developer, Nubis IT Services, Coimbatore.",
+                "Seminar on “Career Navigation Through Innovative Project Based Learning” for the students of III BCA on 12.08.2026.",
+                "Seminar on “Angel Investment” on 01.07.2026 for III BCA students.",
                 "National Seminar on “Script Language – JOOMLA” on January 27, 2017. Mr. Sunil Jose, Director, Amulya Info Tech, Coimbatore was the resource person.",
                 "National Seminar on “Tools And Techniques To Do A Research & To Improve Scholarly Writing Skills” was conducted on July 30, 2016. Dr.B.Ramdoss, Former Head & Professor, Dept. of Computer Applications, National Institute of Technology, Tiruchirappalli was the resource person."
               ]

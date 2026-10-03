@@ -1,0 +1,55 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/academics/discipline/disipline-banner.webp",
+    "title": "Anti-Ragging Squad (ARS)",
+    "bannerCon": "Ensuring a safe and ragging-free campus environment.",
+    "applyLink": "/"
+  },
+  "title": "Anti-Ragging Squad (ARS)",
+  "content": [
+    {
+      "head": [
+        { "id": "sno", "label": "S.No" },
+        { "id": "code", "label": "" },
+        { "id": "name", "label": "Name" },
+        { "id": "designation", "label": "Designation" },
+        { "id": "contact", "label": "Contact Number" },
+        { "id": "email", "label": "Mail Id" }
+      ],
+      "data": [
+        {
+          "sno": { "text": "1." },
+          "code": { "text": "HEI-ARS" },
+          "name": { "text": "Ms. A. Henna Shenofer" },
+          "designation": { "text": "Assistant Professor" },
+          "contact": { "text": "962960b576" },
+          "email": { "text": "hennashenofera.ahmedhussain@kahedu.edu.in", "url": "mailto:hennashenofera.ahmedhussain@kahedu.edu.in" }
+        },
+        {
+          "sno": { "text": "2." },
+          "code": { "text": "HEI-ARS" },
+          "name": { "text": "Dr.R.Jagan" },
+          "designation": { "text": "Assistant Professor" },
+          "contact": { "text": "8610186552" },
+          "email": { "text": "jagan.ravikumar@kahedu.edu.in", "url": "mailto:jagan.ravikumar@kahedu.edu.in" }
+        },
+        {
+          "sno": { "text": "3." },
+          "code": { "text": "HEI-ARS" },
+          "name": { "text": "Dr. B.Narenthiran" },
+          "designation": { "text": "Assistant Professor" },
+          "contact": { "text": "8754076186" },
+          "email": { "text": "narenthiran.b@kahedu.edu.in", "url": "mailto:narenthiran.b@kahedu.edu.in" }
+        },
+        {
+          "sno": { "text": "4." },
+          "code": { "text": "HEI-ARS" },
+          "name": { "text": "Ms.V.Savithiri" },
+          "designation": { "text": "Assistant Professor" },
+          "contact": { "text": "9942390111" },
+          "email": { "text": "savithiri.vijayakumar@kahedu.edu.in", "url": "mailto:savithiri.vijayakumar@kahedu.edu.in" }
+        }
+      ]
+    }
+  ]
+}

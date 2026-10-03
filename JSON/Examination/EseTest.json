@@ -9,7 +9,6 @@
     "content": [
       {
         "head": [
-         
           {
             "id": "col2",
             "label": "Faculty of Performing Arts"
@@ -64,13 +63,45 @@
       },
       {
         "head": [
-          
           {
             "id": "col2",
             "label": "Faculty of Architecture, Design and Planning"
           }
         ],
         "data": [
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FADP B.DES ID & FD 23,24,25 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FADP-B.DES-ID-FD-232425-BATCH-UG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FADP ARCH& B.DES 23,24,25 BATCH ARREAR FEE CIRCULAR AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FADP-ARCH-B.DES-232425-BATCH-ARREAR-FEE-CIRCULAR-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FADP ARCH 22,23,24,25 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FADP-ARCH-22232425-BATCH-UG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
           {
             "col1": {
               "text": ""
@@ -182,8 +213,6 @@
             }
           },
 
-
-
           {
             "col1": {
               "text": ""
@@ -208,7 +237,7 @@
           },
           {
             "col1": {
-             "text": ""
+              "text": ""
             },
             "col2": {
               "text": "B.DES (ID)2025 BATCH I YEAR ESE TIME TABLE DEC 2025",
@@ -252,7 +281,7 @@
           },
           {
             "col1": {
-             "text": ""
+              "text": ""
             },
             "col2": {
               "text": "M.PLAN 2024 BATCH – DEC 2025",
@@ -265,13 +294,45 @@
       },
       {
         "head": [
-         
           {
             "id": "col2",
             "label": "Faculty of Pharmacy"
           }
         ],
         "data": [
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "B.Pharm 2023 BATCH UG OCTOBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Pharmacy-20232024-BATCH.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOP 2025 BATCH UG & PG ESE TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOP-2025-BATCH-UG-PG-ESE-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOP 23,24,25 BATCH B.PHARM & PHARM.D ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOP-232425-BATCH-B.PHARM-PHARM.D-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
           {
             "col1": {
               "text": ""
@@ -342,13 +403,78 @@
       },
       {
         "head": [
-         
           {
             "id": "col2",
             "label": "Faculty of Engineering"
           }
         ],
         "data": [
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2025 BATCH PG OCTOBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Engg-2025-BATCH-PG-.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2023 BATCH UG SEPTEMBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Engg-2023-BATCH.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2025 BATCH PG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOE-2025-BATCH-PG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2025 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOE-2025-BATCH-UG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2024 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOE-2024-BATCH-UG-ARRAER-EXAM-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+          {
+            "col1": {
+              "text": ""
+            },
+            "col2": {
+              "text": "FOE 2023 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOE-2023-BATCH-UG-ARRAER-EXAM-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
           {
             "col1": {
               "text": ""
@@ -393,9 +519,6 @@
               "target": "__blank"
             }
           },
-
-
-
 
           {
             "col1": {
@@ -486,7 +609,6 @@
             }
           },
 
-
           {
             "col1": {
               "text": ""
@@ -557,13 +679,102 @@
       },
       {
         "head": [
-          
           {
             "id": "col2",
             "label": "Faculty of Arts, Science, Commerce and Management"
           }
         ],
         "data": [
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM, 2025 BATCH PG OCTOBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Arts-2025-batch-PG.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM, 2025 BATCH UG OCTOBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Arts-2025-batch.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM, 2024 BATCH UG SEPTEMBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Arts-2024-batch.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM, 2023 BATCH UG OCTOBER 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Arts-2023-batch.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM, FPA 2025 BATCH PG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FASCM-FPA-2025-BATCH-PG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM 2025 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FASCM-2025-BATCH-UG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM 2024 BATCH UG ARREAR TIME TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FASCM-2024-BATCH-UG-ARREAR-TIME-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
           {
             "col1": {
               "text": ""
@@ -597,8 +808,6 @@
               "target": "__blank"
             }
           },
-
-
 
           {
             "col1": {
@@ -678,8 +887,6 @@
             }
           },
 
-
-
           {
             "col1": {
               "text": ""
@@ -739,13 +946,63 @@
       },
       {
         "head": [
-          
           {
             "id": "col2",
             "label": "ESE FEE CIRCULAR (2025-2026)"
           }
         ],
         "data": [
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FOP 23,24,25 BATCH B.PHARM & PHARM.D FEE CIRCULAR TABLE AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOP-232425-BATCH-B.PHARM-PHARM.D-FEE-CIRCULAR-TABLE-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FASCM 24,25 BATCH UG & PG FEE CIRCULAR AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FASCM-2425-BATCH-UG-PG-FEE-CIRCULAR-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FOE 23,24,25 BATCH UG & PG ARREAR FEE CIRCULAR AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FOE-232425-BATCH-UG-PG-ARREAR-FEE-CIRCULAR-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
+
+          {
+            "col1": {
+              "text": ""
+            },
+
+            "col2": {
+              "text": "FPA 2025 BATCH UG & PG ARREAR FEE CIRCULAR AUG 2026",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/FPA-2025-BATCH-UG-PG-ARREAR-FEE-CIRCULAR-AUGUST-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          },
           {
             "col1": {
               "text": ""
@@ -805,10 +1062,9 @@
       },
       {
         "head": [
-          
           {
             "id": "col2",
-            "label":"Exam Fee Circular for Second- UG ( 2024 Batch) , Second-PG ( 2024 Batch) and Third Year -UG ( 2023 Batch)- FASCM"
+            "label": "Exam Fee Circular for Second- UG ( 2024 Batch) , Second-PG ( 2024 Batch) and Third Year -UG ( 2023 Batch)- FASCM"
           }
         ],
         "data": [
@@ -827,10 +1083,9 @@
       },
       {
         "head": [
-         
           {
             "id": "col2",
-            "label":"End Semester Exam Timetable - Archives"
+            "label": "End Semester Exam Timetable - Archives"
           }
         ],
         "data": [

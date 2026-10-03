@@ -113,6 +113,20 @@
           }
         },
         {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari, Computer Science Stream",
+                "caption": "Professor & Programme Coordinator",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "/images/Kahe/team-13.png"
+              }
+            ]
+          }
+        },
+        {
           "type": "hod",
           "items": {
             "content": [
@@ -459,7 +473,7 @@
             ]
           }
         },
-      
+
         {
           "type": "laboratories",
           "title": "Patents",
@@ -473,7 +487,7 @@
       "title": "Highlights & Strengths",
       "items": {
         "qualityPolicyTitle": "Program Highlights",
-        
+
         "list": [
           "Industry-Aligned Curriculum: Structured around current trends such as AI, Cloud Computing, Data Science, Cyber Security, and Full-Stack Development.",
           "State-of-the-Art Laboratories: Equipped with advanced tools, software, and high-performance systems to support practical learning.",
@@ -482,7 +496,7 @@
           "Strong Placement Support: Pre-placement training, mock interviews, aptitude coaching, and exclusive industry tie-ups ensure excellent placement outcomes.",
           "MoUs & Collaborations: Partnerships with leading IT companies for internships, research, and skill development."
         ],
-         "mottoTitle": "Department Strengths",
+        "mottoTitle": "Department Strengths",
         "motolist": [
           "Experienced and research-driven faculty members",
           "Consistently high academic performance",
@@ -493,7 +507,6 @@
           "Student mentoring system for academic and career guidance",
           "Community outreach and digital literacy initiatives"
         ]
-        
       }
     },
     {
@@ -801,6 +814,18 @@
             {
               "title": "",
               "content": [
+                "Association inauguration for the Department of Information Technology on 17.08.2026."
+              ]
+            },
+            {
+              "title": "",
+              "content": [
+                "Poster Presentation Competition on 19.08.2026 and 20.08.2026 for the I B.Sc. IT and I B.Sc. CS (AI & ML) students."
+              ]
+            },
+            {
+              "title": "",
+              "content": [
                 "Students listening to the talk on Transforming Innovative Ideas into IT Startups on 24-06-2025"
               ],
               "images": {
@@ -1029,6 +1054,16 @@
         {
           "title": "Others",
           "content": [
+            "Extension Programme on Technology and Higher Education Awareness Programme for Govt.Higher Secondary School Children at Othakkalmandapam on 27.08.2026 along with 60 students from II-year B. Sc.IT-A and 2 faculty members.",
+            "Alumni Talk on “Life in the IT Industry: Opportunities, Challenges and Growth” on 28.08.2026 by our Alumni (B.Sc. IT, 2021-2024 Batch) Ms.Sri Lakshmi Prabha G S  software Associate at Capgemini, Coimbatore.",
+            "One-day workshop on “Emerging Innovations in Computer Networks” on 31.08.2026 for II B. Sc IT Students.",
+            "Career Counselling Programme on “Career Success through TNPSC & Banking Exams” on 03.09.2026.",
+            "Application Contest for the students of our Institutions on 12.09.2026.",
+            "Poster Presentation Competition on 19.08.2026 and 20.08.2026 for the I B.Sc. IT and I B.Sc. CS (AI & ML) students.",
+            "Association inauguration for the Department of Information Technology on 17.08.2026.",
+            "Alumni Talk on” Impact of AI in IT Industry” for the first-year students of B.Sc. IT “A” and ‘B” & B.Sc. CS (AI&ML) on 22.07.2026 by our distinguished alumnus, Mr.S. Logesh Kumar who is working as an Automation Test Engineer in Artizent, Coimbatore.",
+            "Two Days IIC Workshop on “Latest Innovations in Mobile Computing” from 02.07.2026 to 03.07.2026 for the III B.Sc. Information Technology Students.",
+            "Extension Programme on Cyber Security Awareness for School Students, Women and Senior Citizens at Malumichampatti Village on 30.06.2026 along with 50 students and 2 faculty members.",
             "Seminar on “Latest Innovations in Cloud Computing” for III B.Sc Information Technology Students on 18.06.2026.",
             "Alumni Talk on “Modern IAM Technology: Securing Digital Identity” for III B.Sc. IT ‘C’ & ‘D’ Section on 22.06.2026 by our Alumni (2022 – 2025 passed out) Mr. R. Sivaganesh is working as a Security Analyst at EY GDS, Trivandrum.",
             "Career Counselling Programme on “Career Roadmap to Government Jobs” on 11.06.2026.",

@@ -139,10 +139,14 @@
           "items": {
             "content": [
               {
-                "title1": "Head of the Department (HOD)",
-                "title": "Dr. A. Sangilimuthu , Department of Biotechnology",
+                "title1": "Programme Coordinator",
+                "title": "Dr. A. Sangilimuthu , Programme Coordinator, Department of Life Sciences",
                 "caption": "HOD",
-                "content": "I am glad to welcome you to the Department of Biotechnology under the Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education. The Department is recognized as excellent in academic and research by Department of Science and Technology, New Delhi, India and committed to advancing education, research in frontier areas of Biotechnology, empowering young minds with scientific knowledge, research aptitude, and societal responsibility. Since joining the University in 2009, I have had the privilege of witnessing the department grow into a vibrant hub of learning, innovation, and research. Our vision is to nurture students with strong theoretical foundations and hands-on laboratory expertise, preparing them to meet global challenges in healthcare, agriculture, recombinant DNA technology, environmental biotechnology, and industrial biotechnology. As a Professor in the Department, I am proud to be part of a team of passionate and highly qualified faculty members who are deeply committed to academic excellence and research. The department’s research strength is reflected in the extensive publications in SCI/Scopus indexed journals (254 publications for the last 5 years), peer-reviewed contributions, patents, and major funded research projects supported by prestigious scientific bodies such as DBT, DST, SERB, TARE and TNSCST. The Department offers programs designed to meet the expectations of academia, industry, and research organizations. Students gain a strong research exposure through internships, industrial training, and dissertation work of publishable quality in their final semester, giving them an academic and professional advantage in pursuing careers or higher studies in India and abroad. I invite you to explore our website to learn more about the department, our faculty expertise, research focus, academic programs, achievements, and upcoming events. Thank you for your interest in the Department of Biotechnology.",
+                "content": [
+                  "I am glad to welcome you to the Department of Biotechnology under the Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education. The Department is recognized as excellent in academic and research by Department of Science and Technology, New Delhi, India and committed to advancing education, research in frontier areas of Biotechnology, empowering young minds with scientific knowledge, research aptitude, and societal responsibility.",
+                  "Since joining the University in 2009, I have had the privilege of witnessing the department grow into a vibrant hub of learning, innovation, and research. Our vision is to nurture students with strong theoretical foundations and hands-on laboratory expertise, preparing them to meet global challenges in healthcare, agriculture, recombinant DNA technology, environmental biotechnology, and industrial biotechnology. As a Professor in the Department, I am proud to be part of a team of passionate and highly qualified faculty members who are deeply committed to academic excellence and research.",
+                  " The department’s research strength is reflected in the extensive publications in SCI/Scopus indexed journals (254 publications for the last 5 years), peer-reviewed contributions, patents, and major funded research projects supported by prestigious scientific bodies such as DBT, DST, SERB, TARE and TNSCST. The Department offers programs designed to meet the expectations of academia, industry, and research organizations. Students gain a strong research exposure through internships, industrial training, and dissertation work of publishable quality in their final semester, giving them an academic and professional advantage in pursuing careers or higher studies in India and abroad. I invite you to explore our website to learn more about the department, our faculty expertise, research focus, academic programs, achievements, and upcoming events. Thank you for your interest in the Department of Biotechnology."
+                ],
                 "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
               }
             ]
@@ -214,6 +218,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/11/UG-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/btu-1.pdf"
               }
             ]
           },
@@ -254,6 +262,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/11/UG-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc_.-Biotechnology-Syllabus-2026-2027-1.pdf"
               }
             ]
           },
@@ -286,6 +298,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/11/Ph.D-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Ph.D-Syllabus-2026-2027.pdf"
               }
             ]
           }
@@ -995,6 +1011,22 @@
                     "data": [
                       {
                         "col1": { "text": "1" },
+                        "col2": { "text": "20.08.2026" },
+                        "col3": { "text": "Guest Lecture" },
+                        "col4": {
+                          "text": "Guest Lecture on “Plant Tissue Culture for Sustainable Development: Innovation, Entrepreneurship and Market Opportunities” on 20.08.2026."
+                        }
+                      },
+                      {
+                        "col1": { "text": "2" },
+                        "col2": { "text": "19.08.2026" },
+                        "col3": { "text": "Guest Lecture" },
+                        "col4": {
+                          "text": "Guest Lecture on “From Biology to Enterprise Innovation, Research, and Entrepreneurial Pathways” on 19.08.2026"
+                        }
+                      },
+                      {
+                        "col1": { "text": "3" },
                         "col2": { "text": "09-01-2019 / 11-01-2019" },
                         "col3": { "text": "Conference" },
                         "col4": {
@@ -2016,6 +2048,7 @@
         {
           "title": "Extension activities",
           "content": [
+            " Extension Activity on “Awareness Programme on Dengue Fever Control and Prevention” on 29.06.2026 at our adopted villages Arisipalayam, Coimbatore along with 56 students and 3 faculty members.",
             "“Fit India Cycling Drive” in connection with the observance of World Bicycle Day 2026 on 03.06.2026.",
             "An extension activity on “Awareness Program on plant Conservation and Tree Plantation” at Valukkuparai, Coimbatore on 23.01.2026 along with 4 Faculty Members and 24 Students to participate the programme as a part of their activity, the Department of Biotechnology and Extension Cell.",
             "“Awareness Programme on Prevention and Management of Tuberculosis” at Othakkalmandapam, Coimbatore on 04.08.2025.",
@@ -2025,6 +2058,12 @@
         {
           "title": "Others",
           "content": [
+            "Guest Lecture on “From Biology to Enterprise Innovation, Research, and Entrepreneurial Pathways” on 19.08.2026.",
+            "Guest Lecture on “Plant Tissue Culture for Sustainable Development: Innovation, Entrepreneurship and Market Opportunities” on 20.08.2026.",
+            "Alumni Guest Lecture on “Soar High: From Campus to Career- Lessons for Future Biotechnologists” on 08.08.2026 by our Alumni Ms.Jeniffer I, Alumna (B.Sc. Biotechnology, 2016-2019 Batch), Trainer of DGR (Directorate General Resettlement) program in AMHSSC, Tirupur.",
+            "Guest Lecture on Intellectual property rights (IPR) for B.Sc., & M.Sc., Biotechnology students on 06.04.2026.",
+            "Two-day hands-on-training Programme on “Clinical Laboratory Operations” on 05.02.2026 to 06.02.2026.",
+            "Skill Development Program on Sericulture with 10 hours contact period including 5 hours theory and 5 hours practical from 05.02.2026 to 06.02.2026 at Sarvodaya Sangam, Vadavalli along with one faculty Member and 62 Students.",
             "Session on “Accelerators and Incubation Opportunities for Startups” on 24.03.2026.",
             "Guest Lecture on Intellectual property rights (IPR) for B.Sc., & M.Sc., Biotechnology students on 06.04.2026.",
             "Two-day hands-on-training Programme on “Clinical Laboratory Operations” on 05.02.2026 to 06.02.2026. ",

@@ -2611,6 +2611,71 @@
 
           "multiContent": [
             {
+              "title": " Academic Year: 2026-2027",
+
+              "table": {
+                "content": [
+                  {
+                    "head": [
+                      {
+                        "id": "col1",
+                        "label": "Sl No"
+                      },
+                      {
+                        "id": "col2",
+                        "label": "Event Date"
+                      },
+                      {
+                        "id": "col3",
+                        "label": "Academic Year"
+                      },
+                      {
+                        "id": "col4",
+                        "label": "Title of the Event"
+                      },
+                      {
+                        "id": "col5",
+                        "label": "Programme"
+                      },
+                      {
+                        "id": "col6",
+                        "label": "Resource Person"
+                      },
+                      {
+                        "id": "col7",
+                        "label": "No. of Participants"
+                      }
+                    ],
+                    "data": [
+                      {
+                        "col1": {
+                          "text": "1"
+                        },
+                        "col2": {
+                          "text": "27.08.2026"
+                        },
+                        "col3": {
+                          "text": "2026-2027"
+                        },
+                        "col4": {
+                          "text": "Exploring Github Repository"
+                        },
+                        "col5": {
+                          "text": "Workshop"
+                        },
+                        "col6": {
+                          "text": " - "
+                        },
+                        "col7": {
+                          "text": " - "
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
               "title": " Academic Year: 2023-2024",
 
               "table": {
@@ -3042,6 +3107,8 @@
           "type": "content",
           "title": "Others",
           "content": [
+            "Two days Skill Development Program on “From Machines to Intelligence: How AI and Smart Sensors Are Redefining Mechanical Engineering” for B.E students from 21.08.2026 to 22.08.2026.",
+            " Five-days Faculty Development Programme on “Technology Driven Interdisciplinary Approaches to Higher Education and Research” from 29.06.2026 to 03.07.2026",
             "Guest Lecture on “Emotional Intelligence for Professional Excellence” on 06.07.2026.",
             "Guest Lecture on “Drug Discoveries: Building careers in the era of AI and Genome mining” on 22.06.2026.",
             "Three-days workshop on “Grow Green, Live Clean – Practical Paths to Sustainable Farming” from 13.03.2026 to 16.03.2026 (excluding Sunday).",
