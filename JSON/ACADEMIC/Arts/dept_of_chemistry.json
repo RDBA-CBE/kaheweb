@@ -112,7 +112,7 @@
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. A Thangamani ",
+                "title": "Dr. A Thangamani , Department of Chemistry",
                 "caption": "Professor and Head",
                 "content": "Welcome to the Department of Chemistry, KAHE!Our Department at KAHE is highly active and enthusiastic in teaching and learning Chemistry and doing research in various fields of Chemistry. We are offering Post-Graduate (M.Sc.,) and Doctoral (Ph.D.,) Degree programs in Chemistry. Our courses and research projects create a vibrant learning environment to the students and leverage their knowledge, skills, and shape themselves to excel in their higher studies/careers.Our talented faculty members are actively involved in Chemistry research with diverse applications. Publishing research papers in reputed journals and patents clearly reveal the dedication of our Department.In short, our Department is constantly working with our vision – excelling in teaching and research, and addressing challenges facing society.",
                 "src": "/images/Kahe/team-13.png"
@@ -632,7 +632,7 @@
         },
         {
           "faculty_name": "Dr. K. Saravana Mani",
-          "publications": [
+          "content": [
             "K. Mohammed Mydeen et al., Sustainable strategies for fully biobased polybenzoxazine composites from trifunctional thymol and biocarbons, ACS Sustainable Chemistry & Engineering, 2024, 12(6), 2225–2240. (Impact Factor: 7.1)",
             "M. Santhamoorthy et al., Functionalized mesoporous silica nanoparticles for selective Fe3+ sensing, Methods, 2024, 223, 26–34. (Impact Factor: 4.1)",
             "S. Anshmya et al., Coumarin hydrazone scaffold as fluorescent chemosensor for Ag+ ions, Spectrochimica Acta Part A, 2023, 303, 123215. (Impact Factor: 4.3)",
@@ -642,7 +642,7 @@
         },
         {
           "faculty_name": "Dr. G. Kalaiarasi",
-          "publications": [
+          "content": [
             "P. Dhivakar et al., Organoruthenium(II) complexes with andrographolide hydrazide derivatives, Applied Organometallic Chemistry, 2024, e7777. (Impact Factor: 3.7)",
             "S. Athithyan et al., Cobalt–nickel oxide nanocomposites for antioxidant and anticancer applications, Inorganic Chemistry Communications, 2024, 164, 112384. (Impact Factor: 4.4)",
             "P. Senthilrajkapoor et al., Terpyridine-based metal complexes and apoptosis investigation, Applied Organometallic Chemistry, 2023, 37(9), e7201. (Impact Factor: 3.7)",
@@ -652,7 +652,7 @@
         },
         {
           "faculty_name": "Dr. R. Suresh",
-          "publications": [
+          "content": [
             "N. Jayaprakash et al., Mn-doped Fe2O3 nanostructures for photocatalytic applications, Journal of the Indian Chemical Society, 2024, 101, 101208. (Impact Factor: 3.2)",
             "Shanthi Balasubramanian et al., Waste toner-derived porous iron oxide pigments, Environmental Research, 2023, 216, 114695. (Impact Factor: 7.7)",
             "R. Suresh et al., CuO/g-C3N4 nanolayer composites for catalytic degradation, Chemosphere, 2023, 315, 137711. (Impact Factor: 8.1)",
@@ -662,7 +662,7 @@
         },
         {
           "faculty_name": "Dr. D. Manoj",
-          "publications": [
+          "content": [
             "D. Manoj et al., Ionic liquid functionalized graphene for biosensing, Biosensors and Bioelectronics, 2018, 103, 104–112. (Impact Factor: 10.7)",
             "Q. Wang et al., Fe(II)-MOF-74 nanoarrays for water oxidation, Chemical Communications, 2019, 55, 11307–11310. (Impact Factor: 4.3)",
             "H. Yuan et al., VS2@VC@N-doped carbon Pd nanostructures for sensing, ACS Applied Materials & Interfaces, 2020, 12, 15507–15516. (Impact Factor: 8.3)",
@@ -672,7 +672,7 @@
         },
         {
           "faculty_name": "Dr. Manikandan Ayyar",
-          "publications": [
+          "content": [
             "S. Saranya et al., Ni–Mn bimetallic selenide electrode for supercapacitors, Sustainable Energy Technologies and Assessments, 2023, 59, 103376. (Impact Factor: 7.1)",
             "M. A. Almessiere et al., Hard/soft ferrite nanocomposites microwave properties, Materials Today Nano, 2022, 18, 100186. (Impact Factor: 8.2)",
             "F. Hussain et al., Microalgae-based wastewater treatment review, Renewable & Sustainable Energy Reviews, 2021, 137, 110603. (Impact Factor: 16.3)",
@@ -682,7 +682,7 @@
         },
         {
           "faculty_name": "Dr. T. Bavani",
-          "publications": [
+          "content": [
             "T. Bavani et al., NiMoO4/Bi2O2CO3 photocatalytic memory effect, Optical Materials, 2024, 156, 115992. (Impact Factor: 3.8)",
             "M. Settu et al., S-doped FeWO4 hybrid for electro-oxidation, Materials Science & Engineering B, 2024, 309, 117677. (Impact Factor: 3.9)",
             "T. Bavani et al., WS2/BiOI S-scheme heterojunction photocatalyst, ChemPhotoChem, 2023, 7(8), e202300024. (Impact Factor: 3.0)",
@@ -692,7 +692,7 @@
         },
         {
           "faculty_name": "Dr. K. Radhakrishnan",
-          "publications": [
+          "content": [
             "K. Radhakrishnan & P. S. Kumar, ssDNA structural switching biosensor for Pb2+ detection, Chemosphere, 2022, 287, 132163. (Impact Factor: 8.1)",
             "K. Radhakrishnan et al., Review on pyrolysis of waste plastics to fuels, Fuel, 2023, 337, 126890. (Impact Factor: 6.7)",
             "A. Ravikumar et al., MoS2 nanosheets for arsenic detection, Applied Surface Science, 2018, 449, 31–38. (Impact Factor: 6.3)",
@@ -802,6 +802,12 @@
             "Seminar on “Recent Trends in Nanoscience and Technology” for M.SC., Chemistry students and Ph.D. Research Scholars on 30.01.2026",
             "Seminar on “Exploration of Entrepreneurship in Chemical Sciences” for M.SC., Chemistry students on 23.01.2026.",
             "Seminar on “Research Methodology in Chemistry “ for M.SC.,Chemistry students  on 22.01.2026. "
+          ]
+        },
+        {
+          "title": "Extension Activity",
+          "content": [
+            "Extension Activity on “Awareness about the importance of testing of drinking water for its quality” at Malumichampatti on 28.03.2026."
           ]
         }
       ]

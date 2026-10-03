@@ -89,7 +89,11 @@
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
-            "items": ["M.E. Structural Engineering (Strength: 6)", "M.E. Water Resources and Environmental Engineering – FT", "M.E. Water Resources and Environmental Engineering – PT"],
+            "items": [
+              "M.E. Structural Engineering (Strength: 6)",
+              "M.E. Water Resources and Environmental Engineering – FT",
+              "M.E. Water Resources and Environmental Engineering – PT"
+            ],
             "type": "programme"
           },
           {
@@ -374,7 +378,7 @@
           "qualification": "M.E.",
           "designation": "Assistant Professor",
           "email": "karolina.babu@kahedu.edu.in",
-          
+
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
@@ -486,11 +490,11 @@
           "label": "Publications"
         }
       ],
-      "title": "Best Five Papers Faculty wise:",
+      
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
         {
-          "faculty_name": "",
+          "faculty_name": "Best Five Papers Faculty wise:",
           "content": [
             "Vignesh, M. (2024). Reinventing concrete: Exploring strength and durability with Portland slag cement. Revista Materia, 27(3).",
             "Balasundaram, N. (2024). Enhancing concrete performance with e-plastic waste and fly ash: A sustainable approach. Revista Materia, 27(4).",
@@ -529,6 +533,8 @@
         {
           "title": "Guest Lecture",
           "content": [
+            "World Environment Day on 05.06.2026 organizing a Guest Lecture and Poster Presentation on “Lifestyle on Environment” for our KAHE students.",
+            "Guest Lecture on “Digital Twin Integration with BIM” on 18.03.2026.",
             "Guest Lecture on “Advanced materials in Structural Engineering and its Applications” on 24.09.2025.",
             "M. Sumesh, Assistant Professor, Department of Civil Engineering, KAHE – Delivered Lecture Series (Invited Talk) on “Microstructure Characteristics of Cement and Concrete Composites” for PhD students in the Faculty of Engineering, University of Malaya, Malaysia from 13th Nov to 23rd Nov, 2020.",
             "Guest lecture on Estimating the quantity of RCC Structures by K.Mohandas, HoD & Professor, Department of Civil Engineering, Ashoka Institute of Engineering and Technology, Hyderabad on 30.09.2020",
@@ -554,6 +560,7 @@
         {
           "title": "Webinar / Career Guidance / Workshops / Hands on Training Organized",
           "content": [
+            " Career Guidance Program on “Career Opportunities in Abroad” in Collaboration with SPM Study Abroad, Madurai on 25.03.2026",
             "Career counselling on “Career Opportunities with Government Banks, Central Government & Railways for Engineers” on 26.11.2025.",
             "Career Counselling Program on “Building Your Future: Career Pathways for Aspiring Civil Engineers” for Second and Pre-Final year Students on 07.08.2025",
             "Career Counselling Program on “Building Your Future: Career Pathways for Aspiring Civil Engineers” for Second and Pre-Final year Students on 07.08.2025.",
@@ -603,6 +610,8 @@
         {
           "title": "Others",
           "content": [
+            "Mr.T.Balamurugesan, Assistant Professor to attend the two-day ACRL Training Programme on “Advanced Concrete Practices” on 17.04.2026 to 18.04.2026 at PSG College of Technology, Coimbatore.",
+            "Alumni Talk on “Transforming Civil Engineering Challenges into Digital Solutions” for II and III-year B.E. Civil Engineering students on 06.04.2026 in Online mode by our Alumni student Ms. D. Madhu Mithra, M.E. Structural Engineering (2023 – 2025 batch)",
             "Dr.V.Johnpaul,Assistant Professor, Department of Civil Engineering to attend the Three -day Advanced Course on “Recent Advances in Concrete Technology & Durability of Concrete Structures from 21.01.2026 to 23.01.2026 at Chennai.",
             "Three Days Skill Development Program on “Plumbing & Drafting” from 03.12.2025 to 05.12.2025",
             "Five-day Faculty Development Program on “Recent Advances and Sustainable Innovations in Civil Engineering” from 24.11.2025 to 28.11.2025.",

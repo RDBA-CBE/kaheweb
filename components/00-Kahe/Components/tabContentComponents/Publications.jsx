@@ -48,7 +48,7 @@ export default function Publications({publicationsContent}) {
               >
                 <span className="faculty-ti">{item.faculty_name}</span>
                 <span className="research-acc-icon">
-                  <i class="feather-chevron-down"></i>
+                  <i className="feather-chevron-down"></i>
                 </span>
               </button>
 

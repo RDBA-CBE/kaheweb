@@ -122,7 +122,7 @@ const Sidebar2 = ({ subMenu }) => {
   const normalize = (path = "") => path.replace(/\/+$/, "");
   const currentPath = normalize(pathname);
 
-  const isActive = (link = "") => currentPath === normalize(`/kahe${link}`);
+  const isActive = (link = "") => currentPath === normalize(`${link}`);
 
   const toggleAccordion = (index) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -209,7 +209,7 @@ const Sidebar2 = ({ subMenu }) => {
                           }`}
                         >
                           <Link
-                            href={`/kahe${item.link}`}
+                            href={`${item.link}`}
                             onClick={() => setSidebar(false)}
                           >
                             {item.category}
@@ -261,7 +261,7 @@ const Sidebar2 = ({ subMenu }) => {
                                       }`}
                                     >
                                       <Link
-                                        href={`/kahe${sub.link}`}
+                                        href={`${sub.link}`}
                                         onClick={() => setSidebar(false)}
                                       >
                                         {sub.name}
@@ -290,7 +290,7 @@ const Sidebar2 = ({ subMenu }) => {
                                               }`}
                                             >
                                               <Link
-                                                href={`/kahe${child.link}`}
+                                                href={`${child.link}`}
                                                 onClick={() =>
                                                   setSidebar(false)
                                                 }

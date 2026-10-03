@@ -25,7 +25,10 @@
       "id": "publications",
       "label": "Publications"
     },
-
+    {
+      "id": "journals",
+      "label": "Journals"
+    },
     {
       "id": "events",
       "label": "Events"
@@ -40,12 +43,6 @@
           "subTitle": "Overview",
           "contents": "The Department Biotechnology was established in 2001 at Karpagam Arts and Science College then the KASC promoted in 2009 as Karpagam Academy of Higher Education (KAHE) (Deemed to be University). The Department of Biotechnology offering 4 year B.Sc., Biotechnology programmes, 2 year M.Sc., Biotechnology programme, and Ph.D. in Biotechnology programme. The Department of Biotechnology at KAHE is a Centre for excellence in research with excellent faculty members. The department mainly concentrating research on Natural Products, Phytotherapeutics, Functional Foods, Nano Biotechnology, Plant Molecular Biology, Environmental Toxicology, Cancer Biology and Bioinformatics. Also the department established a Centre of excellence for Natural Products and Functional Foods and Bioinformatics. The progress of the department is consistent over the years and received a research grants Rs. 2.01 crores from DBT, DST, SERB and TNSCST. During the last 10 years, the department has made all round progress and is on par with the well-established departments of the KAHE. It is commendable to mention that the department is recognized by DST and recipient of Rs. 44.80 Lakhs from the DST-FIST, Govt. of India for the infrastructure improvement of the development. Through these research grants our faculties have published more than 254 research articles during last five years. At present the department holds 4 Indian patents. The Department holds two Centre of excellence Centre for Natural Products and Functional Foods and Centre for Bioinformatics with highly sophisticated instruments such as Ultra-High Performance Liquid Chromatography, Atomic Absorption Spectrophotometer, 2D Gel Electrophoresis, Particle Bombardment (Gene Gun), Florescence Microscope, Fourier transform infrared Spectroscopy, High Performance Liquid Chromatography and Gas Chromatography.",
           "image": [
-            {
-              "src": "/images/Kahe/academics/arts-and-science/biotechnology/studentprogrammes.png"
-            },
-            {
-              "src": "/images/Kahe/academics/arts-and-science/biotechnology/biotechnology-overview.png"
-            },
             {
               "src": "/images/Kahe/academics/arts-and-science/biotechnology/studentprogrammes.png"
             }
@@ -143,7 +140,7 @@
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. A. Sangilimuthu",
+                "title": "Dr. A. Sangilimuthu , Department of Biotechnology",
                 "caption": "HOD",
                 "content": "I am glad to welcome you to the Department of Biotechnology under the Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education. The Department is recognized as excellent in academic and research by Department of Science and Technology, New Delhi, India and committed to advancing education, research in frontier areas of Biotechnology, empowering young minds with scientific knowledge, research aptitude, and societal responsibility. Since joining the University in 2009, I have had the privilege of witnessing the department grow into a vibrant hub of learning, innovation, and research. Our vision is to nurture students with strong theoretical foundations and hands-on laboratory expertise, preparing them to meet global challenges in healthcare, agriculture, recombinant DNA technology, environmental biotechnology, and industrial biotechnology. As a Professor in the Department, I am proud to be part of a team of passionate and highly qualified faculty members who are deeply committed to academic excellence and research. The department’s research strength is reflected in the extensive publications in SCI/Scopus indexed journals (254 publications for the last 5 years), peer-reviewed contributions, patents, and major funded research projects supported by prestigious scientific bodies such as DBT, DST, SERB, TARE and TNSCST. The Department offers programs designed to meet the expectations of academia, industry, and research organizations. Students gain a strong research exposure through internships, industrial training, and dissertation work of publishable quality in their final semester, giving them an academic and professional advantage in pursuing careers or higher studies in India and abroad. I invite you to explore our website to learn more about the department, our faculty expertise, research focus, academic programs, achievements, and upcoming events. Thank you for your interest in the Department of Biotechnology.",
                 "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
@@ -540,7 +537,6 @@
             "Fluorescence microscope",
             "Phase contrast microscope",
             "Deep Freezers",
-
             "PCR",
             "Real Time PCR",
             "ELISA",
@@ -591,34 +587,83 @@
           ],
           "images": [
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-3-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-3.png",
               "alt": "Karpagam Academy of Higher Education | information technology colleges in coimbatore"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-2-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-2.png",
               "alt": "Karpagam Academy of Higher Education | be cyber security colleges in tamilnadu"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-1-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/SCIENCE-ACADEMIES-14-1.png",
               "alt": "Karpagam Academy of Higher Education | b.tech artificial intelligence and data science colleges in tamilnadu"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBHW14-1-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBHW14-1.png",
               "alt": "Karpagam Academy of Higher Education | artificial intelligence colleges in tamilnadu"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBHW14-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBHW14.png",
               "alt": "Karpagam Academy of Higher Education | best mba colleges in coimbatore under tancet"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBBE-14_2-150x150.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/NCBBE-14_2.png",
               "alt": "Karpagam Academy of Higher Education | best mca colleges in tamilnadu,India"
             }
           ]
         }
       ]
     },
+    {
+      "tab": "students",
+      "title": "Research Laboratory",
+      "content": [
+        {
+          "data1": {
+            "type": "vision",
+            "subTitle": "Advanced research facility available in the Department",
+            "src": "/images/Kahe/icons/academics/computer-science/student-achievement/1.svg",
 
+            "content": [
+              "UG & PG Biotechnology labs",
+              "Animal Cell culture facility",
+              "Plant tissue Culture Facility",
+              "Animal House Facility",
+              "Centre for Bioinformatics",
+              "Centre for Natural Products and Functional Foods"
+            ]
+          }
+        },
+        {
+          "data1": {
+            "type": "vision",
+            "subTitle": "Research Impact",
+            "src": "/images/Kahe/icons/academics/computer-science/student-achievement/2.svg",
+
+            "content": [
+              "Our faculty members have an excellent publication record in reputed high-impact journals, driving innovations across multiple frontier areas of biotechnology. Their research expertise spans pharmaceutical biotechnology, nanotechnology, cancer biology, materials science and biomedical applications. The department also nurtures a strong culture of collaborative research through active partnerships with leading international universities and research institutions. These collaborations promote multidisciplinary innovation, enhance global knowledge exchange and provide opportunities for joint publications, funded projects and student research training."
+            ]
+          }
+        },
+        {
+          "data1": {
+            "type": "vision",
+            "subTitle": "Laboratory Facilities <br><b>(Advanced Equipment)</b>",
+            "src": "/images/Kahe/icons/academics/computer-science/student-achievement/3.svg",
+            "content": [
+              "Ultra-High Performance Liquid Chromatography",
+              "Atomic Absorption Spectrophotometer",
+              "2D Gel Electrophoresis",
+              "Particle Bombardment (Gene Gun)",
+              "Florescence Microscope",
+              "Fourier transform infrared Spectroscopy",
+              "High Performance Liquid Chromatography",
+              "Gas Chromatography"
+            ]
+          }
+        }
+      ]
+    },
     {
       "tab": "Publications",
       "slug": "department-of-biotechnology",
@@ -794,6 +839,114 @@
       ]
     },
     {
+      "tab": "journals",
+      "slug": "department-of-biotechnology",
+
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Biotechnology",
+          "href": "/academics/arts-science-and-humanities/department-of-biotechnology"
+        },
+        {
+          "label": "Journals"
+        }
+      ],
+      "tableContent": [
+        {
+          "subTitle": "Highlighted Journals that published our findings",
+          "content": [
+            {
+              "head": [
+                {
+                  "id": "col1",
+                  "label": "Journal Name"
+                },
+                {
+                  "id": "col2",
+                  "label": "Impact Factor (IF)"
+                }
+              ],
+              "data": [
+                {
+                  "col1": { "text": "Earth Systems Science Data" },
+                  "col2": { "text": "11.6" }
+                },
+                {
+                  "col1": {
+                    "text": "International Journal of Biological Macromolecules "
+                  },
+                  "col2": { "text": "8.5" }
+                },
+                {
+                  "col1": { "text": "Chemosphere" },
+                  "col2": { "text": "8.1" }
+                },
+                {
+                  "col1": {
+                    "text": "Journal of Biomolecular Structure & Dynamics"
+                  },
+                  "col2": { "text": "5.2" }
+                },
+                {
+                  "col1": {
+                    "text": "Journal of Drug Delivery Science and Technology"
+                  },
+                  "col2": { "text": "4.9" }
+                },
+                {
+                  "col1": { "text": "Bioresource Technology" },
+                  "col2": { "text": "9.0" }
+                },
+                {
+                  "col1": {
+                    "text": "International Journal of Molecular Sciences"
+                  },
+                  "col2": { "text": "4.9" }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": {
+        "images": [
+          {
+            "id": 1,
+            "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/journals-1.png",
+            "alt": "journals-1"
+          },
+          {
+            "id": 1,
+            "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/journals-2.png",
+            "alt": "journals-2"
+          },
+          {
+            "id": 1,
+            "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/journals-3.png",
+            "alt": "journals-3"
+          },
+          {
+            "id": 1,
+            "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/journals-4.png",
+            "alt": "journals-4"
+          },
+          {
+            "id": 1,
+            "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/journals-5.png",
+            "alt": "journals-5"
+          }
+        ]
+      }
+    },
+    {
       "tab": "Events",
       "slug": "department-of-biotechnology",
       "breadcrumbItems": [
@@ -822,7 +975,7 @@
                 "images": [
                   {
                     "id": 1,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-1.jpg",
+                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/events-biotech.jpg",
                     "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
                   }
                 ]
@@ -1863,6 +2016,8 @@
         {
           "title": "Extension activities",
           "content": [
+            "“Fit India Cycling Drive” in connection with the observance of World Bicycle Day 2026 on 03.06.2026.",
+            "An extension activity on “Awareness Program on plant Conservation and Tree Plantation” at Valukkuparai, Coimbatore on 23.01.2026 along with 4 Faculty Members and 24 Students to participate the programme as a part of their activity, the Department of Biotechnology and Extension Cell.",
             "“Awareness Programme on Prevention and Management of Tuberculosis” at Othakkalmandapam, Coimbatore on 04.08.2025.",
             "AIDS Awareness Programme for young peoples on December 01, 2020"
           ]
@@ -1870,10 +2025,12 @@
         {
           "title": "Others",
           "content": [
+            "Session on “Accelerators and Incubation Opportunities for Startups” on 24.03.2026.",
+            "Guest Lecture on Intellectual property rights (IPR) for B.Sc., & M.Sc., Biotechnology students on 06.04.2026.",
             "Two-day hands-on-training Programme on “Clinical Laboratory Operations” on 05.02.2026 to 06.02.2026. ",
             "Skill Development Program on Sericulture with 10 hours contact period including 5 hours theory and 5 hours practical from 05.02.2026 to 06.02.2026 at Sarvodaya Sangam, Vadavalli along with one faculty Member and 62 Students.",
-            "Technical Fest “Xenviron-2026” on 05.02.2026.",
-            "One-day Guest Lecture on Advanced Biotechnological Techniques in Clinical Applications as MOU activity for B.Sc &amp; M.SC students on 23.01.2026.",
+            "Technical Fest “Xenviron-2026” on 05.02.2026.",
+            "One-day Guest Lecture on Advanced Biotechnological Techniques in Clinical Applications as MOU activity for B.Sc &amp; M.SC students on 23.01.2026.",
             "One-day Orientation Program on “Opportunities in Biotechnology” as skill development program to our B.Sc., and M.Sc., Biotechnology students on 22.01.2026.",
             "One Day hands on training on “Exploring the Science of Separation: Gas Chromatography with Live Demonstration” on 25.09.2025.",
             "One Day Hands on training on “Exploring Heavy Metal Analysis through Atomic Absorption Spectroscopy” on 17.09.2025",

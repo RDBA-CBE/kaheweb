@@ -16,6 +16,29 @@
           },
           {
             "id": "col2",
+            "label": "ESE FEE CIRCULAR FOR FADP – JUNE 2026"
+          }
+        ],
+        "data": [
+          {
+            "col1": { "text": "1" },
+            "col2": {
+              "text": "ARCH , B.DES , M.PLAN UG and PG",
+              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/04/FADPARCH-B.DES-M.PLAN-UG-PG-ESE-FEE-CIRCULAR-JUNE-2026.pdf",
+              "img_icon": "/images/Kahe/Innerpages/file.png",
+              "target": "__blank"
+            }
+          }
+        ]
+      },
+      {
+        "head": [
+          {
+            "id": "col1",
+            "label": "S. No."
+          },
+          {
+            "id": "col2",
             "label": "ESE FEE CIRCULAR APRIL 2026"
           }
         ],
@@ -591,22 +614,22 @@
       {
         "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
         "title": "Exam Notification",
-        "url": "/kahe/examinations/exam-notification"
+        "url": "/examinations/exam-notification"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/forms.svg",
         "title": "Forms",
-        "url": "/kahe/examinations/forms"
+        "url": "/examinations/forms"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
         "title": "CIA",
-        "url": "/kahe/examinations/cia-test"
+        "url": "/examinations/cia-test"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/ese.svg",
         "title": "ESE",
-        "url": "/kahe/examinations/ese-test"
+        "url": "/examinations/ese-test"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/results.svg",

@@ -14,27 +14,27 @@
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Board of Trustees",
-          "url": "/kahe/administration/board-of-trustees/"
+          "url": "/administration/board-of-trustees/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Chancellor",
-          "url": "/kahe/administration/chancellor/"
+          "url": "/administration/chancellor/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Vice Chancellor",
-          "url": "/kahe/administration/vice-chancellor/"
+          "url": "/administration/vice-chancellor/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Registrar",
-          "url": "/kahe/administration/kahe-registrar/"
+          "url": "/administration/kahe-registrar/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "COE",
-          "url": "/kahe/administration/controller-of-examinations/"
+          "url": "/administration/controller-of-examinations/"
         }
       ]
     }
@@ -54,25 +54,25 @@
         "title": "Dr. R. Vasanthakumar",
         "caption": "President",
         "src": "/images/Kahe/team-13.png",
-        "url": "/kahe/administration/board-of-trustees/president/"
+        "url": "/administration/board-of-trustees/president/"
       },
       {
         "title": "Er. K. Murugaiah",
         "caption": "CEO",
         "src": "/images/Kahe/team-13.png",
-        "url": "/kahe/administration/board-of-trustees/ceo/"
+        "url": "/administration/board-of-trustees/ceo/"
       },
       {
         "title": "Shrimathi V. Damayanthi",
         "caption": "Trustee",
         "src": "/images/Kahe/Innerpages/user-placeholder.png",
-        "url": "/kahe/administration/board-of-trustees/trustee/"
+        "url": "/administration/board-of-trustees/trustee/"
       },
       {
         "title": "Shri V. Karthick",
         "caption": "Trustee",
         "src": "/images/Kahe/Innerpages/user-placeholder.png",
-        "url": "/kahe/administration/board-of-trustees/trustee/"
+        "url": "/administration/board-of-trustees/trustee/"
       }
     ]
   },
@@ -204,7 +204,7 @@
         "url1": "https://kahedu.edu.in/academics/arts-science-and-humanities/",
         "title2": "Dean :",
         "content2": "Arts, Science, Commerce and Management",
-        "url2": "/kahe/academics/arts-science-and-humanities"
+        "url2": "/academics/arts-science-and-humanities"
       },
 
       {
@@ -214,7 +214,7 @@
         "url1": "https://kahedu.edu.in/academics/engineering/",
         "title2": "Dean :",
         "content2": "Engineering",
-        "url2": "/kahe/academics/engineering"
+        "url2": "/academics/engineering"
       },
 
       {
@@ -224,7 +224,7 @@
         "url1": "https://kahedu.edu.in/academics/engineering/",
         "title2": "Dean :",
         "content2": "Architecture, Designing and Planning",
-        "url2": "/kahe/academics/architecture"
+        "url2": "/academics/architecture"
       },
 
       {
@@ -234,7 +234,7 @@
         "url1": "https://kahedu.edu.in/academics/engineering/",
         "title2": "Dean :",
         "content2": "Pharmacy",
-        "url2": "/kahe/academics/pharmacy"
+        "url2": "/academics/pharmacy"
       },
 
       {
@@ -244,7 +244,7 @@
         "url1": "",
         "title2": "Dean :",
         "content2": "Linguistics",
-        "url2": "/kahe/dean-linguistics"
+        "url2": "/dean-linguistics"
       },
 
       {
@@ -254,7 +254,7 @@
         "url1": "",
         "title2": "Dean :",
         "content2": "R&D and Industry Relations",
-        "url2": "/kahe/dean-rd-and-industry-relations"
+        "url2": "/dean-rd-and-industry-relations"
       }
     ]
   },

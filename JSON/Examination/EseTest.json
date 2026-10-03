@@ -840,7 +840,7 @@
             },
             "col2": {
               "text": " Archives",
-              "url": "/kahe/examinations/ese-archives"
+              "url": "/examinations/ese-archives"
             }
           }
         ]
@@ -859,19 +859,19 @@
     "content": [
       {
         "title": "Exam Notification",
-        "url": "/kahe/examinations/exam-notification"
+        "url": "/examinations/exam-notification"
       },
       {
         "title": "Forms",
-        "url": "/kahe/examinations/forms"
+        "url": "/examinations/forms"
       },
       {
         "title": "CIA",
-        "url": "/kahe/examinations/cia-test"
+        "url": "/examinations/cia-test"
       },
       {
         "title": "ESE",
-        "url": "/kahe/examinations/ese-test"
+        "url": "/examinations/ese-test"
       },
       {
         "title": "Results",
