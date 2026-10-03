@@ -11,10 +11,10 @@ export const overview = {
     'NIRF Innovation Ranking: Our institution is ranked as Four-star by the Ministry of Education, Government of India.',
     'ISO 9001:2015 Certified (Quality Management System).',
     'ISO 14001:2015 Certified (Environment Management System).',
-    'Arts, Science, Commerce, and Performing Arts programmes approved by UGC.',
-    'Architecture programmes approved by the Council of Architecture.',
-    'Pharmacy programmes approved by the Pharmacy Council of India.',
-    'Engineering, Design, Planning, BCA, BBA, MCA & MBA programmes approved by AICTE.',
+    'Arts, Science, Commerce, and Performing Arts  approved by UGC.',
+    'Architecture  approved by the Council of Architecture.',
+    'Pharmacy  approved by the Pharmacy Council of India.',
+    'Engineering, Design, Planning, BCA, BBA, MCA & MBA  approved by AICTE.',
     'DSIR-recognized Research Institution (SIRO).',
     'MHRD-approved Institution Innovation Council (IIC).',
     'CPCSEA (Government of India) approved Animal House.',
@@ -85,6 +85,10 @@ export const subMenu = {
         {
           name: 'Department of Computer Technology',
           link: '/academics/arts-science-and-humanities/department-of-computer-technology/',
+        },
+        {
+          name: 'Department of Information Technology',
+          link: '/academics/arts-science-and-humanities/department-of-information-technology',
         },
         {
           name: 'Department of Commerce',
@@ -404,15 +408,15 @@ export const Admissions = {
           link: '/admissions/admission-details/how-to-apply/',
         },
         {
-          name: 'Under Graduate Programmes',
+          name: 'Under Graduate ',
           link: '/admissions/admission-details/ug-programs/',
         },
         {
-          name: 'Post Graduate Programmes',
+          name: 'Post Graduate ',
           link: '/admissions/admission-details/pg-programs/',
         },
         {
-          name: 'Research Programmes',
+          name: 'Research ',
           link: '/admissions/admission-details/research-programs/',
         },
       ],

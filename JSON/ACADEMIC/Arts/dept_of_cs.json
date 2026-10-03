@@ -135,12 +135,26 @@
           ]
         },
         {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari, Computer Science Stream",
+                "caption": "Professor & Programme Coordinator",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "/images/Kahe/team-13.png"
+              }
+            ]
+          }
+        },
+        {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr.S.Mythili",
+                "title": "Dr.S.Mythili , Department of Computer Science",
                 "caption": "Professor and Head",
                 "content": "Computer Science Department is supported by a dedicated team of expert faculty and equipped with state-of-the-art labs and Well-structured classrooms that create an engaging learning environment. We offer a well-structured curriculum that blends theory with practical skills, supported by real-time problem-solving, industry-based projects, and extensive internship opportunities.With strong placement training, international exposure, and start-up support through KIIC, we are committed to preparing our students to excel in leading industries and to innovate with confidence.We continuously adopt innovative ICT-enabled teaching methods to ensure that students stay updated with the latest technological developments. This approach not only enhances their academic understanding but also builds their ability to adapt to the fast-evolving digital world.Our department strongly believes in holistic development. Along with academic excellence, we encourage students to participate in technical events, research activities, and professional clubs that help them build leadership qualities, communication skills, and a spirit of teamwork. We aim to produce graduates who are not only skilled professionals but also responsible contributors to society.",
                 "src": "/images/Kahe/team-13.png"
@@ -226,6 +240,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Final-B.Sc-CS-SYLLABUS-2025-2028.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/B.Sc_.-CS-Syllabus-1.pdf"
               }
             ]
           },
@@ -258,6 +276,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/FINAL-M.Sc-CS-2025-2027.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc-CS-Syllabus-1.pdf"
               }
             ]
           },
@@ -290,6 +312,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/FINAL-Ph.D-CS-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Ph.D-CS-Syllabus-1.pdf"
               }
             ]
           }
@@ -548,27 +574,27 @@
 
           "images": [
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/old-lab-faculty-civil-150x150.jpg",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/old-lab-faculty-civil.jpg",
               "alt": "Lab facilities - Best Civil Engineering College in Coimbatore",
               "title": "old lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-150x150.jpg",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering.jpg",
               "alt": "Civil Engineering Department - Best college for Civil Engineering",
               "title": "e block lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-1-150x150.jpg",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-1.jpg",
               "alt": "Civil Engineering students - Top Civil Engineering college in India",
               "title": "s block lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-2-150x150.jpg",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-2.jpg",
               "alt": "Civil Engineering - Best Civil Engineering college in Coimbatore",
               "title": "A2 lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-3-150x150.jpg",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/e-lab-faculty-civul-engineering-3.jpg",
               "alt": "Lab for students - Best college for Civil Engineering",
               "title": "MBA lab"
             }
@@ -1166,7 +1192,7 @@
               "title": "BOOK PUBLISHED",
 
               "contentList": [
-                "1.K.Kathirvel and R.sasikala “Fundamentals of Wireless sensor Networks” First Edition , October-2023,LuLu Publisher ,ISBN :978-1-312-05870-5. BOOK CHAPTER"
+                "K.Kathirvel and R.sasikala “Fundamentals of Wireless sensor Networks” First Edition , October-2023,LuLu Publisher ,ISBN :978-1-312-05870-5."
               ]
             },
             {
@@ -1393,8 +1419,13 @@
           "title": "Events",
           "multiContent": [
             {
-              "title": "Conference",
+              "title": "",
               "contentList": [
+                "Hands-on-Training Programme on “Design Thinking Using Adobe Illustrator” for I UG and I PG students on 18.09.2026.",
+                "Extension Activity on “Environmental Protection and Waste Management at Arisipalayam on 03.09.2026 along with 73 students and 2 faculty members.",
+                "Seminar on “Phases of Penetration Testing in Cyber Security” for the II B.Sc. Computer Science students on 25.08.2026.",
+                "Seminar on “Pathway to Success: UPSC, TNPSC & Banking Careers Program” for the students of II B.Sc. Computer Science students on 11.06.2026.",
+                "One-day Seminar on “Emerging Trends in Operating Systems” on 09.06.2026.",
                 "Seminar “Hardware-Assisted Virtualization Technologies in OS” on 17-06.2025",
                 "Two-Day Hands-on Training Session on “Creating and Identifying Phishing Attacks using Go Phish” on 26-06-2025 and 27-06-2025",
                 "Three-Day Bootcamp – “Bootcamp Blitz 2025: Design, Code & Conquer” on 15-07-2025 to 17-07-2025",
@@ -1465,6 +1496,8 @@
         {
           "title": "National & State Level Workshop",
           "content": [
+            "Two-day Workshop on Innovation, Prototype Validation, Value Proposition Fit and Business Fit for the II B.Sc. and II M.Sc. Computer Science students from 09.07.2026 to 10.07.2026.",
+            "Two-day “Workshop on Creative Web Design and Modern Content Management” for the II B.Sc. Computer Science students from 16.06.2026 to 17.06.2026.",
             "One day National Workshop on “cloud literacy Day” For students on  October 16, 2019.",
             "Two day state level workshop on “Computer Training for Mobile Applications and Tools” for School Headmasters and Teachers from May 29, 2017 to May 30, 2017.",
             "State level workshop on “Internet of Things (IoT)” Programme for School Headmasters and Teachers on April 15, 2017.",
@@ -1532,14 +1565,23 @@
         {
           "title": "Others",
           "content": [
+            "Workshop on “AI-Driven Network Detection and Response (NDR) & User and Entity Behavior Analytics (UEBA) on 21.08.2026 and 22.08.2026 for the II B.Sc Computer Science students.",            "One-day Seminar on “Emerging Technologies and Innovations in Web Application Development” for the I B.Sc. Computer Science students on 18.08.2026.",
+            "Extension activity on “Digital Literacy Awareness Programme” in Nachipalayam, Coimbatore on 18.08.2026 along with 70 students and 2 faculty members.",
+            "Technical Symposium on “TECHNOBUZZ” on 09.09.2026 (Intra Collegiate Level).",
+            "One-day Seminar on “Emerging Technologies and Innovations in Web Application Development” for the I B.Sc. Computer Science students on 18.08.2026.",
+            "Coding Contest using Vibe Coding on 30.06.2026.",
+            "Alumni Talk on “Career Path for Cloud Engineer” on 12.06.2026 by our Alumni Ms.M. Anuruthi, (2020–2023 batch), Cloud Engineer, LTM, Coimbatore.",
+            "Extension Programme on “Awareness Program on E-Governance and Digital payments” on 02.04.2026 at Othakalmandapam along with 35 students and two faculty members.",
+            "Extension Programme on “Online Scam Awareness Program” on 12.03.2026 at Nalluthukuli along with 35 students and two faculty members.",
             "Coding Contest using Google AI Studio on 17.03.2026.",
             "AI Techno Fest on 06.03.2026. The three competitions: AI Arts Generations, AI Resume and Portfolio Build and AI Quiz Contest.",
             "Hands-on-Training Programme on “Network Security with Wireshark on Kali Linux” for II B.Sc students on 05.03.2026.",
             "Workshop on “3D- MODELING USING BLENDER” on 24.02.2026 at the Inter-Collegiate Level.",
             "Inauguration of CSI Student Chapter on 11.02.2026 at 10.00 A.M.",
-            "Alumni Talk on “Career Path in Digital Era” by our Alumni (2020 – 2023 batch) Mr. Prasanth Ragupathy, HR Associate and Digital Transformation, GEP Worldwide, Coimbatore on 06.02.2026.",
+            "Orientation Programme with the objective of creating awareness about TANSET and other competitive examinations on 11.02.2026 for the III BBA students.",
+            "Alumni Talk on “Career Path in Digital Era” by our Alumni (2020 – 2023 batch) Mr. Prasanth Ragupathy, HR Associate and Digital Transformation, GEP Worldwide, Coimbatore on 06.02.2026.",
             "Three-Day Program on “Emerging Challenges in Data Science and Analytics: From Data to Decisions” from 28.01.2026 to 30.01.2026.",
-            "Two-day Workshop on “Getting Started with Java: A Hands-On Workshop” on 05.01.2026 and 06.01.2026.",
+            "Two-day Workshop on “Getting Started with Java: A Hands-On Workshop” on 05.01.2026 and 06.01.2026.",
             "Seminar on “Aptitude for Future Opportunities Program” for III B.Sc CS students on 23.12.2025.",
             "Alumni Talk on “Roadmap to IT success: Placement, Learning and Corporate Life” by our Alumni student Ms. NITYASREE KRISHNASAMY, Business Analyst, Amadeus Software Labs, Bengaluru on 22.12.2025.",
             "Inauguration of “Code Hub Club” and organize a Poster Presentation competition for the students through the club on “Creativity and Technical Presentation Skills” on 22.12.2025.",
@@ -1596,11 +1638,6 @@
       ],
 
       "images": [
-        {
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Exibition.jpg",
-          "alt": "Exibition",
-          "title": "Exhibition"
-        },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/1-1024x517.jpg",
           "alt": "1",
@@ -2234,7 +2271,6 @@
           "alt": "126",
           "title": "126"
         },
-
 
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/127-1024x682.jpeg",

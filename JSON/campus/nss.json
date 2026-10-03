@@ -1320,21 +1320,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0007-1024x518.jpg",
-                "align": "center",
-                "alt": "Covid-19 Awareness Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0010-1024x518.jpg",
-                "align": "center",
-                "alt": "Covid-19 Awareness Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0021-1024x518.jpg",
-                "align": "center",
-                "alt": "Covid-19 Awareness Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0007-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Covid-19 Awareness Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0010-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Covid-19 Awareness Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20201017-WA0021-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Covid-19 Awareness Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1343,21 +1345,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658231-1024x518.jpg",
-                "align": "center",
-                "alt": "Ek Bharat Shreshtha Bharat Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658285-1024x518.jpg",
-                "align": "center",
-                "alt": "Ek Bharat Shreshtha Bharat Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658311-1024x518.jpg",
-                "align": "center",
-                "alt": "Ek Bharat Shreshtha Bharat Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658231-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Ek Bharat Shreshtha Bharat Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658285-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Ek Bharat Shreshtha Bharat Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612521658311-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Ek Bharat Shreshtha Bharat Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1366,21 +1370,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449196-1024x618.jpg",
-                "align": "center",
-                "alt": "Grama Sabha Meeting Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449207-1024x768.jpg",
-                "align": "center",
-                "alt": "Grama Sabha Meeting Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449216-1024x768.jpg",
-                "align": "center",
-                "alt": "Grama Sabha Meeting Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449196-1024x618.jpg",
+                    "align": "center",
+                    "alt": "Grama Sabha Meeting Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449207-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Grama Sabha Meeting Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749449216-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Grama Sabha Meeting Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1389,21 +1395,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-1-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Annual Special Camp Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-1-scaled-1024x472.jpg",
-                "align": "center",
-                "alt": "Annual Special Camp Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-1-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Annual Special Camp Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-1-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Annual Special Camp Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-1-scaled-1024x472.jpg",
+                    "align": "center",
+                    "alt": "Annual Special Camp Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-1-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Annual Special Camp Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1412,21 +1420,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583642018212-1024x489.jpg",
-                "align": "center",
-                "alt": "Agrothon 2020 Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583635999954-1024x489.jpg",
-                "align": "center",
-                "alt": "Agrothon 2020 Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG_20200308_071155-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Agrothon 2020 Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583642018212-1024x489.jpg",
+                    "align": "center",
+                    "alt": "Agrothon 2020 Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583635999954-1024x489.jpg",
+                    "align": "center",
+                    "alt": "Agrothon 2020 Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG_20200308_071155-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Agrothon 2020 Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1435,21 +1445,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0026-900x600.jpg",
-                "align": "center",
-                "alt": "Swachh Bharat Mission Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0035-900x600.jpg",
-                "align": "center",
-                "alt": "Swachh Bharat Mission Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0042-900x600.jpg",
-                "align": "center",
-                "alt": "Swachh Bharat Mission Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0026-900x600.jpg",
+                    "align": "center",
+                    "alt": "Swachh Bharat Mission Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0035-900x600.jpg",
+                    "align": "center",
+                    "alt": "Swachh Bharat Mission Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0042-900x600.jpg",
+                    "align": "center",
+                    "alt": "Swachh Bharat Mission Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1458,21 +1470,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325138-1024x768.jpg",
-                "align": "center",
-                "alt": "International Yoga Day Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325192-1024x768.jpg",
-                "align": "center",
-                "alt": "International Yoga Day Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325211-1024x768.jpg",
-                "align": "center",
-                "alt": "International Yoga Day Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325138-1024x768.jpg",
+                    "align": "center",
+                    "alt": "International Yoga Day Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325192-1024x768.jpg",
+                    "align": "center",
+                    "alt": "International Yoga Day Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1612749325211-1024x768.jpg",
+                    "align": "center",
+                    "alt": "International Yoga Day Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1481,21 +1495,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_112454_HDR-scaled-1024x576.jpg",
-                "align": "center",
-                "alt": "Campus Cleaning Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_112709_HDR-scaled-1024x576.jpg",
-                "align": "center",
-                "alt": "Campus Cleaning Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_114119_HDR-scaled-1024x576.jpg",
-                "align": "center",
-                "alt": "Campus Cleaning Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_112454_HDR-scaled-1024x576.jpg",
+                    "align": "center",
+                    "alt": "Campus Cleaning Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_112709_HDR-scaled-1024x576.jpg",
+                    "align": "center",
+                    "alt": "Campus Cleaning Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/P_20170914_114119_HDR-scaled-1024x576.jpg",
+                    "align": "center",
+                    "alt": "Campus Cleaning Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1504,21 +1520,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191125-WA0019-1024x768.jpg",
-                "align": "center",
-                "alt": "Childrens Day Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191125-WA0028-1024x768.jpg",
-                "align": "center",
-                "alt": "Childrens Day Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0018-1024x768.jpg",
-                "align": "center",
-                "alt": "Childrens Day Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191125-WA0019-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Childrens Day Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191125-WA0028-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Childrens Day Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20191130-WA0018-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Childrens Day Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1527,21 +1545,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-1-1024x768.jpeg",
-                "align": "center",
-                "alt": "Flag and Helmet Awareness Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-10-1024x768.jpeg",
-                "align": "center",
-                "alt": "Flag and Helmet Awareness Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-12-1024x768.jpeg",
-                "align": "center",
-                "alt": "Flag and Helmet Awareness Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-1-1024x768.jpeg",
+                    "align": "center",
+                    "alt": "Flag and Helmet Awareness Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-10-1024x768.jpeg",
+                    "align": "center",
+                    "alt": "Flag and Helmet Awareness Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/WhatsApp-Image-2020-02-12-at-10.53.07-12-1024x768.jpeg",
+                    "align": "center",
+                    "alt": "Flag and Helmet Awareness Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1550,21 +1570,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-2-1024x518.jpg",
-                "align": "center",
-                "alt": "Medical Camp Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20200309-WA0024-1-1024x519.jpg",
-                "align": "center",
-                "alt": "Medical Camp Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20200309-WA0025-1024x519.jpg",
-                "align": "center",
-                "alt": "Medical Camp Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-2-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Medical Camp Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20200309-WA0024-1-1024x519.jpg",
+                    "align": "center",
+                    "alt": "Medical Camp Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20200309-WA0025-1024x519.jpg",
+                    "align": "center",
+                    "alt": "Medical Camp Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1573,21 +1595,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-3-1024x513.jpg",
-                "align": "center",
-                "alt": "Womens Day Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-2-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Womens Day Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583736078844-1024x513.jpg",
-                "align": "center",
-                "alt": "Womens Day Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-3-1024x513.jpg",
+                    "align": "center",
+                    "alt": "Womens Day Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-2-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Womens Day Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1583736078844-1024x513.jpg",
+                    "align": "center",
+                    "alt": "Womens Day Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1596,21 +1620,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-4-scaled-1024x576.jpg",
-                "align": "center",
-                "alt": "Blood Donation Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-3-scaled-1024x576.jpg",
-                "align": "center",
-                "alt": "Blood Donation Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-2-scaled-576x1024.jpg",
-                "align": "center",
-                "alt": "Blood Donation Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-4-scaled-1024x576.jpg",
+                    "align": "center",
+                    "alt": "Blood Donation Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-3-scaled-1024x576.jpg",
+                    "align": "center",
+                    "alt": "Blood Donation Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-2-scaled-576x1024.jpg",
+                    "align": "center",
+                    "alt": "Blood Donation Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1619,21 +1645,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG_20190807_120326-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Breastfeeding Week Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20190813-WA0000-1024x965.jpg",
-                "align": "center",
-                "alt": "Breastfeeding Week Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20190821-WA0015-1024x486.jpg",
-                "align": "center",
-                "alt": "Breastfeeding Week Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG_20190807_120326-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Breastfeeding Week Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20190813-WA0000-1024x965.jpg",
+                    "align": "center",
+                    "alt": "Breastfeeding Week Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/IMG-20190821-WA0015-1024x486.jpg",
+                    "align": "center",
+                    "alt": "Breastfeeding Week Image 3"
+                  }
+                ]
               }
             ]
           },
@@ -1642,21 +1670,23 @@
             "blocks": [
               {
                 "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-5-1024x518.jpg",
-                "align": "center",
-                "alt": "Tree Plantation Image 1"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-4-scaled-1024x768.jpg",
-                "align": "center",
-                "alt": "Tree Plantation Image 2"
-              },
-              {
-                "type": "image",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-3-1024x518.jpg",
-                "align": "center",
-                "alt": "Tree Plantation Image 3"
+                "images": [
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-5-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Tree Plantation Image 1"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-4-scaled-1024x768.jpg",
+                    "align": "center",
+                    "alt": "Tree Plantation Image 2"
+                  },
+                  {
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-3-1024x518.jpg",
+                    "align": "center",
+                    "alt": "Tree Plantation Image 3"
+                  }
+                ]
               }
             ]
           }

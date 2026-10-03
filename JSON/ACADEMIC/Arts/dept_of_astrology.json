@@ -1,0 +1,161 @@
+{
+  "title": "Department of Astrology",
+  "bannerCon": "Where words shape understanding, and communication drives opportunities.",
+  "applyLink": "#",
+  "bannerImg": "/images/Kahe/academics/arts-and-science/languages/languages-banner.webp",
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "programme",
+      "label": "Programme"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty"
+    }
+  ],
+  "tabContent": [
+    {
+      "tab": "Overview",
+      "items": [
+        {
+          "type": "overview",
+          "subTitle": "Overview",
+          "contents": "The Department of Astrology was established in the academic year 2009 – 2010. The department offers Ph.D. Programme in Astrology.",
+          "image": "/images/Kahe/academics/arts-and-science/languages/overview.webp"
+        }
+      ]
+    },
+    {
+      "tab": "Programme",
+      "programmes": {
+        "title": "Programmes",
+        "content": [
+          {
+            "key": "pg",
+            "title": "M.Sc. Applied Astrology",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "multiItems": [
+              {
+                "title": "Programme Offered",
+                "list": ["M.Sc. Chemistry (Strength: 60)"]
+              }
+            ],
+            "type": "programme"
+          },
+          {
+            "key": "res",
+            "title": "Ph.D. Programme",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "multiItems": [
+              {
+                "title": "Programme Offered",
+                "list": ["M.Phil in Astrology","Ph.D. in Astrology"]
+              }
+            ],
+            "type": "programme"
+          }
+        ]
+      },
+      "curriculum": {
+        "title": "Curriculum",
+        "content": [
+          {
+            "key": "msc",
+            "title": "M.Sc. Applied Astrology",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2018-2019",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/1.2018-ASTRO-PG-SYLLABUS.pdf"
+              },
+              {
+                "year": "2019-2020",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-ASRO-PG-SYLLABUS.pdfhttps://kahedu.edu.in/n/wp-content/uploads/2021/11/Ph.D-Chemistry-Syllabus-2021-2022.pdf"
+              },
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/2020-2021-Syllabus-M.Sc_.-Applied-Astrology.pdf"
+              }
+              
+            ]
+          },
+         
+          {
+            "key": "phd",
+            "title": "Ph.D.",
+            "img": "/images/Kahe/academics/arts-and-science/chemistry/studentprogrammes.webp",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/2020-2021-M.Phil_.-Ph.D.-Syllabus.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "Faculty",
+      "slug": "department-of-language",
+      "basic": {
+        "title": "Faculty",
+        "description": "Our team of experienced astrologers, specializing in various branches of astrology, forms the core strength behind our commitment to delivering insightful and value-driven guidance. This platform serves as a pathway for continuous learning and deeper exploration of celestial sciences, enabling our experts to refine their knowledge and translate profound astrological concepts into meaningful consultations and practical guidance. Through this approach, we strive to support individuals in navigating life’s journey with clarity, confidence, and purpose.",
+        "src": "/images/Kahe/general/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Mathematics",
+          "href": "/academics/arts-science-and-humanities/department-of-mathematics"
+        },
+        {
+          "label": "Faculty"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr.K.P.Vidhyadaran",
+          "qualification": "M.A., Ph.D",
+          "designation": "Professor",
+          "email": "drkpvidhyadaranprofastro@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank"
+        },
+        {
+          "name": "Dr.L.Elumalai",
+          "qualification": "Ph.D.",
+          "designation": "Assistant Professor",
+          "email": "drelumalaiastro@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank"
+        },
+        {
+          "name": "Dr.S.Palanisamy",
+          "qualification": "Ph.D.",
+          "designation": "Assistant Professor",
+          "email": "drspalanisamyastro@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank"
+        }
+      ]
+    }
+    
+  ]
+}
