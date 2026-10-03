@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { useAppContext } from "@/context/Context";
 
 const Sidebar = ({ subMenu }) => {
+  console.log('✌️subMenu --->', subMenu);
   const pathname = usePathname();
    const { sidebar, setSidebar } = useAppContext();
   const [openIndex, setOpenIndex] = useState(null);
@@ -14,7 +15,7 @@ const Sidebar = ({ subMenu }) => {
   const normalize = (path = "") => path.replace(/\/+$/, "");
   const currentPath = normalize(pathname);
 
-  const isActive = (link = "") => currentPath === normalize(`/kahe${link}`);
+  const isActive = (link = "") => currentPath === normalize(`${link}`);
 
   const toggleAccordion = (index) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -56,7 +57,7 @@ const Sidebar = ({ subMenu }) => {
                 className="my-0 py-0 d-flex flex-column"
                 onClick={() => {
                   if (!hasSubmenu && item.link) {
-                    window.location.href = `/kahe${item.link}`;
+                    window.location.href = `${item.link}`;
                   } else {
                     toggleAccordion(index);
                   }
@@ -145,7 +146,7 @@ const Sidebar = ({ subMenu }) => {
                                 }`}
                               >
                                 <Link
-                                  href={`/kahe${sub.link}`}
+                                  href={`${sub.link}`}
                                   onClick={() => setSidebar(false)}
                                 >
                                   {sub.name}
@@ -169,7 +170,7 @@ const Sidebar = ({ subMenu }) => {
                                         }`}
                                       >
                                         <Link
-                                          href={`/kahe${child.link}`}
+                                          href={`${child.link}`}
                                           onClick={() => setSidebar(false)}
                                         >
                                           {child.name}

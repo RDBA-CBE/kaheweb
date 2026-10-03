@@ -7,7 +7,7 @@ const Vision = ({ vision, data }) => {
   const goTofaculty = () => {
     sessionStorage.setItem("facultyData", JSON.stringify(data));
     sessionStorage.setItem("facultyUrl", window.location.href);
-    router.push(`/kahe/faculty/${data.slug}`);
+    router.push(`/faculty/${data.slug}`);
   };
 
   return (

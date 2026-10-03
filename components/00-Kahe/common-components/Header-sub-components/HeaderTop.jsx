@@ -57,7 +57,7 @@ const HeaderTop = ({
                 <div className="header-info">
                   <ul className="rbt-secondary-menu">
                     <li>
-                      <Link href="/kahe/academic-calendar">Academic Calendar</Link>
+                      <Link href="/academic-calendar">Academic Calendar</Link>
                     </li>
                     <li>
                       <Link href="https://www.karpagamalumni.in/" target="_blank">Alumni Association</Link>
@@ -69,10 +69,10 @@ const HeaderTop = ({
                       <Link href="http://karpagampublications.com/" target="_blank">Karpagam Publications</Link>
                     </li>
                     <li>
-                      <Link href="https://kaheodl.edu.in/" target="_blank">Center for ODL/DL</Link>
+                      <Link href="medp">MEDP</Link>
                     </li>
                     <li>
-                      <Link href="/kahe/admissions/admission-details/how-to-apply/">Admission Enquiry</Link>
+                      <Link href="/admissions/admission-details/how-to-apply/">Admission Enquiry</Link>
                     </li>
                   </ul>
                 </div>

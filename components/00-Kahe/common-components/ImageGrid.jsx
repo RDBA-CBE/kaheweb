@@ -25,7 +25,7 @@ const ImageGrid = ({ data }) => {
 
   return (
     <div>
-      <h2 className="decor-ti">{data?.title}</h2>
+      {data?.title && <h2 className="decor-ti">{data?.title}</h2>}
 
       <div className="row g-4 rbt-course-grid">
         {data?.images?.map((item, index) => (
