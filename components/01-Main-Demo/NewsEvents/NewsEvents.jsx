@@ -107,6 +107,120 @@ const newsData = [
 
 // Events Data
 const eventsData = [
+  
+  {
+    "title": "Navaratri festivals and Saraswathi Pooja celebrations with 2000+ students from our Institution (Engineering, Arts, Science, Commerce & Management and Pharmacy) at Sekkizhar Hall",
+    "date": "15.10.2026"
+  },
+  {
+    "title": "One-day skill development workshop on “VARNAM: exploring the art of water colors”",
+    "date": "07.10.2026"
+  },
+  {
+    "title": "“Cyber Safety Awareness Quiz Competition” on behalf of the Cyber Nexus Club for the students of FASCM",
+    "date": "07.10.2026"
+  },
+  {
+    "title": "One-Day Road Safety & Responsible Riding Awareness Programme in association with Insight India Network Pvt.Ltd. and Bajaj Chetak and the programme will be jointly organized by the Women Empowerment Cell, Road Safety Club, National Services Scheme (NSS), and Youth Red Cross (YRC) of Karpagam Academy of Higher Education at Sekkizhar Auditorium for 200 Final-Year Girl students.",
+    "date": "07.10.2026"
+  },
+  {
+    "title": "Extension Activity on “Tree Plantation and Awareness Programme on Plant Conservation” at Othakalmandapam, Coimbatore for I B.Sc. Biotechnology students.",
+    "date": "30.09.2026"
+  },
+  {
+    "title": "Guest Lecture on “Overview of Quantum Chemistry” for the M.Sc., Chemistry Students (FN & AN Sessions) as a part of the activity covering under M.Sc. Curriculum.",
+    "date": "30.09.2026"
+  },
+  {
+    "title": "“ வாசிப்பை நேசிப்போம் “இலக்கிய திறனாய்வு இரண்டாவது கூட்டம்",
+    "date": "29.09.2026"
+  },
+  {
+    "title": "Higher Education Awareness Visit for Government School XII Standard students at Karpagam Academy of Higher Education at Malumichampatti at our campus",
+    "date": "29.09.2026"
+  },
+  {
+    "title": "“One day Career Guidance Programme for German Language”, for the First and Second year students in collaboration with M/S Goethe Zentrum, Coimbatore.",
+    "date": "28.09.2026"
+  },
+  {
+    "title": "Guest Lecture on “Nano Nutri Cosmetics: The Interdisciplinary Pharmacy Frontiers” for IV B.Pharm (104), III Pharm.D (30) , IV Pharm.D (30) Students at Faculty of Pharmacy.",
+    "date": "26.09.2026"
+  },
+  {
+    "title": "Guest Lecture on “AI Powered HR Analytics”",
+    "date": "25.09.2026"
+  },
+  {
+    "title": "World Pharmacist Day-2026 on the theme of “Swastha Bharat: Combating Antimicrobial Resistance” for B.Pharm (408), M Pharm (47) & Pharm.D (178) Students at Faculty of Pharmacy KAHE in association with NSS KAHE and conduct Awareness Rally and Pamphlet Distribution in Seerapalayam with 200 students.",
+    "date": "25.09.2026"
+  },
+  {
+    "title": "Two-Day Skill Training programme on “Rapid Prototyping and 3D Printing Technologies” for the First-Year students of the Faculty of Pharmacy.",
+    "date": "24.09.2026"
+  },
+  {
+    "title": "Three-Hours, level 1 activities of Quarter 1 on “Awareness Talk on Software Copyrights and Technology Transfer” for the faculty members and I M.Sc. Computer Science students of Karpagam Academy of Higher Education",
+    "date": "23.09.2026"
+  },
+  {
+    "title": "Three-Day Hands-on Ideation Workshop on “PCB Design and Prototype Development” for Up to 25 UG students at AICTE IDEA Lab, Faculty of Engineering.",
+    "date": "21.09.2026"
+  },
+  {
+    "title": "Level 2 Entrepreneurship & Startup Programme – Hands -on Workshop on Commercialising Green Building Solutions under Quarter 1 for the students of Department of Civil Engineering",
+    "date": "21.09.2026"
+  },
+  {
+    "title": "Our 04 cadets (02SD & 02SW) to attend for RDC Training – I Camp at Kumaraguru School of Business KG Chavadi, Coimbatore from 15.09.2026 to 24.09.2026.",
+    "date": "15.09.2026"
+  },
+  {
+    "title": "Celebrate National Pharmacovigilance Week Celebration with the theme of “Promoting Rational use of Medicines through Pharmacovigilance: A Step Towards Safer Healthcare” from 17.09.2026 to 23.09.2026 at Faculty of Pharmacy KAHE.",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Extension Event for Community Engagement Programme on Rural Development Programs, under the auspices of the National Service Scheme (NSS) and the Department of Computer Applications at Arisipalayam Village along with 60 students Volunteers from II BCA B and 2 faculty members to participate in this Program.",
+    "date": "18.09.2026"
+  },
+  {
+    "title": "Guest Lecture on Skill Development Programme on “Employability Skill in Banking Sector” at 11.am for the students of I B. Com IT, I.B. Com BPS and I B. Com IAF",
+    "date": "18.09.2026"
+  },
+  {
+    "title": "E-Quiz on “Microworld-Macro Impact” for KAHE and outside Life Science students on the occasion of “International Microorganisms Day”",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Extension Event for Community Engagement Programme on Social Media Usage and Safety, under the auspices of the National Service Scheme (NSS) and the Department of Computer Applications at Nachipalayam Village along with 59 students Volunteers from II BCA C and 2 faculty members to participate in this Program.",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Plantation Drive at Anaimalai under the theme #EkPedMaaKeNaam Plantation 2026-27 along with NSS Programme Officers and 30 NSS Students.",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Guest Lecture on “Advancement of CRISPR-Cas9 Technology in Crop Improvement” for the Biotechnology students",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Guest Lecture on Skill Development Programme on “Microsoft Advanced in Excel” at 11.am for the students of I B. Com IT, I.B. Com BPS and I B. Com IAF",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Students Interaction Programme for IAF students at 10 am in MBA Seminar Hall for the students of I and II year B.Com IAF.",
+    "date": "17.09.2026"
+  },
+  {
+    "title": "Career Counselling Program on “Future Trends and Emerging Careers in Computer Science”",
+    "date": "12.09.2026"
+  },
+  {
+    "title": "Extension Activity on “Promoting Clean Energy and Environmental Sustainability” at Seerapalayam Village along with I M.Sc. and II M.Sc. Physics Students.",
+    "date": "11.09.2026"
+  },
+
   {
     title:
       '12th National Conference on “Recent Trends and Advances in the Field of Information Technology (NCIT 2026)”',
