@@ -438,17 +438,29 @@ const Programmes = ({ programmeContent }) => {
             <h4 className="kahe-curriculum-slide-title">{activeData.title}</h4>
 
             <ul className="kahe-curriculum-slide-list">
-              {activeData?.items?.map((batch, i) => (
-                <a
-                  key={i}
-                  href={batch?.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="kahe-curriculum-year-link"
-                >
-                  <li className="kahe-curriculum-slide-item">{batch.year}</li>
-                </a>
-              ))}
+              {activeData?.items?.map((batch, i) => {
+                const hasValidLink =
+                  typeof batch === "object" &&
+                  batch !== null &&
+                  (typeof batch.link === "string" || typeof batch.link === "number");
+                return hasValidLink ? (
+                  <a
+                    key={i}
+                    href={batch.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="kahe-curriculum-year-link"
+                  >
+                    <li className="kahe-curriculum-slide-item">
+                      {batch.year || batch}
+                    </li>
+                  </a>
+                ) : (
+                  <li key={i} className="kahe-curriculum-slide-item">
+                    {typeof batch === "string" ? batch : batch?.year}
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </div>

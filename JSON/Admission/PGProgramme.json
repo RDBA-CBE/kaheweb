@@ -14,10 +14,6 @@
         "title": "Faculty of Arts, Science, Commerce and Management",
         "items1": [
           {
-            "src": "/images/Kahe/admissions/small-img/arts-science/1.webp",
-            "content": "M.A. English"
-          },
-          {
             "src": "/images/Kahe/admissions/small-img/arts-science/2.webp",
             "content": "MBA"
           },
@@ -26,34 +22,38 @@
             "content": "MCA"
           },
           {
-           "src": "/images/Kahe/admissions/small-img/arts-science/4.webp",
+            "src": "/images/Kahe/admissions/small-img/arts-science/4.webp",
             "content": "M.Com."
           },
           {
-           "src": "/images/Kahe/admissions/small-img/arts-science/5.webp",
+            "src": "/images/Kahe/admissions/small-img/arts-science/5.webp",
             "content": "M.Sc. Computer Science"
           },
           {
-           "src": "/images/Kahe/admissions/small-img/arts-science/6.webp",
+            "src": "/images/Kahe/admissions/small-img/arts-science/6.webp",
             "content": "M.Sc. Chemistry"
           },
           {
-           "src": "/images/Kahe/admissions/small-img/arts-science/7.webp",
+            "src": "/images/Kahe/admissions/small-img/arts-science/7.webp",
             "content": "M.Sc. Physics"
           },
           {
-          "src": "/images/Kahe/admissions/small-img/arts-science/8.webp",
+            "src": "/images/Kahe/admissions/small-img/arts-science/8.webp",
             "content": "M.Sc. Mathematics"
           },
-          {  "src": "/images/Kahe/admissions/small-img/arts-science/9.webp", "content": "M.Sc. Biochemistry" },
-          {  "src": "/images/Kahe/admissions/small-img/arts-science/10.webp", "content": "M.Sc. Biotechnology" },
+          {
+            "src": "/images/Kahe/admissions/small-img/arts-science/9.webp",
+            "content": "M.Sc. Biochemistry"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/arts-science/10.webp",
+            "content": "M.Sc. Biotechnology"
+          },
           {
             "src": "/images/Kahe/admissions/small-img/arts-science/11.webp",
             "content": "M.Sc. Microbiology"
           }
-          
         ]
-       
       },
       {
         "tabTi": "Engineering",
@@ -61,19 +61,19 @@
         "title": "Faculty of Engineering",
         "items": [
           {
-           "src": "/images/Kahe/admissions/small-img/engineering/1.webp",
-            "content": "M.E. Structural Engineering"
-          },
-          {
-             "src": "/images/Kahe/admissions/small-img/engineering/2.webp",
+            "src": "/images/Kahe/admissions/small-img/engineering/2.webp",
             "content": "M.E. Computer Science and Engineering"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/engineering/3.webp",
+            "src": "/images/Kahe/admissions/small-img/engineering/1.webp",
+            "content": "M.E. Structural Engineering"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/engineering/3.webp",
             "content": "M.E. Power Systems Engineering"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/engineering/4.webp",
+            "src": "/images/Kahe/admissions/small-img/engineering/4.webp",
             "content": "M.E. VLSI Design"
           },
           {
@@ -88,16 +88,12 @@
         "title": "Faculty of Architecture, Design and Planning",
         "items": [
           {
-           "src": "/images/Kahe/admissions/small-img/architecture/1.webp",
+            "src": "/images/Kahe/admissions/small-img/architecture/1.webp",
             "content": "M.Arch. Advance Design"
           },
           {
             "src": "/images/Kahe/admissions/small-img/architecture/2.webp",
             "content": "M.Plan. Town and Country Planning"
-          },
-          {
-            "src": "/images/Kahe/admissions/small-img/architecture/3.webp",
-            "content": "Master of Building Engineering and Management"
           }
         ]
       },
@@ -107,20 +103,51 @@
         "title": "Faculty of Pharmacy",
         "items": [
           {
-            "src": "/images/Kahe/admissions/small-img/pharmacy/1.webp",
-            "content": "Pharm. D."
+            "src": "/images/Kahe/admissions/small-img/pharmacy/4.webp",
+            "content": "M.Pharm. Pharmaceutics"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/pharmacy/3.webp",
+            "content": "M.Pharm. Pharmaceutical Chemistry"
           },
           {
             "src": "/images/Kahe/admissions/small-img/pharmacy/2.webp",
             "content": "M.Pharm. Pharmaceutical Analysis"
           },
           {
-           "src": "/images/Kahe/admissions/small-img/pharmacy/3.webp",
-            "content": "M.Pharm. Pharmaceutical Chemistry"
+            "src": "/images/Kahe/admissions/small-img/pharmacy/1.webp",
+            "content": "Pharm. D."
+          }
+        ]
+      },
+      {
+        "tabTi": "Performing Arts",
+        "tabId": "performing-arts",
+        "title": "Faculty of Performing Arts",
+        "items": [
+          {
+            "src": "/images/Kahe/admissions/small-img/performing-arts/2.svg",
+            "content": "PG Programmes - M.A. Music"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/pharmacy/4.webp",
-            "content": "M.Pharm. Pharmaceutics"
+            "src": "/images/Kahe/admissions/small-img/performing-arts/3.svg",
+            "content": "PG Programmes - M.A. Violin"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/performing-arts/1.svg",
+            "content": "PG Programmes - M.A. Bharatanatyam"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/performing-arts/5.svg",
+            "content": "Research - Ph.D. Music"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/performing-arts/6.svg",
+            "content": "Research - Ph.D. Violin"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/performing-arts/4.svg",
+            "content": "Research - Ph.D. Bharatanatyam"
           }
         ]
       }

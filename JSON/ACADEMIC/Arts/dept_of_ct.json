@@ -62,6 +62,20 @@
           ]
         },
         {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari, Computer Science Stream",
+                "caption": "Professor & Programme Coordinator",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "/images/Kahe/team-13.png"
+              }
+            ]
+          }
+        },
+        {
           "type": "hod",
           "items": {
             "content": [
@@ -200,6 +214,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCyber-Security-2025-2026-Syllabus.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Cyber_Syllabus-2026-2027.pdf"
               }
             ]
           }
@@ -511,6 +529,13 @@
           "title": "Events",
           "multiContent": [
             {
+              "title": "Association Inauguration & Club Inauguration",
+              "contentList": [
+                "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
+                "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”."
+              ]
+            },
+            {
               "title": "Seminar",
               "contentList": [
                 "A seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” was conducted on 18-09-2025 and 19-09-2025, featuring Mr. S. Sabari Prakash, Software Development and Business Executive, Seattle Technologies, Coimbatore, and Mrs. A. Hema Ambiha, Assistant Professor, Department of Artificial Intelligence and Data Science, Karpagam Academy of Higher Education, Coimbatore."
@@ -629,6 +654,8 @@
         {
           "title": "Seminar",
           "content": [
+            "One day Seminar on “IPR Management for Startups and Entrepreneurs” for the students of II B.Sc Computer Technology and II B.Sc Computer Science (Cyber Security) on 29.06.2026.",
+            "One-day Seminar on “Design Thinking: Designing Smart Solutions Using Artificial Intelligence” for the students of III B.Sc Cyber Security on 25.06.2026.",
             "Seminar on “Recent Trends in HR and its impact on Employee wellbeing for the Sustainable Business Growth” on 23.02.2026.",
             "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
             "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
@@ -641,6 +668,12 @@
         {
           "title": "Others",
           "content": [
+            "“Cyber Safety Awareness Quiz Competition” on behalf of the Cyber Nexus Club for the students of FASCM on 07.10.2026.",
+            "1-day training under Level 2 activity of Quarter 1, for the staff and Students of III B.Sc CS (cyber Security), Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education on 5.10.2026 .",
+            "Two days soft skill training program on “Leading with Influence: Building Soft Skills for Career Success” for the students of II B.Sc. CS (Cyber Security) on 19.08.2026 and 20.08.2026.",
+            "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”.",
+            "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
+            "Skill Development program on “Transforming Data into Insights Using Tableau” for the students of II B.Sc (Cyber Security)-C (58 students) of Karpagam Academy of Higher Education on 13.08.2026 and 14.08.2026.",
             "Hackathon on AI and Cyber Security on 04.03.2026.",
             "Alumni Talk on “From Campus to Corporate” on 23.02.2026 by our Alumni Mr.J. Irish Aaron (2020-2023 batch) is working as a Quality Analyst-Zoho, Chennai.",
             "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",

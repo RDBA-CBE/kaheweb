@@ -16,12 +16,10 @@
       "id": "faculty",
       "label": "Faculty"
     },
-
     {
       "id": "publications",
       "label": "Publications"
     },
-
     {
       "id": "events",
       "label": "Events"
@@ -162,6 +160,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/AIDS-SYLLABUS-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/AIDS-Curriculum-Syllabus.pdf"
               }
             ]
           }
@@ -228,7 +230,6 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
-
         {
           "name": "Mrs. A. Hema Ambiha",
           "qualification": "MCA., M.Phil. (Ph.D)",
@@ -538,7 +539,10 @@
             {
               "title": "Conference",
               "content": [
+                "Association Inauguration on “TECHIGNITE-2K26” for the Department of Artificial Intelligence and Data Science on 12.08.2026.",
+
                 "Association Inauguration “AI TechIgnite” on 21.08.2025.",
+
                 "Two Days Hands-on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
                 "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
                 "Extension Program on “Digital Scam Awareness Program” on 31.07.2025 with 2 faculty members and 65 students at Seerapalayam, Coimbatore.",
@@ -589,20 +593,28 @@
         {
           "title": "Others",
           "content": [
+            "12th National Conference on “Recent Trends and Advances in the Field of Information Technology (NCIT 2026)” on 30.09.2026.",
+            "Club Inauguration on “AI SPARK” on 07.09.2026",
+            "One-day Career Guidance Program on “TNPSC, Banking, SSC, RRB” for the I Year and II-year B.Sc. CS (AI&DS) students on 31.08.2026.",
+            "Association Inauguration on “TECHIGNITE-2K26” for the Department of Artificial Intelligence and Data Science on 12.08.2026.",
+            "One Day Workshop on “AI Unplugged: A Next-Gen’s Gateway to the Future of Work” on 16.07.2026.",
+            "Career Counselling Program on “The Raise of AI Agents: Collaborating for Excellence in SSC, TNPSC, Banking, RRB” on 18.06.2026.",
+            "One Day Workshop on “AI for Fundraising & Investor Pitch Preparation” on 19.06.2026.",
+            "One Day Seminar on “Latest Innovation in Generative AI and Data-Centric Learning for Real-World Applications” on 17.06.2026.",
             "Hackathon on AI and Cyber Security on 04.03.2026.",
-            "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026",
-            "One day program on “Orientation Programme on TNPSC, Banking, SSC, RRB” for the UG students on 27.02.2026.",
-            "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students  on 22.12.2025 and 23.12.2025.",
-            "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 Via hybrid mode for our computer science stream faculty members",
-            "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI&DS) students on 19.12.2025.",
-            "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI&DS) students on 18.12.2025.",
-            "To conduct a Skill Development Programme on “Future Forward-AI Tools Driving the Next Wave of Innovation” for II B.Sc., CS (AI&DS) students on 17.12.2025.",
-            "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
-            "One-day Orientation Program on “Awareness on Government Examinations” for the I UG students on 11.12.2025.",
-            "Association inauguration “AI TechIgnite” on 21.08.2025.",
-            "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
-            "Extension program on Digital Scam Awareness Program on 31.07.2025",
-            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by our alumni Mr.Vinoth Kumar G, 2023 Passed out MCA, Junior Software Engineer in Caliber Interconnects Pvt.Ltd, Coimbatore.",
+            "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026.",
+            "One Day Program on “Orientation Programme on TNPSC, Banking, SSC, RRB” on 27.02.2026.",
+            "Two Days Hands-on Training on “Latest Innovations in Advanced AI Technologies” on 22.12.2025 & 23.12.2025.",
+            "Faculty Development Program on “Sustainable Cities & Communities with the Emerging Trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025.",
+            "One-Day Seminar on “Recent Innovations in AI Powered by Realtime Applications Development” on 19.12.2025.",
+            "One-Day Seminar on “Recent Trends and Technologies in Realtime Projects” on 18.12.2025.",
+            "Skill Development Programme on “Future Forward-AI Tools Driving the Next Wave of Innovation” on 17.12.2025.",
+            "Two Days Workshop on “Latest Innovations in AI Tools and Technology Powered by OpenCV Control” on 16.12.2025 & 17.12.2025.",
+            "One-Day Orientation Program on “Awareness on Government Examinations” on 11.12.2025.",
+            "Association Inauguration “AI TechIgnite” on 21.08.2025.",
+            "Two Days Hands-on Training on “Latest Innovations in Emerging Tools & Technologies Powered by AI” on 07.08.2025 & 08.08.2025.",
+            "Extension Program on “Digital Scam Awareness” on 31.07.2025.",
+            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025.",
             "Extension program on Digital Scam Awareness Program on 31.07.2025 along with 2 faculty members and 65 students at Seerapalayam"
           ]
         }

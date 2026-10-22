@@ -21,7 +21,6 @@
       "label": "Infrastructure"
     },
 
-   
     {
       "id": "patents",
       "label": "Highlights & Strengths"
@@ -30,7 +29,7 @@
       "id": "publications",
       "label": "Publications"
     },
-   
+
     {
       "id": "events",
       "label": "Events"
@@ -62,11 +61,8 @@
             "Train students in the fundamentals and emerging technologies of Computer Science integrated with Business Systems, Analytics, and Management principles, and to develop industry-relevant skills, an entrepreneurial mindset, and problem-solving abilities through experiential learning and industry collaboration.",
             "Promote creative and innovative research in interdisciplinary areas of computing and business to address real-world industrial and societal challenges.",
             "Inculcate integrity, ethical values, leadership qualities, and social responsibility among students, enabling them to become responsible professionals and citizens."
-            
           ]
         }
-        
-       
       ]
     },
     {
@@ -101,7 +97,6 @@
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/B.Tech-CSBS-SYLLABUS.pdf"
               }
-              
             ]
           }
         ]
@@ -117,7 +112,6 @@
         "buttonText": "View All Faculty"
       },
       "breadcrumbItems": [
-       
         {
           "label": "Department of Computer Science And Business Systems",
           "href": "/department-of-computer-science-and-business-systems"
@@ -130,26 +124,21 @@
         {
           "name": "Dr.K.Vanitha",
           "designation": "Associate Professor and Head",
-          "qualification": [
-            "Ph.D"
-          ],
+          "qualification": ["Ph.D"],
           "profileText": "Click Here",
           "src": "",
           "target": "_blank",
-          "profile":"https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.K.Vanitha.pdf"
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.K.Vanitha.pdf"
         },
         {
           "name": "Dr.R.Hariharan",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D"
-          ],
+          "qualification": ["Ph.D"],
           "profileText": "Click Here",
           "src": "",
           "target": "_blank",
-          "profile":"https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.R.Hariharan.pdf"
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.R.Hariharan.pdf"
         }
-       
       ]
     },
 
@@ -158,7 +147,7 @@
       "items": [
         {
           "type": "table",
-          "sectionbg":"py-2",
+          "sectionbg": "py-2",
 
           "table": {
             "content": [
@@ -171,11 +160,12 @@
                   { "id": "col5", "label": "Strength" },
                   { "id": "col6", "label": "Block" },
                   { "id": "col7", "label": "Room No." }
-
                 ],
                 "data": [
                   {
-                    "col1": { "text": "B.Tech. Computer Science and Business Systems" },
+                    "col1": {
+                      "text": "B.Tech. Computer Science and Business Systems"
+                    },
                     "col2": { "text": "CSBS" },
                     "col3": { "text": "I" },
                     "col4": {
@@ -185,14 +175,11 @@
                     "col6": { "text": "I" },
                     "col7": { "text": "103" }
                   }
-                
                 ]
               }
             ]
           }
         }
-      
-       
       ]
     },
 
@@ -201,25 +188,21 @@
       "title": "Highlights & Strengths",
       "items": {
         "qualityPolicyTitle": "PROGRAMME SPECIFIC OUTCOMES(PSOs)",
-        "qualityPolicyText":"Engineering Graduates will be able to",
+        "qualityPolicyText": "Engineering Graduates will be able to",
         "list": [
           "Apply the knowledge of mathematics, science, computer science, and business systems to develop sustainable solutions for complex engineering problems by upholding ethical values to satisfy community and business needs.",
           "Utilize advanced technologies to solve real-world problems and excel in careers, research, and higher education, in alignment with changing global trends and the pursuit of innovation in business and technology"
-         
         ],
-         "mottoTitle": "PROGRAMME EDUCATIONAL OBJECTIVES(PEOs):",
+        "mottoTitle": "PROGRAMME EDUCATIONAL OBJECTIVES(PEOs):",
         "motolist": [
           "To equip well in their professional career by acquiring enough knowledge in the field of Computer Science and Business Systems.",
           "To equip students with strong foundations in Computer Science along with industry relevant knowledge of Business Systems, enabling them to create technology-driven solutions, enhance employability, foster innovation, and pursue careers or higher studies.",
           "To exhibit communication skills, follow professional ethics and collaborate effectively on teams within global, environmental, societal context."
-        
         ]
-        
       }
     },
-   
-    
-     {
+
+    {
       "tab": "Publications",
       "slug": "department-of-computer-science-and-business-systems",
       "breadcrumbItems": [
@@ -801,12 +784,13 @@
         }
       ],
       "items": [
-       
         {
           "title": "Others",
           "content": [
+            "Seminar on “AI Fundamentals through 3D Visualisation and Mathematical Models” for the students of II B.Tech Computer Science and Business Systems on 03.09.2026.",
+            "One-day awareness program on “Digital Safety: Protect Yourself from Online Scams and Cyber Crime” for village people in Seerapalayam as a part of Extension Activity along with four faculty members and 44 students of II – year CSBS department to participate in this program on 10.08.2026",
+            "Program on “Career Roadmap for Future CSBS Professionals” for the students of Department of Computer Science and Business Systems on 28.07.2026.",
             "Business Analytics and Data Visualization for the students of KAHE from 01.07.2026 to 03.07.2026."
-           
           ]
         }
       ]

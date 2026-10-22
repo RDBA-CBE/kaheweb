@@ -14,65 +14,79 @@
         "title": "Faculty of Arts, Science, Commerce and Management",
         "items1": [
           {
-           "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/1.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/1.webp",
             "content": "B.Com"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/2.webp",
-            "content": "B.Com. (Computer Applications)"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/2.webp",
+            "content": "B.Com. Computer Applications"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/3.webp",
-            "content": "B.Com (Information Technology)"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/3.webp",
+            "content": "B.Com. Information Technology"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/4.webp",
-            "content": "B.Com. (Professional Accounting)"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/4.webp",
+            "content": "B.Com. Professional Accounting"
           },
           {
             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/5.webp",
-            "content": "B.Com. (Business Process Services)*"
+            "content": "B.Com. Business Process Services (In Association with Tata Consultancy Services)"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/6.webp",
-            "content": "B.Com. (International Accounting and Finance)#"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/6.webp",
+            "content": "B.Com. International Accounting and Finance (In Association with ACCA, London, UK.)"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/7.webp",
-            "content": "B.Com. (Financial Analytics)$"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/7.webp",
+            "content": "B.Com. Financial Analytics (In Association with National Stock Exchange (NSE), Mumbai)"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/8.webp",
-            "content": "B.Com. Information Technology"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/8.webp",
+            "content": "B.Com. FinTech (In Association with National Stock Exchange (NSE), Mumbai)"
           },
-          {   "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/9.webp", "content": "BBA" },
-          {   "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/10.webp", "content": "BCA" },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/11.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/9.webp",
+            "content": "BBA"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/10.webp",
+            "content": "BCA"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/11.webp",
             "content": "B.Sc. Computer Science"
           },
           {
-              "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/12.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/12.webp",
             "content": "B.Sc. Computer Technology"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/13.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/13.webp",
             "content": "B.Sc. Information Technology"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/14.webp",
-            "content": "B.Sc. Computer Science (Cognitive Systems)*"
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/14.webp",
+            "content": "B.Sc. Computer Science (Cognitive Systems) (In Association with Tata Consultancy Services)"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/15.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/15.webp",
             "content": "B.Sc. Computer Science (Artificial Intelligence and Data Science)"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/18.svg",
+            "content": "B.Sc. Computer Science (Artificial Intelligence and Machine Learning)"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/19.svg",
+            "content": "B.Sc. Computer Science (Cyber Security)"
           },
           {
             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/16.webp",
             "content": "B.Sc. Biotechnology"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/17.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/arts-and-science/17.webp",
             "content": "B.Sc. Microbiology"
           }
         ],
@@ -95,7 +109,7 @@
             "content": "B.E. Biomedical Engineering"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/engineering/2.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/2.webp",
             "content": "B.E. Civil Engineering"
           },
           {
@@ -111,7 +125,11 @@
             "content": "B.E. Electronics and Communication Engineering"
           },
           {
-           "src": "/images/Kahe/admissions/small-img/UG/engineering/6.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/11.svg",
+            "content": "B.E. Electronics and Communication Engineering (VLSI Design & Technology)"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/6.webp",
             "content": "B.E. Electrical and Electronics Engineering"
           },
           {
@@ -119,15 +137,19 @@
             "content": "B.E. Mechanical Engineering"
           },
           {
-              "src": "/images/Kahe/admissions/small-img/UG/engineering/8.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/8.webp",
             "content": "B.Tech. Artificial Intelligence and Data Science"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/12.svg",
+            "content": "B.Tech. Computer Science and Business Systems (In Association with TCS)"
           },
           {
             "src": "/images/Kahe/admissions/small-img/UG/engineering/9.webp",
             "content": "B.Tech. Biotechnology"
           },
           {
-             "src": "/images/Kahe/admissions/small-img/UG/engineering/10.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/engineering/10.webp",
             "content": "B.Tech. Food technology"
           }
         ]
@@ -142,8 +164,12 @@
             "content": "B.Arch."
           },
           {
-            "src": "/images/Kahe/admissions/small-img/UG/architecture/2.webp",
-            "content": "B.Des. (Specializations: Interior Design / Fashion Design)"
+            "src": "/images/Kahe/admissions/small-img/UG/architecture/3.svg",
+            "content": "B.Des. Interior Design"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/architecture/4.svg",
+            "content": "B.Des. Fashion Design"
           }
         ]
       },
@@ -153,8 +179,27 @@
         "title": "Faculty of Pharmacy",
         "items": [
           {
-             "src": "/images/Kahe/admissions/small-img/UG/pharmacy/1.webp",
+            "src": "/images/Kahe/admissions/small-img/UG/pharmacy/1.webp",
             "content": "B.Pharm."
+          }
+        ]
+      },
+      {
+        "tabTi": "Performing Arts",
+        "tabId": "performing-arts",
+        "title": "Faculty of Performing Arts",
+        "items": [
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/performing-arts/2.svg",
+            "content": "B.A. Music"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/performing-arts/3.svg",
+            "content": "B.A. Violin"
+          },
+          {
+            "src": "/images/Kahe/admissions/small-img/UG/performing-arts/1.svg",
+            "content": "B.A. Bharatanatyam"
           }
         ]
       }

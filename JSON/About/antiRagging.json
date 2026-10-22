@@ -1,0 +1,39 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/academics/discipline/disipline-banner.webp",
+    "title": "National Ragging Prevention Programme",
+    "bannerCon": "Ragging is a criminal offence. Preventing ragging, protecting students, and ensuring safe academic environment.",
+    "applyLink": "/"
+  },
+  "title": "National Ragging Prevention Programme",
+  "warningText": "RAGGING IS A CRIMINAL OFFENCE AND THE CULPRITS WILL ATTRACT PUNITIVE ACTION AS MENTIONED IN THE UGC REGULATIONS",
+  "subWarning": "Annexure-I",
+  "ugcLink": "www.ugc.ac.in",
+  "ugcUrl": "https://www.ugc.ac.in",
+  "sections": [
+    {
+      "title": "National Anti-Ragging Helpline",
+      "items": [
+        { "text": "24×7 Toll Free" },
+        { "text": "1800-180-5522", "url": "tel:18001805522" },
+        { "text": "helpline@antiragging.in", "url": "mailto:helpline@antiragging.in" },
+        { "text": "www.antiragging.in", "url": "https://www.antiragging.in", "target": "_blank" }
+      ]
+    },
+    {
+      "title": "UGC Monitoring Agency",
+      "items": [
+        { "text": "Centre for Youth (C4Y)" },
+        { "text": "antiragging@c4yindia.org", "url": "mailto:antiragging@c4yindia.org" },
+        { "text": "www.c4yindia.org", "url": "https://www.c4yindia.org", "target": "_blank" }
+      ]
+    },
+    {
+      "title": "Contact Details of the Anti-Ragging Committee and Squad",
+      "items": [
+        { "text": "Anti-Ragging Committee (ARC)", "url": "/kahe-anti-ragging/anti-ragging-committee-arc/" },
+        { "text": "Anti-Ragging Squad (ARS)", "url": "/kahe-anti-ragging/anti-ragging-squad-ars/" }
+      ]
+    }
+  ]
+}
