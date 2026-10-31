@@ -106,16 +106,34 @@
             ]
           }
         },
+            {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "PROGRAMME COORDINATOR",
+                "title": "Dr. A. Sangilimuthu - Programme Coordinator, Department of Chemistry",
+                "caption": "Programme Coordinator, Department of Mathematics",
+                "content": [
+                  "Dr. A. Sangilimuthu (M.Sc., B.Ed., M.Phil., Ph.D.) is a Professor of Biotechnology and the Programme Coordinator for the Basic Science and Life Science Stream (FASCM) at the Karpagam Academy of Higher Education. In his administrative role, he directs academic planning and coordinates programs across five key departments: Biotechnology, Chemistry, Mathematics, Microbiology, and Biochemistry. With a university-level teaching career spanning over 17 years, he has played a pivotal role in advancing academic excellence, curriculum design, program administration, and faculty mentoring.",
+                  "As an accomplished researcher specializing in phyto-pharmaceuticals, Dr. Sangilimuthu has secured ₹106.42 lakhs in major research and conference grants from premier funding bodies like the DST and INSA. His scholarly output includes 75 published research articles and 5 book chapters in reputable journals and publishing houses. Additionally, he has successfully organized numerous academic conferences, workshops, and training sessions throughout his career.",
+                  "Dr. Sangilimuthu is also actively engaged in institutional quality-enhancement initiatives—including NAAC, IQAC, and research activities while offering visionary leadership in academic strategy, Research and institutional growth. His extensive expertise continues to drive high standards in teaching, research, and administration within the Life and Basic Sciences Streams."
+                ],
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
+              }
+            ]
+          }
+        },
         {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. A Thangamani , Department of Chemistry",
+                "title": "Dr. A Thangamani – Head, Department of Chemistry",
                 "caption": "Professor and Head",
-                "content": "Welcome to the Department of Chemistry, KAHE!Our Department at KAHE is highly active and enthusiastic in teaching and learning Chemistry and doing research in various fields of Chemistry. We are offering Post-Graduate (M.Sc.,) and Doctoral (Ph.D.,) Degree programs in Chemistry. Our courses and research projects create a vibrant learning environment to the students and leverage their knowledge, skills, and shape themselves to excel in their higher studies/careers.Our talented faculty members are actively involved in Chemistry research with diverse applications. Publishing research papers in reputed journals and patents clearly reveal the dedication of our Department.In short, our Department is constantly working with our vision – excelling in teaching and research, and addressing challenges facing society.",
-                "src": "/images/Kahe/team-13.png"
+                "content": "Welcome to the Department of Chemistry, KAHE! Our Department at KAHE is highly active and enthusiastic in teaching and learning Chemistry and doing research in various fields of Chemistry. We are offering Post-Graduate (M.Sc.,) and Doctoral (Ph.D.,) Degree programs in Chemistry. Our courses and research projects create a vibrant learning environment to the students and leverage their knowledge, skills, and shape themselves to excel in their higher studies/careers. Our talented faculty members are actively involved in Chemistry research with diverse applications. Publishing research papers in reputed journals and patents clearly reveal the dedication of our Department. In short, our Department is constantly working with our vision – excelling in teaching and research, and addressing challenges facing society.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/chemistry.png"
               }
             ]
           }

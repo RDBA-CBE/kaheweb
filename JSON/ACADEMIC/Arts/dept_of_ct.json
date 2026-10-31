@@ -524,164 +524,218 @@
           "label": "Events"
         }
       ],
-      "items": [
-        {
-          "title": "Events",
-          "multiContent": [
-            {
-              "title": "Association Inauguration & Club Inauguration",
-              "contentList": [
-                "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
-                "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”."
-              ]
-            },
-            {
-              "title": "Seminar",
-              "contentList": [
-                "A seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” was conducted on 18-09-2025 and 19-09-2025, featuring Mr. S. Sabari Prakash, Software Development and Business Executive, Seattle Technologies, Coimbatore, and Mrs. A. Hema Ambiha, Assistant Professor, Department of Artificial Intelligence and Data Science, Karpagam Academy of Higher Education, Coimbatore."
-              ]
-            },
-            {
-              "title": "Workshop",
-              "contentList": [
-                "A workshop on “Innovation-Driven Cybersecurity Careers: AI Trends and Student Pathways” was conducted on 04-07-2025, facilitated by Dr. S. Dhanaraj, Founder and Director of SecForgTek Solutions, Coimbatore.",
-                "A workshop on “Cloud Infrastructure and Optimization” was conducted on 20-11-2025 and 21-11-2025, featuring Dr. K. S. Maharasan, Associate Professor and Mrs. P. Sathyapriya, Assistant Professor."
-              ]
-            },
-            {
-              "title": "Guest lecture",
-              "contentList": [
-                "A guest lecture on “Design Thinking: A Social Perspective” was delivered on 30-07-2025 by Dr. K. S. Maharasan, Associate Professor.",
-                "A guest lecture on “UPSC: A Gateway to Government Jobs” was delivered on 04-08-2025 by Mr. K. S. Gokul Prasadh, Founder and Director of Noyyal IAS Academy, Coimbatore."
-              ]
-            },
-            {
-              "title": "Faculty Development Programme",
-              "contentList": [
-                "A Faculty Development Programme on Cloud Computing and Security, in association with E&Y, was conducted from 25.08.2025 to 09.09.2025.",
-                "A Faculty Development Programme on Cyber Security, in association with E&Y, was conducted from 18.08.2025 to 22.09.2025.",
-                "A hands-on training programme on Cyber Security, in association with E&Y, was conducted on 11-12-2025."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Event Organised",
-          "multiContent": [
-            {
-              "title": "",
-              "table": {
-                "content": [
-                  {
-                    "head": [
-                      { "id": "col1", "label": "S. No." },
-                      { "id": "col2", "label": "Date" },
-                      { "id": "col3", "label": "Type of Event / Activity" },
-                      { "id": "col4", "label": "Name and Title of the Event" }
-                    ],
-                    "data": [
-                      {
-                        "col1": { "text": "1" },
-                        "col2": { "text": "04-07-2025" },
-                        "col3": { "text": "Workshop" },
-                        "col4": {
-                          "text": "Innovation – Driven Cybersecurity Careers: AI Trends and Student Pathways"
-                        }
-                      },
-                      {
-                        "col1": { "text": "2" },
-                        "col2": { "text": "30-07-2025" },
-                        "col3": { "text": "Guest Lecture" },
-                        "col4": {
-                          "text": "Design Thinking: A Social Perspective"
-                        }
-                      },
-                      {
-                        "col1": { "text": "3" },
-                        "col2": { "text": "04-08-2025" },
-                        "col3": { "text": "Guest Lecture" },
-                        "col4": {
-                          "text": "UPSC: A Gateway to Government Jobs"
-                        }
-                      },
-                      {
-                        "col1": { "text": "4" },
-                        "col2": { "text": "25.08.2025 to 09.09.2025" },
-                        "col3": { "text": "FDP" },
-                        "col4": {
-                          "text": "Faculty Development Programme on Cloud Computing and Security in Association with EY"
-                        }
-                      },
-                      {
-                        "col1": { "text": "5" },
-                        "col2": { "text": "18.08.2025 to 22.09.2025" },
-                        "col3": { "text": "FDP" },
-                        "col4": {
-                          "text": "Faculty Development Programme on Cyber Security in Association with EY"
-                        }
-                      },
-                      {
-                        "col1": { "text": "6" },
-                        "col2": { "text": "18-09-2025to 19-09-2025" },
-                        "col3": { "text": "Seminar" },
-                        "col4": {
-                          "text": "Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure"
-                        }
-                      },
-                      {
-                        "col1": { "text": "7" },
-                        "col2": { "text": "20-11-2025 to 21-11-2025" },
-                        "col3": { "text": "Workshop" },
-                        "col4": {
-                          "text": "Cloud Infrastructure and Optimization"
-                        }
-                      },
-                      {
-                        "col1": { "text": "8" },
-                        "col2": { "text": "11-12-2025" },
-                        "col3": { "text": "FDP" },
-                        "col4": {
-                          "text": "Hands-on Training on Cyber Security in Association with EY"
-                        }
-                      }
-                    ]
-                  }
-                ]
-              }
-            }
-          ]
-        },
+       "items": [
+    {
+      "title": "Events",
+      "multiContent": [
         {
           "title": "Seminar",
-          "content": [
-            "One day Seminar on “IPR Management for Startups and Entrepreneurs” for the students of II B.Sc Computer Technology and II B.Sc Computer Science (Cyber Security) on 29.06.2026.",
-            "One-day Seminar on “Design Thinking: Designing Smart Solutions Using Artificial Intelligence” for the students of III B.Sc Cyber Security on 25.06.2026.",
-            "Seminar on “Recent Trends in HR and its impact on Employee wellbeing for the Sustainable Business Growth” on 23.02.2026.",
-            "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
-            "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
-            "One-day Seminar on “Emerging Technology Trends Shaping the Future of Innovation” for the students of I B.Sc. CT & I B.Sc. CS (Cyber Security) on 12.02.2026.",
-            "Two-day seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” on 18.09.2025 and 19.09.2025.",
-            "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025",
-            "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
+          "contentList": [
+            "A seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” was conducted on 18-09-2025 and 19-09-2025, featuring Mr. S. Sabari Prakash, Software Development and Business Executive, Seattle Technologies, Coimbatore, and Mrs. A. Hema Ambiha, Assistant Professor, Department of Artificial Intelligence and Data Science, Karpagam Academy of Higher Education, Coimbatore."
           ]
         },
         {
-          "title": "Others",
-          "content": [
-            "“Cyber Safety Awareness Quiz Competition” on behalf of the Cyber Nexus Club for the students of FASCM on 07.10.2026.",
-            "1-day training under Level 2 activity of Quarter 1, for the staff and Students of III B.Sc CS (cyber Security), Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education on 5.10.2026 .",
-            "Two days soft skill training program on “Leading with Influence: Building Soft Skills for Career Success” for the students of II B.Sc. CS (Cyber Security) on 19.08.2026 and 20.08.2026.",
-            "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”.",
-            "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
-            "Skill Development program on “Transforming Data into Insights Using Tableau” for the students of II B.Sc (Cyber Security)-C (58 students) of Karpagam Academy of Higher Education on 13.08.2026 and 14.08.2026.",
-            "Hackathon on AI and Cyber Security on 04.03.2026.",
-            "Alumni Talk on “From Campus to Corporate” on 23.02.2026 by our Alumni Mr.J. Irish Aaron (2020-2023 batch) is working as a Quality Analyst-Zoho, Chennai.",
-            "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",
-            "Two days’ Workshop on “Design of Cloud Infrastructure and Optimization” on 20.11.2025 and 21.11.2025.",
-            "Association Inauguration on 19.08.2025."
+          "title": "Workshop",
+          "contentList": [
+            "A workshop on “Innovation-Driven Cybersecurity Careers: AI Trends and Student Pathways” was conducted on 04-07-2025, facilitated by Dr. S. Dhanaraj, Founder and Director of SecForgTek Solutions, Coimbatore.",
+            "A workshop on “Cloud Infrastructure and Optimization” was conducted on 20-11-2025 and 21-11-2025, featuring Dr. K. S. Maharasan, Associate Professor and Mrs. P. Sathyapriya, Assistant Professor."
+          ]
+        },
+        {
+          "title": "Guest lecture",
+          "contentList": [
+            "A guest lecture on “Design Thinking: A Social Perspective” was delivered on 30-07-2025 by Dr. K. S. Maharasan, Associate Professor.",
+            "A guest lecture on “UPSC: A Gateway to Government Jobs” was delivered on 04-08-2025 by Mr. K. S. Gokul Prasadh, Founder and Director of Noyyal IAS Academy, Coimbatore."
+          ]
+        },
+        {
+          "title": "Faculty Development Programme",
+          "contentList": [
+            "A Faculty Development Programme on Cloud Computing and Security, in association with E&Y, was conducted from 25.08.2025 to 09.09.2025.",
+            "A Faculty Development Programme on Cyber Security, in association with E&Y, was conducted from 18.08.2025 to 22.09.2025.",
+            "A hands-on training programme on Cyber Security, in association with E&Y, was conducted on 11-12-2025."
           ]
         }
       ]
+    },
+    {
+      "title": "Event Organised",
+      "multiContent": [
+        {
+          "title": "",
+          "table": {
+            "content": [
+              {
+                "head": [
+                  {
+                    "id": "col1",
+                    "label": "S. No."
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Date"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "Type of Event / Activity"
+                  },
+                  {
+                    "id": "col4",
+                    "label": "Name and Title of the Event"
+                  }
+                ],
+                "data": [
+                  {
+                    "col1": {
+                      "text": "1"
+                    },
+                    "col2": {
+                      "text": "04-07-2025"
+                    },
+                    "col3": {
+                      "text": "Workshop"
+                    },
+                    "col4": {
+                      "text": "Innovation – Driven Cybersecurity Careers: AI Trends and Student Pathways"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "2"
+                    },
+                    "col2": {
+                      "text": "30-07-2025"
+                    },
+                    "col3": {
+                      "text": "Guest Lecture"
+                    },
+                    "col4": {
+                      "text": "Design Thinking: A Social Perspective"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "3"
+                    },
+                    "col2": {
+                      "text": "04-08-2025"
+                    },
+                    "col3": {
+                      "text": "Guest Lecture"
+                    },
+                    "col4": {
+                      "text": "UPSC: A Gateway to Government Jobs"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "4"
+                    },
+                    "col2": {
+                      "text": "25.08.2025 to 09.09.2025"
+                    },
+                    "col3": {
+                      "text": "FDP"
+                    },
+                    "col4": {
+                      "text": "Faculty Development Programme on Cloud Computing and Security in Association with EY"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "5"
+                    },
+                    "col2": {
+                      "text": "18.08.2025 to 22.09.2025"
+                    },
+                    "col3": {
+                      "text": "FDP"
+                    },
+                    "col4": {
+                      "text": "Faculty Development Programme on Cyber Security in Association with EY"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "6"
+                    },
+                    "col2": {
+                      "text": "18-09-2025 to 19-09-2025"
+                    },
+                    "col3": {
+                      "text": "Seminar"
+                    },
+                    "col4": {
+                      "text": "Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "7"
+                    },
+                    "col2": {
+                      "text": "20-11-2025 to 21-11-2025"
+                    },
+                    "col3": {
+                      "text": "Workshop"
+                    },
+                    "col4": {
+                      "text": "Cloud Infrastructure and Optimization"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "8"
+                    },
+                    "col2": {
+                      "text": "11-12-2025"
+                    },
+                    "col3": {
+                      "text": "FDP"
+                    },
+                    "col4": {
+                      "text": "Hands-on Training on Cyber Security in Association with EY"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Seminars",
+      "content": [
+        "One day Seminar on “IPR Management for Startups and Entrepreneurs” for the students of II B.Sc Computer Technology and II B.Sc Computer Science (Cyber Security) on 29.06.2026.",
+        "One-day Seminar on “Design Thinking: Designing Smart Solutions Using Artificial Intelligence” for the students of III B.Sc Cyber Security on 25.06.2026.",
+        "Seminar on “Recent Trends in HR and its impact on Employee wellbeing for the Sustainable Business Growth” on 23.02.2026.",
+        "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
+        "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
+        "One-day Seminar on “Emerging Technology Trends Shaping the Future of Innovation” for the students of I B.Sc. CT & I B.Sc. CS (Cyber Security) on 12.02.2026.",
+        "Two-day seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” on 18.09.2025 and 19.09.2025.",
+        "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025",
+        "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
+      ]
+    },
+    {
+      "title": "Others",
+      "content": [
+        "1-day training under Level 2 activity of Quarter 1, for the staff and Students of III B.Sc CS (cyber Security), Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education on 5.10.2026 .",
+        "“Cyber Safety Awareness Quiz Competition” on behalf of the Cyber Nexus Club for the students of FASCM on 07.10.2026.",
+        "Two days soft skill training program on “Leading with Influence: Building Soft Skills for Career Success” for the students of II B.Sc. CS (Cyber Security) on 19.08.2026 and 20.08.2026.",
+        "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”.",
+        "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
+        "Skill Development program on “Transforming Data into Insights Using Tableau” for the students of II B.Sc (Cyber Security)-C (58 students) of Karpagam Academy of Higher Education on 13.08.2026 and 14.08.2026.",
+        "Hackathon on AI and Cyber Security on 04.03.2026.",
+        "Alumni Talk on “From Campus to Corporate” on 23.02.2026 by our Alumni Mr.J. Irish Aaron (2020-2023 batch) is working as a Quality Analyst-Zoho, Chennai.",
+        "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",
+        "Two days’ Workshop on “Design of Cloud Infrastructure and Optimization” on 20.11.2025 and 21.11.2025.",
+        "Association Inauguration on 19.08.2025."
+      ]
+    }
+  ]
+
     },
     {
       "tab": "gallery",

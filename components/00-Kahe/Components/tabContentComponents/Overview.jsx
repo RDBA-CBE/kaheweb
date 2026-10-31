@@ -26,6 +26,10 @@ const Overview = ({ overviewContent }) => {
   );
   const hodItem = overviewContent?.find((item) => item.type === "hod");
 
+  const programCoord = overviewContent?.find(
+    (item) => item.type === "programme-coordinator"
+  );
+
   const [splitLimit, setSplitLimit] = useState(350);
   const [splitResult, setSplitResult] = useState({
     firstPart: "",
@@ -138,6 +142,16 @@ const Overview = ({ overviewContent }) => {
           />
         </section>
       )}
+
+      {/* {programCoord && (
+        <section className="section-wid section-bg1">
+          <ImageLink
+            data={programCoord?.items}
+            firstParaLimit={9999}
+            firstParaSplit={9999}
+          />
+        </section>
+      )} */}
 
       {hodItem && (
         <section className="section-wid section-bg1">

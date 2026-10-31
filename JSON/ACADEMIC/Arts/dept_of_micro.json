@@ -104,6 +104,24 @@
           }
         },
         {
+          "type": "programme-coordinator",
+          "items": {
+            "content": [
+              {
+                "title1": "PROGRAMME COORDINATOR",
+                "title": "Dr. A. Sangilimuthu - Programme Coordinator, Department of Microbiology",
+                "caption": "Programme Coordinator, Department of Mathematics",
+                 "content": [
+                  "Dr. A. Sangilimuthu (M.Sc., B.Ed., M.Phil., Ph.D.) is a Professor of Biotechnology and the Programme Coordinator for the Basic Science and Life Science Stream (FASCM) at the Karpagam Academy of Higher Education. In his administrative role, he directs academic planning and coordinates programs across five key departments: Biotechnology, Chemistry, Mathematics, Microbiology, and Biochemistry. With a university-level teaching career spanning over 17 years, he has played a pivotal role in advancing academic excellence, curriculum design, program administration, and faculty mentoring.",
+                  "As an accomplished researcher specializing in phyto-pharmaceuticals, Dr. Sangilimuthu has secured ₹106.42 lakhs in major research and conference grants from premier funding bodies like the DST and INSA. His scholarly output includes 75 published research articles and 5 book chapters in reputable journals and publishing houses. Additionally, he has successfully organized numerous academic conferences, workshops, and training sessions throughout his career.",
+                  "Dr. Sangilimuthu is also actively engaged in institutional quality-enhancement initiatives—including NAAC, IQAC, and research activities while offering visionary leadership in academic strategy, Research and institutional growth. His extensive expertise continues to drive high standards in teaching, research, and administration within the Life and Basic Sciences Streams."
+                ], 
+                 "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
+              }
+            ]
+          }
+        },
+        {
           "type": "hod",
           "items": {
             "content": [
@@ -112,7 +130,7 @@
                 "title": "Dr. J. M. Sasikumar , Department of Microbiology",
                 "caption": "Professor and Head",
                 "content": "I am privileged to welcome you to the Department of Microbiology, Faculty of Arts, Science, Commerce and Management. Our department has been keen at imparting quality education and research since establishment in 2002. The department offers regular degree programmes, encompassing 3-year B.Sc. Microbiology, 4 Year B.Sc. Microbiology (B.Sc. Hons. with Research) and B.Sc. Microbiology (B.Sc. Hons.), and M. Sc. Microbiology and Ph.D. Microbiology (FT and PT). The department is now fostering more than 200 students and research scholars who are guided by 9 qualified faculty members, supported by two technical assistants. Our faculty members are dynamically involved in pioneering research in the core areas of Microbiology.",
-                "src": "/images/Kahe/team-13.png"
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/hod-micro-biology-286x300.jpg"
               }
             ]
           }
@@ -850,328 +868,363 @@
         { "label": "Events" }
       ],
 
-      "items": [
-        {
-          "title": "Events",
-
-          "multiContent": [
-            {
-              "title": "Workshop",
-              "content": "Workshop on “Ideation-A walk through on various TRL” for IV- and III -year Microbiology students on 21.08.2026 at 10.30 am."
-            },
-            {
-              "title": "Bootcamp Training",
-              "content": "Bootcamp Training for Startups for IV and III-Year Microbiology students on 22.08.2026."
-            },
-            {
-              "title": "Conference",
-              "content": "A two-day National Conference on “Strategies to combat the Strategies to Combat the Menace of Multidrug Resistant (MDR) Pathogens” was organized by the Department of Microbiology, FASCM, Karpagam Academy of Higher Education, during 07-03-2025 and 08-03-2025.",
-              "images": {
-                "images": [
-                  {
-                    "id": 1,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-1.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
-                  },
-                  {
-                    "id": 2,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-2.jpg",
-                    "alt": "Karpagam Academy of Higher Education | top engineering colleges in coimbatore,India"
-                  },
-                  {
-                    "id": 3,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-3png.jpg",
-                    "alt": "Karpagam Academy of Higher Education | b sc computer science colleges in coimbatore"
-                  }
-                ]
-              }
-            },
-            {
-              "title": "Workshop and Training programmes",
-              "content": "The department has conducted training programmes and workshops during 2024-25 for the benefit of the students of the Microbiology.",
-              "table": {
-                "content": [
-                  {
-                    "head": [
-                      { "id": "col1", "label": "S. No." },
-                      {
-                        "id": "col2",
-                        "label": "Title of the Workshop / Training Program"
-                      }
-                    ],
-                    "data": [
-                      {
-                        "col1": { "text": "1" },
-                        "col2": { "text": "Techniques in Fermentation Process" }
-                      },
-                      {
-                        "col1": { "text": "2" },
-                        "col2": {
-                          "text": "Protein Separation Mastery and Research Methods"
-                        }
-                      },
-                      {
-                        "col1": { "text": "3" },
-                        "col2": { "text": "Techniques in Mushroom Cultivation" }
-                      },
-                      {
-                        "col1": { "text": "4" },
-                        "col2": {
-                          "text": "Fermentation Process and Bioprocess Techniques"
-                        }
-                      },
-                      {
-                        "col1": { "text": "5" },
-                        "col2": { "text": "Plasmid DNA Isolation and Analysis" }
-                      },
-                      {
-                        "col1": { "text": "6" },
-                        "col2": {
-                          "text": "Fermentor Operation and Process Control"
-                        }
-                      },
-                      {
-                        "col1": { "text": "7" },
-                        "col2": {
-                          "text": "Intellectual Property Rights (IPR) and Research Methods"
-                        }
-                      }
-                    ]
-                  }
-                ]
-              },
-              "images": {
-                "images": [
-                  {
-                    "id": 1,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-4.jpg",
-                    "alt": "Conference Image 2",
-                    "title": "Workshop on Fermentor Operation and Process Control"
-                  },
-                  {
-                    "id": 2,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Workshop-on-Fermentor-Operation-and-Process-Control-1.jpg",
-                    "alt": "Conference Image 2"
-                  },
-                  {
-                    "id": 3,
-                    "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-6.jpg",
-                    "alt": "Conference Image 1"
-                  }
-                ]
-              }
-            },
-            {
-              "title": "Guest Lecture",
-              "table": {
-                "content": [
-                  {
-                    "head": [
-                      { "id": "col1", "label": "S. No." },
-                      {
-                        "id": "col2",
-                        "label": "Title of the Workshop / Training Program"
-                      }
-                    ],
-                    "data": [
-                      {
-                        "col1": { "text": "1" },
-                        "col2": {
-                          "text": "The Current and Future Significance of the Microbiome in Vaccine Manufacturing"
-                        }
-                      },
-                      {
-                        "col1": { "text": "2" },
-                        "col2": {
-                          "text": "Generative AI related Job Roles and skill sets of Life Sciences Students"
-                        }
-                      },
-                      {
-                        "col1": { "text": "3" },
-                        "col2": {
-                          "text": "Impact of Research and Innovation in Higher Education"
-                        }
-                      },
-                      {
-                        "col1": { "text": "4" },
-                        "col2": {
-                          "text": "Microbial Nexus- A Walk Through in to The Modern Industries"
-                        }
-                      },
-                      {
-                        "col1": { "text": "5" },
-                        "col2": {
-                          "text": "Sustainable Waste Management through Microbial Interventions"
-                        }
-                      }
-                    ]
-                  }
-                ]
-              }
-            },
-
-            {
-              "title": "Exhibition",
-              "content": "The Department of Microbiology organized an exhibition titled “Microworld: Unveiling the Invisible” on September 18, 2025, to commemorate International Microorganisms Day. By aligning with the United Nations Sustainable Development Goal (SDG) 3 (Good Health and Well-Being), the event highlighted the importance of microorganisms in disease prevention, treatment, environmental sustainability, and the development of innovative healthcare solutions."
-            },
-            {
-              "title": "Extension activity",
-              "content": "The Department organised an awareness camp in connection with World Hepatitis Day, celebrated on July 28th 2025 in an adopted village in Coimbatore (T.N.), India. The event aimed at raising global awareness about viral hepatitis, a group of infectious diseases that cause liver inflammation."
-            },
-            {
-              "title": "Faculty Development Programme",
-              "content": "Faculty Development program (FDP) on Microbial Products for Sustainable Development was organized by the Department of Microbiology during May 20th, 2024 to May 24th, 2024."
-            },
-            {
-              "title": "Upcoming Events",
-              "contentList": [
-                "The Department is organising a two-day National Conference on Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” during 16-12-2025 and 17-12-2025.",
-                "The department is organising a Faculty Development program (FDP) on “Harnessing Microbes for Sustainable Environmental Restoration” during 28-11-2025 to 29-11-2025 for the faculty members of Life Sciences."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Conferences",
-          "content": [
-            "National Conference on “Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” from 16.12.2025 and 17.12.2025",
-            "Department of Microbiology organised two days National Conference on Espials of Biomolecules on February 26, 2020. Dr. Ravindrakumar, Principal Scientist, Molecular Biology and Biotechnology division, ICAR, National Bureau of fish genetic resources, Lucknow and Dr. T. T. Ajith Kumar, Principal Scientist, NBFGR-Peninsula Marine Fish Genetic Resource centre (ICAR), CMFRI campus, Kochi, Kerala, presided as the Chief Guests.",
-            "Department of Microbiology and Biotechnology organised two days National Conference on Microbial Biotechnology Sustainable Agriculture and Food Safety on July 27, 2017 and July 28, 2017. Dr. N. Mathivanan, Director, CAS in Botany, Guindy Campus, University of Madras, Chennai, Dr. Murali Gopal, Principal Scientist-Microbiology, ICAR-CPCRI, Kasaragod, Kerala and Dr. U. Sivakumar, Professor, Department of Microbiology, TNAU, Coimbatore, presided as the Chief Guests.",
-            "Department of Microbiology organised National Conference on Microbial Prospects for Credible Development–Scope and Outcome on January 24, 2017 and January 25, 2017. Dr. S. Jagannathan, Senior Research Officer, Pasteur Institute of India, Coonoor, presided as the Chief Guest."
-          ]
-        },
+  "items": [
+    {
+      "title": "Events",
+      "multiContent": [
         {
           "title": "Workshop",
-
-          "content": [
-            "Workshop on “Ideation-A walk through on various TRL” for IV- and III -year Microbiology students on 21.08.2026 at 10.30 am.",
-            "Workshop on “Idea to MVP-Startup Bootcamp for Microbiology Innovations” for Microbiology students on 02.03.2026.",
-            "Two-day Workshop on “Artificial Intelligence and Machine Learning for Modern Microbiology” held on 05.01.2026 and 06.01.2026.",
-            "One-day Workshop on “Fermentor Operation and Process Control” held on 27.09.2025.",
-            "Two-day Workshop on “Intellectual Property Rights (IPR) and Research Methods” held from 24.09.2025 to 25.09.2025. A sum of ₹9,654/- was sanctioned for the same.",
-            "Virtual workshop entitled “Development of bioproduct from single cell protein for entrepreneur development” held on 30.01.2021.",
-            "Virtual workshop entitled “Mushroom cultivation” conducted by Dr. M. Kulandhaivel on 29.01.2021.",
-            "In association with Institution Innovation Council and Intellectual Property Rights Cell, the Workshop on “GO PATENT – Intellectual Property Rights” was successfully conducted on 31 December 2020. The resource person was Dr. A. Usha Raja Nandhini, Associate Professor, Faculty of Biotechnology, Mother Teresa Women’s University, Attuvambatti, Kodaikanal.",
-            "Virtual Workshop on “Biofertilizer Production and Maintenance – A Potential Strategy for cultivation of soil beneficial microorganism, making as a commercial product” by Dr. R. Dineshkumar, Assistant Professor, Department of Microbiology, Karpagam Academy of Higher Education, held on 17 November 2020.",
-            "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 01, 2019.",
-            "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 03, 2018.",
-            "Department of Microbiology organised a Workshop on “Screening of Microbial Metabolites – II” by Dr. P. Srinivasan and Dr. S. Ramalakshmi on December 19 and December 20, 2017.",
-            "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on December 07, 2017.",
-            "Department of Microbiology organised a Workshop on “Screening of Microbial Metabolites – I” by Dr. P. Srinivasan and Dr. S. Ramalakshmi on August 17 and August 18, 2017.",
-            "Department of Microbiology organised a two-day Workshop on “Advances of Fish Biology” by Dr. P. Srinivasan and Dr. V. Usharani on June 06 and June 07, 2017.",
-            "Department of Microbiology organised an in-house Workshop on “Aquaculture and Gene Amplification – II” by Dr. P. Srinivasan on February 28, 2017.",
-            "Department of Microbiology organised Hands-on Training on “Cytomorphometric Techniques and Rapid Diagnosis – III” by Dr. M. Kulandhaivel and Mr. P. Srinivasan on February 16, 2017.",
-            "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on July 22, 2016.",
-            "Department of Microbiology organised Hands-on Training on “Cytomorphometric Techniques and Rapid Diagnosis – II” by Dr. M. Kulandhaivel and Dr. D. Teepica Priadarsini on March 09, 2016.",
-            "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 07, 2015."
-          ]
+          "content": "Workshop on “Ideation-A walk through on various TRL” for IV- and III -year Microbiology students on 21.08.2026 at 10.30 am."
+        },
+        {
+          "title": "Bootcamp Training",
+          "content": "Bootcamp Training for Startups for IV and III-Year Microbiology students on 22.08.2026."
+        },
+        {
+          "title": "Conference",
+          "content": "A two-day National Conference on “Strategies to combat the Strategies to Combat the Menace of Multidrug Resistant (MDR) Pathogens” was organized by the Department of Microbiology, FASCM, Karpagam Academy of Higher Education, during 07-03-2025 and 08-03-2025.",
+          "images": {
+            "images": [
+              {
+                "id": 1,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-1.jpg",
+                "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+              },
+              {
+                "id": 2,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-2.jpg",
+                "alt": "Karpagam Academy of Higher Education | top engineering colleges in coimbatore,India"
+              },
+              {
+                "id": 3,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-3png.jpg",
+                "alt": "Karpagam Academy of Higher Education | b sc computer science colleges in coimbatore"
+              }
+            ]
+          }
+        },
+        {
+          "title": "Workshop and Training programmes",
+          "content": "The department has conducted training programmes and workshops during 2024-25 for the benefit of the students of the Microbiology.",
+          "table": {
+            "content": [
+              {
+                "head": [
+                  {
+                    "id": "col1",
+                    "label": "S. No."
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Title of the Workshop / Training Program"
+                  }
+                ],
+                "data": [
+                  {
+                    "col1": {
+                      "text": "1"
+                    },
+                    "col2": {
+                      "text": "Techniques in Fermentation Process"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "2"
+                    },
+                    "col2": {
+                      "text": "Protein Separation Mastery and Research Methods"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "3"
+                    },
+                    "col2": {
+                      "text": "Techniques in Mushroom Cultivation"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "4"
+                    },
+                    "col2": {
+                      "text": "Fermentation Process and Bioprocess Techniques"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "5"
+                    },
+                    "col2": {
+                      "text": "Plasmid DNA Isolation and Analysis"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "6"
+                    },
+                    "col2": {
+                      "text": "Fermentor Operation and Process Control"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "7"
+                    },
+                    "col2": {
+                      "text": "Intellectual Property Rights (IPR) and Research Methods"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "images": {
+            "images": [
+              {
+                "id": 1,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-4.jpg",
+                "alt": "Conference Image 2",
+                "title": "Workshop on Fermentor Operation and Process Control"
+              },
+              {
+                "id": 2,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Workshop-on-Fermentor-Operation-and-Process-Control-1.jpg",
+                "alt": "Conference Image 2"
+              },
+              {
+                "id": 3,
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-6.jpg",
+                "alt": "Conference Image 1"
+              }
+            ]
+          }
         },
         {
           "title": "Guest Lecture",
-          "content": [
-            "Guest Lecture on “Poultry and Veterinary Microbiology” for IV- and III-year Microbiology students on 17.07.2026.",
-            "Guest Lecture on “Microbial Workhorses: Cutting Edge Applications and Career Destination for NextGen Scientists” on 20.01.2026.",
-            "Guest Lecture on “Sustainable Waste Management through Microbial Interventions” held on 26.08.2025.",
-            "The “Louis Pasteur Endowment Lecture” delivered by Dr. N. Gopal, Professor, Department of Agriculture Microbiology, Tamil Nadu Agricultural University, Coimbatore, held on 29.01.2020.",
-            "Department of Microbiology organised a Guest Lecture on “Mushroom Diversity and Biotechnology Application” on October 15, 2019. Dr. A. A. Panneer Selvam, Associate Professor, Department of Botany and Microbiology, AVVM Sri Pushpa College (Autonomous), Poondi, presided as the Chief Guest.",
-            "Department of Microbiology organised a Guest Lecture on “Genomic and Knowledge-Based Futuristic Innovation in Applied Microbiology” on November 30, 2018. Dr. S. Babu, Professor and Director, VIT Centre for Agricultural Innovation and Learning, VIT, Vellore, presided as the Chief Guest.",
-            "Department of Microbiology organised a Guest Lecture on “Biofertilizers and Biocontrol” on February 12, 2018. Dr. P. Thamizhchelvan, Proprietor, Vishakan Biotech, Coimbatore, presided as the Chief Guest.",
-            "Department of Microbiology organised a Guest Lecture on “Drug Discovery in India” on February 14, 2017. Dr. Kumar, Scientist, Kavin Bioresearch, Chennai, presided as the Chief Guest.",
-            "Department of Microbiology organised a Guest Lecture on “Marine Environment & Bioprospecting Potential” on December 07, 2017. Dr. K. Kathiresan, Professor, Centre of Advanced Study in Marine Biology, Annamalai University, Parangipettai, Chidambaram, presided as the Chief Guest.",
-            "Department of Microbiology organised a Guest Lecture on “Recent Diagnostic Modalities for Leptospirosis” on March 01, 2016. Dr. R. Nataraja Seenivasan, Professor, Department of Microbiology, Bharathidasan University, Trichy, presided as the Chief Guest."
-          ]
+          "table": {
+            "content": [
+              {
+                "head": [
+                  {
+                    "id": "col1",
+                    "label": "S. No."
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Title of the Workshop / Training Program"
+                  }
+                ],
+                "data": [
+                  {
+                    "col1": {
+                      "text": "1"
+                    },
+                    "col2": {
+                      "text": "The Current and Future Significance of the Microbiome in Vaccine Manufacturing"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "2"
+                    },
+                    "col2": {
+                      "text": "Generative AI related Job Roles and skill sets of Life Sciences Students"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "3"
+                    },
+                    "col2": {
+                      "text": "Impact of Research and Innovation in Higher Education"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "4"
+                    },
+                    "col2": {
+                      "text": "Microbial Nexus- A Walk Through in to The Modern Industries"
+                    }
+                  },
+                  {
+                    "col1": {
+                      "text": "5"
+                    },
+                    "col2": {
+                      "text": "Sustainable Waste Management through Microbial Interventions"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "title": "Exhibition",
+          "content": "The Department of Microbiology organized an exhibition titled “Microworld: Unveiling the Invisible” on September 18, 2025, to commemorate International Microorganisms Day. By aligning with the United Nations Sustainable Development Goal (SDG) 3 (Good Health and Well-Being), the event highlighted the importance of microorganisms in disease prevention, treatment, environmental sustainability, and the development of innovative healthcare solutions."
+        },
+        {
+          "title": "Extension activity",
+          "content": "The Department organised an awareness camp in connection with World Hepatitis Day, celebrated on July 28th 2025 in an adopted village in Coimbatore (T.N.), India. The event aimed at raising global awareness about viral hepatitis, a group of infectious diseases that cause liver inflammation."
         },
         {
           "title": "Faculty Development Programme",
-          "content": [
-            "Two-day Faculty Development Program on Contemporary and Advanced research in life science. on 04th & 05th June 2020.  K. Ponmurugan, Research Associate, King Saud University, Saudi Arabia ,  Dr. A.K Murugan, Scientist, King Faisal Specialist Hospital & Research, Riyadh, Dr. S. Balasubramanian, Associate professor, Institute national de la recherche scientifique – Eau Terre Environment Research Centre, Canada and Dr.M.Saravanan, Associate Professor, Mekelle University, Ethiopia presided as the Chief Guests."
-          ]
+          "content": "Faculty Development program (FDP) on Microbial Products for Sustainable Development was organized by the Department of Microbiology during May 20th, 2024 to May 24th, 2024."
         },
         {
-          "title": "Webinar",
-          "content": [
-            "Virtual lab tour to the illustrious Micro Health Reference Laboratories (MHRL), Qatar, held on 17.12.2020. Instructors included Ms. Surabhi Ganga, Cytogeneticist, and Ms. Fathima Rafah, Microbiologist, Department of Histopathology, Genetics and Pathology, MHRL. Ms. Anilda Marry William, Technical Head, Department of Molecular Biology and Microbiology, also participated.",
-            "The Entrepreneur Development – Early to Rise webinar held on 30 June 2020. Dr. Lipin Dev M. S., Director, VT Ecogreen Tech Pvt. Ltd., Coimbatore, served as the resource person.",
-            "Entrepreneur Development webinar on “Expertise Turn into Profit” held on 30 July 2020. Mr. Vinoth Rayer, Technology Partner and Director, Al Saqr Agritech L.L.C., Deira, Dubai, UAE, presided as the Chief Guest.",
-            "Live Webinar on “Impact of Probiotics in Combating COVID-19 – A Potential Preventive Strategy” held on 12 October 2020. The resource person was Dr. Prakash M. Halami, Chief Scientist and Professor (AcSIR), Head, Microbiology and Fermentation Technology Department, CSIR – Central Food Technological Research Institute, Mysore, India.",
-            "Live Webinar on “Marine Microbes – A Wonder of the World” held on 11 December 2020. The resource person was Dr. K. Kathiresan, Honorary Professor, CAS in Marine Biology, Annamalai University, Chidambaram, Tamil Nadu.",
-            "Department of Microbiology, Karpagam Academy of Higher Education (KAHE), Coimbatore, along with the Directorate of Research (DoR) and Internal Quality Assurance Cell (IQAC) of SAFI Institute of Advanced Study (SIAS), organised the first talk of the International Webinar / Virtual Talk Series Novo Scienza ‘20–‘21 on “Deciphering the Role of α-Synuclein in Regulating Exocytosis” on 31 December 2020. The resource person was Dr. Rohith Kumar N., Post-Doctoral Fellow, Tata Institute of Fundamental Research (TIFR), Mumbai."
-          ]
-        },
-        {
-          "title": "Orientation / Induction Programme / Other Activities",
-          "multiContent": [
-            {
-              "contentList": [
-                "Department Association “Microinnovata” in Association with Microbiologists Society, India (MSI) in the Department of Microbiology on 30.09.2026 at 10.30 am.",
-                "Inauguration of Department Association “Microinnovata” on 01.08.2025"
-              ]
-            },
-            {
-              "title": "Association Inaugural",
-              "contentList": [
-                "Department of Microbiology organised the Association Inauguration on September 29, 2019. Mr. K. Vimal Kumar, Senior HR Manager, Visionary RCM Infotech, presided as the Chief Guest.",
-                "Department of Microbiology organised the Association Inauguration on August 29, 2018. Mr. Michel Joseph, HR Manager, VWR Lab Products Pvt. Ltd., Coimbatore, presided as the Chief Guest.",
-                "Department of Microbiology organised the Association Inauguration on August 10, 2017. Dr. M. Murugan, Head and Associate Professor, Department of Microbiology, Madurai Kamaraj University, Madurai, presided as the Chief Guest.",
-                "Department of Microbiology organised the Association Inauguration on August 12, 2016. Dr. S. Marimuthu, Associate Vice President, T. Stanes & Company Limited, Coimbatore, presided as the Chief Guest.",
-                "Department of Microbiology organised the Association Inauguration on July 31, 2015. Ms. Preethi Marimuthu, CEO, Tropical Bioscience, Coimbatore, presided as the Chief Guest."
-              ]
-            },
-            {
-              "title": "Organ Day",
-              "contentList": [
-                "Department of Microbiology organised Organ Day on August 13, 2019. Dr. G. Saravanan, Nephrologist, Karpagam Hospital, Coimbatore, presided as the Chief Guest.",
-                "Department of Microbiology organised Organ Day on August 13, 2019. Dr. J. K. V. C. Parthiban, Neuro & Spine Surgeon; Dr. Prasanth Vaijyanth, Heart & Lung Transplantation Surgeon, KMCH, Coimbatore; Dr. Ananda Vijai, Liver Transplantation Surgeon, GEM Hospital, Coimbatore; Dr. Sanjay Ramkumar, Skin Transplantation Surgeon, Ganga Hospital, Coimbatore; Dr. K. S. Ramalingam, Neurologist, Coimbatore Kidney Centre, Coimbatore; and Mr. Karthik, Eye Bank Manager, Aravind Eye Care System, Coimbatore, presided as the Chief Guests."
-              ]
-            },
-            {
-              "title": "Extension Activity",
-              "contentList": [
-                "An awareness camp on Coronavirus (COVID-19) prevention on 12.12.2020 at Arisipalayam, Nachipalayam, and Muthumalai villages. The awareness camp was jointly organized by the National Service Scheme and Department of Microbiology of Karpagam Academy of Higher Education, Coimbatore.",
-                "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on September 27, 2019.",
-                "Department of Microbiology & NCC organised Awareness Campaign on 12 Step Hand Wash demo to infection prevention for Nachipalayam and Malumichampatti people, Coimbatore on November 28, 2018.",
-                "Department of Microbiology organised Awareness Campaign to control Dengue to Arisipalayam Village people, Coimbatore on October 13, 2017.",
-                "Department of Microbiology organised Awareness Campaign to control Malaria & Dengue to Achiptty Village people, Pollachi, on January 31, 2017.",
-                "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on January 22, 2016."
-              ]
-            },
-            {
-              "title": "Endowment Lecture",
-              "contentList": [
-                "Endowment Lecture on “Bioprospecting potential of associated microbes from marine flora and fauna” on 24th December, 2020. The resource person was Dr. M. Arumugam, currently serving as Associate Professor, Faculty of Marine Biology, Annamalai University, Parangipettai.",
-                "Department of Microbiology organised Louis Pasteur Endowment Lecture on January 29, 2020."
-              ]
-            },
-            {
-              "title": "Exhibition",
-              "contentList": [
-                "The Virtual Science Exhibition-2020 organized by the Department of Microbiology, Karpagam Academy of Higher Education on 29.10.2020.",
-                "The Third Annual Startup Entrepreneurship Exhibition-2020 organised by the Department of Microbiology, Karpagam Academy of Higher Education on 06.03.2020.",
-                "Department of Science and Microbiology organised exhibition on Start up Bioentrepreneur for all UG and PG students of Microbiology on October 01, 2018.",
-                "Department of Science and Microbiology organised exhibition on Start up Bioentrepreneur for all UG and PG students of Microbiology on February 10, 2017."
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Others",
-          "content": [
-            "E-Quiz on “Microworld-Macro Impact” for KAHE and outside Life Science students on the occasion of “International Microorganisms Day” on 17.09.2026. ",
-            "One-day Career guidance program on “Career Opportunities in Government and Foreign Sectors” on 15.09.2026.",
-            "Career guidance lecture on “Career Horizons in Microbiology” on 31.08.2026.",
-            "Bootcamp Training for Startups for IV and III-Year Microbiology students on 22.08.2026.",
-            "Extension activity on “Hepatitis and Tuberculosis awareness” in Nachipalayam, Coimbatore on 28.07.2026 on the occasion of World Hepatitis Day along 31 students and four aculty members.",
-            "Expert talk on for the students Life Sciences on “When Society Meets Sequence: The New Era of Disease Understanding” on 09.04.2026",
-            "Career guidance program on “Career Opportunities in Biopharmaceutical Production and Fermentation Technology” on 07.04.2026.",
-            "Basic Food Safety Training & Certification Programme as per Food Safety and Standards Authority of India (FSSAI) on 11.03.2026 and 12.03.2026.",
-            "Career Guidance Programme on “Career guidance in GATE (Graduate Aptitude Test in Engineering) for Life Sciences” for Post Graduate and final year undergraduate students on 22.12.2025.",
-            "Two-day Faculty Development Program on “Harnessing Microbes for Sustainable Environmental Restoration” from 28.11.2025 to 29.11.2025.",
-            "CSIR-NET Coaching classes for the II MSc Microbiology and Biotechnology students for 21 days from 18.09.2025 to 18.10.2025.",
-            "One-day Exhibition on “Microworld – Unveiling the Invisible” on the occasion of “International Microorganisms Day” on 18.09.2025.",
-            "Career Guidance Programme on “Career guidance in HACCP (Food safety)” on 13.08.2025."
+          "title": "Upcoming Events",
+          "contentList": [
+            "The Department is organising a two-day National Conference on Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” during 16-12-2025 and 17-12-2025.",
+            "The department is organising a Faculty Development program (FDP) on “Harnessing Microbes for Sustainable Environmental Restoration” during 28-11-2025 to 29-11-2025 for the faculty members of Life Sciences."
           ]
         }
       ]
+    },
+    {
+      "title": "Conference",
+      "content": [
+        "National Conference on “Microbiome-Centered Sustainable Approaches to Health and Environmental Monitoring” from 16.12.2025 and 17.12.2025",
+        "Department of Microbiology organised two days National Conference on Espials of Biomolecules on February 26, 2020. Dr. Ravindrakumar, Principal Scientist, Molecular Biology and Biotechnology division, ICAR, National Bureau of fish genetic resources, Lucknow and Dr. T. T. Ajith Kumar, Principal Scientist, NBFGR-Peninsula Marine Fish Genetic Resource centre (ICAR), CMFRI campus, Kochi, Kerala, presided as the Chief Guests.",
+        "Department of Microbiology and Biotechnology organised two days National Conference on Microbial Biotechnology Sustainable Agriculture and Food Safety on July 27, 2017 and July 28, 2017. Dr. N. Mathivanan, Director, CAS in Botany, Guindy Campus, University of Madras, Chennai, Dr. Murali Gopal, Principal Scientist-Microbiology, ICAR-CPCRI, Kasaragod, Kerala and Dr. U. Sivakumar, Professor, Department of Microbiology, TNAU, Coimbatore, presided as the Chief Guests.",
+        "Department of Microbiology organised National Conference on Microbial Prospects for Credible Development–Scope and Outcome on January 24, 2017 and January 25, 2017. Dr. S. Jagannathan, Senior Research Officer, Pasteur Institute of India, Coonoor, presided as the Chief Guest."
+      ]
+    },
+    {
+      "title": "Workshop",
+      "content": [
+        "Workshop on “Ideation-A walk through on various TRL” for IV- and III -year Microbiology students on 21.08.2026 at 10.30 am.",
+        "Workshop on “Idea to MVP-Startup Bootcamp for Microbiology Innovations” for Microbiology students on 02.03.2026.",
+        "Two-day Workshop on “Artificial Intelligence and Machine Learning for Modern Microbiology” held on 05.01.2026 and 06.01.2026.",
+        "One-day Workshop on “Fermentor Operation and Process Control” held on 27.09.2025.",
+        "Two-day Workshop on “Intellectual Property Rights (IPR) and Research Methods” held from 24.09.2025 to 25.09.2025. A sum of ₹9,654/- was sanctioned for the same.",
+        "Virtual workshop entitled “Development of bioproduct from single cell protein for entrepreneur development” held on 30.01.2021.",
+        "Virtual workshop entitled “Mushroom cultivation” conducted by Dr. M. Kulandhaivel on 29.01.2021.",
+        "In association with Institution Innovation Council and Intellectual Property Rights Cell, the Workshop on “GO PATENT – Intellectual Property Rights” was successfully conducted on 31 December 2020. The resource person was Dr. A. Usha Raja Nandhini, Associate Professor, Faculty of Biotechnology, Mother Teresa Women’s University, Attuvambatti, Kodaikanal.",
+        "Virtual Workshop on “Biofertilizer Production and Maintenance – A Potential Strategy for cultivation of soil beneficial microorganism, making as a commercial product” by Dr. R. Dineshkumar, Assistant Professor, Department of Microbiology, Karpagam Academy of Higher Education, held on 17 November 2020.",
+        "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 01, 2019.",
+        "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 03, 2018.",
+        "Department of Microbiology organised a Workshop on “Screening of Microbial Metabolites – II” by Dr. P. Srinivasan and Dr. S. Ramalakshmi on December 19 and December 20, 2017.",
+        "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on December 07, 2017.",
+        "Department of Microbiology organised a Workshop on “Screening of Microbial Metabolites – I” by Dr. P. Srinivasan and Dr. S. Ramalakshmi on August 17 and August 18, 2017.",
+        "Department of Microbiology organised a two-day Workshop on “Advances of Fish Biology” by Dr. P. Srinivasan and Dr. V. Usharani on June 06 and June 07, 2017.",
+        "Department of Microbiology organised an in-house Workshop on “Aquaculture and Gene Amplification – II” by Dr. P. Srinivasan on February 28, 2017.",
+        "Department of Microbiology organised Hands-on Training on “Cytomorphometric Techniques and Rapid Diagnosis – III” by Dr. M. Kulandhaivel and Mr. P. Srinivasan on February 16, 2017.",
+        "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on July 22, 2016.",
+        "Department of Microbiology organised Hands-on Training on “Cytomorphometric Techniques and Rapid Diagnosis – II” by Dr. M. Kulandhaivel and Dr. D. Teepica Priadarsini on March 09, 2016.",
+        "Department of Microbiology organised an in-house Workshop on “Mushroom cultivation” by Dr. M. Kulandhaivel on October 07, 2015."
+      ]
+    },
+    {
+      "title": "Guest Lecture",
+      "content": [
+        "Guest Lecture on “Poultry and Veterinary Microbiology” for IV- and III-year Microbiology students on 17.07.2026.",
+        "Guest Lecture on “Microbial Workhorses: Cutting Edge Applications and Career Destination for NextGen Scientists” on 20.01.2026.",
+        "Guest Lecture on “Sustainable Waste Management through Microbial Interventions” held on 26.08.2025.",
+        "The “Louis Pasteur Endowment Lecture” delivered by Dr. N. Gopal, Professor, Department of Agriculture Microbiology, Tamil Nadu Agricultural University, Coimbatore, held on 29.01.2020.",
+        "Department of Microbiology organised a Guest Lecture on “Mushroom Diversity and Biotechnology Application” on October 15, 2019. Dr. A. A. Panneer Selvam, Associate Professor, Department of Botany and Microbiology, AVVM Sri Pushpa College (Autonomous), Poondi, presided as the Chief Guest.",
+        "Department of Microbiology organised a Guest Lecture on “Genomic and Knowledge-Based Futuristic Innovation in Applied Microbiology” on November 30, 2018. Dr. S. Babu, Professor and Director, VIT Centre for Agricultural Innovation and Learning, VIT, Vellore, presided as the Chief Guest.",
+        "Department of Microbiology organised a Guest Lecture on “Biofertilizers and Biocontrol” on February 12, 2018. Dr. P. Thamizhchelvan, Proprietor, Vishakan Biotech, Coimbatore, presided as the Chief Guest.",
+        "Department of Microbiology organised a Guest Lecture on “Drug Discovery in India” on February 14, 2017. Dr. Kumar, Scientist, Kavin Bioresearch, Chennai, presided as the Chief Guest.",
+        "Department of Microbiology organised a Guest Lecture on “Marine Environment & Bioprospecting Potential” on December 07, 2017. Dr. K. Kathiresan, Professor, Centre of Advanced Study in Marine Biology, Annamalai University, Parangipettai, Chidambaram, presided as the Chief Guest.",
+        "Department of Microbiology organised a Guest Lecture on “Recent Diagnostic Modalities for Leptospirosis” on March 01, 2016. Dr. R. Nataraja Seenivasan, Professor, Department of Microbiology, Bharathidasan University, Trichy, presided as the Chief Guest."
+      ]
+    },
+    {
+      "title": "Faculty Development Programme",
+      "content": [
+        "Two-day Faculty Development Program on Contemporary and Advanced research in life science. on 04th & 05th June 2020.  K. Ponmurugan, Research Associate, King Saud University, Saudi Arabia ,  Dr. A.K Murugan, Scientist, King Faisal Specialist Hospital & Research, Riyadh, Dr. S. Balasubramanian, Associate professor, Institute national de la recherche scientifique – Eau Terre Environment Research Centre, Canada and Dr.M.Saravanan, Associate Professor, Mekelle University, Ethiopia presided as the Chief Guests."
+      ]
+    },
+    {
+      "title": "Webinar",
+      "content": [
+        "Virtual lab tour to the illustrious Micro Health Reference Laboratories (MHRL), Qatar, held on 17.12.2020. Instructors included Ms. Surabhi Ganga, Cytogeneticist, and Ms. Fathima Rafah, Microbiologist, Department of Histopathology, Genetics and Pathology, MHRL. Ms. Anilda Marry William, Technical Head, Department of Molecular Biology and Microbiology, also participated.",
+        "The Entrepreneur Development – Early to Rise webinar held on 30 June 2020. Dr. Lipin Dev M. S., Director, VT Ecogreen Tech Pvt. Ltd., Coimbatore, served as the resource person.",
+        "Entrepreneur Development webinar on “Expertise Turn into Profit” held on 30 July 2020. Mr. Vinoth Rayer, Technology Partner and Director, Al Saqr Agritech L.L.C., Deira, Dubai, UAE, presided as the Chief Guest.",
+        "Live Webinar on “Impact of Probiotics in Combating COVID-19 – A Potential Preventive Strategy” held on 12 October 2020. The resource person was Dr. Prakash M. Halami, Chief Scientist and Professor (AcSIR), Head, Microbiology and Fermentation Technology Department, CSIR – Central Food Technological Research Institute, Mysore, India.",
+        "Live Webinar on “Marine Microbes – A Wonder of the World” held on 11 December 2020. The resource person was Dr. K. Kathiresan, Honorary Professor, CAS in Marine Biology, Annamalai University, Chidambaram, Tamil Nadu.",
+        "Department of Microbiology, Karpagam Academy of Higher Education (KAHE), Coimbatore, along with the Directorate of Research (DoR) and Internal Quality Assurance Cell (IQAC) of SAFI Institute of Advanced Study (SIAS), organised the first talk of the International Webinar / Virtual Talk Series Novo Scienza ‘20–‘21 on “Deciphering the Role of α-Synuclein in Regulating Exocytosis” on 31 December 2020. The resource person was Dr. Rohith Kumar N., Post-Doctoral Fellow, Tata Institute of Fundamental Research (TIFR), Mumbai."
+      ]
+    },
+    {
+      "title": "Orientation / Induction Programme / Other Activities",
+      "multiContent": [
+        {
+          "contentList": [
+            "Department Association “Microinnovata” in Association with Microbiologists Society, India (MSI) in the Department of Microbiology on 30.09.2026 at 10.30 am.",
+            "Inauguration of Department Association “Microinnovata” on 01.08.2025"
+          ]
+        },
+        {
+          "title": "Association Inaugural",
+          "contentList": [
+            "Department of Microbiology organised the Association Inauguration on September 29, 2019. Mr. K. Vimal Kumar, Senior HR Manager, Visionary RCM Infotech, presided as the Chief Guest.",
+            "Department of Microbiology organised the Association Inauguration on August 29, 2018. Mr. Michel Joseph, HR Manager, VWR Lab Products Pvt. Ltd., Coimbatore, presided as the Chief Guest.",
+            "Department of Microbiology organised the Association Inauguration on August 10, 2017. Dr. M. Murugan, Head and Associate Professor, Department of Microbiology, Madurai Kamaraj University, Madurai, presided as the Chief Guest.",
+            "Department of Microbiology organised the Association Inauguration on August 12, 2016. Dr. S. Marimuthu, Associate Vice President, T. Stanes & Company Limited, Coimbatore, presided as the Chief Guest.",
+            "Department of Microbiology organised the Association Inauguration on July 31, 2015. Ms. Preethi Marimuthu, CEO, Tropical Bioscience, Coimbatore, presided as the Chief Guest."
+          ]
+        },
+        {
+          "title": "Organ Day",
+          "contentList": [
+            "Department of Microbiology organised Organ Day on August 13, 2019. Dr. G. Saravanan, Nephrologist, Karpagam Hospital, Coimbatore, presided as the Chief Guest.",
+            "Department of Microbiology organised Organ Day on August 13, 2019. Dr. J. K. V. C. Parthiban, Neuro & Spine Surgeon; Dr. Prasanth Vaijyanth, Heart & Lung Transplantation Surgeon, KMCH, Coimbatore; Dr. Ananda Vijai, Liver Transplantation Surgeon, GEM Hospital, Coimbatore; Dr. Sanjay Ramkumar, Skin Transplantation Surgeon, Ganga Hospital, Coimbatore; Dr. K. S. Ramalingam, Neurologist, Coimbatore Kidney Centre, Coimbatore; and Mr. Karthik, Eye Bank Manager, Aravind Eye Care System, Coimbatore, presided as the Chief Guests."
+          ]
+        },
+        {
+          "title": "Extension Activity",
+          "contentList": [
+            "An awareness camp on Coronavirus (COVID-19) prevention on 12.12.2020 at Arisipalayam, Nachipalayam, and Muthumalai villages. The awareness camp was jointly organized by the National Service Scheme and Department of Microbiology of Karpagam Academy of Higher Education, Coimbatore.",
+            "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on September 27, 2019.",
+            "Department of Microbiology & NCC organised Awareness Campaign on 12 Step Hand Wash demo to infection prevention for Nachipalayam and Malumichampatti people, Coimbatore on November 28, 2018.",
+            "Department of Microbiology organised Awareness Campaign to control Dengue to Arisipalayam Village people, Coimbatore on October 13, 2017.",
+            "Department of Microbiology organised Awareness Campaign to control Malaria & Dengue to Achiptty Village people, Pollachi, on January 31, 2017.",
+            "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on January 22, 2016."
+          ]
+        },
+        {
+          "title": "Endowment Lecture",
+          "contentList": [
+            "Endowment Lecture on “Bioprospecting potential of associated microbes from marine flora and fauna” on 24th December, 2020. The resource person was Dr. M. Arumugam, currently serving as Associate Professor, Faculty of Marine Biology, Annamalai University, Parangipettai.",
+            "Department of Microbiology organised Louis Pasteur Endowment Lecture on January 29, 2020."
+          ]
+        },
+        {
+          "title": "Exhibition",
+          "contentList": [
+            "The Virtual Science Exhibition-2020 organized by the Department of Microbiology, Karpagam Academy of Higher Education on 29.10.2020.",
+            "The Third Annual Startup Entrepreneurship Exhibition-2020 organised by the Department of Microbiology, Karpagam Academy of Higher Education on 06.03.2020.",
+            "Department of Science and Microbiology organised exhibition on Start up Bioentrepreneur for all UG and PG students of Microbiology on October 01, 2018.",
+            "Department of Science and Microbiology organised exhibition on Start up Bioentrepreneur for all UG and PG students of Microbiology on February 10, 2017."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other",
+      "content": [
+        "Applied innovation programme of 6 hours duration, categorized under level 2 activities of Quarter 1, on the topic “Rapid Point of Care Diagnostic Kits” for the III B.Sc. and I M.Sc. Microbiology students on 26.10.2026.",
+        "E-Quiz on “Microworld-Macro Impact” for KAHE and outside Life Science students on the occasion of “International Microorganisms Day” on 17.09.2026. ",
+        "One-day Career guidance program on “Career Opportunities in Government and Foreign Sectors” on 15.09.2026.",
+        "Career guidance lecture on “Career Horizons in Microbiology” on 31.08.2026.",
+        "Bootcamp Training for Startups for IV and III-Year Microbiology students on 22.08.2026.",
+        "Extension activity on “Hepatitis and Tuberculosis awareness” in Nachipalayam, Coimbatore on 28.07.2026 on the occasion of World Hepatitis Day along 31 students and four aculty members.",
+        "Expert talk on for the students Life Sciences on “When Society Meets Sequence: The New Era of Disease Understanding” on 09.04.2026",
+        "Career guidance program on “Career Opportunities in Biopharmaceutical Production and Fermentation Technology” on 07.04.2026.",
+        "Basic Food Safety Training & Certification Programme as per Food Safety and Standards Authority of India (FSSAI) on 11.03.2026 and 12.03.2026.",
+        "Career Guidance Programme on “Career guidance in GATE (Graduate Aptitude Test in Engineering) for Life Sciences” for Post Graduate and final year undergraduate students on 22.12.2025.",
+        "Two-day Faculty Development Program on “Harnessing Microbes for Sustainable Environmental Restoration” from 28.11.2025 to 29.11.2025.",
+        "CSIR-NET Coaching classes for the II MSc Microbiology and Biotechnology students for 21 days from 18.09.2025 to 18.10.2025.",
+        "One-day Exhibition on “Microworld – Unveiling the Invisible” on the occasion of “International Microorganisms Day” on 18.09.2025.",
+        "Career Guidance Programme on “Career guidance in HACCP (Food safety)” on 13.08.2025."
+      ]
+    }
+  ]
+
     },
 
     {
