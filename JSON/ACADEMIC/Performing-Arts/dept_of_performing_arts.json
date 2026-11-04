@@ -137,91 +137,128 @@
     }
       ]
     },
-    {
-      "tab": "Programme",
-      "programmes": {
-        "title": "Programmes",
-        "content": [
+   
+{
+  "tab": "Programme",
+  "programmes": {
+    "title": "Programmes",
+    "content": [
+      {
+        "key": "ug",
+        "title": "Under Graduate Programme",
+        "img": "",
+        "multiItems": [
           {
-            "key": "ug",
-            "title": "Under Graduate Programme",
-            "img": "",
-            "multiItems": [
-              {
-                "title": "B.A. Music",
-                "desc": ""
-              }
-            ],
-            "type": "programme"
+            "title": "B.A. Music",
+            "desc": ""
+          }
+        ],
+        "type": "programme"
+      },
+      {
+        "key": "pg",
+        "title": "Post Graduate Programme",
+        "img": "",
+        "multiItems": [
+          {
+            "title": "M.A. Music",
+            "desc": ""
           },
           {
-            "key": "pg",
-            "title": "Post Graduate Programme",
-            "img": "",
-            "multiItems": [
-              {
-                "title": "M.A. Music",
-                "desc": ""
-              }
-            ],
-            "type": "programme"
+            "title": "M.A. Bharatanatyam",
+            "desc": ""
+          }
+        ],
+        "type": "programme"
+      },
+      {
+        "key": "phd",
+        "title": "Research Programme",
+        "img": "",
+        "multiItems": [
+          {
+            "title": "Ph.D. in Music",
+            "desc": ""
           },
           {
-            "key": "phd",
-            "title": "Research Programme",
-            "img": "",
-            "multiItems": [
-              {
-                "title": "Ph.D. in Music",
-                "desc": ""
-              }
-            ],
-            "type": "programme"
+            "title": "Ph.D. in Bharatanatyam",
+            "desc": ""
+          }
+        ],
+        "type": "programme"
+      }
+    ]
+  },
+  "curriculum": {
+    "title": "Curriculum",
+    "content": [
+      {
+        "key": "bsc-ct",
+        "title": "B.A. Music",
+        "img": "",
+        "type": "curriculum",
+        "items": [
+          {
+            "year": "2025-2026",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/B.-A.-Syllabus-Merged.pdf"
+          },
+          {
+            "year": "2026-2027",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/B.A.-Syllabus-2026-2027-27-10-2026-.pdf"
           }
         ]
       },
-      "curriculum": {
-        "title": "Curriculum",
-        "content": [
+      {
+        "key": "bsc-cs-cognitive",
+        "title": "M.A. Music",
+        "img": "",
+        "type": "curriculum",
+        "items": [
           {
-            "key": "bsc-ct",
-            "title": "B.A. Music",
-            "img": "",
-            "type": "curriculum",
-            "items": [
-              {
-                "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/B.-A.-Syllabus-Merged.pdf"
-              }
-            ]
-          },
+            "year": "2026-2027",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/M.-A.-Syllabus.pdf"
+          }
+        ]
+      },
+      {
+        "key": "ma-bharatanatyam",
+        "title": "M.A. Bharatanatyam",
+        "img": "",
+        "type": "curriculum",
+        "items": [
           {
-            "key": "bsc-cs-cognitive",
-            "title": "M.A. Music",
-            "img": "",
-            "type": "curriculum",
-            "items": [
-              {
-                "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/M.-A.-Syllabus-Merged.pdf"
-              }
-            ]
-          },
+            "year": "2026-2027",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/M.A-BHARATANATYAM-FINAL-SYLLABUS.pdf"
+          }
+        ]
+      },
+      {
+        "key": "bsc-cs-cyber",
+        "title": "Ph.D. in Music",
+        "img": "",
+        "type": "curriculum",
+        "items": [
           {
-            "key": "bsc-cs-cyber",
-            "title": "Ph.D. in Music",
-            "img": "",
-            "type": "curriculum",
-            "items": [
-              {
-                "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Ph.DRegulations-Syllabus-27.11.25.pdf"
-              }
-            ]
+            "year": "2026-2027",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/Ph.D_Regulations_2026_28.10.2026.pdf"
+          }
+        ]
+      },
+      {
+        "key": "phd-bharatanatyam",
+        "title": "Ph.D. in Bharatanatyam",
+        "img": "",
+        "type": "curriculum",
+        "items": [
+          {
+            "year": "2026-2027",
+            "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/Ph.D_Regulations_2026_30.10.2026-PDF.pdf"
           }
         ]
       }
-    },
+    ]
+  }
+},
     {
       "tab": "Events",
       "slug": "faculty-of-performing-arts",

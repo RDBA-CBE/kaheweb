@@ -378,11 +378,21 @@
           "title": "Library",
           "link": "/academics/library"
         },
-        {
-          "id": 9,
-          "title": "Regulations",
-          "link": "/academics/regulations"
-        },
+     {
+  "id": 9,
+  "title": "Regulations",
+  "link": "#",
+  "children": [
+    {
+      "title": "Overview",
+      "link": "/academics/regulations"
+    },
+    {
+      "title": "Academic Regulations",
+      "link": "/academics/academics-regulations"
+    }
+  ]
+},
         {
           "id": 11,
           "title": "Discipline",

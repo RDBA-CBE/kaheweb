@@ -3735,3 +3735,106 @@
 .kv-link:hover {
   text-decoration: #000;
 }
+
+
+.academic-regulations {
+  width: 100%;
+  margin: 30px 0;
+  font-family: inherit;
+}
+
+.regulations-tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 12px;
+}
+
+.regulations-tab-list button {
+  padding: 12px 24px;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.regulations-tab-list button:hover,
+.regulations-tab-list button.active {
+  background: #08613a;
+  border-color: #08613a;
+  color: #fff;
+}
+
+.regulations-tab-list button:focus-visible {
+  outline: 3px solid #d8a827;
+  outline-offset: 2px;
+}
+
+.regulations-tab-panel {
+  padding: 28px 10px;
+}
+
+.regulation-section {
+  margin-bottom: 30px;
+}
+
+.regulation-section h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #08613a;
+  margin-bottom: 15px;
+}
+
+.regulation-documents {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.regulation-documents li {
+  margin-bottom: 12px;
+}
+
+.regulation-documents a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 420px;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 5px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.regulation-documents a:hover {
+  border-color: #08613a;
+  background: #f0f8f3;
+  color: #08613a;
+}
+
+@media (max-width: 600px) {
+  .regulations-tab-list {
+    gap: 6px;
+  }
+
+  .regulations-tab-list button {
+    flex: 1 1 28%;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .regulations-tab-panel {
+    padding: 20px 0;
+  }
+
+  .regulation-documents a {
+    max-width: 100%;
+  }
+}
