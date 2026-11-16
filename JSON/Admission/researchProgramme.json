@@ -116,11 +116,15 @@
           {
             "src": "/images/Kahe/admissions/small-img/phd-programmes/performingart/1.webp",
             "content": "Music"
+          },
+           {
+            "src": "/images/Kahe/admissions/small-img/phd-programmes/performingart/1.webp",
+            "content": "Bharathanatyam"
           }
         ]
       }
     ],
-    "image":"/images/Kahe/Innerpages/kahe-research.jpg",
+    "image":"https://kahedu.edu.in/n/wp-content/uploads/2026/11/Research-Ad-16X12-Final.webp",
     "apply_link":"https://admissions.kifees.com/phd"
   }
 }
