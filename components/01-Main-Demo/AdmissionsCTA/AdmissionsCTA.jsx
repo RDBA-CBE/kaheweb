@@ -1,4 +1,5 @@
 export default function AdmissionsCTA() {
+  
   return (
     <section className="admissions-cta">
       <h3>Admissions Open 2025</h3>
