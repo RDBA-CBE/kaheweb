@@ -1,5 +1,6 @@
 'use client';
 
+
 import BreadCrumb from '@/components/00-Kahe/common-components/BreadCrumb';
 // import MenuData from "@/data/kahe/MegaMenu.json";
 // import BreadcrumbImage from "../../../../../public/images/Kahe/breadcrumb/banner-inner1.jpg";
