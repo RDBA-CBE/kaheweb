@@ -81,8 +81,8 @@ const Infrastructure = ({ infrastructureContent }) => {
           <div className="col-lg-12 ">
 
             {tableContent && (
-              <section className={tableContent?.sectionbg ? tableContent?.sectionbg : "section-bg1"}>
-                 {tableContent.title && <h3 className="main-sub-ti mb-4">{tableContent.title}</h3>}
+              <section className="section-bg1">
+                 <h3 className="main-sub-ti mb-4">{tableContent.title}</h3>
                 <TableCom data={tableContent?.table} />
               </section>
             )}

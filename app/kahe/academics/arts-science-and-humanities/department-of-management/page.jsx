@@ -1,8 +1,8 @@
 import DeptOfManagement from "@/components/00-Kahe/AcademicsComponents/Arts/DeptOfManagement";
 
 export const metadata = {
-  title: "Best MBA College in Coimbatore with Expert Faculty",
-  description: "Best MBA Colleges in Coimbatore offering practical learning, expert faculty, and programs focused on career growth and success.",
+  title: "Biotechnology | B.Tech Biotechnology colleges in coimbatore",
+  description: "With state-of-the-art facilities, experienced faculty, and a rigorous curriculum, KAHE dwells as the best B.Tech Biotechnology College in Coimbatore. Join Today!",
 };
 
 const page = () => {

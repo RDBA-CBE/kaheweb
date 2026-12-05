@@ -14,7 +14,7 @@ const features = [
   {
     id: 2,
     title: "Achievements",
-    link:"/achievements/",
+    link:"/kahe/achievements/",
     text: "Discover academic, research, and institutional achievements here.",
     image: "/images/Kahe/home/IMAGE-15.jpg",
     target: "_blank",
@@ -46,7 +46,7 @@ export default function HomeFeaturesSection() {
       </div>
 
       <div className={styles.ctaWrap}>
-       <Link href={"/achievements"}><button className={styles.cta}>KNOW MORE</button></Link> 
+       <Link href={"/kahe/achievements"}><button className={styles.cta}>KNOW MORE</button></Link> 
       </div>
     </section>
   );

@@ -13,14 +13,14 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/about-us",
+          "link": "/kahe/about-us",
           "desc": "Where knowledge meets innovation",
           "src": "/images/Kahe/menu/about.svg"
         },
         {
           "id": 2,
           "title": "Vision And Mission",
-          "link": "/vision-and-mission/",
+          "link": "/kahe/vision-and-mission/",
           "desc": "To be a hub of excellence, innovation, and holistic learning.",
           "src": "/images/Kahe/menu/about.svg"
         },
@@ -33,49 +33,49 @@
           "children": [
             {
               "title": "Board of Trustees",
-              "link": "/administration/board-of-trustees",
+              "link": "/kahe/administration/board-of-trustees",
               "desc": "Steering KAHE towards innovation, quality, and holistic development.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Chancellor",
-              "link": "/administration/chancellor",
+              "link": "/kahe/administration/chancellor",
               "desc": "Inspiring excellence and shaping future-ready professionals.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Vice Chancellor",
-              "link": "/administration/vice-chancellor",
+              "link": "/kahe/administration/vice-chancellor",
               "desc": "Fostering innovation, quality learning, and professional growth.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Registrar",
-              "link": "/administration/kahe-registrar",
+              "link": "/kahe/administration/kahe-registrar",
               "desc": "Facilitating governance and seamless functioning across KAHE.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Deans",
-              "link": "/administration/deans",
+              "link": "/kahe/administration/deans",
               "desc": "Guiding teaching, research, and holistic growth within their faculties.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Controller of Examinations",
-              "link": "/administration/controller-of-examinations",
+              "link": "/kahe/administration/controller-of-examinations",
               "desc": "Overseeing examinations with integrity, accuracy, and professionalism.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Finance Officer",
-              "link": "/administration/finance-officer",
+              "link": "/kahe/administration/finance-officer",
               "desc": "Overseeing examinations with integrity, accuracy, and professionalism.",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "IQAC",
-              "link": "/administration/iqac",
+              "link": "/kahe/administration/iqac",
               "desc": "Driving continuous improvement for academic and institutional growth.",
               "src": "/images/Kahe/menu/about.svg"
             }
@@ -90,13 +90,13 @@
           "children": [
             {
               "title": "Statutory Committees",
-              "link": "/statutory-committees",
+              "link": "/kahe/statutory-committees",
               "desc": "Upholding statutory norms and guiding institutional policies",
               "src": "/images/Kahe/menu/about.svg"
             },
             {
               "title": "Non-Statutory Committees",
-              "link": "/non-statutory-committees",
+              "link": "/kahe/non-statutory-committees",
               "desc": "Facilitating academic, cultural, and co-curricular excellence.",
               "src": "/images/Kahe/menu/about.svg"
             }
@@ -105,7 +105,7 @@
         {
           "id": 5,
           "title": "RTI",
-          "link": "/rti",
+          "link": "/kahe/rti",
           "desc": "Ensuring transparency and public access to information as per the Right to Information Act.",
           "src": "/images/Kahe/menu/about.svg"
         }
@@ -122,117 +122,117 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/academics/"
+          "link": "/kahe/academics/"
         },
         {
           "id": 2,
           "title": "Faculty of Arts, Science , Commerce and Management",
-          "link": "/academics/arts-science-and-humanities/",
+          "link": "/kahe/academics/arts-science-and-humanities/",
           "children": [
             {
               "title": "Dean",
-              "link": "/academics/arts-science-and-humanities/"
+              "link": "/kahe/academics/arts-science-and-humanities/"
             },
 
             {
               "title": "Department of Artificial Intelligence and Data Science",
-              "link": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science/"
             },
 
             {
               "title": "Department of Computer Technology",
-              "link": "/academics/arts-science-and-humanities/department-of-computer-technology/",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/",
               "sub_children": [
                 {
                   "title": "Department of Cyber Security",
-                  "link": "/academics/arts-science-and-humanities/department-of-computer-technology/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/"
                 },
                 {
                   "title": "Department of Cognitive Systems",
-                  "link": "/academics/arts-science-and-humanities/department-of-computer-technology/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-technology/"
                 }
               ]
             },
 
             {
               "title": "Department of Computer Applications",
-              "link": "/academics/arts-science-and-humanities/department-of-computer-application/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-application/"
             },
 
             {
               "title": "Department of Information Technology",
-              "link": "/academics/arts-science-and-humanities/department-of-information-technology/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-information-technology/"
             },
 
             {
               "title": "Department of Computer Science",
-              "link": "/academics/arts-science-and-humanities/department-of-computer-science/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-computer-science/"
             },
 
             {
               "title": "Department of Commerce",
-              "link": "/academics/arts-science-and-humanities/department-of-commerce/",
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/",
               "sub_children": [
                 {
                   "title": "Department of Commerce with Computer Applications",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 },
                 {
                   "title": "Department of Commerce with IT",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 },
                 {
                   "title": "Department of Professional Accounting",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 },
                 {
                   "title": "Department of Business Process Services",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 },
                  {
                   "title": "Department of International Accounting and Finance",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 },
                  {
                   "title": "Department of Financial Analytics",
-                  "link": "/academics/arts-science-and-humanities/department-of-commerce/"
+                  "link": "/kahe/academics/arts-science-and-humanities/department-of-commerce/"
                 }
               ]
             },
             {
               "title": "Department of Management",
-              "link": "/academics/arts-science-and-humanities/department-of-management/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-management/"
             },
 
             {
               "title": "Department of Biotechnology",
-              "link": "/academics/arts-science-and-humanities/department-of-biotechnology/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-biotechnology/"
             },
 
             {
               "title": "Department of Microbiology",
-              "link": "/academics/arts-science-and-humanities/department-of-microbiology/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-microbiology/"
             },
             {
               "title": "Department of Chemistry",
-              "link": "/academics/arts-science-and-humanities/department-of-chemistry/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-chemistry/"
             },
             {
               "title": "Department of Physics",
-              "link": "/academics/arts-science-and-humanities/department-of-physics/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-physics/"
             },
             {
               "title": "Department of Mathematics",
-              "link": "/academics/arts-science-and-humanities/department-of-mathematics/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-mathematics/"
             },
             {
               "title": "Department of Languages",
-              "link": "/academics/arts-science-and-humanities/department-of-languages/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-languages/"
             },
 
             {
               "title": "Department of Biochemistry",
-              "link": "/academics/arts-science-and-humanities/department-of-biochemistry/"
+              "link": "/kahe/academics/arts-science-and-humanities/department-of-biochemistry/"
             }
           ]
         },
@@ -243,51 +243,51 @@
           "children": [
             {
               "title": "Dean",
-              "link": "/academics/engineering/"
+              "link": "/kahe/academics/engineering/"
             },
             {
               "title": "Department of Artificial Intelligence and Data Science",
-              "link": "/academics/engineering/department-of-artificial-intelligence-and-data-science/"
+              "link": "/kahe/academics/engineering/department-of-artificial-intelligence-and-data-science/"
             },
             {
               "title": "Department of Biomedical Engineering",
-              "link": "/academics/engineering/department-of-biomedical-engineering/"
+              "link": "/kahe/academics/engineering/department-of-biomedical-engineering/"
             },
             {
               "title": "Department of Biotechnology",
-              "link": "/academics/engineering/biotechnology/"
+              "link": "/kahe/academics/engineering/biotechnology/"
             },
             {
               "title": "Department of Chemical Engineering",
-              "link": "/academics/engineering/department-of-chemical-engineering/"
+              "link": "/kahe/academics/engineering/department-of-chemical-engineering/"
             },
             {
               "title": "Department of Civil Engineering",
-              "link": "/academics/engineering/civil-engineering/"
+              "link": "/kahe/academics/engineering/civil-engineering/"
             },
             {
               "title": "Department of Computer Science and Engineering",
-              "link": "/academics/engineering/computer-science-engineering//"
+              "link": "/kahe/academics/engineering/computer-science-engineering//"
             },
             {
               "title": "Department of Cyber Security",
-              "link": "/academics/engineering/department-of-cyber-security/"
+              "link": "/kahe/academics/engineering/department-of-cyber-security/"
             },
             {
               "title": "Department of Electrical and Electronics Engineering",
-              "link": "/academics/engineering/electrical-electronics-engineering/"
+              "link": "/kahe/academics/engineering/electrical-electronics-engineering/"
             },
             {
               "title": "Department of Electronics and Communication Engineering",
-              "link": "/academics/engineering/electronics-communication-engineering/"
+              "link": "/kahe/academics/engineering/electronics-communication-engineering/"
             },
             {
               "title": "Department of Food Technology",
-              "link": "/academics/engineering/department-of-food-technology/"
+              "link": "/kahe/academics/engineering/department-of-food-technology/"
             },
             {
               "title": "Department of Mechanical Engineering",
-              "link": "/academics/engineering/mechanical-sciences-engineering/"
+              "link": "/kahe/academics/engineering/mechanical-sciences-engineering/"
             },
             {
               "title": "Supportive Department",
@@ -295,7 +295,7 @@
               "sub_children": [
                 {
                   "title": "Science and Humanities",
-                  "link": "/academics/engineering/science-and-humanities/"
+                  "link": "/kahe/academics/engineering/science-and-humanities/"
                 }
               ]
             }
@@ -304,45 +304,45 @@
         {
           "id": 4,
           "title": "Faculty of Architecture, Design and Planning",
-          "link": "/academics/architecture",
+          "link": "/kahe/academics/architecture",
           "children": [
             {
               "title": "Dean",
-              "link": "/academics/architecture"
+              "link": "/kahe/academics/architecture"
             },
             {
               "title": "Department of Architecture",
-              "link": "/academics/architecture/department-of-architecture/"
+              "link": "/kahe/academics/architecture/department-of-architecture/"
             }
           ]
         },
         {
           "id": 5,
           "title": "Faculty of Pharmacy",
-          "link": "/academics/pharmacy",
+          "link": "/kahe/academics/pharmacy",
           "children": [
             {
               "title": "Dean",
-              "link": "/academics/pharmacy"
+              "link": "/kahe/academics/pharmacy"
             },
             {
               "title": "Department of Pharmacy",
-              "link": "/academics/pharmacy/department-of-pharmacy"
+              "link": "/kahe/academics/pharmacy/department-of-pharmacy"
             }
           ]
         },
         {
           "id": 6,
           "title": "Faculty of Performing Arts",
-          "link": "/academics/dean-performing-arts",
+          "link": "/kahe/academics/dean-performing-arts",
           "children": [
             {
               "title": "Dean",
-              "link": "/academics/dean-performing-arts"
+              "link": "/kahe/academics/dean-performing-arts"
             },
             {
               "title": "Department of Performing Arts",
-              "link": "/academics/dean-performing-arts/faculty-of-performing-arts"
+              "link": "/kahe/academics/dean-performing-arts/faculty-of-performing-arts"
             }
           ]
         },
@@ -353,7 +353,7 @@
           "children": [
             {
               "title": "Overview",
-              "link": "/academics/nep"
+              "link": "/kahe/academics/nep"
             },
             {
               "title": "Professor of Practice",
@@ -376,17 +376,17 @@
         {
           "id": 8,
           "title": "Library",
-          "link": "/academics/library"
+          "link": "/kahe/academics/library"
         },
         {
           "id": 9,
           "title": "Regulations",
-          "link": "/academics/regulations"
+          "link": "/kahe/academics/regulations"
         },
         {
           "id": 11,
           "title": "Discipline",
-          "link": "/academics/discipline"
+          "link": "/kahe/academics/discipline"
         },
         {
           "id": 12,
@@ -457,7 +457,7 @@
         {
           "id": 23,
           "title": "Reports",
-          "link": "/academics/reports"
+          "link": "/kahe/academics/reports"
         }
       ]
     },
@@ -474,50 +474,50 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/admissions",
+          "link": "/kahe/admissions",
           "desc": "Facilitating seamless access to academic programs and opportunities.",
           "src": "/images/Kahe/menu/admissions.svg"
         },
         {
           "id": 2,
           "title": "Admission Details",
-          "link": "/admissions/admission-details",
+          "link": "/kahe/admissions/admission-details",
           "desc": "Clear and comprehensive details to help you join KAHE.",
           "src": "/images/Kahe/menu/admissions.svg",
           "children": [
             {
               "title": "Overview",
-              "link": "/admissions/admission-details",
+              "link": "/kahe/admissions/admission-details",
               "desc": "Clear and comprehensive details to help you join KAHE.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
               "title": "Admission Procedure",
-              "link": "/admissions/admission-details/admission-procedure",
+              "link": "/kahe/admissions/admission-details/admission-procedure",
               "desc": "Simplifying the admission process with accurate guidance",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
               "title": "How To Apply",
-              "link": "/admissions/admission-details/how-to-apply",
+              "link": "/kahe/admissions/admission-details/how-to-apply",
               "desc": "Simple instructions to apply and secure your place at KAHE.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
               "title": "UG Programs",
-              "link": "/admissions/admission-details/ug-programs",
+              "link": "/kahe/admissions/admission-details/ug-programs",
               "desc": "Offering a diverse range of undergraduate programs for holistic learning and career readiness.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
               "title": "PG Programs",
-              "link": "/admissions/admission-details/pg-programs",
+              "link": "/kahe/admissions/admission-details/pg-programs",
               "desc": "Advanced postgraduate programs to foster expertise, research, and professional growth.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
               "title": "Research Programs",
-              "link": "/admissions/admission-details/research-programs",
+              "link": "/kahe/admissions/admission-details/research-programs",
               "desc": "Enabling cutting-edge research for scientific and societal impact.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
@@ -533,14 +533,14 @@
         {
           "id": 3,
           "title": "Downloads",
-          "link": "/admissions/downloads",
+          "link": "/kahe/admissions/downloads",
           "desc": "Access forms, documents, and resources quickly and easily.",
           "src": "/images/Kahe/menu/admissions.svg"
         },
         {
           "id": 3,
           "title": "Study In India",
-          "link": "/admissions/study-in-india",
+          "link": "/kahe//admissions/study-in-india",
           "desc": "Join KAHE and explore world-class education in India.",
           "src": "/images/Kahe/menu/admissions.svg"
         }
@@ -559,35 +559,35 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/examinations/",
+          "link": "/kahe/examinations/",
           "desc": "Managing evaluations with integrity and accuracy.",
           "src": "/images/Kahe/menu/examination.svg"
         },
         {
           "id": 2,
           "title": "Exam Notification",
-          "link": "/examinations/exam-notification/",
+          "link": "/kahe/examinations/exam-notification/",
           "desc": "Stay updated with the latest examination schedules and announcements.",
           "src": "/images/Kahe/menu/examination.svg"
         },
         {
           "id": 3,
           "title": "Forms",
-          "link": "/examinations/forms/",
+          "link": "/kahe/examinations/forms/",
           "desc": "Quick and convenient access to university forms.",
           "src": "/images/Kahe/menu/examination.svg"
         },
         {
           "id": 4,
           "title": "CIA",
-          "link": "/examinations/cia-test/",
+          "link": "/kahe/examinations/cia-test/",
           "desc": "Tracking academic progress with regular internal assessments.",
           "src": "/images/Kahe/menu/examination.svg"
         },
         {
           "id": 5,
           "title": "ESE",
-          "link": "/examinations/ese-test/",
+          "link": "/kahe/examinations/ese-test/",
           "desc": "Ensuring rigorous evaluation through end-semester examinations.",
           "src": "/images/Kahe/menu/examination.svg"
         },
@@ -610,7 +610,7 @@
         {
           "id": 8,
           "title": "Examination Reforms",
-          "link": "/examinations/examination-reforms/",
+          "link": "/kahe/examinations/examination-reforms/",
           "desc": "Modernizing evaluation processes for enhanced academic integrity.",
           "src": "/images/Kahe/menu/examination.svg"
         }
@@ -629,14 +629,14 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/administration/iqac",
+          "link": "/kahe/administration/iqac",
           "desc": "Promoting quality, innovation, and continuous improvement across academics and administration.",
           "src": "/images/Kahe/menu/iqac.svg"
         },
         {
           "id": 1,
           "title": "Members",
-          "link": "/administration/iqac",
+          "link": "/kahe/administration/iqac",
           "desc": "Dedicated members ensuring quality enhancement and innovation across the institution.",
           "src": "/images/Kahe/menu/iqac.svg"
         }
@@ -653,72 +653,72 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/research"
+          "link": "/kahe/research"
         },
         {
           "id": 2,
           "title": "Research Programs",
-          "link": "/admissions/admission-details/research-programs/"
+          "link": "/kahe/admissions/admission-details/research-programs/"
         },
         {
           "id": 3,
           "title": "Timeline Presentation",
-          "link": "/research/timeline-presentation/"
+          "link": "/kahe/research/timeline-presentation/"
         },
         {
           "id": 4,
           "title": "Center Of Excellence",
-          "link": "/research/center-of-excellence/"
+          "link": "/kahe/research/center-of-excellence/"
         },
         {
           "id": 5,
           "title": "Funded Research Projects / Other Grants / Awards",
-          "link": "/research/funded-research-projects-other-grants-awards/"
+          "link": "/kahe/research/funded-research-projects-other-grants-awards/"
         },
         {
           "id": 6,
           "title": "Patents",
-          "link": "/research/patents/"
+          "link": "/kahe/research/patents/"
         },
         {
           "id": 7,
           "title": "Research Publications",
-            "link": "/research/publications/"
+          "link": "/kahe/research/publications/"
         },
         {
           "id": 8,
           "title": "Research Consultancy",
-          "link": "/research/research-consultancy/"
+          "link": "/kahe/research/research-consultancy/"
         },
         {
           "id": 9,
-          "title": "List of PhD Research",
-          "link": "/research/list-of-ph-d-scholars/"
+          "title": "List of PhD Research Scholars",
+          "link": "/kahe/research/list-of-ph-d-scholars/"
         },
         {
           "id": 10,
           "title": "Research Guide Lines",
-          "link": "/research/research-guide-lines/"
+          "link": "/kahe/research/research-guide-lines/"
         },
         {
           "id": 11,
           "title": "Research Opportunities",
-          "link": "/research/research-opportunities-details/"
+          "link": "/kahe/research/research-opportunities-details/"
         },
         {
           "id": 12,
           "title": "List Of Phd Guides For Research Supervisors",
-          "link": "/research/list-of-ph-d-guides-for-research/"
+          "link": "/kahe/research/list-of-ph-d-guides-for-research/"
         },
         {
           "id": 13,
           "title": "Viva Voce Examination",
-          "link": "/research/viva-voce-examination/"
+          "link": "/kahe/research/viva-voce-examination/"
         },
         {
           "id": 14,
           "title": "Annual Research Congress",
-          "link": "/research/annual-research-congress/"
+          "link": "/kahe/research/annual-research-congress/"
         },
         {
           "id": 15,
@@ -748,7 +748,7 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/office-of-international-affairs/office-of-international-affairs-overview/",
+          "link": "/kahe/office-of-international-affairs/office-of-international-affairs-overview/",
           "desc": "Expanding KAHE’s global presence through education and collaboration.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg"
         },
@@ -761,13 +761,13 @@
           "children": [
             {
               "title": "Partnerships & Scholarships",
-              "link": "/office-of-international-affairs/partnerships-scholarships/",
+              "link": "/kahe/office-of-international-affairs/partnerships-scholarships/",
               "desc": "Promoting excellence through global partnerships and merit-based scholarships.",
               "src": "/images/Kahe/menu/office-of-international-affairs.svg"
             },
             {
               "title": "Bon Voyage Scholarship",
-              "link": "/office-of-international-affairs/bon-voyage-scholarship/",
+              "link": "/kahe/office-of-international-affairs/bon-voyage-scholarship/",
               "desc": "Enabling international exposure through merit-based scholarships.",
               "src": "/images/Kahe/menu/office-of-international-affairs.svg"
             }
@@ -776,25 +776,25 @@
         {
           "id": 3,
           "title": "Collaboration and Mobility",
-          "link": "/office-of-international-affairs/collaboration-and-exchanges/",
+          "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/",
           "desc": "Enabling international collaboration and student-faculty mobility programs.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg",
           "children": [
             {
               "title": "Overview",
-              "link": "/office-of-international-affairs/collaboration-and-exchanges/",
+              "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/",
               "desc": "Enabling international collaboration and student-faculty mobility programs.",
               "src": "/images/Kahe/menu/office-of-international-affairs.svg"
             },
             {
               "title": "Students Exchange Program",
-              "link": "/office-of-international-affairs/collaboration-and-exchanges/students-exchange-program/",
+              "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/students-exchange-program/",
               "desc": "Bridging cultures and knowledge by enabling students to study abroad.",
               "src": "/images/Kahe/menu/office-of-international-affairs.svg"
             },
             {
               "title": "Faculty Exchange Program",
-                "link": "/office-of-international-affairs/collaboration-and-exchanges/faculty-exchange-program/",
+              "link": "/kahe/office-of-international-affairs/collaboration-and-exchanges/faculty-exchange-program/",
               "desc": "Promoting global academic exchange and research collaboration for faculty.",
               "src": "/images/Kahe/menu/office-of-international-affairs.svg"
             }
@@ -803,28 +803,28 @@
         {
           "id": 4,
           "title": "Foreign Languages",
-          "link": "/office-of-international-affairs/foreign-languages/",
+          "link": "/kahe/office-of-international-affairs/foreign-languages/",
           "desc": "Fostering multilingual proficiency for academic and professional growth",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg"
         },
         {
           "id": 5,
           "title": "International Admissions",
-          "link": "/office-of-international-affairs/international-admissions/",
+          "link": "/kahe/office-of-international-affairs/international-admissions/",
           "desc": "Simplifying global enrollment and welcoming students from around the world.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg"
         },
         {
           "id": 6,
           "title": "Testimonials",
-          "link": "/office-of-international-affairs/testimonials/",
+          "link": "/kahe/office-of-international-affairs/testimonials/",
           "desc": "Real stories of learning, growth, and success at KAHE.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg"
         },
         {
           "id": 7,
           "title": "Contact",
-          "link": "/office-of-international-affairs/contact/",
+          "link": "/kahe/office-of-international-affairs/contact/",
           "desc": "Reach out to KAHE for guidance and assistance.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg"
         }
@@ -843,28 +843,28 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/placement/",
+          "link": "/kahe/placement/",
           "desc": "Connecting talent to industry through training and placement support.",
           "src": "/images/Kahe/menu/training-placement.svg"
         },
         {
           "id": 2,
           "title": "Training and Placement Cell",
-          "link": "/placement/training-and-placement-cell/",
+          "link": "/kahe/placement/training-and-placement-cell/",
           "desc": "Preparing students for professional excellence and career growth.",
           "src": "/images/Kahe/menu/training-placement.svg"
         },
         {
           "id": 3,
           "title": "Key Recruiters",
-          "link": "/placement/recruiting-companies/",
+          "link": "/kahe/placement/recruiting-companies/",
           "desc": "Highlighting industry leaders who trust KAHE talent.",
           "src": "/images/Kahe/menu/training-placement.svg"
         },
         {
           "id": 4,
           "title": "Contact Details",
-          "link": "/placement/contact-details/",
+          "link": "/kahe/placement/contact-details/",
           "desc": "Connecting you to KAHE—quickly and efficiently.",
           "src": "/images/Kahe/menu/training-placement.svg"
         }
@@ -883,91 +883,91 @@
         {
           "id": 1,
           "title": "Overview",
-          "link": "/campus-life/",
+          "link": "/kahe/campus-life/",
           "desc": "Fostering culture, creativity, and connections on campus.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 2,
           "title": "Campus Events",
-          "link": "/campus-life/campus-events/",
+          "link": "/kahe/campus-life/campus-events/",
           "desc": "Moments that bring the KAHE community together",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 3,
           "title": "Sports",
-          "link": "/campus-life/sports/",
+          "link": "/kahe/campus-life/sports/",
           "desc": "Encouraging physical excellence and competitive spirit on campus.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 4,
           "title": "Yugadya Swachh Bharat / NCC / NSS / YRC",
-          "link": "/campus-life/yugadya-swachh-bharat-ncc-nss/",
+          "link": "/kahe/campus-life/yugadya-swachh-bharat-ncc-nss/",
           "desc": "Encouraging physical excellence and competitive spirit on campus..",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 5,
           "title": "Campus Facilities",
-          "link": "/campus-life/campus-facilities/",
+          "link": "/kahe/campus-life/campus-facilities/",
           "desc": "Providing modern facilities that support learning, living, and innovation.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 6,
           "title": "Central Animal House Facility",
-          "link": "/campus-life/central-animal-house-facility/",
+          "link": "/kahe/campus-life/central-animal-house-facility/",
           "desc": "Ethical and regulated animal research facility.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 7,
           "title": "Learning Center",
-          "link": "/campus-life/learning-center/",
+          "link": "/kahe/campus-life/learning-center/",
           "desc": "Supporting students with focused learning and skill enhancement.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 8,
           "title": "Gallery",
-          "link": "/campus-life/gallery/",
+          "link": "/kahe/campus-life/gallery/",
           "desc": "A visual glimpse into life and activities at KAHE.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 9,
           "title": "MoUs",
-          "link": "/campus-life/mous/",
+          "link": "/kahe/campus-life/mous/",
           "desc": "trengthening academic and industry collaborations through strategic MoUs.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 10,
           "title": "Endowment Lectures",
-          "link": "/campus-life/endowment-lectures/",
+          "link": "/kahe/campus-life/endowment-lectures/",
           "desc": "Insights from eminent scholars and industry leaders.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 11,
           "title": "Hostel",
-          "link": "/campus-life/hostel/",
+          "link": "/kahe/campus-life/hostel/",
           "desc": "Safe, comfortable, and supportive residential facilities for students",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 12,
           "title": "Barrier Free Environment",
-          "link": "/campus-life/barrier-free-environment/",
+          "link": "/kahe/campus-life/barrier-free-environment/",
           "desc": "Ensuring inclusive, accessible, and supportive spaces for all.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
           "id": 13,
           "title": "Health Facilities",
-          "link": "/campus-life/health-facilities/",
+          "link": "/kahe/campus-life/health-facilities/",
           "desc": "On-campus medical facilities for a healthy campus community.",
           "src": "/images/Kahe/menu/campus-life.svg"
         }

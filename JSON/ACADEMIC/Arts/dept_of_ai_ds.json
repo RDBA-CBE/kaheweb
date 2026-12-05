@@ -16,10 +16,12 @@
       "id": "faculty",
       "label": "Faculty"
     },
+
     {
       "id": "publications",
       "label": "Publications"
     },
+
     {
       "id": "events",
       "label": "Events"
@@ -103,7 +105,7 @@
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. G. Anitha , Department of Artificial Intelligence & Data Science",
+                "title": "Dr. G. ANITHA",
                 "caption": "Professor and Head",
                 "content": "Karpagam Academy of Higher Educations Department of Artificial Intelligence, Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.In modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.We train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
                 "src": "/images/Kahe/team-13.png"
@@ -160,10 +162,6 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/AIDS-SYLLABUS-2025-2026.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/AIDS-Curriculum-Syllabus.pdf"
               }
             ]
           }
@@ -190,7 +188,7 @@
         },
         {
           "label": "Department of Artificial Intelligence & Data Science",
-          "href": "academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science"
+          "href": "/academics/arts-science-and-humanities/department-of-ai-and-ds"
         },
         {
           "label": "Faculty"
@@ -209,22 +207,22 @@
           "target": "_blank"
         },
         {
-          "name": "Dr. R. Chennappan",
-          "qualification": "MCA., M.Sc. (Physics)., M.Phil., SET",
-          "designation": "Associate Professor",
-          "email": "chennappan.rajendran@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/R.-CHENNAPPAN.pdf",
+          "name": "Mrs. S. Senthilpriya",
+          "qualification": "MCA., M.Phil. (Ph.D)",
+          "designation": "Assistant Professor",
+          "email": "senthilpriya.ssampathkumar@kahedu.edu.in",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-S.-SENTHILPRIYA.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Mrs. S. Senthilpriya",
-          "qualification": "MCA., M.Phil. (Ph.D)",
-          "designation": "Assistant Professor",
-          "email": "senthilpriya.ssampathkumar@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-S.-SENTHILPRIYA.pdf",
+          "name": "Dr. R. Chennappan",
+          "qualification": "MCA., M.Sc. (Physics)., M.Phil., SET",
+          "designation": "Associate Professor",
+          "email": "chennappan.rajendran@kahedu.edu.in",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/R.-CHENNAPPAN.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
@@ -450,46 +448,46 @@
         {
           "faculty_name": "Dr. R. Chennappan",
           "content": [
-            "Althaf Ali, A., Gunavathie, M. A., Srinivasan, V., Aruna, M., Chennappan, R., & Matheena, M. (2025). Securing electronic health records using blockchain-enabled federated learning for IoT-based smart healthcare. Clinical eHealth.https://doi.org/10.1016/j.ceh.2025.04.002",
-            "Chennappan, R., & Mathumathi, E. (2025). Elevating software defect prediction performance through an optimized GA-DT and PSO-ACO hybrid approach. Journal of Harbin Institute of Technology (New Series), 32(3), 66-74.",
-            "Sowmiya, N., & Chennappan, R. (2025). A new algorithm for deducing user search intensities from feedback sessions. In Applications of Mathematics in Science and Technology (1st ed.). CRC Press.",
-            "Chennappan, R., Vinitha, A., Vinitha, S., & Gunasundari, R. (2025). Automated disaster monitoring through social media posts using whale optimization and ANN. In Advances in Computational Intelligence and Robotics: Innovations in Optimization and Machine Learning (pp. 277-300). IGI Global. https://doi.org/10.4018/979-8-3693-5231-1.ch011.",
-            "Chennappan, R., Nandhakumar, S., & Palarimath, S. (2024). O-RAN in private network for digital health applications using Twofish encryption in the Internet of Things. In Smart healthcare and machine learning (pp. 149–164). Springer Nature Singapore.",
-            "Chennappan, R., & Vidyaathulasiraman. (2023). An automated software failure prediction technique using hybrid machine learning algorithms. Journal of Engineering Research, 11(1), 100002.https://doi.org/10.1016/j.jer.2023.100002"
+            "Althaf Ali, A., Gunavathie, M. A., Srinivasan, V., Aruna, M., Chennappan, R., & Matheena, M. (2025). Securing electronic health records using blockchain-enabled federated learning for IoT-based smart healthcare. Clinical eHealth. https://doi.org/10.1016/j.ceh.2025.04.002",
+            "Chennappan, R., & Mathumathi, E. (2025). Elevating software defect prediction performance through an optimized GA-DT and PSO-ACO hybrid approach. Journal of Harbin Institute of Technology (New Series), 32(3), 66–74.",
+            "Sowmiya, N., & Chennappan, R. (2025). A new algorithm for deducing user search intensities from feedback sessions. CRC Press.",
+            "Chennappan, R., Vinitha, A., Vinitha, S., & Gunasundari, R. (2025). Automated disaster monitoring through social media posts using whale optimization and ANN. IGI Global. https://doi.org/10.4018/979-8-3693-5231-1.ch011",
+            "Chennappan, R., Nandhakumar, S., & Palarimath, S. (2024). O-RAN in private network for digital health applications using Twofish encryption in the Internet of Things. Springer Nature Singapore.",
+            "Chennappan, R., & Vidyaathulasiraman. (2023). An automated software failure prediction technique using hybrid machine learning algorithms. Journal of Engineering Research, 11(1), 100002. https://doi.org/10.1016/j.jer.2023.100002"
           ]
         },
         {
           "faculty_name": "Mrs. A. Hema Ambiha",
           "content": [
-            "Muthupandi, T., & Hema, A. A. (2025). Bioinformatics of athletes to record the cardiovascular issues through using KNN algorithm. In Applications of Mathematics in Science and Technology (pp. 359-362). CRC Press.",
-            "A. Hema Ambiha, R. P. (2024). Blockchain-driven encryption and dual authentication for secure healthcare data transmission in the cloud. Journal of Computational Analysis and Applications, 33(8), 4906-4917.",
-            "Hema Ambiha. A and Athira. A, “Smart Agriculture Rice Leaf Disease Detection using Deep Learning Model,” 2024 International Conference on Emerging Research in Computational Science (ICERCS), Coimbatore, India, 2024, pp. 1-7, doi: 10.1109/ICERCS63125.2024.10895956.",
-            "Ambiha, A. H., & Subithra, V. (2024, October). Predicting Sham Claims in Vehicle Insurance using Machine Learning Techniques. In 2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS) (pp. 673-681). IEEE.",
-            "Ambiha, A. H., & Pragaladan, R. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption. Journal Scientific and Technical Of Information Technologies, Mechanics and Optics, 155(3), 456.",
-            "Ambiha, A. H., S, S. K., & Kokilamani, M. (2024). A Novel Development of Medical Technology and AI for Intelligent Healthcare. In Smart Healthcare and Machine Learning (pp. 249-267). Singapore: Springer Nature Singapore.",
-            "Aravindakshan, H. A., & Rengasamy, P. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption. Научно-технический вестник информационных технологий, механики и оптики, 24(3), 456-463.",
-            "Karthikeyan, M. P., Krishnaveni, K., Revathi, T., & Ambiha, A. H. (2023). Hybrid Optimization Techniques for Data Privacy Preserving in the Metaverse Ecosystem. In Handbook of Research on AI-Based Technologies and Applications in the Era of the Metaverse (pp. 395-408). IGI Global.",
-            "Hema Ambiha, A. Thiyagarajan, M., Rajamohanan, R., & Appu, M. (2024, March). Deep Residual Network for Effective Lung Cancer Detection on Computed Tomography Images. In 2024 IEEE International Conference on Contemporary Computing and Communications (InC4) (Vol. 1, pp. 1-6). IEEE."
+            "Muthupandi, T., & Hema, A. A. (2025). Bioinformatics of athletes to record cardiovascular issues using KNN algorithm. CRC Press.",
+            "Hema Ambiha, A. (2024). Blockchain-driven encryption and dual authentication for secure healthcare data transmission in the cloud. Journal of Computational Analysis and Applications, 33(8), 4906–4917.",
+            "Hema Ambiha, A., & Athira, A. (2024). Smart agriculture rice leaf disease detection using deep learning model. ICERCS 2024. https://doi.org/10.1109/ICERCS63125.2024.10895956",
+            "Ambiha, A. H., & Subithra, V. (2024). Predicting sham claims in vehicle insurance using machine learning techniques. ICSSAS 2024, IEEE.",
+            "Ambiha, A. H., & Pragaladan, R. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption.",
+            "Ambiha, A. H., et al. (2024). A novel development of medical technology and AI for intelligent healthcare. Springer Nature Singapore.",
+            "Aravindakshan, H. A., & Rengasamy, P. (2024). Enhancing healthcare data security in cloud environments. ITMO Journal.",
+            "Karthikeyan, M. P., et al. (2023). Hybrid optimization techniques for data privacy preserving in the metaverse ecosystem. IGI Global.",
+            "Hema Ambiha, A., et al. (2024). Deep residual network for lung cancer detection on CT images. IEEE InC4 2024."
           ]
         },
         {
           "faculty_name": "Mrs. P. Sathiyapriya",
           "content": [
-            "Vulture Optimization Algorithm Based Hierarchical Routing Strategy (Voa-Hrs) For Vehicular Ad Hoc Networks December-2023.",
-            "Sepsis Prediction Using Machine Learning and Deep Learning Algorithms, 1 st International Conference on Multidisciplinary Research and Innovation – ICMRI, April -2023."
+            "Vulture Optimization Algorithm Based Hierarchical Routing Strategy (VOA-HRS) for Vehicular Ad Hoc Networks, December 2023.",
+            "Sepsis prediction using machine learning and deep learning algorithms. ICMRI 2023."
           ]
         },
         {
           "faculty_name": "Books",
           "content": [
-            "Smart Sensor Networks and Internet of Things (IoT) The International Journals, – SKRGC Publication August 2025.",
-            "An Introduction to ML, DL and Natural Language Processing, Leilani Katie Publication and Press August 2025."
+            "Smart Sensor Networks and Internet of Things (IoT). SKRGC Publication, August 2025.",
+            "An Introduction to ML, DL and Natural Language Processing. Leilani Katie Publication and Press, August 2025."
           ]
         },
         {
           "faculty_name": "Mrs. A. Vinitha",
           "content": [
-            "Divani, N., & Vinitha, A. (2025). Machine learning-based detection of malicious URLs in Twitter. In Proceedings of the 2025 International Conference on Machine Learning and Autonomous Systems (ICMLAS). IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968493."
+            "Divani, N., & Vinitha, A. (2025). Machine learning-based detection of malicious URLs in Twitter. ICMLAS 2025, IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968493"
           ]
         },
         {
@@ -501,13 +499,13 @@
         {
           "faculty_name": "Ms. P. E. Anusree",
           "content": [
-            "K. V and P. E. Anusree, “Stock Market Analysis and Forecasting Using Deep Learning,” 2025 International Conference on Machine Learning and Autonomous Systems (ICMLAS), Prawet, Thailand, 2025, pp. 87-95, doi: 10.1109/ICMLAS64557.2025.10968208."
+            "K. V., & Anusree, P. E. (2025). Stock market analysis and forecasting using deep learning. ICMLAS 2025, IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968208"
           ]
         },
         {
           "faculty_name": "Dr. S. Senthil Kumar",
           "content": [
-            "Senthil Kumar, J. Ramprasath, V. Kalpana, Manikandan Rajagopal, Maheswaran S, Rupesh Gupta, Integrating brain-inspired computation with big-data analytics for advanced diagnostics in neuroradiology, Neuroscience Informatics, Volume 5, Issue 2, 2025, 100202, ISSN 2772-5286, https://doi.org/10.1016/j.neuri.2025.100202. (https://www.sciencedirect.com/science/article/pii/S2772528625000172)."
+            "Senthil Kumar, S., et al. (2025). Integrating brain-inspired computation with big-data analytics for advanced diagnostics in neuroradiology. Neuroscience Informatics, 5(2), 100202. https://doi.org/10.1016/j.neuri.2025.100202"
           ]
         }
       ]
@@ -526,7 +524,7 @@
         },
         {
           "label": "Department of Artificial Intelligence & Data Science",
-          "href": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science"
+          "href": "/academics/arts-science-and-humanities/department-of-ai-and-ds"
         },
         {
           "label": "Events"
@@ -539,10 +537,7 @@
             {
               "title": "Conference",
               "content": [
-                "Association Inauguration on “TECHIGNITE-2K26” for the Department of Artificial Intelligence and Data Science on 12.08.2026.",
-
                 "Association Inauguration “AI TechIgnite” on 21.08.2025.",
-
                 "Two Days Hands-on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
                 "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
                 "Extension Program on “Digital Scam Awareness Program” on 31.07.2025 with 2 faculty members and 65 students at Seerapalayam, Coimbatore.",
@@ -593,29 +588,21 @@
         {
           "title": "Others",
           "content": [
-            "12th National Conference on “Recent Trends and Advances in the Field of Information Technology (NCIT 2026)” on 30.09.2026.",
-            "Club Inauguration on “AI SPARK” on 07.09.2026",
-            "One-day Career Guidance Program on “TNPSC, Banking, SSC, RRB” for the I Year and II-year B.Sc. CS (AI&DS) students on 31.08.2026.",
-            "Association Inauguration on “TECHIGNITE-2K26” for the Department of Artificial Intelligence and Data Science on 12.08.2026.",
-            "One Day Workshop on “AI Unplugged: A Next-Gen’s Gateway to the Future of Work” on 16.07.2026.",
-            "Career Counselling Program on “The Raise of AI Agents: Collaborating for Excellence in SSC, TNPSC, Banking, RRB” on 18.06.2026.",
-            "One Day Workshop on “AI for Fundraising & Investor Pitch Preparation” on 19.06.2026.",
-            "One Day Seminar on “Latest Innovation in Generative AI and Data-Centric Learning for Real-World Applications” on 17.06.2026.",
             "Hackathon on AI and Cyber Security on 04.03.2026.",
-            "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026.",
-            "One Day Program on “Orientation Programme on TNPSC, Banking, SSC, RRB” on 27.02.2026.",
-            "Two Days Hands-on Training on “Latest Innovations in Advanced AI Technologies” on 22.12.2025 & 23.12.2025.",
-            "Faculty Development Program on “Sustainable Cities & Communities with the Emerging Trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025.",
-            "One-Day Seminar on “Recent Innovations in AI Powered by Realtime Applications Development” on 19.12.2025.",
-            "One-Day Seminar on “Recent Trends and Technologies in Realtime Projects” on 18.12.2025.",
-            "Skill Development Programme on “Future Forward-AI Tools Driving the Next Wave of Innovation” on 17.12.2025.",
-            "Two Days Workshop on “Latest Innovations in AI Tools and Technology Powered by OpenCV Control” on 16.12.2025 & 17.12.2025.",
-            "One-Day Orientation Program on “Awareness on Government Examinations” on 11.12.2025.",
+            "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026",
+            "One day program on “Orientation Programme on TNPSC, Banking, SSC, RRB” for the UG students on 27.02.2026.",
+            "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students on 22.12.2025 and 23.12.2025.",
+            "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 via hybrid mode for Computer Science stream faculty members.",
+            "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI & DS) students on 19.12.2025.",
+            "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI & DS) students on 18.12.2025.",
+            "Skill Development Programme on “Future Forward – AI Tools Driving the Next Wave of Innovation” for II B.Sc. CS (AI & DS) students on 17.12.2025.",
+            "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
+            "One-day Orientation Program on “Awareness on Government Examinations” for the I UG students on 11.12.2025.",
             "Association Inauguration “AI TechIgnite” on 21.08.2025.",
-            "Two Days Hands-on Training on “Latest Innovations in Emerging Tools & Technologies Powered by AI” on 07.08.2025 & 08.08.2025.",
-            "Extension Program on “Digital Scam Awareness” on 31.07.2025.",
-            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025.",
-            "Extension program on Digital Scam Awareness Program on 31.07.2025 along with 2 faculty members and 65 students at Seerapalayam"
+            "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
+            "Extension Program on Digital Scam Awareness on 31.07.2025.",
+            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
+            "Extension Program on Digital Scam Awareness on 31.07.2025 conducted at Seerapalayam with 2 faculty members and 65 students."
           ]
         }
       ]

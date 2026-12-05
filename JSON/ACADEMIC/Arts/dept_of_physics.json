@@ -159,8 +159,8 @@
             "type": "programme"
           },
           {
-            "key": "pg",
-            "title": "Post Graduate Programme",
+            "key": "res",
+            "title": "Post Programme",
             "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
             "items": ["M.Sc. Physics (Strength: 60)"],
             "type": "programme"
@@ -763,13 +763,12 @@
         {
           "title": "Hands on Training / Activities / Guest Lecture",
           "content": [
-            "Guest Lecture on “Two Dimensional Materials for Energy Storage – Theoretical Perspective” on 29.06.2026.",
             "Hands-on-Training Program on “PCB Layout and Designing” for the Physics students on 29.01.2026.",
             "Hands-on Workshop on “Scientific Data Handling with SQL: From Lab Records to Big Data” for PG students of Basic and Life Sciences on 24th November 2025 at the Physics Lab.",
-            "Department of Physics organized a Guest Lecture on <b>“Non-linear optics”</b> on 29th January 2021 from 11:30AM to 12:30 PM through Google meet under Institutional Innovation Center (IIC). R. Bharathi Kannan, Associate Professor, Department of Physics, Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore is the resource person. The lecture was attended by 75 students and 8 Faculty members of Physics Department.",
-            "<b>International Seminar on Physics and Chemistry of Materials</b> was organized by Department of Physics on 06.02.2021. Dr. R. Thiyagarajan, Institute of solid state and Materials Physics, Technical University of Dresden, Germany delivered a lecture on the topic “Pressure effects on magnetocaloric property of manganites.” Followed by Dr. G. Paramaguru, CAS-PIFI Researcher Laboratory Of Advanced Functional Materials, Xiamen Institute Of Rare Earth Materials, Chinese Academy Of Sciences, China explained about “Molecular engineering of Donor Acceptor molecules for light harvesting and light emitting applications”.",
-            "Department of Physics Conducted <b>International Virtual Seminar on Nano Research and Development</b> on 16.3.2021. Dr. Mahendran Sekar, Associate Professor, Head, Faculty of Pharmacy and Health Science, Universiti Kuala Lumpur, Royal College of Medicine Perak, Malaysia and <b>Ramu Manikandan</b>, Post-Doctoral Researcher, Sunchon National University, South Korea were the Resource persons.",
-            "Department of Physics organized a career counseling Webinar on “<b>Roadmap on Researcher</b>” on 10th March, 2021 through Google meet. Dr. V. Manikandan, Assistant Professor, Department of Physics, Sri Krishna College of Technology, Kovaipudur, Coimbatore was the expert.",
+            "Department of Physics organized a Guest Lecture on “Non-linear optics” on 29th January 2021 from 11:30AM to 12:30 PM through Google meet under Institutional Innovation Center (IIC). R. Bharathi Kannan, Associate Professor, Department of Physics, Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore is the resource person. The lecture was attended by 75 students and 8 Faculty members of Physics Department.",
+            "International Seminar on Physics and Chemistry of Materials was organized by Department of Physics on 06.02.2021. Dr. R. Thiyagarajan, Institute of solid state and Materials Physics, Technical University of Dresden, Germany delivered a lecture on the topic “Pressure effects on magnetocaloric property of manganites.” Followed by Dr. G. Paramaguru, CAS-PIFI Researcher Laboratory Of Advanced Functional Materials, Xiamen Institute Of Rare Earth Materials, Chinese Academy Of Sciences, China explained about “Molecular engineering of Donor Acceptor molecules for light harvesting and light emitting applications”.",
+            "Department of Physics Conducted International Virtual Seminar on Nano Research and Development on 16.3.2021. Dr. Mahendran Sekar, Associate Professor, Head, Faculty of Pharmacy and Health Science, Universiti Kuala Lumpur, Royal College of Medicine Perak, Malaysia and Ramu Manikandan, Post-Doctoral Researcher, Sunchon National University, South Korea were the Resource persons.",
+            "Department of Physics organized a career counseling Webinar on “Roadmap on Researcher” on 10th March, 2021 through Google meet. Dr. V. Manikandan, Assistant Professor, Department of Physics, Sri Krishna College of Technology, Kovaipudur, Coimbatore was the expert.",
             "Department of Physics, in association with the Center for Career Counselling & Competitive Examination, has conducted a special lecture on 31st January 2020 by Mr. Deepak Samam Singh, Alumni of Department of Physics, Karpagam Academy of Higher Education. His motivational talk regarding the UPSC Examination inspired the students to prepare for the exam.",
             "Conducted Two-day Hands-on Training on March 2 and 3, 2020, Mobile servicing and training provided by New technology, Coimbatore.",
             "A National Seminar entitled “Advanced Materials and its Applications” for two days (March 5 and 6, 2020) has been conducted, and the seminar was divided into four technical sessions chaired by a group of learned Professors.",
@@ -826,7 +825,6 @@
         {
           "title": "Others",
           "content": [
-            " Extension Activity on “Promoting Clean Energy and Environmental Sustainability” at Seerapalayam Village on 11.09.2026 along with I M.Sc. and II M.Sc. Physics Students.",
             "Five-days Skill Development Program on Solar Energy Technology Fundamentals to Device Fabrication from 15.12.2025 to 19.12.2025 at the Central Electrochemical Research Institute, Karaikudi",
             "Faculty Development Program on Role of Physics in Engineering Technology, Advanced Computational Methods and Experimental Research through hybrid mode (offline and online) from 25th to 29th November,2025 along with Staff members of the Department of Physics in both FASCM and FOE and Ph.D.Scholars",
             "One day Hands-On-Training on Embedded Systems for our students of M.Sc and II M.Sc Physics on 28.10.2025",

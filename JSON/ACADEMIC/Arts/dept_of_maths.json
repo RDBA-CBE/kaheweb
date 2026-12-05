@@ -177,7 +177,7 @@
       "basic": {
         "title": "Faculty",
         "description": " The faculty of the Department of Mathematics comprises experienced academicians dedicated to excellence in teaching, research, and mentoring. They emphasize strong analytical foundations, logical reasoning, and applied mathematical skills, preparing students to succeed in academics, research, and interdisciplinary fields.",
-        "src": "/images/Kahe/academics/faculty.webp",
+       "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
 
@@ -620,7 +620,7 @@
           ]
         },
         {
-          "title": "National Mathematics Day",
+          "title": "Alumni Meet 2022",
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/mathday-2-1024x769.jpg",
@@ -695,10 +695,6 @@
 
           "multiContent": [
             {
-              "title": "Skill Training Program",
-              "content": "Two Days Skill Training Program on “Numerical Methods and Scientific Computing using Python” for I B.Sc. AI&ML & I B.Sc.,CS (Cognitive Systems) students of KAHE on August 20 & 21, 2026 at A-Block lab."
-            },
-            {
               "title": "Workshop",
               "content": "A One day Workshop on “SPSS for Biosciences: Transforming Data into Meaningful Decisions” was conducted by Dr.S. Joyce Sharline, Assistant Professor, Department of Mathematics at Karpagam Academy of Higher Education, Coimbatore, on July 11, 2025.",
               "images": {
@@ -749,13 +745,16 @@
                   }
                 ]
               }
+              
             },
             {
+              
               "contentList": [
                 "Faculty Orientation Programme on “Building Your Research Identity: Creating and Managing Author Profiles in Scopus, Web of Science and Google Scholar” was handled by Dr. A. Thangamani, Associate Professor and Head, Department of Chemistry, FASCM at Karpagam Academy of Higher Education, Coimbatore on October 29, 2025."
               ],
               "images": {
                 "images": [
+                  
                   {
                     "id": 5,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-2.jpg",
@@ -770,8 +769,10 @@
                   }
                 ]
               }
+              
             },
             {
+              
               "contentList": [
                 "Faculty Orientation Programme on “Transforming the Mathematics Classroom: Active Learning for All Levels of Learners” was handled by Dr. R. Thiyagarajan, Department of Management, Head and Programme Coordinator at Karpagam Academy of Higher Education, Coimbatore on September 9, 2025."
               ],
@@ -791,6 +792,7 @@
                   }
                 ]
               }
+              
             },
             {
               "title": "Seminar",
@@ -890,7 +892,7 @@
                 "A One Day Workshop on “Numerical Analysis using Excel” was conducted by Dr. B. Deepa, Department of Science and Humanities, Faculty of Engineering, Karpagam Academy of Higher Education, Coimbatore on December 20, 2022.",
                 "A Workshop on “Abstract and Linear Algebra” was conducted by Mr.U.R.Ramakrishnan and Mr.V.Kuppusamy, Assistant Professor, Department of Mathematics, Karpagam Academy of Higher Education, Coimbatore from June 21, 2021 to June 26, 2021.",
                 "A Workshop on “Math in MATLAB” was conducted by Dr. P. K . Saranya, Head, Department of Computer Science, RT National college of Arts and Science, Erode on February 02, 2021.",
-                "A Workshop on “Math in MATLAB” was conducted by Dr. P. K. Saranya, Head, Department of Computer Science, RT National college of Arts and Science, Erode on February 02, 2021.",
+                "4. A Workshop on “Math in MATLAB” was conducted by Dr. P. K. Saranya, Head, Department of Computer Science, RT National college of Arts and Science, Erode on February 02, 2021.",
                 "SSD Workshop on “Mastering self for a grate career and life” was conducted by Mr. R. Aravindkumar, CEO, Academics Initiative, KGisl Educational Institutions, Comibatore on February 02,2019.",
                 "Two Day workshop on Algebra and Analysis for CSIR-UGC NET Aspirants by Dr.K.M. Kathiresan, Director, Center for Graph theory Department of Mathematics, Ayya Nadar Janaki Ammal College, Sivakasi and Dr. R. Roopkumar, Associate Professor, Department of Mathematics, Central university of Tamilnadu, Thiruvarur on October 03&04,2018.",
                 "Science Academics Lecture Workshop on “Algebra and Analysis” conducted by Dr. D. S. Nagaraj, C.I.T. Campus, Tharamani, Chennai, Prof. S. Kesavan, IIT Madras, Chennai and by Prof. K. N. Raghavan, IMSc, CIT Chennai Campus, Tharamani, Chennai on January 04 & 05,2017.",
@@ -905,7 +907,7 @@
             {
               "contentList": [
                 "Seminar on “Statistical Techniques for Data-Driven Decision Making” on 05.02.2026, exclusively for the BBA students.",
-                "Seminar on “Mathematics behind AI” on 17.09.2025, exclusively for the Postgraduate students of Computer Applications",
+                " Seminar on “Mathematics behind AI” on 17.09.2025, exclusively for the Postgraduate students of Computer Applications",
                 "One day Seminar on “Interdependence of Multidisciplinary Research for Innovative Solutions” was conducted by Dr. M. Sridhar Muthusami, Department of Biochemistry, Head, Centre for Cancer Research, FASCM, KAHE, Coimbatore on February 14, 2024.",
                 "A Seminar on “Innovative uses of Machine Learning” was conducted by Dr.S.Santhosh Kumar, our alumni (Batch 2011-2016), Assistant Professor, Department of Mathematics (Aided), Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore-641 020, on 27th July 2023.",
                 "A Seminar on “Career Opportunities in Indian Postal Service” was conducted by RUBITHA S, B.Sc., Gramin Dak Sevak, Negamam Sub Post Office, Negamam., on 20th July 2023.",
@@ -937,7 +939,6 @@
           "multiContent": [
             {
               "contentList": [
-                "Faculty Development Programme (FDP) on “Bridging Math & Tech: Computational and Visualization Tools” on 29.04.2026,30.04.2026 and 04.05.2026.",
                 "Faculty Orientation Programme on “Transforming the Mathematics Classroom:  Active Learning for All Levels of Learners” on 30.08.2025.",
                 "The Department of Mathematics (FASCM), conducted a Department Faculty Induction Programme, on 10th June 2023.",
                 "Department of Mathematics (FASCM), conducted a Department Faculty Development on “Enhanced and efficient teaching, learning and research methods for Mathematics Teachers” from 12.12.2022 to 20.12.2022."
@@ -950,12 +951,6 @@
           "multiContent": [
             {
               "contentList": [
-                " “Math Rangoli & Art” for the first year UG students of FASCM, KAHE on 07.09.2026.",
-                "One Day Skill Training Program on “Hands-on Training Programme on Optimization Techniques Using Excel Solver” for II B.Sc., Computer Science stream students (5 students per class) of KAHE on 28.08.2026 at Thiruvalluvar Hall.",
-                "Two Days Skill Training Program on “Numerical Methods and Scientific Computing using Python” for I B.Sc. AI&ML & I B.Sc.,CS (Cognitive Systems) students of KAHE on August 20 & 21, 2026 at A-Block lab.",
-                "Alumni Interaction on “From Campus to Career: Preparing for the Modern IT Industry” on 01.07.2026 by our Alumni 2024 Passed-out batch, Mr.N.Surya, Analyst at Zifo Technologies Private Limited, Chennai.",
-                "Five-Day Short Term Training Program on “Group Theory and Real Analysis for CSIR NET & SLET Aspirants” from 25.05.2026 to 29.05.2026.",
-                "Slogan Writing Competition on “Rise for Equality” on 27.03.2026.",
                 "Skill Training Program on “Beyond Degrees: Building a Future-Ready Minds” for II B.Sc., Computer Science stream students on 07.01.2026 at Bharathi Hall.",
                 "Vedic Mathematics Through the Centre for Indian Knowledge Systems on 06.01.2026.",
                 "Celebrations of Srinivasa Ramanujan’s Birthday (National Mathematics Day) on “Exploring the Elegance and Significance of Mathematics” on 22.12.2025 and organize Mathematics Week from 15.12.2025 to 18.12.2025.",

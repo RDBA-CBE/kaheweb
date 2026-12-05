@@ -36,7 +36,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Electrical and Electronics Engineering, offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering Research programmes: Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members who have experience in the Industry as well as Academic.",
+          "contents": "The Department of Electrical and Electronics Engineering offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering. Research programmes include Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well-equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members with industry as well as academic experience.",
           "image": "/images/Kahe/academics/engineering/EEE/eee-overview.png"
         },
         {
@@ -69,8 +69,7 @@
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
             "items": [
-              "B.E. Electrical and Electronics Engineering (Strength: 60)",
-              "BE Electrical and Electronics Engineering – PT"
+              "B.E. Electrical and Electronics Engineering (Strength: 60)"
             ],
             "type": "programme"
           },
@@ -78,10 +77,7 @@
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
-            "items": [
-              "M.E. Power Systems Engineering (Strength: 6)",
-              "M.E Power Systems Engineering – PT"
-            ],
+            "items": ["M.E. Power Systems Engineering (Strength: 6)"],
             "type": "programme"
           },
           {
@@ -125,10 +121,6 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/EEE-UG-syllabus-20825-final.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/UG-syllabus-modified-110826.pdf"
               }
             ]
           },
@@ -185,10 +177,6 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/M.E.-syllabus-25-26-final-13825.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PG-syllabus-2026-final-060826-1.pdf"
               }
             ]
           },
@@ -245,10 +233,6 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/Phd-Course-Work-2025.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Phd-syll_merged-2026-final.pdf"
               }
             ]
           }
@@ -647,7 +631,7 @@
           "multiContent": [
             {
               "contentList": [
-                "Y. Dhayaneswaran, A. Amudha, Analysis and Measurement of Supraharmonics in Real Textile Industries using hybrid technique, J. Electrical Systems, V. 20 (7s), pp. 1-26, DOI: https://doi.org/10.52783/jes.3293 2024",
+                "Y. Dhayaneswaran, A. Amudha, Analysis and Measurement of Supraharmonics in Real TextileIndustries using hybrid technique, J. Electrical Systems, V. 20 (7s), pp. 1-26, DOI: https://doi.org/10.52783/jes.3293 2024",
                 "Uma Maheswari Yuvaraj, Amudha Alagarsamy, Ashok Kumar Loganathan Mohana Sundaram Electromagnetic Interference Noise Mitigation Technique in Highspeed Signal Circuits Using Electromagnetic Band Gap Structure, AIP Conference Proceedings https://doi.org/10.1063/5.0126899, 2023",
                 "Dhayaneswaran Yuvaraj, Amudha Alagarsamy., Ashok Kumar., Loganathan Mohana Sundaram, Supraharmonics source and effects in textile industry., AIP Conference Proceedings, https://doi.org/10.1063/5.0126671, 2023",
                 "A hybrid WFS-CGO based approach for optimal allocation of EV charging spots along with capacitors in smart distribution network for congestion management, VJ Vijayalakshmi, A Amudha, K Dhayalini, A Prakash., Energy & Environment , 1673-1702. https://doi.org/10.1177/0958305X221141398, 2022",
@@ -740,11 +724,11 @@
           "multiContent": [
             {
               "contentList": [
-                "Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
-                "An Efficient Battery Management System for Electric Vehicles Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
-                "Microgrid Energy Management and Monitoring Systems Powered by Fuzzy Logic Maximum Power Point Tracking Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
-                "Design of an Efficient Controller for an Enhanced Gain DC-DC Converter using APICs for Micro Grid Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
-                "Effective Battery Thermal Management System For Electric Vehicle Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
+                "Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
+                "Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. An Efficient Battery Management System for Electric Vehicles. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
+                "Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
+                "Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
+                "Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
               ]
             }
           ]
@@ -882,16 +866,16 @@
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Design Thinking for Product Development” on 29.08.2022 by 11.00 am to 12.00pm. Mr. Timothy Dhayakar Paul, Assistant Professor.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Wireless Sensor and IOT Application in Industry” on 22.08.2022 by 10.00 am to 11.00am. Mr. Prasath A, Project Manager.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Opportunities and Challenges in Startups” on 10.08.2022 by 10.00 am to 11.00am. Mr. B. Bala Senthil Kumar, Founder and Managing Director.",
-                "The Department of EEE has organized a special talk on <b>“Innovation”</b> by S.V. Anand Sr. Technical Sales Manager, M/s. Effica Automation A division of CPF Ltd on 12th Nov 2021.",
+                "The Department of EEE has organized a special talk on “Innovation” by S.V. Anand Sr. Technical Sales Manager, M/s. Effica Automation A division of CPF Ltd on 12th Nov 2021.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “PCB Design and Hardware Implementation Techniques” on 26.07.2022 by 11.00 am to 12.00pm. Mr. K. Kaliraj, Senior CADD Engineer.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Reactive Power Compensation in AC Transmission Line” on 25.07.2022 by 11.00 am to 12.00pm. Mr. D. Babu, Assistant Executive Engineer.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Introduction to Design Thinking” by M. Sivaramkumar on 21.02. 2022 by 12.00 pm to 1.00pm.",
-                "The Department of EEE has organized a special talk on “<b>Entrepreneurship’s opportunities in Electrical Engineering</b>” by Mr. Nair Vishal Vijay, Master Trainer -EDII- TN, Head Operations- Krossway Solutions on 12th Nov 2021. Dr. M.Siva Ramkumar was a Coordinator.",
-                "The Department of EEE has organized a special talk on “<b>Introduction to Design Thinking</b>” by Mr.R.Vijayakumar M.E, Assistant Professor, Department of Electrical and Electronics Engineering, SNS College of Technology, Coimbatore on 27th Oct 2021.",
-                "On the Occasion of <b>Engineers Day 2021</b> Celebration Department of EEE has organized an Online Special Lecture titled “<b>Industrial Safety</b>” on 15th September 2021 (11-12.30PM). <b>Er. K. S. Santhosh Kumar M.E. (Ph. D)</b>, Senior Vice President – Technical Inspection, M/s. Dr. Amin Controllers Private Limited, Khar, (West), Mumbai – 400 052 was the resource person.",
-                "The Department of EEE has organized a special talk on “<b>Invited Talk with Start-Up Founder</b>” by Rtr. PP. P. Sathish Kumar. B.E, Founder of THIMIL Groups on 23rd Aug 2021.",
-                "The Department of EEE has organized a webinar on “<b>Recent Trends in Power System</b>” on 14th August, 2021. Dr. M. Siva Ramkumar was assigned as Co-ordinator. Er. S. Vivekanadan M.E., (Ph. D), Assistant Engineer in TNEB, was the resource person for the session.",
-                "The Department of EEE has organized Webinar on “<b>Solution for Employability in Construction Industry</b>” by Er. Anand T, Founder and CEO, M/s. Swifterz Creative Services LLP, Coimbatore on 19th July 2021 by 11.00 am.",
+                "The Department of EEE has organized a special talk on “Entrepreneurship’s opportunities in Electrical Engineering” by Mr. Nair Vishal Vijay, Master Trainer -EDII- TN, Head Operations- Krossway Solutions on 12th Nov 2021. Dr. M.Siva Ramkumar was a Coordinator.",
+                "The Department of EEE has organized a special talk on “Introduction to Design Thinking” by Mr.R.Vijayakumar M.E, Assistant Professor, Department of Electrical and Electronics Engineering, SNS College of Technology, Coimbatore on 27th Oct 2021.",
+                "On the Occasion of Engineers Day 2021 Celebration Department of EEE has organized an Online Special Lecture titled “Industrial Safety” on 15th September 2021 (11-12.30PM). Er. K. S. Santhosh Kumar M.E. (Ph. D), Senior Vice President – Technical Inspection, M/s. Dr. Amin Controllers Private Limited, Khar, (West), Mumbai – 400 052 was the resource person.",
+                "The Department of EEE has organized a special talk on “Invited Talk with Start-Up Founder” by Rtr. PP. P. Sathish Kumar. B.E, Founder of THIMIL Groups on 23rd Aug 2021.",
+                "The Department of EEE has organized a webinar on “Recent Trends in Power System” on 14th August, 2021. Dr. M. Siva Ramkumar was assigned as Co-ordinator. Er. S. Vivekanadan M.E., (Ph. D), Assistant Engineer in TNEB, was the resource person for the session.",
+                "The Department of EEE has organized Webinar on “Solution for Employability in Construction Industry” by Er. Anand T, Founder and CEO, M/s. Swifterz Creative Services LLP, Coimbatore on 19th July 2021 by 11.00 am.",
                 "Department of EEE has organized an Online Endowment Lecture on “Emerging trends in Solar Energy” on 9th Dec 2020. The main objective of this session was to get a complete idea on Solar energy, recent developments in solar technology and applications. Er. M. M. Nambidass, Managing Director, M/s. Solar Business Solutions, Coimbatore was the resource person.",
                 "The Dept. of EEE has organized an Online Special Lecture on “Awareness about Corruption” in connection with International Anti-corruption Day on 9th Dec 2020 by Er. Durai Kumaravelu, President, Anti-corruption Movement, CBE Unit, Coimbatore. The main objective of this session was to get a complete awareness of Corruption and Malpractices.",
                 "The Department of Electrical and Electronics Engineering organized “Session on Industrial Automation using PLC” on 09th Dec 2020. Er. P. Gugankumar B.E, MBA, Managing Director, M/s. Manfree Technologies, Tamil Nadu was the resource person for the session.",
@@ -947,9 +931,8 @@
           "multiContent": [
             {
               "contentList": [
-                "One Day Seminar on “Creative Thinking and Innovation through a Design Thinking Approach” on 08.09.2026.",
                 "Seminar on “Career Guidance & Awareness Program on SSC and IBPS” on 25.08.2025.",
-                "The  at Karpagam Academy of Higher Education, Coimbatore, hosted a seminar titled ‘Recent Trends and Innovation in Power Converters’ on 2nd February, 2024. Dr. S. Selvaperumal, Professor and Dean of Research at Mohamed Sathak Engineering College, delivered a lecture during this seminar, emphasizing the advantages of the program in terms of placement opportunities within the field of Power Converters.",
+                "The Department of Electrical and Electronics Engineering at Karpagam Academy of Higher Education, Coimbatore, hosted a seminar titled ‘Recent Trends and Innovation in Power Converters’ on 2nd February, 2024. Dr. S. Selvaperumal, Professor and Dean of Research at Mohamed Sathak Engineering College, delivered a lecture during this seminar, emphasizing the advantages of the program in terms of placement opportunities within the field of Power Converters.",
                 "The KAHE-IIC, in collaboration with the Department of EEE, organized a seminar titled “Start-up Planning and Ethical Practices in Electrical Engineering” aimed at exploring and deliberating on the advancements shaping the future of the electrical domain. This event, which took place on 24th January, 2024, sought to offer insights into the ethical considerations crucial within this sphere. Dr.G.Emayavaramban, an Assistant Professor in the Department of Electrical and Electronics Engineering at KAHE, Coimbatore, was the keynote speaker.",
                 "The KAHE-IIC and the Department of EEE collaborated to host a seminar titled “Entrepreneurial Skills for New Ventures” on 08th January, 2024. The primary goal of the seminar was to inspire students to pursue successful entrepreneurship endeavours. Dr. Padmaavathy.PA., a seasoned entrepreneur and motivational speaker, served as the keynote speaker.",
                 "Through a collaborative effort between the KAHE-IIC - Department of EEE and the E-Nexa Association, an enlightening seminar took place on 6th January 2024, centered around ” Design Thinking on a Roadmap to Problem Solving.” Leading us through the intricate terrain of design thinking was Dr. Rathi M A, a respected academician serving as an Assistant Professor, as well as Head (i/c) and IIC Innovation Ambassador at the Department of Biochemistry, FASCM, Karpagam Academy of Higher Education.",
@@ -1014,12 +997,10 @@
           "multiContent": [
             {
               "contentList": [
-                "P.Nagaveni, Assistant Professor to attend the NPTEL SPOC Felicitation and Awareness Workshop at in IIT Madras, Chennai on 10.07.2026 (Half Day) and 11.07.2026.",
                 "The Department of Electrical and Electronics Engineering organized a seminar titled “Arduino and its IoT Applications” from 20th to 22nd March 2024. Er. T. Ramesh and Mr. A. Prasath from Triox Technology, a company with which an MOU has been signed, were invited as delegates to conduct the training program. The primary objective of this training program was to develop hardware models using IoT and Arduino technologies.",
                 "Department of EEE has organized One day Workshop on “PCB Designing, Fabrication and Troubleshooting” on 3rd Aug 2023. The experts was M/s. Mr. A. Prasath,Triox Technology (MoU Signed Company), Coimbatore.",
                 "The Department of Electrical and Electronics Engineering was organized a one day Workshop on “Domestic Wiring Procedure” on 20.10.2022. Dr.A.Amudha, Professor & Head, Department of Electrical and Electronics Engineering welcome the participants and introduced the delegate. Then Mr.T.Selvaganapathi/AP/EEE/KAHE. conduct a Practical Session about the design of Transformer winding.",
-                "The Department of Electrical and Electronics Engineering was organized a one day Workshop on “Domestic Wiring Procedure” on 20.10.2022. Dr.A.Amudha, Professor & Head, Department of Electrical and Electronics Engineering welcome the participants and introduced the delegate. Then Mr.T.Selvaganapathi/AP/EEE/KAHE. conduct a Practical Session about the design of Transformer winding.",
-                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer – Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
+                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer - Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
                 "The EEE Department organized a workshop titled “Design Thinking, Critical Thinking and Innovation Design” on 26th Nov 2020 and Mr. Vishal Nair, Co-Founder, M/s. Light NSalt Pvt. Ltd., Master Trainer, Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session."
               ]
             }
@@ -1030,7 +1011,6 @@
           "multiContent": [
             {
               "contentList": [
-                "Skill Training Program on “Modern Electrical Design Using MEP Tools” for 50 students from II-EEE from 17.08.2026 to 21.08.2026",
                 "Skill training program on “Industrial Automation Using PLC” for 40 students from II-Electrical and Electronics Engineering from 23.02.2026 to 26.02.2026. ",
                 "Four Days Skill Training Programme on “Industrial Based Embedded System and IoT” for 47 students from III-EEE from 16.12.2025 to 19.12.2025.",
                 "The Department of Electrical and Electronics Engineering, in collaboration with the Skill Development Centre at Karpagam Academy of Higher Education, Coimbatore, conducted a Skill Development Programme titled 'SOLAR PV INSTALLATION' on 31st January, 2024. Mr. M. Muthukumar, Director and Manager Trustee of HONEY BEES Skill and Social Explore Foundation, Coimbatore, provided guidance to students during the hands-on solar PV installation session in the field.",
@@ -1062,7 +1042,6 @@
           "multiContent": [
             {
               "contentList": [
-                "Alumni Talk on “Role of PLC in Modern Core Engineering Industries” on 13.03.2026 from 10.00 AM to 12.00 PM by our Alumni Mr.Ramvikesh V, (BE Electrical and Electronics Engineering – 2024) Electrical Engineer in Ausweg info Controls Pvt., Ltd., Coimbatore.",
                 "Alumni Talk on “Role of a Material Planner Engineer in Modern Manufacturing Industries” on 25.02.2026, 10.00 AM to 12.00 PM in online mode.",
                 "Alumni Talk on “Hackathon Ideas to Enhance Agricultural Efficiency Using Tractors” on 14.02.2026 10.00 AM to 12.00 PM in online mode.",
                 "Alumni meeting on 26th July 2025 from 2.30 PM to 3.30 PM.",
@@ -1090,75 +1069,11 @@
             }
           ]
         },
-
-        {
-          "title": "Career Based Aptitude Test (CBAT)",
-          "multiContent": [
-            {
-              "contentList": [
-                "Career Guidance Program on “Career Opportunities and Future Scope in Internet of Things (IoT)” on 15.09.2026.",
-                "CBAT Aptitude test was conducted for the students of CSE, EEE &amp; ECE Departments in association with M/s. Livewire, Coimbatore on February 02,2019."
-              ]
-            }
-          ]
-        },
-
-        {
-          "title": "Energy Conservation Day Celebrations",
-          "multiContent": [
-            {
-              "contentList": [
-                "27th National Energy Conservation Day celebrated, various competitions were conducted and guest lecture delivered by Er. P. Senram/CE/TNEB on December 14, 2017."
-              ]
-            }
-          ]
-        },
-
-        {
-          "title": "Training",
-          "multiContent": [
-            {
-              "contentList": [
-                "Hands-on Training on “IoT Application Development Using Embedded Linux” for the students on 11.07.2026.",
-                "Department of EEE was organized Six days Online Professional Development Programme on “Introduction to Programmable Logic Controllers” on 04th to 9th Jan 2021. Mr. P. Gugankumar, Managing Director, M/s. Manfree Technologies, Coimbatore was a resource person.",
-                "Organized 10 days training course on “Solar PV Technician” in association with M/s. MAS Solar Systems Private Limited, Coimbatore from January 8, 2018 to January 13, 2018.",
-                "Organized One Day Hands on Training on “AC machine windings” by July 2017 by Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
-                "Organized One Day Hands on Training on 3D Printing & E CAD by July 2017 Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
-                "Organized One Day Hands on Training on “Variable Frequency Drive and SCADA” by September 17",
-                "Organized one day Hands on Training on “Industrial Automation – SCADA” in association with M/s. Prolific Systems & Technologies Private Limited, Coimbatore on November 27, 2017.",
-                "Organized NSDC Sponsored, ESSI Qualification Level – 4 short term course on “Solar Panel Installation Technician” inassociation with M/s. MAS Solar Systems Private Limited, Coimbatore on September 06, 2016 and September 12,2016.",
-                "Organized NSDC & Govt of India Certified Six Days Short term training course on Robotics and Automation, January 02, 2016 and January 07, 2016.",
-                "Organized two days hands on training on “AC machine windings” by July 2016.",
-                "Organized two days hands on training on “IoT using Arduino” by December 2016."
-              ]
-            }
-          ]
-        },
-
-        {
-          "title": "Project Exhibition",
-          "multiContent": [
-            {
-              "contentList": [
-                "EEE department Organized National level Project Exhibition “Karpagam Innovation and Technology Exposition 2015 (KITE 2015) on February 16, 2015 and February 17, 2015."
-              ]
-            }
-          ]
-        },
-
         {
           "title": "Extension Activities",
           "multiContent": [
             {
               "contentList": [
-                "Extension Activity on “Powering Homes with Solar Energy: Awareness on Rooftop Solar Systems” on 28.08.2026 at Eachanari Temple area 10.00 am to 12.30 pm for the students of II year Electrical and Electronics Engineering.",
-                "Capacity Development Program on “Engineering Data Intelligence with Power BI: Smart Grid, IoT, and Energy Analytics” on 13.07.2026.",
-                " Career Guidance Program on “Future Career Opportunities in Robotics and Autonomous Mobile Robot Technologies” on 14.07.2026.",
-                "Career Counselling Program on “Career Horizons in Electrical Engineering” on 19.06.2026.",
-                "Career Counselling Program on “Opportunities for Graduates Through TNEB: A Career Development Perspective” on 11.06.2026.",
-                "Skill Development Program on “Basic Electrical Wiring” at Government ITI Coimbatore from 16.03.2026 to 21.03.2026.",
-                "Career Counselling Program on “From Campus to Industry-Exploring Career Opportunities for Electrical Engineers” on 12.03.2026.",
-                "Extension activity on “Go Electric: Building Awareness for Sustainable Transport” on 11.03.2026 at Eachanari Temple area.",
                 "IIC Program on “Application of Embedded System in Electrical Engineering” on 25.02.2026.",
                 "Career Counselling Program on “AI powered Mobile Apps and AI agents for career growth” on 30.01.2026.",
                 "National Energy Audit Competition at VIT, Vellore along with faculty mentor, Mrs. P, Nagaveni and 5 Students from 09.01.2026 to 10.01.2026.",

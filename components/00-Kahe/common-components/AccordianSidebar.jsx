@@ -43,7 +43,7 @@ const AccordianSidebar = ({ subMenu }) => {
             {subMenu?.content?.map((item, innerIndex) => (
               <li key={innerIndex} className="mb-2 d-flex flex-column">
                 <span>
-                  <Link href={`/${item.link}` || "#"}>
+                  <Link href={`/kahe/${item.link}` || "#"}>
                     {item.category || item.name}
                   </Link>
                 </span>
@@ -53,7 +53,7 @@ const AccordianSidebar = ({ subMenu }) => {
                     {item.items.map((sub, subIndex) => (
                       <li key={subIndex} className="mb-1">
                         <span>
-                          <Link href={`/${sub.link}`}>
+                          <Link href={`/kahe/${sub.link}`}>
                             {sub.name}
                           </Link>
                         </span>
@@ -63,7 +63,7 @@ const AccordianSidebar = ({ subMenu }) => {
                             {sub.item.map((innerSub, idx) => (
                               <li key={idx}>
                                 <span>
-                                  <Link href={`/${innerSub.link}`}>
+                                  <Link href={`/kahe/${innerSub.link}`}>
                                     {innerSub.name}
                                   </Link>
                                 </span>

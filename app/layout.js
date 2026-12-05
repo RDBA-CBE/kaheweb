@@ -30,6 +30,7 @@ import Header from "@/components/00-Kahe/common-components/Header";
 import Footer from "@/components/00-Kahe/common-components/Footer";
 import Separator from "@/components/00-Kahe/common-components/Footer-sub-components/Seperator";
 import MobileMenu from "@/components/00-Kahe/common-components/MobileMenu";
+import Chatbot from "@/components/00-Kahe/Chatbot/Chatbot";
 
 export default function RootLayout({ children }) {
   useEffect(() => {
@@ -46,6 +47,7 @@ export default function RootLayout({ children }) {
             <BackToTop />
             {/* <Separator /> */}
             <Footer />
+            <Chatbot />
           </Context>
         </Provider>
       </body>

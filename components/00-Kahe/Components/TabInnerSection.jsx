@@ -47,8 +47,6 @@ const TabInnerSection = ({ tabSections, tabContent }) => {
 
   const placementContent = tabContent.find((item) => item.tab == "placements");
 
-   const journalContent = tabContent.find((item) => item.tab == "journals");
-
   const testimionialContent = tabContent.find(
     (item) => item.tab == "testimonial"
   );
@@ -131,7 +129,6 @@ const TabInnerSection = ({ tabSections, tabContent }) => {
             researchFacilities={researchFacilities && researchFacilities}
             laboratoryContent={laboratoryContent && laboratoryContent}
             placementContent={placementContent && placementContent}
-            journalContent={journalContent && journalContent}
           />
         </div>
 

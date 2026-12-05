@@ -9,7 +9,7 @@
     "title": "Ph.D Programmes",
     "content": [
       {
-        "tabTi": "Arts, Science, Commerce and Management",
+        "tabTi": "Arts & Science",
         "tabId": "arts-science",
         "title": "Faculty of Arts, Science, Commerce and Management",
         "items1": [
@@ -120,7 +120,7 @@
         ]
       }
     ],
-    "image":"/images/Kahe/Innerpages/kahe-research.jpg",
+    "image":"/images/Kahe/Innerpages/research-programme.png",
     "apply_link":"https://admissions.kifees.com/phd"
   }
 }

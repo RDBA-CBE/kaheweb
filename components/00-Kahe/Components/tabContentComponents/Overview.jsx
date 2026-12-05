@@ -21,9 +21,6 @@ const Overview = ({ overviewContent }) => {
   const highlightItem = overviewContent?.find(
     (item) => item.type === "highlights"
   );
-  const pcItem = overviewContent?.find(
-    (item) => item.type === "programme-coordinator"
-  );
   const hodItem = overviewContent?.find((item) => item.type === "hod");
 
   const [splitLimit, setSplitLimit] = useState(350);
@@ -126,16 +123,6 @@ const Overview = ({ overviewContent }) => {
       {highlightItem && (
         <section className="section-bg1">
           <CounterStyle data={highlightItem?.items} />
-        </section>
-      )}
-
-      {pcItem && (
-        <section className="section-wid section-bg1">
-          <ImageLink
-            data={pcItem?.items}
-            firstParaLimit={970}
-            firstParaSplit={970}
-          />
         </section>
       )}
 

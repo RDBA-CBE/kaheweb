@@ -17,7 +17,7 @@ const OfficeOfInternationalAffairsOverview = () => {
   const research = data;
   console.log("research", research);
 
-  const breadcrumbItems = [{ label: "Office of International Affairs", href: `/office-of-international-affairs/` },{label:"Overview",href:"/office-of-international-affairs/office-of-international-affairs-overview/"}];
+  const breadcrumbItems = [{ label: "Office of International Affairs", href: `/office-of-international-affairs/` },{label:"Overview",href:"/kahe/office-of-international-affairs/office-of-international-affairs-overview/"}];
   
   return (
     <>

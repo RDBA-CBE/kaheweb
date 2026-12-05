@@ -6,7 +6,7 @@ import SplitArea from "./tabContentComponents/splitArea";
 import SliderContent from "./SliderContent";
 
 const DownloadTab = ({ data }) => {
-  // console.log("✌️data --->", data);
+  console.log("✌️data --->", data);
   const [active, setActive] = useState(0);
 
   const handleTabClick = (index, e) => {

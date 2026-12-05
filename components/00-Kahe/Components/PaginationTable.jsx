@@ -170,7 +170,7 @@ const PaginatedTable = ({ table }) => {
                       cell.url ? (
                         <Link
                           href={cell.url}
-                          target={cell.target || "_blank"}
+                          target={cell.target}
                           className="d-flex justify-content-between align-items-center"
                         >
                           <span>{cell.text}</span>

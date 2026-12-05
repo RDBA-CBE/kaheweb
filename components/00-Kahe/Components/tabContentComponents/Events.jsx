@@ -8,7 +8,7 @@ const Events = ({ eventsContent }) => {
   const router = useRouter();
   const goToEvents = () => {
     sessionStorage.setItem('eventsData', JSON.stringify(eventsContent));
-    router.push(`/events/${eventsContent.slug}`);
+    router.push(`/kahe/events/${eventsContent.slug}`);
   };
 
   return (

@@ -13,20 +13,16 @@
       {
         "title": "Regulations of FASCM 2023 – UG",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/FASCM-UG-REGULATION-2023_FINAL.pdf",
-        "target": "_blank"
+         "target":"_blank"
       },
       {
         "title": "Regulations of FASCM 2023 – PG",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/FASCM-PG-REGULATION-2023_FINAL.pdf",
-        "target": "_blank"
-      },
-      {
-        "title": "Fee 2026-2027",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/KAHE-FASCM-Fee-structure-2026-2027.pdf",
-        "target": "_blank"
+        "target":"_blank"
       }
     ]
   },
+
   "Engineering": {
     "title": "Engineering",
     "img": "/images/Kahe/admissions/Admission-Details/AdmissionsProcedure/engg.png",
@@ -35,12 +31,7 @@
       {
         "title": "Regulations of FOE 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/FoE.pdf",
-        "target": "_blank"
-      },
-      {
-        "title": "Fee 2026-2027",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/KAHE-FoE-Fee-structure-2026-2027_v1.pdf",
-        "target": "_blank"
+         "target":"_blank"
       }
     ]
   },
@@ -53,58 +44,35 @@
       {
         "title": "Regulations of B.Arch 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/B.Arch_.pdf",
-        "target": "_blank"
+         "target":"_blank"
       },
       {
         "title": "Regulations of B.Des FD 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/B.Des-FD-2023-regualtions-only.pdf",
-        "target": "_blank"
+         "target":"_blank"
       },
       {
         "title": "Regulations of B.Des ID 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/B.Des-ID-2023-regualtions-only.pdf",
-        "target": "_blank"
+         "target":"_blank"
       },
       {
         "title": "Regulations of M.Arch 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/M.Arch-2023-regulations-only.pdf",
-        "target": "_blank"
+         "target":"_blank"
       },
       {
         "title": "Regulations of M.Plan 2023",
         "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/M.Plan-2023-regualtions-only.pdf",
-        "target": "_blank"
-      },
-      {
-        "title": "Fee 2026-2027",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/KAHE-FADP-Fee-structure-2026-2027.pdf",
-        "target": "_blank"
+         "target":"_blank"
       }
     ]
   },
+
   "pharmacy": {
     "title": "Pharmacy",
     "img": "/images/Kahe/admissions/Admission-Details/AdmissionsProcedure/pharmacy.png",
-    "desc": "Application may be submitted to their respective courses along with their testimonials, eligible candidates will be called for admission.",
-    "content": [
-      {
-        "title": "Fee 2026-2027",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/KAHE-FASCM-Fee-structure-2026-2027.pdf",
-        "target": "_blank"
-      }
-    ]
-  },
-  "performingArts": {
-    "title": "Performing Arts",
-    "img": "/images/Kahe/admissions/Admission-Details/AdmissionsProcedure/performing-arts.svg",
-    "desc": "Application may be submitted to their respective courses along with their testimonials, eligible candidates will be called for admission.",
-    "content": [
-      {
-        "title": "Fee 2026-2027",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/KAHE-FoPA-Fee-structure-2026-2027.pdf",
-        "target": "_blank"
-      }
-    ]
+    "desc": "Application may be submitted to their respective courses along with their testimonials, eligible candidates will be called for admission."
   },
 
   "contact": {
@@ -128,6 +96,7 @@
         "url": "mailto:info@kahedu.edu.in"
       }
     ]
+
   },
 
   "phone": {
@@ -170,7 +139,7 @@
       },
       {
         "title": "Architecture",
-
+       
         "links": [
           {
             "title": "Mobile :",
@@ -192,11 +161,6 @@
             "title": "Mobile :",
             "content": "8220333850",
             "url": "tel:8220333850"
-          },
-          {
-            "title": "Mobile :",
-            "content": "9150041886",
-            "url": "tel:9150041886"
           }
         ]
       },
