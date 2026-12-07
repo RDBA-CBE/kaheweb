@@ -4,6 +4,15 @@ import { buildSystemPrompt } from "@/utils/chatbot/retrieve";
 import { buildLocalChatResponse } from "@/utils/chatbot/localAnswer";
 import { filterValidLinks } from "@/utils/chatbot/validPages";
 import { sanitizeSuggestions } from "@/utils/chatbot/suggestions";
+import {
+  cleanAnswerText,
+  hasJunkPlaceholderLinks,
+  stripDuplicateInlineLinks,
+} from "@/utils/chatbot/cleanAnswer";
+import {
+  cardsFromCollegeFacts,
+  extractInfoCards,
+} from "@/utils/chatbot/infoCards";
 import { MISTRAL_API_KEY, MISTRAL_MODEL } from "@/utils/constant.util";
 
 const MODEL = MISTRAL_MODEL || "open-mistral-nemo";
@@ -64,14 +73,65 @@ function normalizeResponse(parsed, fallback) {
   }
 
   // Drop hallucinated routes like /kahe/students/anti-ragging when page does not exist
-  const safeLinks = filterValidLinks(links).slice(0, 6);
+  let safeLinks = filterValidLinks(links).slice(0, 6);
+
+  let rawAnswer =
+    (parsed?.answer && String(parsed.answer).trim()) ||
+    fallback?.answer ||
+    "I can help with admissions, academics, campus life, placements, and more. What would you like to know?";
+
+  // Fake [Page](#) / broken "• :" answers → use website knowledge answer instead
+  const looksBroken =
+    hasJunkPlaceholderLinks(rawAnswer) ||
+    /(^|\n)\s*•\s*:/.test(rawAnswer) ||
+    /\boffers\s+\./i.test(rawAnswer) ||
+    /\bDownload the\s+and\b/i.test(rawAnswer);
+
+  if (looksBroken && fallback?.answer && String(fallback.answer).trim()) {
+    rawAnswer = String(fallback.answer).trim();
+    safeLinks = filterValidLinks(fallback.links || safeLinks).slice(0, 6);
+    if (Array.isArray(fallback.infoCards)) {
+      // keep for infoCards block below
+    }
+  }
+
+  let cleanedAnswer = stripDuplicateInlineLinks(
+    cleanAnswerText(rawAnswer),
+    safeLinks
+  );
+
+  // Prefer structured cards from local engine; only extract from prose for contact/location
+  let infoCards = Array.isArray(fallback?.infoCards)
+    ? fallback.infoCards.filter((c) => c?.type && c?.value)
+    : [];
+
+  const looksLikeContactOrLocation =
+    /eachanari|641\s*021|pollachi main road|admissions@|campus address|\blocation\b|\baddress\b|\bcontact\b|\bphone\b|\bemail\b/i.test(
+      cleanedAnswer
+    ) && !/\bbus\b|\broute\b|\bschedule\b|\bplacement\b|\bhostel\b/i.test(cleanedAnswer);
+
+  if (!infoCards.length && looksLikeContactOrLocation) {
+    infoCards = extractInfoCards(cleanedAnswer);
+  }
+  if (
+    !infoCards.some((c) => c.type === "location") &&
+    /eachanari|641\s*021|pollachi main road/i.test(cleanedAnswer) &&
+    !/\bbus schedule|\broute\b/i.test(cleanedAnswer)
+  ) {
+    const fromFacts = cardsFromCollegeFacts(
+      fallback?.context?.collegeFacts || {},
+      { mode: "location" }
+    );
+    infoCards = [...fromFacts, ...infoCards];
+  }
+
+  // Re-strip after cards chosen (address text may still sit in paragraph)
+  cleanedAnswer = stripDuplicateInlineLinks(cleanedAnswer, safeLinks);
 
   return {
-    answer:
-      (parsed?.answer && String(parsed.answer).trim()) ||
-      fallback?.answer ||
-      "I can help with admissions, academics, campus life, placements, and more. What would you like to know?",
+    answer: cleanedAnswer,
     links: safeLinks,
+    infoCards,
     showEnquiry:
       typeof parsed?.showEnquiry === "boolean"
         ? parsed.showEnquiry

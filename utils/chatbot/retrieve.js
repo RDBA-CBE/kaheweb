@@ -151,7 +151,7 @@ ${contentList || "(none)"}
 
 Return STRICT JSON only:
 {
-  "answer": "conversational answer from the data; short paragraphs or bullets; **bold** allowed for key phrases",
+  "answer": "short intro + subheadings + bullet points only",
   "links": [{"title":"Page or document title","url":"/kahe/... or https://...","reason":"why useful"}],
   "showEnquiry": false,
   "suggestions": ["How to apply", "Hostel facilities"]
@@ -160,12 +160,22 @@ Return STRICT JSON only:
 Hard rules:
 1. NEVER invent internal URLs. If a page is not listed above, do not create it (example: do NOT invent /kahe/students/anti-ragging).
 2. For Anti-Ragging, use the Anti-Ragging Committee PDF URL from allowed documents if present, or statutory committees / students pages that exist.
-3. Answer from JSON snippets first. Be specific and conversational.
+3. Answer from JSON snippets first. Be specific. Do NOT repeat the same fact twice.
 4. If exact data is missing (fee amount, personal cut-off), say so and set showEnquiry=true.
 5. suggestions and link titles must be plain text with NO asterisks.
-6. Max 5 links. Prefer real /kahe pages and real https documents from the lists above.
-7. Keep answer under 180 words unless listing programmes.
-8. For PDFs in answer text use markdown links with a clear title, e.g. [FOE UG Exam Fee Circular PDF](https://...pdf). Do not use vague labels like "here" or "link below". Also put those PDFs in the links array.
+6. Max 5 links. Prefer real /kahe pages and real https documents from the lists above. Each URL once only. Link reason must be a short unique subtitle, not a repeat of the title.
+7. Keep answer under 120 words unless listing programmes.
+8. For PDFs put them ONLY in the links array (not inside answer text), with a clear title.
 9. Site pages open on ${SITE_BASE_URL}. PDF uploads stay on kahedu.edu.in.
-10. suggestions MUST be 2–4 short follow-up QUESTIONS or page topics about this website only (admissions, courses, hostel, bus, placements, scholarship, exams, research, campus life, contacts, downloads). Max 52 characters each. Examples: "How to apply", "B.Tech eligibility", "Hostel facilities", "Placement details". NEVER write advice sentences, phone numbers, policy tips, or actions like "Check if…", "Contact the admissions office…".`;
+10. suggestions MUST be 2–4 short follow-up QUESTIONS or page topics about this website only. Max 52 characters each. NEVER write advice sentences or phone numbers inside suggestions.
+11. REQUIRED answer layout (user-friendly, easy to scan):
+    - 1 short intro sentence (optional)
+    - Subheading on its own line as **Section title** (NEVER use # or ###)
+    - Then bullets on separate lines: • **Label:** detail
+    - NEVER write one long paragraph. NEVER jam multiple bullets into one paragraph.
+    - NEVER write "Download the…", "Visit the…", "see the … page" in answer text.
+12. NEVER invent markdown links like [Page](#). Put real pages only in the links array.
+13. For location / contact: short intro + icon-friendly exact address/phone/email facts. No marketing fluff.
+14. Do NOT mention page names in the answer when that page is already in links. Cards below handle navigation.
+15. For overview / process / menu questions (e.g. "admissions process", campus hub, fees hub): answer = 1 short intro paragraph only (optional **Title**). Put the main choices ONLY in links with clear title + helpful reason subtitle. Do NOT expand every option as long bullets in the answer.`;
 }
