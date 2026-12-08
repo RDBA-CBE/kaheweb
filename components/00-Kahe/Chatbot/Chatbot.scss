@@ -481,8 +481,8 @@
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
-  margin: 8px 0;
-  padding: 9px 10px;
+  margin: 0;
+  padding: 8px 10px;
   background: #eef8f3;
   border: 1px solid rgba(14, 103, 57, 0.2);
   border-radius: 12px;
@@ -574,10 +574,10 @@
 }
 
 .kahe-chat__links {
-  margin-top: 10px;
+  margin-top: 8px;
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 4px;
   width: 100%;
   max-width: 100%;
   overflow: hidden;
@@ -719,15 +719,10 @@
   }
 }
 
-.kahe-chat__enquiry-wrap {
-  flex: 1 1 auto;
-  min-height: 0;
-  overflow-x: hidden;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior: contain;
-  padding: 14px;
-  background: #f4f7f5;
+.kahe-chat__enquiry-inline {
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .kahe-chat__enquiry {
@@ -739,6 +734,7 @@
   background: #fff;
   border: 1px solid rgba(14, 103, 57, 0.22);
   box-shadow: 0 4px 14px rgba(16, 40, 28, 0.06);
+  box-sizing: border-box;
 }
 
 .kahe-chat__enquiry-title {
@@ -761,6 +757,7 @@
 .kahe-chat__enquiry textarea,
 .kahe-chat__composer input {
   width: 100%;
+  box-sizing: border-box;
   border: 1px solid rgba(11, 92, 59, 0.16);
   border-radius: 10px;
   padding: 11px 13px;
