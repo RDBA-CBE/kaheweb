@@ -375,7 +375,12 @@ function InfoIcon({ type }) {
   );
 }
 
-function MessageBubble({ message, onLinkClick, onSuggestionClick }) {
+function MessageBubble({
+  message,
+  onLinkClick,
+  onSuggestionClick,
+  excludeSuggestions = [],
+}) {
   const infoCards =
     message.role === "assistant"
       ? message.infoCards?.length
@@ -481,26 +486,28 @@ function MessageBubble({ message, onLinkClick, onSuggestionClick }) {
         </div>
       )}
 
-      {(() => {
-        const chips = sanitizeSuggestions(message.suggestions, [], {
-          max: message.id?.startsWith("welcome") ? 14 : 6,
-        });
-        if (!chips.length) return null;
-        return (
-          <div className="kahe-chat__suggestions">
-            {chips.map((clean) => (
-              <button
-                key={clean}
-                type="button"
-                className="kahe-chat__chip"
-                onClick={() => onSuggestionClick(clean)}
-              >
-                {clean}
-              </button>
-            ))}
-          </div>
-        );
-      })()}
+      {message.role === "assistant" &&
+        (() => {
+          const chips = sanitizeSuggestions(message.suggestions, [], {
+            max: message.id?.startsWith("welcome") ? 14 : 6,
+            exclude: excludeSuggestions,
+          });
+          if (!chips.length) return null;
+          return (
+            <div className="kahe-chat__suggestions">
+              {chips.map((clean) => (
+                <button
+                  key={clean}
+                  type="button"
+                  className="kahe-chat__chip"
+                  onClick={() => onSuggestionClick(clean)}
+                >
+                  {clean}
+                </button>
+              ))}
+            </div>
+          );
+        })()}
     </div>
   );
 }
@@ -511,6 +518,9 @@ export default function Chatbot() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [showEnquiry, setShowEnquiry] = useState(false);
+  const [enquirySubtitle, setEnquirySubtitle] = useState(
+    "Share your details and our team will get back to you"
+  );
   const [enquiry, setEnquiry] = useState(EMPTY_ENQUIRY);
   const [enquiryLoading, setEnquiryLoading] = useState(false);
   const [answerCache, setAnswerCache] = useState({});
@@ -518,6 +528,7 @@ export default function Chatbot() {
   const [showJumpDown, setShowJumpDown] = useState(false);
 
   const listRef = useRef(null);
+  const enquiryRef = useRef(null);
   const savedScrollTopRef = useRef(0);
   const autoScrollRef = useRef(false);
   const historyPayload = useMemo(
@@ -526,6 +537,15 @@ export default function Chatbot() {
         .filter((m) => m.role === "user" || m.role === "assistant")
         .slice(-8)
         .map((m) => ({ role: m.role, content: m.content })),
+    [messages]
+  );
+
+  // Already-asked user questions — never show again as suggestion chips
+  const askedSuggestions = useMemo(
+    () =>
+      messages
+        .filter((m) => m.role === "user" && m.content)
+        .map((m) => String(m.content)),
     [messages]
   );
 
@@ -577,20 +597,33 @@ export default function Chatbot() {
     setShowJumpDown(false);
   };
 
-  const openEnquiryForm = () => {
-    rememberScroll();
+  const openEnquiryForm = ({
+    scrollToForm = false,
+    subtitle = "Share your details and our team will get back to you",
+  } = {}) => {
+    setEnquirySubtitle(subtitle);
     setShowEnquiry(true);
-    setShowJumpDown(false);
+    if (scrollToForm) {
+      autoScrollRef.current = false;
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (enquiryRef.current) {
+            enquiryRef.current.scrollIntoView({
+              behavior: "smooth",
+              block: "nearest",
+            });
+          } else {
+            scrollToBottom();
+          }
+          updateJumpDown();
+        });
+      });
+    }
   };
 
   const closeEnquiryForm = () => {
     setShowEnquiry(false);
-    // Restore chat scroll after form closes
-    requestAnimationFrame(() => {
-      if (!listRef.current) return;
-      listRef.current.scrollTop = savedScrollTopRef.current;
-      updateJumpDown();
-    });
+    requestAnimationFrame(updateJumpDown);
   };
 
   const openChat = () => setOpen(true);
@@ -646,7 +679,7 @@ export default function Chatbot() {
   }, [messages, loading, open]);
 
   useEffect(() => {
-    if (!open || showEnquiry) return;
+    if (!open) return;
     const id = requestAnimationFrame(updateJumpDown);
     return () => cancelAnimationFrame(id);
   }, [messages, loading, showEnquiry, open]);
@@ -697,11 +730,18 @@ export default function Chatbot() {
       };
       setMessages((prev) => [...prev, assistantMsg]);
       if (cached.showEnquiry) {
-        openEnquiryForm();
+        const hasInfo =
+          Boolean(cached.links?.length) || Boolean(cached.infoCards?.length);
+        openEnquiryForm({
+          scrollToForm: false,
+          subtitle: hasInfo
+            ? "Need more details? Submit an enquiry below"
+            : "Couldn’t find exact details on the site — share your query below",
+        });
         setEnquiry((prev) => ({
           ...prev,
-          subject: prev.subject || text.slice(0, 80),
-          message: prev.message || text,
+          subject: text.slice(0, 80),
+          message: text,
         }));
       }
       return;
@@ -745,11 +785,18 @@ export default function Chatbot() {
 
       setMessages((prev) => [...prev, assistantMsg]);
       if (payload.showEnquiry) {
-        openEnquiryForm();
+        const hasInfo =
+          Boolean(payload.links?.length) || Boolean(payload.infoCards?.length);
+        openEnquiryForm({
+          scrollToForm: false,
+          subtitle: hasInfo
+            ? "Need more details? Submit an enquiry below"
+            : "Couldn’t find exact details on the site — share your query below",
+        });
         setEnquiry((prev) => ({
           ...prev,
-          subject: prev.subject || text.slice(0, 80),
-          message: prev.message || text,
+          subject: text.slice(0, 80),
+          message: text,
         }));
       }
     } catch (error) {
@@ -759,10 +806,43 @@ export default function Chatbot() {
           id: `e-${Date.now()}`,
           role: "assistant",
           content:
-            "Sorry, I could not reach the assistant right now. You can still submit an enquiry below.",
+            "**Details not available right now**\n\n" +
+            "• This exact point is not loading from the website assistant\n" +
+            "• Please **contact Admissions** for confirmation\n" +
+            "• For further details, **submit the enquiry form** below\n\n" +
+            "**Admissions contact**\n" +
+            "• **Engineering:** 9384049306 / 9384049309\n" +
+            "• **Arts & Management:** 9384049305 / 9384049307\n" +
+            "• **Email:** admissions@kahedu.edu.in",
+          links: [
+            {
+              title: "Admissions",
+              url: "/kahe/admissions",
+              reason: "Contact Admissions",
+            },
+            {
+              title: "How to Apply",
+              url: "/kahe/admissions/admission-details/how-to-apply",
+              reason: "Application steps",
+            },
+          ],
+          suggestions: [
+            "Admissions contact",
+            "How to apply",
+            "Admissions process",
+          ],
         },
       ]);
-      openEnquiryForm();
+      openEnquiryForm({
+        scrollToForm: false,
+        subtitle:
+          "For further details, submit the enquiry form — our admissions team will respond",
+      });
+      setEnquiry((prev) => ({
+        ...prev,
+        subject: prev.subject || text.slice(0, 80),
+        message: prev.message || text,
+      }));
     } finally {
       setLoading(false);
     }
@@ -800,6 +880,7 @@ export default function Chatbot() {
       ]);
       setEnquiry(EMPTY_ENQUIRY);
       closeEnquiryForm();
+      requestAnimationFrame(() => scrollToBottom());
     } catch (error) {
       setMessages((prev) => [
         ...prev,
@@ -906,115 +987,113 @@ export default function Chatbot() {
           </header>
 
           <div className="kahe-chat__body">
-            {showEnquiry ? (
-              <div className="kahe-chat__enquiry-wrap">
-                <form className="kahe-chat__enquiry" onSubmit={submitEnquiry}>
-                  <div className="kahe-chat__enquiry-title">
-                    Enquiry form
-                    <span>
-                      Couldn’t find this on the site — share your details
-                    </span>
+            <div
+              className="kahe-chat__messages"
+              ref={listRef}
+              onScroll={rememberScroll}
+            >
+              {messages.map((message) => (
+                <MessageBubble
+                  key={message.id}
+                  message={message}
+                  onLinkClick={handleLinkClick}
+                  onSuggestionClick={sendMessage}
+                  excludeSuggestions={
+                    message.id?.startsWith("welcome") ? [] : askedSuggestions
+                  }
+                />
+              ))}
+              {loading && (
+                <div className="kahe-chat__bubble kahe-chat__bubble--assistant">
+                  <div className="kahe-chat__typing">
+                    <span />
+                    <span />
+                    <span />
                   </div>
-                  <input
-                    required
-                    placeholder="Full name *"
-                    value={enquiry.name}
-                    onChange={(e) =>
-                      setEnquiry((p) => ({ ...p, name: e.target.value }))
-                    }
-                  />
-                  <input
-                    required
-                    type="email"
-                    placeholder="Email *"
-                    value={enquiry.email}
-                    onChange={(e) =>
-                      setEnquiry((p) => ({ ...p, email: e.target.value }))
-                    }
-                  />
-                  <input
-                    placeholder="Phone"
-                    value={enquiry.phone}
-                    onChange={(e) =>
-                      setEnquiry((p) => ({ ...p, phone: e.target.value }))
-                    }
-                  />
-                  <input
-                    placeholder="Subject"
-                    value={enquiry.subject}
-                    onChange={(e) =>
-                      setEnquiry((p) => ({ ...p, subject: e.target.value }))
-                    }
-                  />
-                  <textarea
-                    required
-                    rows={3}
-                    placeholder="Your enquiry *"
-                    value={enquiry.message}
-                    onChange={(e) =>
-                      setEnquiry((p) => ({ ...p, message: e.target.value }))
-                    }
-                  />
-                  <div className="kahe-chat__enquiry-actions">
-                    <button
-                      type="button"
-                      className="kahe-chat__secondary"
-                      onClick={closeEnquiryForm}
-                    >
-                      Cancel
-                    </button>
-                    <button type="submit" disabled={enquiryLoading}>
-                      {enquiryLoading ? "Sending..." : "Submit enquiry"}
-                    </button>
-                  </div>
-                </form>
-              </div>
-            ) : (
-              <>
-                <div
-                  className="kahe-chat__messages"
-                  ref={listRef}
-                  onScroll={rememberScroll}
-                >
-                  {messages.map((message) => (
-                    <MessageBubble
-                      key={message.id}
-                      message={message}
-                      onLinkClick={handleLinkClick}
-                      onSuggestionClick={sendMessage}
-                    />
-                  ))}
-                  {loading && (
-                    <div className="kahe-chat__bubble kahe-chat__bubble--assistant">
-                      <div className="kahe-chat__typing">
-                        <span />
-                        <span />
-                        <span />
-                      </div>
-                    </div>
-                  )}
                 </div>
+              )}
+              {showEnquiry && (
+                <div className="kahe-chat__enquiry-inline" ref={enquiryRef}>
+                  <form className="kahe-chat__enquiry" onSubmit={submitEnquiry}>
+                    <div className="kahe-chat__enquiry-title">
+                      Enquiry form
+                      <span>{enquirySubtitle}</span>
+                    </div>
+                    <input
+                      required
+                      placeholder="Full name *"
+                      value={enquiry.name}
+                      onChange={(e) =>
+                        setEnquiry((p) => ({ ...p, name: e.target.value }))
+                      }
+                    />
+                    <input
+                      required
+                      type="email"
+                      placeholder="Email *"
+                      value={enquiry.email}
+                      onChange={(e) =>
+                        setEnquiry((p) => ({ ...p, email: e.target.value }))
+                      }
+                    />
+                    <input
+                      placeholder="Phone"
+                      value={enquiry.phone}
+                      onChange={(e) =>
+                        setEnquiry((p) => ({ ...p, phone: e.target.value }))
+                      }
+                    />
+                    <input
+                      placeholder="Subject"
+                      value={enquiry.subject}
+                      onChange={(e) =>
+                        setEnquiry((p) => ({ ...p, subject: e.target.value }))
+                      }
+                    />
+                    <textarea
+                      required
+                      rows={3}
+                      placeholder="Your enquiry *"
+                      value={enquiry.message}
+                      onChange={(e) =>
+                        setEnquiry((p) => ({ ...p, message: e.target.value }))
+                      }
+                    />
+                    <div className="kahe-chat__enquiry-actions">
+                      <button
+                        type="button"
+                        className="kahe-chat__secondary"
+                        onClick={closeEnquiryForm}
+                      >
+                        Cancel
+                      </button>
+                      <button type="submit" disabled={enquiryLoading}>
+                        {enquiryLoading ? "Sending..." : "Submit enquiry"}
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              )}
+            </div>
 
-                {showJumpDown && (
-                  <button
-                    type="button"
-                    className="kahe-chat__jump-down"
-                    onClick={scrollToBottom}
-                    aria-label="Scroll to bottom"
-                    title="Scroll to bottom"
-                  >
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-                      <path
-                        d="M6.5 9.5 12 15l5.5-5.5"
-                        stroke="currentColor"
-                        strokeWidth="2.2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                  </button>
-                )}
-              </>
+            {showJumpDown && (
+              <button
+                type="button"
+                className="kahe-chat__jump-down"
+                onClick={scrollToBottom}
+                aria-label="Scroll to bottom"
+                title="Scroll to bottom"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                  <path
+                    d="M6.5 9.5 12 15l5.5-5.5"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
             )}
           </div>
 
@@ -1024,7 +1103,7 @@ export default function Chatbot() {
                 <button
                   type="button"
                   className="kahe-chat__chip"
-                  onClick={openEnquiryForm}
+                  onClick={() => openEnquiryForm({ scrollToForm: true })}
                 >
                   Need help? Open enquiry form
                 </button>

@@ -3,7 +3,27 @@ import { Mistral } from "@mistralai/mistralai";
 import { buildSystemPrompt } from "@/utils/chatbot/retrieve";
 import { buildLocalChatResponse } from "@/utils/chatbot/localAnswer";
 import { filterValidLinks } from "@/utils/chatbot/validPages";
-import { sanitizeSuggestions } from "@/utils/chatbot/suggestions";
+import {
+  sanitizeSuggestions,
+  shouldUseLocalFirstAnswer,
+} from "@/utils/chatbot/suggestions";
+
+const MISTRAL_TIMEOUT_MS = 14000;
+
+/** Dedicated local FAQs that beat AI when website JSON snippets are incomplete. */
+const STRONG_LOCAL_INTENTS = new Set([
+  "lateral_entry",
+  "anti_ragging",
+  "contact",
+  "location",
+  "bus",
+  "how_to_apply",
+  "scholarship",
+  "for_students",
+  "for_parents",
+  "fees_hub",
+  "campus_hub",
+]);
 import {
   cleanAnswerText,
   hasJunkPlaceholderLinks,
@@ -43,7 +63,7 @@ function stripStars(text = "") {
     .trim();
 }
 
-function normalizeResponse(parsed, fallback) {
+function normalizeResponse(parsed, fallback, { excludeSuggestions = [] } = {}) {
   const links = Array.isArray(parsed?.links)
     ? parsed.links
         .filter(
@@ -138,7 +158,8 @@ function normalizeResponse(parsed, fallback) {
         : Boolean(fallback?.showEnquiry),
     suggestions: sanitizeSuggestions(
       Array.isArray(parsed?.suggestions) ? parsed.suggestions : [],
-      fallback?.suggestions || []
+      fallback?.suggestions || [],
+      { exclude: excludeSuggestions, max: 6 }
     ),
   };
 }
@@ -175,17 +196,34 @@ export async function POST(request) {
 
     const local = buildLocalChatResponse(message);
     const apiKey = MISTRAL_API_KEY;
+    const intent = local?.context?.liveIntent || "";
+    const strongLocal =
+      STRONG_LOCAL_INTENTS.has(intent) &&
+      String(local?.answer || "").trim().length > 60;
+    const excludeSuggestions = [
+      message,
+      ...history
+        .filter((m) => m?.role === "user" && m?.content)
+        .map((m) => String(m.content)),
+    ];
+    const normOpts = { excludeSuggestions };
 
-    if (!apiKey) {
+    // 1) Exact chips / short topic taps → local
+    // 2) Strong FAQ intents (e.g. lateral entry) → local (AI may miss facts not in JSON snippets)
+    // 3) Other free-form questions → AI, with local fallback
+    if (!apiKey || shouldUseLocalFirstAnswer(message) || strongLocal) {
       return NextResponse.json({
-        ...normalizeResponse(null, local),
+        ...normalizeResponse(null, local, normOpts),
         source: "local",
       });
     }
 
     try {
       const mistral = new Mistral({ apiKey });
-      const systemPrompt = buildSystemPrompt(local.context);
+      const systemPrompt = buildSystemPrompt({
+        ...local.context,
+        localDraft: local.answer,
+      });
       const messages = [
         { role: "system", content: systemPrompt },
         ...history
@@ -194,21 +232,34 @@ export async function POST(request) {
             role: m.role === "assistant" ? "assistant" : "user",
             content: String(m.content).slice(0, 2000),
           })),
-        { role: "user", content: message },
+        {
+          role: "user",
+          content:
+            `User question: ${message}\n\n` +
+            "Reply ONLY to this question with relevant website facts. " +
+            "Use **headings** and • bullet points. Do not give a generic menu unless they asked for an overview.",
+        },
       ];
 
-      const result = await mistral.chat.complete({
-        model: MODEL,
-        temperature: 0.2,
-        responseFormat: { type: "json_object" },
-        messages,
-      });
+      const result = await Promise.race([
+        mistral.chat.complete({
+          model: MODEL,
+          temperature: 0.2,
+          responseFormat: { type: "json_object" },
+          messages,
+        }),
+        new Promise((_, reject) => {
+          const err = new Error("Mistral timeout");
+          err.statusCode = 408;
+          setTimeout(() => reject(err), MISTRAL_TIMEOUT_MS);
+        }),
+      ]);
 
       const content = extractContent(result);
       const parsed = safeParseJson(content);
 
       return NextResponse.json({
-        ...normalizeResponse(parsed, local),
+        ...normalizeResponse(parsed, local, normOpts),
         source: "mistral",
       });
     } catch (aiError) {
@@ -224,10 +275,12 @@ export async function POST(request) {
       } else if (status === 429) {
         warning =
           "Mistral rate limit reached. Using website knowledge base for now.";
+      } else if (status === 408) {
+        warning = "AI timed out; using website knowledge base.";
       }
 
       return NextResponse.json({
-        ...normalizeResponse(null, local),
+        ...normalizeResponse(null, local, normOpts),
         source: "local",
         warning,
       });

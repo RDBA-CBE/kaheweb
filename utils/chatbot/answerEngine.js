@@ -36,8 +36,16 @@ function detectIntent(q) {
   if (/campus\s*&\s*facilit|campus and facilit/.test(query)) return "campus_hub";
   if (/fees?\s*&\s*scholarship|fees and scholarship/.test(query)) return "fees_hub";
 
-  // Document checklist must be detected before generic "about" / "admission"
+  // Specific FAQs before broad hubs (so "lateral entry admission?" ≠ admissions overview)
   if (/anti[-\s]?ragging|ragging/.test(query)) return "anti_ragging";
+
+  if (
+    /lateral\s*entry|\bleet\b|(diploma|d\.?\s*voc).*(b\.?\s*e|b\.?\s*tech|engineering|admission)|(b\.?\s*e|b\.?\s*tech).*(diploma|lateral)|direct (2nd|second|3rd|third)\s*sem/.test(
+      query
+    )
+  ) {
+    return "lateral_entry";
+  }
 
   if (
     /documents?|testimonials?|certificates?|mark\s*sheets?|enclosures?|what (all )?need|papers required|required for admission/.test(
@@ -91,7 +99,16 @@ function detectIntent(q) {
     )
   )
     return "about";
-  if (/admission|eligib|qualif|criteria|join/.test(query)) return "admissions";
+
+  // Admissions hub only for overview-style asks — not every question that says "admission"
+  if (
+    /admission\s*process|admissions?\s*overview|^admissions?$|admissions process|how (can|do) i (get )?admission|join (kahe|this college|the university)/.test(
+      query
+    )
+  ) {
+    return "admissions";
+  }
+
   return "general";
 }
 
@@ -196,18 +213,54 @@ function buildAnswer(query, facts) {
       "Fee refund policy",
       "Admissions contact",
     ],
-    mba: ["How to apply for MBA", "List PG programmes", "Hostel facilities", "Placement details"],
-    btech: ["List B.Tech programmes", "How to apply", "Hostel facilities", "Placement details"],
-    documents: ["How to apply", "B.Tech eligibility", "MBA eligibility", "Admissions contact"],
-    hostel: ["Bus schedule", "Campus life", "Admissions process", "Admissions contact"],
+    mba: [
+      "How to apply for MBA",
+      "List PG programmes",
+      "Hostel facilities",
+      "Placement details",
+    ],
+    btech: [
+      "List B.Tech programmes",
+      "How to apply",
+      "Hostel facilities",
+      "Placement details",
+    ],
+    lateral_entry: [
+      "How to apply",
+      "List B.Tech programmes",
+      "B.Tech eligibility",
+      "Admissions contact",
+    ],
+    documents: [
+      "How to apply",
+      "B.Tech eligibility",
+      "MBA eligibility",
+      "Admissions contact",
+    ],
+    hostel: [
+      "Bus schedule",
+      "Campus life",
+      "Admissions process",
+      "Admissions contact",
+    ],
     placement: [
       "Recruiting companies",
       "Training and Placement Cell",
       "B.Tech eligibility",
       "MBA eligibility",
     ],
-    fees: ["Scholarship information", "How to apply", "Admissions contact", "Fee refund policy"],
-    courses: ["B.Tech eligibility", "MBA eligibility", "How to apply", "UG programmes"],
+    fees: [
+      "Scholarship information",
+      "How to apply",
+      "Admissions contact",
+      "Fee refund policy",
+    ],
+    courses: [
+      "B.Tech eligibility",
+      "MBA eligibility",
+      "How to apply",
+      "UG programmes",
+    ],
     location: [
       "Admissions contact",
       "How to apply",
@@ -279,9 +332,13 @@ function buildAnswer(query, facts) {
     }
     case "fees_hub": {
       answer =
-        "Exact fee amounts are not published as fixed numbers in the current website data.\n\n" +
-        "You can review scholarships and the fee refund policy, or submit an enquiry for the latest fee structure for your course.";
-      showEnquiry = true;
+        "**Fees & Scholarships**\n\n" +
+        "Exact fee amounts are not published as fixed numbers on the website.\n\n" +
+        "• **Scholarships:** Government and institutional options with forms/circulars\n" +
+        "• **Fee refund policy:** Downloadable refund policy PDF\n" +
+        "• **Course fees:** Share your course via enquiry for the latest structure\n\n" +
+        "Pick an option below for scholarships, apply steps, or refund policy.";
+      showEnquiry = false;
       related = links(
         L("Scholarship", "/kahe/scholarship", "Scholarship options"),
         L("Admissions", "/kahe/admissions", "Admissions contact"),
@@ -497,12 +554,27 @@ function buildAnswer(query, facts) {
     }
     case "placement": {
       const data = readJson("JSON/Training/overview.json");
-      const text = data?.Placements?.content?.[0]?.content || "";
+      const text = stripHtml(data?.Placements?.content?.[0]?.content || "");
+      const offersMatch = text.match(
+        /(?:over\s+)?(\d[\d,]*)\s+offers?.+?(\d+)\s+(?:reputed\s+)?companies/i
+      );
       answer =
-        stripHtml(text) ||
-        "KAHE Training & Placement Cell provides aptitude, soft skills and domain training, and organises campus drives.";
-      answer +=
-        "\n\nUse the related pages below for recruiting companies, training cell details, and placement contact.";
+        "**Placement & Career**\n\n" +
+        "KAHE Training & Placement Cell supports career readiness from the first year.\n\n" +
+        "**Training**\n" +
+        "• Need-based training from year one\n" +
+        "• Aptitude, soft skills and domain expertise\n" +
+        "• Curriculum updated to match industry needs\n\n" +
+        "**Campus drives**\n" +
+        "• Internship and job opportunities before graduation\n" +
+        "• Guidance for successful career paths\n" +
+        "• MoUs & Centres of Excellence with industry partners\n";
+      if (offersMatch) {
+        answer +=
+          `\n**2023–2024 highlights**\n` +
+          `• **${offersMatch[1]}+ offers** from **${offersMatch[2]}** companies\n`;
+      }
+      answer += "\nOpen the pages below for recruiters, training cell and contact.";
       related = links(
         L("Placements", "/kahe/placement", "Placement overview"),
         L(
@@ -599,30 +671,40 @@ function buildAnswer(query, facts) {
       break;
     }
     case "courses": {
-      const eng = ugEngineeringList();
+      const eng = ugEngineeringList().slice(0, 8);
       const arts = ugArtsList().slice(0, 8);
       const pg = pgList().slice(0, 8);
       answer =
-        "KAHE offers **undergraduate (UG)**, **postgraduate (PG)** and **research** programmes across Engineering, Arts & Science, Architecture and Pharmacy.\n\n";
-      answer += "**Undergraduate Programmes (UG)**\n";
+        "**List of courses**\n\n" +
+        "KAHE offers programmes across Engineering, Arts & Science, Architecture and Pharmacy.\n\n" +
+        "**Undergraduate Programmes (UG)**\n" +
+        "• 4-year degrees in engineering, arts, science, commerce, management and more\n";
       if (eng.length) {
-        answer += `• **Engineering:** ${eng.slice(0, 6).join("; ")}\n`;
+        answer += "\n**Engineering**\n";
+        answer += eng.map((name) => `• ${name}`).join("\n") + "\n";
       }
       if (arts.length) {
-        answer += `• **Arts, Science, Commerce & Management:** ${arts.slice(0, 6).join("; ")}\n`;
+        answer += "\n**Arts & Science**\n";
+        answer += arts.map((name) => `• ${name}`).join("\n") + "\n";
       }
-      answer += "\n**Postgraduate Programmes (PG)**\n";
+      answer +=
+        "\n**Postgraduate Programmes (PG)**\n" +
+        "• 2-year master’s programmes including MBA, M.Sc., M.Tech and related specialisations\n";
       if (pg.length) {
-        answer += `• **PG sample:** ${pg.slice(0, 6).join("; ")}\n`;
-      } else {
-        answer += "• **PG:** MBA, MCA, M.Tech and other programmes — see PG page for full list\n";
+        answer += "\n**PG samples**\n";
+        answer += pg.map((name) => `• ${name}`).join("\n") + "\n";
       }
-      answer += "\nOpen the UG / PG programme pages for the complete list.";
+      answer +=
+        "\n**PhD / Research Programmes**\n" +
+        "• Research-focused doctoral studies across faculties\n\n" +
+        "**Diploma & Certificate**\n" +
+        "• Short-term skill-based programmes for career enhancement\n\n" +
+        "Open UG / PG pages below for the complete list.";
       related = links(
         L("UG Programmes", "/kahe/admissions/admission-details/ug-programs", "Full undergraduate list"),
         L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "Full postgraduate list"),
-        L("Academics", "/kahe/academics", "Faculties and departments"),
-        L("Engineering", "/kahe/academics/engineering", "Engineering departments")
+        L("Research Programmes", "/kahe/admissions/admission-details/research-programs", "PhD / research"),
+        L("Academics", "/kahe/academics", "Faculties and departments")
       );
       break;
     }
@@ -636,6 +718,34 @@ function buildAnswer(query, facts) {
         L("About Us", "/kahe/about-us", "About KAHE"),
         L("Vision & Mission", "/kahe/vision-and-mission", "Vision"),
         L("Campus Life", "/kahe/campus-life", "Campus")
+      );
+      break;
+    }
+    case "lateral_entry": {
+      answer =
+        "**Lateral entry admission**\n\n" +
+        "• Full lateral-entry seat / branch-wise details are **not published as a dedicated page** on this website\n" +
+        "• Please **contact Admissions** for eligibility, vacancies and the process for your diploma / branch\n" +
+        "• For further details, **submit the enquiry form** below — the team will get back to you";
+      showEnquiry = true;
+      infoCards = cardsFromCollegeFacts(facts, { mode: "contact" });
+      related = links(
+        L("Admissions", "/kahe/admissions", "Contact Admissions"),
+        L(
+          "How to Apply",
+          "/kahe/admissions/admission-details/how-to-apply",
+          "Application steps"
+        ),
+        L(
+          "UG Programmes",
+          "/kahe/admissions/admission-details/ug-programs",
+          "B.E. / B.Tech programmes"
+        ),
+        L(
+          "Admission Procedure",
+          "/kahe/admissions/admission-details/admission-procedure",
+          "Engineering admission process"
+        )
       );
       break;
     }
@@ -673,16 +783,27 @@ function buildAnswer(query, facts) {
       break;
     }
     default: {
-      // Live JSON search + page retrieval fallback
+      // Live JSON search + page retrieval fallback (used when AI is off / fails)
       const live = liveSearchWebsiteData(query);
       const ctx = retrieveContext(query, { pageLimit: 6, docLimit: 4 });
       if (live.facts?.length) {
-        answer =
-          live.facts
-            .slice(0, 3)
-            .map((f) => f.text)
-            .join("\n\n") +
-          "\n\nAsk a follow-up if you need more detail.";
+        answer = `**About your question**\n\n`;
+        for (const fact of live.facts.slice(0, 4)) {
+          const label = String(fact.label || "Detail").trim();
+          const text = String(fact.text || "").trim();
+          if (!text) continue;
+          answer += `**${label}**\n`;
+          // Split long prose into short bullets when possible
+          const bits = text
+            .split(/(?<=\.)\s+/)
+            .map((s) => s.trim())
+            .filter(Boolean);
+          if (bits.length > 1 && bits.length <= 6) {
+            answer += bits.map((b) => `• ${b}`).join("\n") + "\n\n";
+          } else {
+            answer += `• ${text}\n\n`;
+          }
+        }
         related = live.links?.length
           ? live.links
           : (ctx.pages || []).map((p) =>
@@ -690,11 +811,14 @@ function buildAnswer(query, facts) {
             );
       } else if (ctx.pages?.length) {
         answer =
-          "I found related pages on the KAHE website for your question. Open a link below, or rephrase with the course name (e.g. MBA, B.Tech, hostel, placement).";
+          "**Related information**\n\n" +
+          "I found KAHE pages that match your question. Open a link below for details, or ask with a course name (MBA, B.Tech, hostel, placement).";
         related = ctx.pages.map((p) => L(p.title, p.link, p.desc || "Related"));
       } else {
         answer =
-          "I could not find that exact detail in the website data. Please submit the enquiry form and our team will respond.";
+          "**Need a bit more detail**\n\n" +
+          "• That exact point is not listed clearly in the current website data\n" +
+          "• Submit an enquiry and the admissions team can confirm\n";
         showEnquiry = true;
         related = links(
           L("Admissions", "/kahe/admissions", "Contact admissions"),
