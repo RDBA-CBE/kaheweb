@@ -1,7 +1,7 @@
 import { WELCOME_SUGGESTIONS } from "./suggestions";
 
-const MSG_KEY = "kahe_chatbot_messages_v3";
-const CACHE_KEY = "kahe_chatbot_answer_cache_v3";
+const MSG_KEY = "kahe_chatbot_messages_v4";
+const CACHE_KEY = "kahe_chatbot_answer_cache_v4";
 
 export const WELCOME_MESSAGE = {
   id: "welcome",
