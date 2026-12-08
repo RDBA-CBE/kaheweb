@@ -3,6 +3,7 @@ import path from "path";
 import { liveSearchWebsiteData } from "./liveSearch";
 import { retrieveContext } from "./retrieve";
 import { filterValidLinks } from "./validPages";
+import { cardsFromCollegeFacts } from "./infoCards";
 
 const ROOT = process.cwd();
 
@@ -70,8 +71,14 @@ function detectIntent(q) {
   if (/\bexam\b|\bcia\b|\bese\b|timetable|exam notification/.test(query))
     return "exam";
   if (/my result|marksheet|hall ticket/.test(query)) return "exam";
-  if (/contact|phone|email|address|location|where is/.test(query))
-    return "contact";
+  if (
+    /location|address|where (is|are)|situated|campus address|college location/.test(
+      query
+    )
+  ) {
+    return "location";
+  }
+  if (/contact|phone|email|reach|helpline/.test(query)) return "contact";
   if (
     /department|departments|courses?|programmes?|programs?|what courses|list of|academics/.test(
       query
@@ -201,6 +208,18 @@ function buildAnswer(query, facts) {
     ],
     fees: ["Scholarship information", "How to apply", "Admissions contact", "Fee refund policy"],
     courses: ["B.Tech eligibility", "MBA eligibility", "How to apply", "UG programmes"],
+    location: [
+      "Admissions contact",
+      "How to apply",
+      "Campus & Facilities",
+      "Bus schedule",
+    ],
+    contact: [
+      "College location",
+      "How to apply",
+      "Scholarship information",
+      "Placement details",
+    ],
     default: [
       "Courses & Academics",
       "Placement & Career",
@@ -212,6 +231,7 @@ function buildAnswer(query, facts) {
   let answer = "";
   let showEnquiry = false;
   let related = [];
+  let infoCards = [];
 
   switch (intent) {
     case "for_students": {
@@ -424,7 +444,12 @@ function buildAnswer(query, facts) {
     }
     case "hostel": {
       answer =
-        "KAHE provides separate Boys Hostel and Girls Hostel facilities — safe and comfortable residential spaces that support learning and campus community life.\n\nOpen the Hostel page for photos and details. For hostel fees / allotment, please submit an enquiry.";
+        "**Hostel facilities**\n\n" +
+        "KAHE provides separate residential hostels for students.\n\n" +
+        "• **Boys Hostel:** On-campus residential facility\n" +
+        "• **Girls Hostel:** On-campus residential facility\n" +
+        "• **Support:** Safe stay with campus community life\n\n" +
+        "For hostel fees or allotment, submit an enquiry.";
       showEnquiry = /fee|fees|charge|cost/i.test(query);
       related = links(
         L("Hostel", "/kahe/campus-life/hostel", "Boys & Girls hostel"),
@@ -436,27 +461,37 @@ function buildAnswer(query, facts) {
     case "bus": {
       const routes = busRoutes(8);
       answer =
-        "KAHE Department of Transport runs bus facilities for staff and students.\n\nSample routes:\n" +
-        (routes.join("\n") || "See the full bus schedule page.") +
-        "\n\nOpen Bus Schedule for the complete route list.";
+        "**Bus & transport**\n\n" +
+        "KAHE Department of Transport runs buses for staff and students.\n\n" +
+        "**Sample routes**\n" +
+        (routes.join("\n") || "• Full route list is on the Bus Schedule card below");
       related = links(
-        L("Bus Schedule", "/kahe/bus-schedule", "Full transport routes")
+        L("Bus Schedule", "/kahe/bus-schedule", "Routes, timings and stops")
       );
       break;
     }
     case "scholarship": {
       const data = readJson("JSON/scholarship.json");
-      const desc = data?.student_att?.description || "";
-      const docs = (data?.student_att?.content || [])
-        .map((d) => `• ${d.title}`)
-        .join("\n");
+      const docs = (data?.student_att?.content || []).slice(0, 5);
       answer =
-        `${stripHtml(desc)}\n\nAvailable documents:\n${docs || "• Scholarship forms on the scholarship page"}\n\nOpen the Scholarship page to download forms.`;
+        "**Scholarships at KAHE**\n\n" +
+        "KAHE supports students through government and institutional scholarship options.\n\n" +
+        "**What you can find**\n" +
+        "• **Government scholarships:** SC/ST and other schemes (including Post-matric support)\n" +
+        "• **Forms & circulars:** Downloadable scholarship / renewal documents\n" +
+        "• **International support:** Related scholarship pages under International Affairs\n";
+      if (docs.length) {
+        answer += "\n**Available documents**\n";
+        answer += docs.map((d) => `• ${d.title}`).join("\n");
+      }
       related = links(
-        L("Scholarship", "/kahe/scholarship", "Scholarship details"),
-        ...(data?.student_att?.content || []).slice(0, 3).map((d) =>
-          L(d.title, d.url, "Scholarship document")
-        )
+        L("Scholarship", "/kahe/scholarship", "Scholarship overview"),
+        L(
+          "Bon Voyage Scholarship",
+          "/kahe/office-of-international-affairs/bon-voyage-scholarship",
+          "International scholarship"
+        ),
+        ...docs.slice(0, 3).map((d) => L(d.title, d.url, "Scholarship document"))
       );
       break;
     }
@@ -466,12 +501,25 @@ function buildAnswer(query, facts) {
       answer =
         stripHtml(text) ||
         "KAHE Training & Placement Cell provides aptitude, soft skills and domain training, and organises campus drives.";
-      answer += "\n\nOpen Placement pages for recruiters and contact details.";
+      answer +=
+        "\n\nUse the related pages below for recruiting companies, training cell details, and placement contact.";
       related = links(
         L("Placements", "/kahe/placement", "Placement overview"),
-        L("Training & Placement Cell", "/kahe/placement/training-and-placement-cell", "Training cell"),
-        L("Recruiting Companies", "/kahe/placement/recruiting-companies", "Recruiters"),
-        L("Placement Contact", "/kahe/placement/contact-details", "Contact")
+        L(
+          "Training & Placement Cell",
+          "/kahe/placement/training-and-placement-cell",
+          "Training cell"
+        ),
+        L(
+          "Recruiting Companies",
+          "/kahe/placement/recruiting-companies",
+          "Recruiter list"
+        ),
+        L(
+          "Placement Contact",
+          "/kahe/placement/contact-details",
+          "Contact details"
+        )
       );
       break;
     }
@@ -529,8 +577,21 @@ function buildAnswer(query, facts) {
       );
       break;
     }
+    case "location": {
+      answer =
+        "**KAHE campus location**\n\nUse the address card below. The campus is on Pollachi Main Road and is well connected by road and public transport.";
+      infoCards = cardsFromCollegeFacts(facts, { mode: "location" });
+      related = links(
+        L("About Us", "/kahe/about-us", "About KAHE"),
+        L("Campus Life", "/kahe/campus-life", "Campus facilities"),
+        L("Admissions", "/kahe/admissions", "Admissions contact")
+      );
+      break;
+    }
     case "contact": {
-      answer = `${facts.name}\n${facts.location}\n\nAdmissions:\n• Phone: ${facts.admissionsPhone}\n• Mobile: ${(facts.admissionsMobiles || []).join(", ")}\n• Email: ${facts.admissionsEmail}\n\nEngineering: 9384049306 / 9384049309\nArts & Management: 9384049305 / 9384049307`;
+      answer =
+        `**${facts.name || "KAHE"} — Admissions contact**\n\nReach the admissions team using the details below.\n\n• **Engineering:** 9384049306 / 9384049309\n• **Arts & Management:** 9384049305 / 9384049307`;
+      infoCards = cardsFromCollegeFacts(facts, { mode: "contact" });
       related = links(
         L("Admissions", "/kahe/admissions", "Admissions contact"),
         L("How to Apply", "/kahe/admissions/admission-details/how-to-apply", "Apply help")
@@ -539,18 +600,29 @@ function buildAnswer(query, facts) {
     }
     case "courses": {
       const eng = ugEngineeringList();
-      const arts = ugArtsList().slice(0, 10);
-      const pg = pgList().slice(0, 10);
-      answer = "KAHE offers programmes across Engineering, Arts & Science, Architecture and Pharmacy.\n\n";
-      if (eng.length) answer += `Engineering (sample):\n${eng.slice(0, 8).map((p, i) => `${i + 1}. ${p}`).join("\n")}\n\n`;
-      if (arts.length) answer += `Arts & Science UG (sample):\n${arts.map((p, i) => `${i + 1}. ${p}`).join("\n")}\n\n`;
-      if (pg.length) answer += `PG (sample):\n${pg.map((p, i) => `${i + 1}. ${p}`).join("\n")}\n\n`;
-      answer += "Open UG/PG programme pages for the full list.";
+      const arts = ugArtsList().slice(0, 8);
+      const pg = pgList().slice(0, 8);
+      answer =
+        "KAHE offers **undergraduate (UG)**, **postgraduate (PG)** and **research** programmes across Engineering, Arts & Science, Architecture and Pharmacy.\n\n";
+      answer += "**Undergraduate Programmes (UG)**\n";
+      if (eng.length) {
+        answer += `• **Engineering:** ${eng.slice(0, 6).join("; ")}\n`;
+      }
+      if (arts.length) {
+        answer += `• **Arts, Science, Commerce & Management:** ${arts.slice(0, 6).join("; ")}\n`;
+      }
+      answer += "\n**Postgraduate Programmes (PG)**\n";
+      if (pg.length) {
+        answer += `• **PG sample:** ${pg.slice(0, 6).join("; ")}\n`;
+      } else {
+        answer += "• **PG:** MBA, MCA, M.Tech and other programmes — see PG page for full list\n";
+      }
+      answer += "\nOpen the UG / PG programme pages for the complete list.";
       related = links(
-        L("Academics", "/kahe/academics", "Academic faculties"),
-        L("UG Programmes", "/kahe/admissions/admission-details/ug-programs", "Full UG list"),
-        L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "Full PG list"),
-        L("Engineering", "/kahe/academics/engineering", "Engineering depts")
+        L("UG Programmes", "/kahe/admissions/admission-details/ug-programs", "Full undergraduate list"),
+        L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "Full postgraduate list"),
+        L("Academics", "/kahe/academics", "Faculties and departments"),
+        L("Engineering", "/kahe/academics/engineering", "Engineering departments")
       );
       break;
     }
@@ -569,15 +641,34 @@ function buildAnswer(query, facts) {
     }
     case "admissions": {
       answer =
-        "KAHE admissions cover UG, PG and Research programmes across Engineering, Arts & Science, Architecture and Pharmacy.\n\n" +
-        "Process differs by faculty — Engineering uses entrance exam + +2 marks; Arts/Management calls eligible candidates after application.\n\n" +
-        `Contact: ${facts.admissionsPhone} | ${facts.admissionsEmail}`;
+        "**Admissions Process Overview**\n\n" +
+        "KAHE admissions cover UG, PG and Research programmes across Engineering, Arts & Science, Architecture and Pharmacy. Pick a topic below for the full steps.";
       related = links(
-        L("Admissions", "/kahe/admissions", "Overview"),
-        L("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure", "Process"),
-        L("How to Apply", "/kahe/admissions/admission-details/how-to-apply", "Apply"),
-        L("UG Programmes", "/kahe/admissions/admission-details/ug-programs", "UG"),
-        L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "PG")
+        L(
+          "Admission Procedure",
+          "/kahe/admissions/admission-details/admission-procedure",
+          "Step-by-step guide for applying to UG/PG programmes"
+        ),
+        L(
+          "How to Apply",
+          "/kahe/admissions/admission-details/how-to-apply",
+          "Detailed instructions for submission and document requirements"
+        ),
+        L(
+          "UG Programmes",
+          "/kahe/admissions/admission-details/ug-programs",
+          "List of undergraduate courses and eligibility criteria"
+        ),
+        L(
+          "PG Programmes",
+          "/kahe/admissions/admission-details/pg-programs",
+          "List of postgraduate courses and eligibility criteria"
+        ),
+        L(
+          "International Admissions",
+          "/kahe/office-of-international-affairs/international-admissions",
+          "Process for international students and global enrollment"
+        )
       );
       break;
     }
@@ -618,6 +709,7 @@ function buildAnswer(query, facts) {
     intent,
     answer: answer.trim(),
     links: related.slice(0, 6),
+    infoCards,
     showEnquiry,
     suggestions: suggestionsByIntent[intent] || suggestionsByIntent.default,
   };
@@ -647,6 +739,7 @@ export function buildCollegeChatResponse(query) {
   return {
     answer: built.answer,
     links: finalLinks,
+    infoCards: built.infoCards || [],
     showEnquiry: built.showEnquiry,
     suggestions: built.suggestions,
     context: {
