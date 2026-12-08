@@ -28,6 +28,9 @@ function stripHtml(v = "") {
 function detectIntent(q) {
   const query = q.toLowerCase().trim();
 
+  // Support / help hub
+  if (/^support\b|need help|customer support|^help$/.test(query)) return "support";
+
   // First-screen category chips
   if (/^for\s+students?\b/.test(query) || query === "students") return "for_students";
   if (/^for\s+parents?\b/.test(query) || query === "parents") return "for_parents";
@@ -206,6 +209,12 @@ function busRoutes(limit = 8) {
 function buildAnswer(query, facts) {
   const intent = detectIntent(query);
   const suggestionsByIntent = {
+    support: [
+      "Admissions contact",
+      "How to apply",
+      "College location",
+      "Admissions process",
+    ],
     for_students: [
       "How to apply",
       "Exam notifications",
@@ -307,6 +316,31 @@ function buildAnswer(query, facts) {
   let infoCards = [];
 
   switch (intent) {
+    case "support": {
+      answer =
+        "**Support**\n\n" +
+        "• Need help with admissions, courses, hostel, fees or campus details?\n" +
+        "• Use the **contact cards** below to reach Admissions\n" +
+        "• Or **submit the enquiry form** — our team will get back to you\n";
+      showEnquiry = true;
+      infoCards = [
+        ...engineeringAdmissionsCards(),
+        ...artsAdmissionsCards(),
+        ...cardsFromCollegeFacts(facts, { mode: "contact" }).filter(
+          (c) => c.type === "email" || c.type === "phone"
+        ),
+      ];
+      related = links(
+        L("Admissions", "/kahe/admissions", "Contact Admissions"),
+        L(
+          "How to Apply",
+          "/kahe/admissions/admission-details/how-to-apply",
+          "Application steps"
+        ),
+        L("College location", "/kahe/about-us", "Campus address")
+      );
+      break;
+    }
     case "for_students": {
       answer =
         "Here are the main student sections on the KAHE website.\n\n" +

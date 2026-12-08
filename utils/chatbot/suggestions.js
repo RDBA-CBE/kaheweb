@@ -54,7 +54,14 @@ export const VERIFIED_CHAT_OPTIONS = [
   "Health facilities",
   "Fee refund policy",
   "Lateral entry admission",
+  "Support",
 ];
+
+/** Always-available help chip (shown separately in the UI). */
+export const SUPPORT_OPTION = "Support";
+
+/** Site page opened when Support is clicked. */
+export const SUPPORT_PAGE_PATH = "/kahe/admissions";
 
 const VERIFIED_BY_KEY = new Map(
   VERIFIED_CHAT_OPTIONS.map((label) => [normalizeOption(label), label])
@@ -97,6 +104,10 @@ const ALIAS_TO_VERIFIED = new Map(
     "lateral entry": "Lateral entry admission",
     "lateral entry admission": "Lateral entry admission",
     leet: "Lateral entry admission",
+    support: "Support",
+    help: "Support",
+    "need help": "Support",
+    "customer support": "Support",
   }).map(([k, v]) => [normalizeOption(k), v])
 );
 
@@ -218,4 +229,12 @@ export function sanitizeSuggestions(
   }
 
   return cleaned.slice(0, max);
+}
+
+/** Whether Support chip should show (hidden after user already asked Support). */
+export function shouldShowSupportOption(exclude = []) {
+  const excluded = new Set(
+    (exclude || []).map((x) => suggestionKey(x)).filter(Boolean)
+  );
+  return !excluded.has(normalizeOption(SUPPORT_OPTION));
 }
