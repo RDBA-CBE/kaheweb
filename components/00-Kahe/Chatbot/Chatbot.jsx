@@ -15,6 +15,8 @@ import {
 import { resolveChatHref } from "@/utils/chatbot/siteUrl";
 import {
   WELCOME_SUGGESTIONS,
+  SUPPORT_OPTION,
+  SUPPORT_PAGE_PATH,
   sanitizeSuggestions,
 } from "@/utils/chatbot/suggestions";
 import {
@@ -379,6 +381,7 @@ function MessageBubble({
   message,
   onLinkClick,
   onSuggestionClick,
+  onSupportClick,
   excludeSuggestions = [],
 }) {
   const infoCards =
@@ -491,20 +494,34 @@ function MessageBubble({
           const chips = sanitizeSuggestions(message.suggestions, [], {
             max: message.id?.startsWith("welcome") ? 14 : 6,
             exclude: excludeSuggestions,
-          });
-          if (!chips.length) return null;
+          }).filter((c) => c !== SUPPORT_OPTION);
           return (
-            <div className="kahe-chat__suggestions">
-              {chips.map((clean) => (
+            <div className="kahe-chat__suggestions-wrap">
+              {chips.length > 0 && (
+                <div className="kahe-chat__suggestions">
+                  {chips.map((clean) => (
+                    <button
+                      key={clean}
+                      type="button"
+                      className="kahe-chat__chip"
+                      onClick={() => onSuggestionClick(clean)}
+                    >
+                      {clean}
+                    </button>
+                  ))}
+                </div>
+              )}
+              <div className="kahe-chat__support-row">
                 <button
-                  key={clean}
                   type="button"
-                  className="kahe-chat__chip"
-                  onClick={() => onSuggestionClick(clean)}
+                  className="kahe-chat__chip kahe-chat__chip--support"
+                  onClick={onSupportClick}
+                  title="Open Support / Admissions page"
                 >
-                  {clean}
+                  <span>Support</span>
+                  <em aria-hidden="true">→</em>
                 </button>
-              ))}
+              </div>
             </div>
           );
         })()}
@@ -998,6 +1015,7 @@ export default function Chatbot() {
                   message={message}
                   onLinkClick={handleLinkClick}
                   onSuggestionClick={sendMessage}
+                  onSupportClick={() => handleLinkClick(SUPPORT_PAGE_PATH)}
                   excludeSuggestions={
                     message.id?.startsWith("welcome") ? [] : askedSuggestions
                   }

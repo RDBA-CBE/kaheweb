@@ -12,6 +12,7 @@ const MISTRAL_TIMEOUT_MS = 14000;
 
 /** Dedicated local FAQs that beat AI when website JSON snippets are incomplete. */
 const STRONG_LOCAL_INTENTS = new Set([
+  "support",
   "lateral_entry",
   "anti_ragging",
   "contact",
