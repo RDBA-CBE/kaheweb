@@ -120,6 +120,26 @@ function L(title, url, reason) {
   return { title, url, reason };
 }
 
+function engineeringAdmissionsCards() {
+  return [
+    {
+      type: "mobile",
+      label: "Engineering Admissions",
+      value: "9384049306\n9384049309\n9150041886",
+    },
+  ];
+}
+
+function artsAdmissionsCards() {
+  return [
+    {
+      type: "mobile",
+      label: "Arts & Management Admissions",
+      value: "9384049305\n9384049307",
+    },
+  ];
+}
+
 function ugEngineeringList() {
   const data = readJson("JSON/Admission/UGProgramme.json");
   const tab = data?.UgProgramme?.content?.find((t) =>
@@ -352,29 +372,35 @@ function buildAnswer(query, facts) {
       break;
     }
     case "mba": {
-      const arts = admissionPro()?.programmes;
-      answer = `For MBA at KAHE:\n\n`;
-      answer += arts?.desc
-        ? `${stripHtml(arts.desc)}\n\n`
-        : "Submit the application with testimonials; eligible candidates will be called for admission.\n\n";
-      answer +=
-        "KAHE offers a 2-year MBA (intake 120) under Department of Management with specialisations like Finance, Marketing, HR, MIS and Operations.\n\n";
-      answer +=
-        "Exact percentage/cut-off is not fixed on the website. For personal eligibility, enquire or call Arts & Management admissions: 9384049305 / 9384049307.";
+      answer =
+        "**MBA eligibility**\n\n" +
+        "**Process**\n" +
+        "• Submit the application with testimonials\n" +
+        "• Eligible candidates will be called for admission\n\n" +
+        "**Programme**\n" +
+        "• 2-year MBA (intake 120)\n" +
+        "• Specialisations: Finance, Marketing, HR, MIS, Operations\n\n" +
+        "**Cut-off**\n" +
+        "• Exact percentage / cut-off is not fixed on the website\n\n" +
+        "**Contact**\n" +
+        "• For personal eligibility, use the Arts & Management numbers below or submit an enquiry";
+      infoCards = artsAdmissionsCards();
       related = links(
         L("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure", "PG / Management process"),
         L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "MBA listed here"),
         L("Department of Management", "/kahe/academics/arts-science-and-humanities/department-of-management", "MBA details"),
         L("How to Apply", "/kahe/admissions/admission-details/how-to-apply", "Application steps")
       );
-      showEnquiry = /cutoff|percentage|marks/i.test(query);
+      showEnquiry = /cutoff|percentage|marks|eligib/i.test(query);
       break;
     }
     case "mca": {
       answer =
-        "KAHE offers MCA under Faculty of Arts, Science, Commerce and Management.\n\n" +
-        `${stripHtml(admissionPro()?.programmes?.desc || "Submit application with testimonials; eligible candidates will be called for admission.")}\n\n` +
-        "For exact eligibility marks, contact Arts & Management admissions: 9384049305 / 9384049307.";
+        "**MCA admissions**\n\n" +
+        `• ${stripHtml(admissionPro()?.programmes?.desc || "Submit application with testimonials; eligible candidates will be called for admission.")}\n\n` +
+        "**Eligibility marks**\n" +
+        "• Exact marks are not fixed online — use the Arts & Management admissions card below";
+      infoCards = artsAdmissionsCards();
       related = links(
         L("PG Programmes", "/kahe/admissions/admission-details/pg-programs", "MCA programme"),
         L("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure", "Process"),
@@ -398,15 +424,21 @@ function buildAnswer(query, facts) {
     case "btech": {
       const eng = admissionPro()?.Engineering;
       const list = ugEngineeringList();
-      answer = `For B.E / B.Tech admissions at KAHE:\n\n`;
-      answer += eng?.desc
-        ? `${stripHtml(eng.desc)}\n\n`
-        : "Submit application with testimonials, appear for entrance exam; admission is based on entrance + +2 marks.\n\n";
+      answer =
+        "**B.E / B.Tech admissions**\n\n" +
+        (eng?.desc
+          ? `• ${stripHtml(eng.desc)}\n`
+          : "• Submit application with testimonials\n• Appear for entrance exam\n• Admission is based on entrance + +2 marks\n") +
+        "\n**Cut-off**\n" +
+        "• Exact cut-off marks are not published as a fixed number online\n";
       if (list.length) {
-        answer += `Engineering programmes:\n${list.map((p, i) => `${i + 1}. ${p}`).join("\n")}\n\n`;
+        answer += "\n**Engineering programmes**\n";
+        answer += list.map((p) => `• ${p}`).join("\n") + "\n";
       }
       answer +=
-        "Exact cut-off marks are not published as a fixed number online. Call Engineering admissions: 9384049306 / 9384049309 / 9150041886.";
+        "\n**Next step**\n" +
+        "• Call Engineering admissions using the numbers below, or open UG Programmes";
+      infoCards = engineeringAdmissionsCards();
       related = links(
         L("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure", "Engineering process"),
         L("UG Programmes", "/kahe/admissions/admission-details/ug-programs", "B.E / B.Tech list"),
@@ -489,8 +521,15 @@ function buildAnswer(query, facts) {
     }
     case "fees": {
       answer =
-        "Exact fee structure / hostel fees / cut-off amounts are not published as fixed numbers in the current website data.\n\nPlease submit the enquiry form with your course interest, and our admissions team will share the latest fee details.\n\nYou can also call admissions: 9384049305 / 9384049307 / 9384049309.";
+        "**Fees**\n\n" +
+        "• Exact fee structure / hostel fees / cut-off amounts are not published as fixed numbers on the website\n" +
+        "• Submit an enquiry with your course interest for the latest fee details\n" +
+        "• Or use the admissions contact cards below";
       showEnquiry = true;
+      infoCards = [
+        ...engineeringAdmissionsCards(),
+        ...artsAdmissionsCards(),
+      ];
       related = links(
         L("Admissions", "/kahe/admissions", "Contact admissions"),
         L("How to Apply", "/kahe/admissions/admission-details/how-to-apply", "Apply"),
@@ -662,8 +701,15 @@ function buildAnswer(query, facts) {
     }
     case "contact": {
       answer =
-        `**${facts.name || "KAHE"} — Admissions contact**\n\nReach the admissions team using the details below.\n\n• **Engineering:** 9384049306 / 9384049309\n• **Arts & Management:** 9384049305 / 9384049307`;
-      infoCards = cardsFromCollegeFacts(facts, { mode: "contact" });
+        `**${facts.name || "KAHE"} — Admissions contact**\n\n` +
+        "Reach the admissions team using the contact cards below.";
+      infoCards = [
+        ...engineeringAdmissionsCards(),
+        ...artsAdmissionsCards(),
+        ...cardsFromCollegeFacts(facts, { mode: "contact" }).filter(
+          (c) => c.type !== "location"
+        ),
+      ];
       related = links(
         L("Admissions", "/kahe/admissions", "Admissions contact"),
         L("How to Apply", "/kahe/admissions/admission-details/how-to-apply", "Apply help")

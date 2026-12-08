@@ -25,7 +25,7 @@ export function cardsFromCollegeFacts(facts = {}, { mode = "contact" } = {}) {
     cards.push({
       type: "mobile",
       label: "Admissions Mobile",
-      value: facts.admissionsMobiles.join(" / "),
+      value: facts.admissionsMobiles.map((n) => String(n).trim()).join("\n"),
     });
   }
   if (facts.admissionsEmail) {
