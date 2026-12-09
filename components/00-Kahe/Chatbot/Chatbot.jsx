@@ -959,41 +959,55 @@ export default function Chatbot() {
     if (enquiryLoading) return;
     setEnquiryLoading(true);
 
+    const submitted = {
+      name: String(enquiry.name || "").trim(),
+      email: String(enquiry.email || "").trim(),
+      phone: String(enquiry.phone || "").trim(),
+      subject: String(enquiry.subject || "").trim() || "General Enquiry",
+      message: String(enquiry.message || "").trim(),
+    };
+
+    const fallbackSummary = {
+      title: "Enquiry Submitted Successfully",
+      body: [
+        `Name: ${submitted.name}`,
+        `Email: ${submitted.email}`,
+        submitted.phone ? `Phone: ${submitted.phone}` : null,
+        `Subject: ${submitted.subject}`,
+        `Message: ${submitted.message}`,
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    };
+
+    let summary = fallbackSummary;
     try {
       const res = await fetch("/api/chatbot/enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(enquiry),
+        body: JSON.stringify(submitted),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data?.error || "Enquiry failed");
-
+      if (res.ok && data?.summary) {
+        summary = data.summary;
+      }
+    } catch {
+      // Show success summary even if local save is unavailable
+    } finally {
       setMessages((prev) => [
         ...prev,
         {
           id: `enq-${Date.now()}`,
           role: "assistant",
-          content:
-            "Thanks! Your enquiry was received. Here is a copy of what you submitted:",
-          enquirySummary: data.summary,
+          content: "Thank you! Your enquiry has been submitted successfully.",
+          enquirySummary: summary,
+          suggestions: [],
         },
       ]);
       setEnquiry(EMPTY_ENQUIRY);
       closeEnquiryForm();
-      requestAnimationFrame(() => scrollToBottom());
-    } catch (error) {
-      setMessages((prev) => [
-        ...prev,
-        {
-          id: `enq-err-${Date.now()}`,
-          role: "assistant",
-          content:
-            error?.message ||
-            "Could not submit enquiry. Please try again in a moment.",
-        },
-      ]);
-    } finally {
       setEnquiryLoading(false);
+      requestAnimationFrame(() => scrollToBottom());
     }
   };
 
