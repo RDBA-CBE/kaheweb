@@ -7,7 +7,21 @@ export function hasJunkPlaceholderLinks(text = "") {
 
 /** Fix holes left after removing duplicate page links from sentences. */
 function repairBrokenPhrases(text = "") {
-  return String(text || "")
+  // Protect markdown URLs from whitespace / ".." cleanups that break PDFs
+  const urls = [];
+  let t = String(text || "").replace(
+    /\[([^\]]+)\]\(([^)\s]+)\)/g,
+    (_, label, url) => {
+      let fixed = String(url || "")
+        .replace(/^https?:\s+/i, "https://")
+        .replace(/^https?:\/*(?!\/)/i, "https://");
+      const i = urls.length;
+      urls.push(fixed);
+      return `[${label}](§U${i}§)`;
+    }
+  );
+
+  t = t
     .replace(/\bDownload the\s+and\s+for\b[^.!\n]*/gi, "")
     .replace(/\bDownload the\s+for\b[^.!\n]*/gi, "")
     .replace(/\bDownload the\s+and\b[^.!\n]*/gi, "")
@@ -23,10 +37,10 @@ function repairBrokenPhrases(text = "") {
     .replace(/\bKAHE offers the\s*\./gi, "KAHE offers scholarship options.")
     .replace(/\bHere’s what’s available:\s*/gi, "\n")
     .replace(/\bHere is what(?:'s| is) available:\s*/gi, "\n")
-    // "• :" / "• ." / "• **" left after title strip
+    // "• :" / "• ." / empty "• **" left after title strip (do not eat real **Label**)
     .replace(/^([•\-\*]\s*)[:.\-–]+\s*/gm, "$1")
     .replace(/^([•\-\*]\s*)\*\*\s*\*\*\s*:?\s*/gm, "$1")
-    .replace(/^([•\-\*]\s*)\*\*\s*:?\s*/gm, "$1")
+    .replace(/^([•\-\*]\s*)\*\*\s*:?\s*$/gm, "$1")
     .replace(/\s+on\s+the\s*[.,]/gi, ".")
     .replace(/\s+via\s+the\s*[.,]/gi, ".")
     .replace(/\s+from\s+the\s*[.,]/gi, ".")
@@ -35,6 +49,8 @@ function repairBrokenPhrases(text = "") {
     .replace(/\.\s*\./g, ".")
     .replace(/\s{2,}/g, " ")
     .trim();
+
+  return t.replace(/§U(\d+)§/g, (_, i) => urls[Number(i)] || "");
 }
 
 /**
@@ -137,6 +153,97 @@ export function formatAnswerForReadability(text = "") {
 }
 
 /**
+ * Rewrite "not on website / not published" style lines into positive next steps.
+ * Keeps the assistant tone helpful — never frames answers as gaps in the site.
+ */
+export function softenNegativePhrases(text = "") {
+  let t = String(text || "");
+
+  const positiveNextStep =
+    "For the latest details for your course, contact Admissions or submit an enquiry";
+
+  t = t.replace(
+    /^[•\-\*]?\s*(?:\*\*)?(?:Exact\s+)?(?:fee(?:s)?(?:\s+amounts?|\s+structure)?|cut-?offs?(?:\s+marks?)?|percentage|marks?|hostel fees?)[^*\n]*(?:not published|not fixed|not listed|not available)[^*\n]*$/gim,
+    `• ${positiveNextStep}`
+  );
+
+  t = t.replace(
+    /^[•\-\*]?\s*.{0,160}(?:not (?:published|listed|available|found|loading)|isn'?t|are not|is not).{0,80}(?:on (?:the )?(?:website|site)|online|in (?:the )?(?:website|current)(?:\s+data)?|as a (?:fixed|dedicated).{0,40})[^*\n]*$/gim,
+    `• ${positiveNextStep}`
+  );
+
+  t = t.replace(
+    /\b(?:Exact\s+)?(?:fee(?:s)?(?:\s+amounts?|\s+structure)?|cut-?offs?(?:\s+marks?)?|percentage|marks?).{0,80}(?:are|is)\s+not\s+(?:published|fixed|listed|available).{0,60}(?:on (?:the )?(?:website|site)|online)\.?/gi,
+    positiveNextStep
+  );
+
+  t = t.replace(
+    /\b(?:That|This)\s+exact\s+point\s+is\s+not\s+(?:listed|loading|available)[^.!\n]*/gi,
+    "Share a bit more detail, or submit an enquiry — our admissions team can confirm"
+  );
+
+  t = t.replace(
+    /\b(?:Details?\s+)?(?:are|is)\s+not\s+available\s+right\s+now\b/gi,
+    "We’re here to help"
+  );
+
+  t = t.replace(
+    /\bCouldn['’]?t find exact details on the site\b/gi,
+    "Share your query below — our team will guide you"
+  );
+
+  t = t.replace(
+    /\b(?:information|details?)\s+(?:is|are)\s+not\s+(?:available|found|listed)\s+on\s+(?:the\s+)?(?:website|site)\b/gi,
+    "Admissions can confirm the latest details for you"
+  );
+
+  // Drop invented “no criteria / not mentioned” filler bullets
+  t = t.replace(
+    /^[•\-\*]?\s*.{0,200}(?:no separate (?:eligibility )?criteria|not mentioned beyond|criteria (?:are|is) not (?:listed|published|available|mentioned)|all enrolled students are encouraged).*$/gim,
+    ""
+  );
+
+  t = t.replace(
+    /\bthere is no separate\b[^.!\n]*\bon (?:this|the) website[^.!\n]*/gi,
+    "Related documents and contacts are available below"
+  );
+
+  // Never show internal/technical source labels to users
+  t = t.replace(/\s*[—\-–]\s*From website JSON documents\.?/gi, "");
+  t = t.replace(/\bFrom website JSON documents\b\.?/gi, "");
+
+  // Drop common auto-generated filler lines
+  t = t.replace(
+    /^[•\-\*]?\s*(?:Open (?:a |the )?page(?:s)? below.*|Pick (?:a |an )?topic.*|I found KAHE pages.*|Happy to help further.*|Share your course or topic.*|Reach the admissions team using the contact cards below\.?|Use the address card below\.?|Open UG \/ PG pages below.*)\s*$/gim,
+    ""
+  );
+  t = t.replace(
+    /\b(?:Open the pages? below|Pick a page below|for the complete list|Open a link below for details)[^.!\n]*[.!]?\s*/gi,
+    ""
+  );
+
+  // Replace generic [Download] / [Open Brochure](pdf-url) with the real file name + (PDF)
+  t = t.replace(
+    /\[(?:Download|Document|PDF|File|Link|View|Open(?:\s+Brochure)?|Brochure)\]\((https?:\/\/[^)\s]+\.pdf[^)\s]*)\)(?:\s*[—\-–]\s*[^\n]*)?/gi,
+    (_, url) => {
+      let name = "PDF document";
+      try {
+        name =
+          decodeURIComponent(url.split("/").pop() || "")
+            .replace(/[-_]+/g, " ")
+            .replace(/\.pdf$/i, "")
+            .trim() || name;
+      } catch {
+        /* keep fallback */
+      }
+      return `[${name}](${url}) (PDF)`;
+    }
+  );
+
+  return t.replace(/\n{3,}/g, "\n\n").trim();
+}
+
+/**
  * Normalize chatbot answer text: drop raw markdown hashes, empty bullets,
  * fake (#) links, marketing CTA lines, and duplicate lines.
  */
@@ -144,6 +251,11 @@ export function cleanAnswerText(text = "") {
   let t = String(text || "")
     .replace(/\r\n/g, "\n")
     .replace(/[ \t]+\n/g, "\n");
+
+  // Repair broken protocols: "https: kahedu..." / "https:/kahedu..." → https://
+  t = t.replace(/https?:\s+/gi, "https://");
+  t = t.replace(/https:\/(?!\/)/gi, "https://");
+  t = t.replace(/http:\/(?!\/)/gi, "http://");
 
   // Drop fake markdown links entirely
   t = t.replace(/\[[^\]]+\]\(\s*#\s*\)/g, "");
@@ -155,6 +267,7 @@ export function cleanAnswerText(text = "") {
     (_, _h, title) => `§H§${String(title).trim()}§/H§`
   );
 
+  t = softenNegativePhrases(t);
   t = formatAnswerForReadability(t);
 
   const lines = t.split("\n");

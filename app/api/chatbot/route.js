@@ -24,16 +24,41 @@ const STRONG_LOCAL_INTENTS = new Set([
   "for_parents",
   "fees_hub",
   "campus_hub",
+  "courses",
+  "mba",
+  "mba_eligibility",
+  "mba_apply",
+  "mca",
+  "bba",
+  "btech",
+  "btech_eligibility",
+  "architecture",
+  "pharmacy",
+  "ug_programmes",
+  "pg_programmes",
+  "research_programmes",
+  "courses",
+  "fees_hub",
+  "scholarship",
+  "fee_refund",
+  "fees",
+  "department_faculty",
+  "placement",
+  "about",
+  "research",
+  "international",
+  "library",
 ]);
 import {
   cleanAnswerText,
   hasJunkPlaceholderLinks,
-  stripDuplicateInlineLinks,
 } from "@/utils/chatbot/cleanAnswer";
 import {
   cardsFromCollegeFacts,
   extractInfoCards,
+  stripCardOverlapFromText,
 } from "@/utils/chatbot/infoCards";
+import { formatInlineLinkBullet, niceDocTitle } from "@/utils/chatbot/linkFormat";
 import { MISTRAL_API_KEY, MISTRAL_MODEL } from "@/utils/constant.util";
 
 const MODEL = MISTRAL_MODEL || "open-mistral-nemo";
@@ -106,7 +131,10 @@ function normalizeResponse(parsed, fallback, { excludeSuggestions = [] } = {}) {
     hasJunkPlaceholderLinks(rawAnswer) ||
     /(^|\n)\s*•\s*:/.test(rawAnswer) ||
     /\boffers\s+\./i.test(rawAnswer) ||
-    /\bDownload the\s+and\b/i.test(rawAnswer);
+    /\bDownload the\s+and\b/i.test(rawAnswer) ||
+    /no separate (?:eligibility )?criteria|not mentioned beyond|are not mentioned|criteria are not (?:listed|published|available)/i.test(
+      rawAnswer
+    );
 
   if (looksBroken && fallback?.answer && String(fallback.answer).trim()) {
     rawAnswer = String(fallback.answer).trim();
@@ -116,28 +144,57 @@ function normalizeResponse(parsed, fallback, { excludeSuggestions = [] } = {}) {
     }
   }
 
-  let cleanedAnswer = stripDuplicateInlineLinks(
-    cleanAnswerText(rawAnswer),
-    safeLinks
-  );
+  // Keep page/PDF markdown links inside the answer text (no separate bottom cards)
+  let cleanedAnswer = cleanAnswerText(rawAnswer);
+  for (const link of safeLinks) {
+    const url = String(link?.url || "").trim();
+    if (!url || cleanedAnswer.includes(url)) continue;
+    const bullet = formatInlineLinkBullet({
+      ...link,
+      title: niceDocTitle(link),
+    });
+    if (bullet) cleanedAnswer += `\n${bullet}`;
+  }
 
-  // Prefer structured cards from local engine; only extract from prose for contact/location
+  // Prefer structured cards from local engine; only extract for pure contact/location intents
   let infoCards = Array.isArray(fallback?.infoCards)
     ? fallback.infoCards.filter((c) => c?.type && c?.value)
     : [];
+
+  const intent = String(fallback?.context?.liveIntent || "");
+  const keepContactInText = new Set([
+    "how_to_apply",
+    "documents",
+    "admissions",
+    "fees",
+    "fees_hub",
+    "scholarship",
+    "mba",
+    "mba_eligibility",
+    "mba_apply",
+    "mca",
+    "btech",
+    "btech_eligibility",
+    "bba",
+  ]);
 
   const looksLikeContactOrLocation =
     /eachanari|641\s*021|pollachi main road|admissions@|campus address|\blocation\b|\baddress\b|\bcontact\b|\bphone\b|\bemail\b/i.test(
       cleanedAnswer
     ) && !/\bbus\b|\broute\b|\bschedule\b|\bplacement\b|\bhostel\b/i.test(cleanedAnswer);
 
-  if (!infoCards.length && looksLikeContactOrLocation) {
+  if (
+    !infoCards.length &&
+    looksLikeContactOrLocation &&
+    !keepContactInText.has(intent) &&
+    (intent === "contact" || intent === "location" || intent === "support")
+  ) {
     infoCards = extractInfoCards(cleanedAnswer);
   }
   if (
+    intent === "location" &&
     !infoCards.some((c) => c.type === "location") &&
-    /eachanari|641\s*021|pollachi main road/i.test(cleanedAnswer) &&
-    !/\bbus schedule|\broute\b/i.test(cleanedAnswer)
+    /eachanari|641\s*021|pollachi main road/i.test(cleanedAnswer)
   ) {
     const fromFacts = cardsFromCollegeFacts(
       fallback?.context?.collegeFacts || {},
@@ -146,12 +203,13 @@ function normalizeResponse(parsed, fallback, { excludeSuggestions = [] } = {}) {
     infoCards = [...fromFacts, ...infoCards];
   }
 
-  // Re-strip after cards chosen (address text may still sit in paragraph)
-  cleanedAnswer = stripDuplicateInlineLinks(cleanedAnswer, safeLinks);
+  if (infoCards.length && !keepContactInText.has(intent)) {
+    cleanedAnswer = stripCardOverlapFromText(cleanedAnswer, infoCards);
+  }
 
   return {
     answer: cleanedAnswer,
-    links: safeLinks,
+    links: [],
     infoCards,
     showEnquiry:
       typeof parsed?.showEnquiry === "boolean"

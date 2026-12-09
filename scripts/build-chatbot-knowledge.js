@@ -71,6 +71,29 @@ for (const r of routes) {
   }
 }
 
+function isJunkSnippet(text = "") {
+  const t = String(text || "").trim();
+  if (!t) return true;
+  // CSS / layout class dumps
+  if (
+    /\b(d-flex|flex-column|align-items|justify-content|shadow-none|bg-l|fs-\d|py-\d|h-100)\b/i.test(
+      t
+    )
+  ) {
+    return true;
+  }
+  // Generic mock banner used across many pages (not real page body content)
+  if (
+    /leading institution in the field of education, providing quality education and training/i.test(
+      t
+    )
+  ) {
+    return true;
+  }
+  if (t.includes("/images/")) return true;
+  return false;
+}
+
 function extractText(obj, depth = 0, acc = []) {
   if (depth > 6 || acc.length > 40) return acc;
   if (typeof obj === "string") {
@@ -78,7 +101,11 @@ function extractText(obj, depth = 0, acc = []) {
       .replace(/<[^>]+>/g, " ")
       .replace(/\s+/g, " ")
       .trim();
-    if (clean.length > 40 && clean.length < 500 && !clean.includes("/images/")) {
+    if (
+      clean.length > 40 &&
+      clean.length < 500 &&
+      !isJunkSnippet(clean)
+    ) {
       acc.push(clean);
     }
     return acc;
@@ -89,7 +116,11 @@ function extractText(obj, depth = 0, acc = []) {
   }
   if (obj && typeof obj === "object") {
     for (const [k, v] of Object.entries(obj)) {
-      if (["src", "bannerImg", "image", "img", "icon", "url"].includes(k))
+      if (
+        ["src", "bannerImg", "image", "img", "icon", "url", "clsname", "ulcls", "ConClsName", "bgcolor"].includes(
+          k
+        )
+      )
         continue;
       if (
         typeof v === "string" &&
@@ -97,20 +128,22 @@ function extractText(obj, depth = 0, acc = []) {
           "title",
           "content",
           "desc",
-          "bannerCon",
           "caption",
           "name",
           "phone",
           "email",
           "address",
+          "subtitle",
+          "text",
         ].includes(k)
       ) {
         const clean = v
           .replace(/<[^>]+>/g, " ")
           .replace(/\s+/g, " ")
           .trim();
-        if (clean) acc.push(`${k}: ${clean}`);
-      } else {
+        if (clean && !isJunkSnippet(clean)) acc.push(`${k}: ${clean}`);
+      } else if (k !== "bannerCon") {
+        // Skip generic bannerCon mock blurbs; keep real nested content
         extractText(v, depth + 1, acc);
       }
     }
@@ -160,7 +193,7 @@ const faqHints = [
   {
     q: "fees / fee structure",
     link: "/kahe/admissions",
-    note: "Ask admissions office; enquiry form if not listed",
+    note: "Contact Admissions or submit enquiry for the latest fee details",
   },
   {
     q: "courses / programmes / departments",
