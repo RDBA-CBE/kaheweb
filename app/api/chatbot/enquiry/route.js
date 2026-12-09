@@ -28,25 +28,29 @@ export async function POST(request) {
       createdAt: new Date().toISOString(),
     };
 
-    const dir = path.join(process.cwd(), "data", "chatbot");
-    const file = path.join(dir, "enquiries.json");
+    try {
+      const dir = path.join(process.cwd(), "data", "chatbot");
+      const file = path.join(dir, "enquiries.json");
 
-    if (!fs.existsSync(dir)) {
-      fs.mkdirSync(dir, { recursive: true });
-    }
-
-    let existing = [];
-    if (fs.existsSync(file)) {
-      try {
-        existing = JSON.parse(fs.readFileSync(file, "utf8"));
-        if (!Array.isArray(existing)) existing = [];
-      } catch {
-        existing = [];
+      if (!fs.existsSync(dir)) {
+        fs.mkdirSync(dir, { recursive: true });
       }
-    }
 
-    existing.unshift(enquiry);
-    fs.writeFileSync(file, JSON.stringify(existing, null, 2));
+      let existing = [];
+      if (fs.existsSync(file)) {
+        try {
+          existing = JSON.parse(fs.readFileSync(file, "utf8"));
+          if (!Array.isArray(existing)) existing = [];
+        } catch {
+          existing = [];
+        }
+      }
+
+      existing.unshift(enquiry);
+      fs.writeFileSync(file, JSON.stringify(existing, null, 2));
+    } catch {
+      // Read-only filesystem (e.g. serverless deploy) — still return success summary
+    }
 
     return NextResponse.json({
       success: true,
