@@ -5337,15 +5337,18 @@
       "topic": "Admission > how-to-apply",
       "snippets": [
         "title: How to apply",
-        "bannerCon: To be a leading institution in the field of education, providing quality education and training to students and professionals.",
-        "title: How to apply",
         "title: Call Admissions Team",
-        "d-flex flex-column align-items-center justify-content-center h-100",
-        "title: application",
         "content: Also Candidates can download the application form and mail the filled in form with DD drawn in favour of Karpagam Academy of Higher Education, payable at Coimbatore.",
         "title: Contact Information",
         "subtitle: The Registrar",
-        "content: Karpagam Academy of Higher Education, Eachanari Post Pollachi Main Road, Coimbatore – 641 021, Tamil Nadu, India."
+        "content: Karpagam Academy of Higher Education, Eachanari Post Pollachi Main Road, Coimbatore – 641 021, Tamil Nadu, India.",
+        "phone: 9384049305",
+        "phone: 9384049307",
+        "phone: 9384049309",
+        "email: registrar@kahedu.edu.in",
+        "email: info@kahedu.edu.in",
+        "page: /kahe/admissions/admission-details/how-to-apply",
+        "page: /kahe/admissions/downloads"
       ]
     },
     {

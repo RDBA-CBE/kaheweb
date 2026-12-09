@@ -116,6 +116,9 @@ export function stripCardOverlapFromText(text = "", cards = []) {
     .replace(/\*\*+/g, "**")
     .replace(/^([•\-\*]\s*)(?:\*\*\s*\*\*\s*)?:?\s*/gm, "$1")
     .replace(/^([•\-\*]\s*):+\s*/gm, "$1")
+    // Phones stripped → avoid "Call Admissions Team: / /"
+    .replace(/:\s*(?:\/\s*)+/g, ": ")
+    .replace(/\s+\/\s+(?=\/|\s|$)/g, " ")
     .replace(/\s{2,}/g, " ")
     .replace(/\s+([.,;:])/g, "$1")
     .replace(

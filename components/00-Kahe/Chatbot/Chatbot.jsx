@@ -19,11 +19,14 @@ import {
   SUPPORT_PAGE_PATH,
   sanitizeSuggestions,
 } from "@/utils/chatbot/suggestions";
-import {
-  cleanAnswerText,
-  stripDuplicateInlineLinks,
-} from "@/utils/chatbot/cleanAnswer";
+import { cleanAnswerText } from "@/utils/chatbot/cleanAnswer";
 import { stripCardOverlapFromText } from "@/utils/chatbot/infoCards";
+import {
+  formatInlineLinkBullet,
+  isPdfUrl,
+  niceDocTitle,
+  titleFromDocUrl,
+} from "@/utils/chatbot/linkFormat";
 
 const EMPTY_ENQUIRY = {
   name: "",
@@ -32,16 +35,6 @@ const EMPTY_ENQUIRY = {
   subject: "",
   message: "",
 };
-
-function formatLinkHint(url = "") {
-  if (/^https?:\/\//i.test(url)) return "Open document";
-  const parts = String(url).split("/").filter(Boolean);
-  if (parts.length <= 2) return "Open page";
-  return parts
-    .slice(-2)
-    .join(" / ")
-    .replace(/-/g, " ");
-}
 
 function stripMarkdownStars(text = "") {
   return String(text)
@@ -52,19 +45,74 @@ function stripMarkdownStars(text = "") {
     .trim();
 }
 
-function isPdfUrl(url = "") {
-  return /\.pdf(\?|#|$)/i.test(url) || /wp-content\/uploads/i.test(url);
+function pdfTitleFromUrl(url = "") {
+  return titleFromDocUrl(url) || "Document";
 }
 
-function pdfTitleFromUrl(url = "") {
-  try {
-    return decodeURIComponent(url.split("/").pop() || "Document")
-      .replace(/[-_]+/g, " ")
-      .replace(/\.pdf$/i, "")
-      .trim();
-  } catch {
-    return "Document";
+/**
+ * Pull link-only bullets into Pages / PDFs groups; keep real prose separate.
+ */
+function splitContentByLinkType(text = "") {
+  const prose = [];
+  const pages = [];
+  const pdfs = [];
+  const seen = new Set();
+
+  const pushLink = (title, url, reason = "") => {
+    const href = String(url || "").trim();
+    if (!href || seen.has(href)) return;
+    seen.add(href);
+    const item = {
+      title: niceDocTitle({ title, url: href }),
+      url: href,
+      reason: String(reason || "").trim(),
+    };
+    if (isPdfUrl(href)) pdfs.push(item);
+    else pages.push(item);
+  };
+
+  for (const line of String(text || "").split("\n")) {
+    const trimmed = line.trim();
+    if (!trimmed) {
+      if (prose.length && prose[prose.length - 1] !== "") prose.push("");
+      continue;
+    }
+
+    // • [Title](url) (PDF)?
+    // • [Title](url) — short reason
+    const onlyLink = trimmed.match(
+      /^[•\-\*]\s*\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)(?:\s*\(PDF\))?(?:\s*[—\-–]\s*(.+))?$/i
+    );
+    if (onlyLink) {
+      pushLink(onlyLink[1], onlyLink[2], onlyLink[3] || "");
+      continue;
+    }
+
+    // • Title: [Title](url) (PDF)  or  • **Label:** [Open](url)
+    const labeledLink = trimmed.match(
+      /^[•\-\*]\s*(?:\*\*)?([^[\]:*]{0,80}?)(?:\*\*)?:\s*\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)(?:\s*\(PDF\))?$/i
+    );
+    if (labeledLink) {
+      const label = labeledLink[1].trim();
+      const linkTitle = labeledLink[2].trim();
+      const url = labeledLink[3];
+      // Keep descriptive sentence bullets in prose; extract only short label+link rows
+      if (!label || label.length <= 48) {
+        pushLink(linkTitle || label, url, label);
+        continue;
+      }
+    }
+
+    prose.push(trimmed);
   }
+
+  while (prose.length && prose[prose.length - 1] === "") prose.pop();
+
+  return {
+    prose: prose.join("\n").trim(),
+    pages,
+    pdfs,
+  };
 }
 
 function linkLabel(url, label) {
@@ -82,32 +130,6 @@ function linkLabel(url, label) {
   }
   if (isPdfUrl(url)) return pdfTitleFromUrl(url) || "Open document";
   return clean || "Open link";
-}
-
-function renderPdfCard(url, label, key, onLinkClick) {
-  const href = resolveChatHref(url);
-  return (
-    <a
-      key={key}
-      href={href}
-      className="kahe-chat__pdf-card"
-      target="_blank"
-      rel="noopener noreferrer"
-      onClick={(e) => {
-        e.preventDefault();
-        if (onLinkClick) onLinkClick(href);
-        else window.open(href, "_blank", "noopener,noreferrer");
-      }}
-    >
-      <span className="kahe-chat__pdf-badge" aria-hidden="true">
-        PDF
-      </span>
-      <span className="kahe-chat__pdf-meta">
-        <span className="kahe-chat__pdf-name">{label}</span>
-        <span className="kahe-chat__pdf-action">Open in new tab</span>
-      </span>
-    </a>
-  );
 }
 
 function renderInlineNodes(text = "", keyPrefix = "i", onLinkClick) {
@@ -180,41 +202,25 @@ function renderInlineNodes(text = "", keyPrefix = "i", onLinkClick) {
 }
 
 function formatChatText(text = "", onLinkClick) {
-  const collectedPdfs = [];
-  const pushPdf = (url, label) => {
-    if (!url || collectedPdfs.some((p) => p.url === url)) return;
-    collectedPdfs.push({ url, label: linkLabel(url, label) });
-  };
-
   // Deduplicate + strip empty bullets / raw ### (also for cached answers)
   let cleaned = cleanAnswerText(text);
 
-  cleaned = cleaned.replace(
-    /\(\s*(?:e\.g\.?,?\s*)?(https?:\/\/[^\s)]+\.pdf[^\s)]*)\s*\)\.?/gi,
-    (_, url) => {
-      pushPdf(url);
-      return "";
-    }
-  );
-
+  // Full markdown links first (including PDFs) — must run before bare-(url) cleanup
   cleaned = cleaned.replace(
     /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]+)\)/gi,
-    (_, label, url) => {
-      if (isPdfUrl(url)) {
-        pushPdf(url, label);
-        return "";
-      }
-      return `§A§${url}§L§${linkLabel(url, label)}§/A§`;
-    }
+    (_, label, url) => `§A§${url}§L§${linkLabel(url, label)}§/A§`
+  );
+
+  // Bare "(https://….pdf)" leftovers only — never touch already-tokenized links
+  cleaned = cleaned.replace(
+    /(?<!§A§)(?<!§L§)\(\s*(?:e\.g\.?,?\s*)?(https?:\/\/[^\s)]+\.pdf[^\s)]*)\s*\)\.?/gi,
+    (_, url) => `§A§${url}§L§${linkLabel(url)}§/A§`
   );
 
   cleaned = cleaned.replace(
     /(^|[\s(])((https?:\/\/[^\s<>)"']+\.pdf[^\s<>)"']*)|(https?:\/\/(?:kaheweb\.vercel\.app|kahedu\.edu\.in)[^\s<>)"']+))/gi,
     (match, prefix, url) => {
-      if (isPdfUrl(url)) {
-        pushPdf(url);
-        return prefix === "(" ? "(" : prefix.replace(/\s+$/, " ");
-      }
+      if (prefix.endsWith("§A§") || prefix.endsWith("§L§")) return match;
       const href = resolveChatHref(url);
       return `${prefix}§A§${href}§L§${linkLabel(href)}§/A§`;
     }
@@ -279,13 +285,60 @@ function formatChatText(text = "", onLinkClick) {
         );
       }
 
+      // Separate trailing " — [Link](url)" onto its own styled line
+      let bodyPart = item;
+      const trailingLinks = [];
+      const trailingMatch = item.match(
+        /^(.*?)\s*[—–-]\s*(§A§.+§\/A§(?:\s*\(PDF\))?)\s*$/
+      );
+      if (trailingMatch && trailingMatch[1].trim()) {
+        bodyPart = trailingMatch[1].trim();
+        const linkRegex = /§A§([^§]+)§L§([^§]+)§\/A§/g;
+        let m;
+        while ((m = linkRegex.exec(trailingMatch[2])) !== null) {
+          trailingLinks.push({ url: m[1], label: m[2] });
+        }
+      }
+
       nodes.push(
         <div key={`li-${lineIndex}`} className="kahe-chat__li">
           <span className="kahe-chat__bullet" aria-hidden="true">
             •
           </span>
           <span className="kahe-chat__li-text">
-            {renderInlineNodes(item, `li${lineIndex}`, onLinkClick)}
+            {renderInlineNodes(bodyPart, `li${lineIndex}`, onLinkClick)}
+            {trailingLinks.length > 0 && (
+              <span className="kahe-chat__li-links">
+                {trailingLinks.map((lnk, idx) => {
+                  const href = resolveChatHref(lnk.url);
+                  const isPdf = isPdfUrl(lnk.url);
+                  return (
+                    <a
+                      key={`lil-${lineIndex}-${idx}`}
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="kahe-chat__li-link"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        if (onLinkClick) onLinkClick(href);
+                        else window.open(href, "_blank", "noopener,noreferrer");
+                      }}
+                    >
+                      {isPdf && (
+                        <span className="kahe-chat__li-link-badge">PDF</span>
+                      )}
+                      <span className="kahe-chat__li-link-label">
+                        {lnk.label}
+                      </span>
+                      <em className="kahe-chat__li-link-arrow" aria-hidden="true">
+                        →
+                      </em>
+                    </a>
+                  );
+                })}
+              </span>
+            )}
           </span>
         </div>
       );
@@ -296,12 +349,6 @@ function formatChatText(text = "", onLinkClick) {
       <div key={`p-${lineIndex}`} className="kahe-chat__p">
         {renderInlineNodes(trimmed, `p${lineIndex}`, onLinkClick)}
       </div>
-    );
-  });
-
-  collectedPdfs.forEach((pdf, i) => {
-    nodes.push(
-      renderPdfCard(pdf.url, pdf.label, `pdf-inline-${i}`, onLinkClick)
     );
   });
 
@@ -382,7 +429,10 @@ function MessageBubble({
   onLinkClick,
   onSuggestionClick,
   onSupportClick,
+  onBackClick,
   excludeSuggestions = [],
+  showOptions = true,
+  showBack = false,
 }) {
   const infoCards =
     message.role === "assistant"
@@ -390,13 +440,40 @@ function MessageBubble({
         ? message.infoCards
         : []
       : [];
+  const allLinks = message.links || [];
   let bodyText = message.content;
   if (message.role === "assistant") {
-    bodyText = stripDuplicateInlineLinks(bodyText, message.links || []);
+    bodyText = String(bodyText || "");
+    for (const link of allLinks) {
+      const url = String(link?.url || "").trim();
+      if (!url || bodyText.includes(url)) continue;
+      const bullet = formatInlineLinkBullet({
+        title: niceDocTitle({
+          title: stripMarkdownStars(link.title || ""),
+          url,
+        }),
+        url,
+        reason: stripMarkdownStars(link.reason || ""),
+      });
+      if (bullet) bodyText = `${bodyText.trim()}\n${bullet}`;
+    }
     if (infoCards.length > 0) {
       bodyText = stripCardOverlapFromText(bodyText, infoCards);
     }
   }
+
+  const parts =
+    message.role === "assistant"
+      ? splitContentByLinkType(bodyText)
+      : { prose: bodyText, pages: [], pdfs: [] };
+
+  const chips =
+    message.role === "assistant"
+      ? sanitizeSuggestions(message.suggestions, [], {
+          max: message.id?.startsWith("welcome") ? 14 : 6,
+          exclude: excludeSuggestions,
+        }).filter((c) => c !== SUPPORT_OPTION)
+      : [];
 
   return (
     <div
@@ -404,9 +481,9 @@ function MessageBubble({
       data-msg-id={message.id}
       data-msg-role={message.role}
     >
-      {bodyText?.trim() ? (
+      {parts.prose?.trim() ? (
         <div className="kahe-chat__text">
-          {formatChatText(bodyText, onLinkClick)}
+          {formatChatText(parts.prose, onLinkClick)}
         </div>
       ) : null}
 
@@ -429,56 +506,45 @@ function MessageBubble({
         </div>
       )}
 
-      {message.links?.length > 0 && (
-        <div className="kahe-chat__links">
-          {message.links.map((link) => {
-            const pdf = isPdfUrl(link.url);
-            if (pdf) {
-              return (
-                <button
-                  key={`${link.url}-${link.title}`}
-                  type="button"
-                  className="kahe-chat__pdf-card"
-                  onClick={() => onLinkClick(link.url)}
-                  title={stripMarkdownStars(link.reason || link.title)}
-                >
-                  <span className="kahe-chat__pdf-badge" aria-hidden="true">
-                    PDF
-                  </span>
-                  <span className="kahe-chat__pdf-meta">
-                    <span className="kahe-chat__pdf-name">
-                      {stripMarkdownStars(link.title).replace(/^PDF\s*:\s*/i, "") ||
-                        pdfTitleFromUrl(link.url)}
-                    </span>
-                    <span className="kahe-chat__pdf-action">
-                      {stripMarkdownStars(link.reason) || "Open in new tab"}
-                    </span>
-                  </span>
-                </button>
-              );
-            }
-            return (
+      {parts.pages.length > 0 && (
+        <div className="kahe-chat__block kahe-chat__block--pages">
+          <div className="kahe-chat__page-list">
+            {parts.pages.map((link) => (
               <button
                 key={`${link.url}-${link.title}`}
                 type="button"
-                className="kahe-chat__link"
+                className="kahe-chat__page-item"
                 onClick={() => onLinkClick(link.url)}
-                title={stripMarkdownStars(link.reason || link.title)}
               >
-                <div className="kahe-chat__link-row">
-                  <span>{stripMarkdownStars(link.title)}</span>
-                  <em>Open →</em>
-                </div>
-                {(link.reason || link.url) && (
-                  <small>
-                    {stripMarkdownStars(
-                      link.reason || formatLinkHint(link.url)
-                    )}
-                  </small>
-                )}
+                <span className="kahe-chat__page-item-title">
+                  {stripMarkdownStars(link.title)}
+                </span>
+                <em>Open →</em>
               </button>
-            );
-          })}
+            ))}
+          </div>
+        </div>
+      )}
+
+      {parts.pdfs.length > 0 && (
+        <div className="kahe-chat__block kahe-chat__block--pdfs">
+          <div className="kahe-chat__pdf-list">
+            {parts.pdfs.map((link) => (
+              <button
+                key={`${link.url}-${link.title}`}
+                type="button"
+                className="kahe-chat__pdf-item"
+                onClick={() => onLinkClick(link.url)}
+              >
+                <span className="kahe-chat__pdf-badge" aria-hidden="true">
+                  PDF
+                </span>
+                <span className="kahe-chat__pdf-item-title">
+                  {stripMarkdownStars(link.title)}
+                </span>
+              </button>
+            ))}
+          </div>
         </div>
       )}
 
@@ -489,42 +555,48 @@ function MessageBubble({
         </div>
       )}
 
-      {message.role === "assistant" &&
-        (() => {
-          const chips = sanitizeSuggestions(message.suggestions, [], {
-            max: message.id?.startsWith("welcome") ? 14 : 6,
-            exclude: excludeSuggestions,
-          }).filter((c) => c !== SUPPORT_OPTION);
-          return (
-            <div className="kahe-chat__suggestions-wrap">
-              {chips.length > 0 && (
-                <div className="kahe-chat__suggestions">
-                  {chips.map((clean) => (
-                    <button
-                      key={clean}
-                      type="button"
-                      className="kahe-chat__chip"
-                      onClick={() => onSuggestionClick(clean)}
-                    >
-                      {clean}
-                    </button>
-                  ))}
-                </div>
-              )}
-              <div className="kahe-chat__support-row">
-                <button
-                  type="button"
-                  className="kahe-chat__chip kahe-chat__chip--support"
-                  onClick={onSupportClick}
-                  title="Open Support / Admissions page"
-                >
-                  <span>Support</span>
-                  <em aria-hidden="true">→</em>
-                </button>
+      {message.role === "assistant" && showOptions && (
+        <div className="kahe-chat__suggestions-wrap">
+          {chips.length > 0 && (
+            <div className="kahe-chat__block kahe-chat__block--options">
+              <div className="kahe-chat__suggestions">
+                {chips.map((clean) => (
+                  <button
+                    key={clean}
+                    type="button"
+                    className="kahe-chat__chip"
+                    onClick={() => onSuggestionClick(clean)}
+                  >
+                    {clean}
+                  </button>
+                ))}
               </div>
             </div>
-          );
-        })()}
+          )}
+          <div className="kahe-chat__support-row">
+            {showBack && onBackClick && (
+              <button
+                type="button"
+                className="kahe-chat__chip kahe-chat__chip--back"
+                onClick={onBackClick}
+                title="Back to main options"
+              >
+                <em aria-hidden="true">←</em>
+                <span>Back</span>
+              </button>
+            )}
+            <button
+              type="button"
+              className="kahe-chat__chip kahe-chat__chip--support"
+              onClick={onSupportClick}
+              title="Open Support / Admissions page"
+            >
+              <span>Support</span>
+              <em aria-hidden="true">→</em>
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -532,7 +604,6 @@ function MessageBubble({
 export default function Chatbot() {
   const [open, setOpen] = useState(false);
   const [hydrated, setHydrated] = useState(false);
-  const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [showEnquiry, setShowEnquiry] = useState(false);
   const [enquirySubtitle, setEnquirySubtitle] = useState(
@@ -715,7 +786,21 @@ export default function Chatbot() {
     ]);
     setShowEnquiry(false);
     setEnquiry(EMPTY_ENQUIRY);
-    setInput("");
+  };
+
+  const handleBackToMenu = () => {
+    if (loading) return;
+    setShowEnquiry(false);
+    setMessages((prev) => [
+      ...prev,
+      {
+        id: `menu-${Date.now()}`,
+        role: "assistant",
+        content: "Choose a topic below to continue:",
+        suggestions: [...WELCOME_SUGGESTIONS],
+      },
+    ]);
+    setTimeout(() => scrollToBottom("smooth"), 60);
   };
 
   const sendMessage = async (rawText) => {
@@ -731,7 +816,6 @@ export default function Chatbot() {
     };
 
     setMessages((prev) => [...prev, userMsg]);
-    setInput("");
     setShowEnquiry(false);
 
     const cached = getCachedAnswer(text, answerCache);
@@ -753,7 +837,7 @@ export default function Chatbot() {
           scrollToForm: false,
           subtitle: hasInfo
             ? "Need more details? Submit an enquiry below"
-            : "Couldn’t find exact details on the site — share your query below",
+            : "Share your query below — our team will guide you",
         });
         setEnquiry((prev) => ({
           ...prev,
@@ -808,7 +892,7 @@ export default function Chatbot() {
           scrollToForm: false,
           subtitle: hasInfo
             ? "Need more details? Submit an enquiry below"
-            : "Couldn’t find exact details on the site — share your query below",
+            : "Share your query below — our team will guide you",
         });
         setEnquiry((prev) => ({
           ...prev,
@@ -823,10 +907,9 @@ export default function Chatbot() {
           id: `e-${Date.now()}`,
           role: "assistant",
           content:
-            "**Details not available right now**\n\n" +
-            "• This exact point is not loading from the website assistant\n" +
+            "**We’re here to help**\n\n" +
             "• Please **contact Admissions** for confirmation\n" +
-            "• For further details, **submit the enquiry form** below\n\n" +
+            "• Or **submit the enquiry form** below — the team will get back to you\n\n" +
             "**Admissions contact**\n" +
             "• **Engineering:** 9384049306 / 9384049309\n" +
             "• **Arts & Management:** 9384049305 / 9384049307\n" +
@@ -1009,18 +1092,24 @@ export default function Chatbot() {
               ref={listRef}
               onScroll={rememberScroll}
             >
-              {messages.map((message) => (
-                <MessageBubble
-                  key={message.id}
-                  message={message}
-                  onLinkClick={handleLinkClick}
-                  onSuggestionClick={sendMessage}
-                  onSupportClick={() => handleLinkClick(SUPPORT_PAGE_PATH)}
-                  excludeSuggestions={
-                    message.id?.startsWith("welcome") ? [] : askedSuggestions
-                  }
-                />
-              ))}
+              {messages.map((message) => {
+                const isMenu =
+                  message.id?.startsWith("welcome") ||
+                  message.id?.startsWith("menu-");
+                return (
+                  <MessageBubble
+                    key={message.id}
+                    message={message}
+                    onLinkClick={handleLinkClick}
+                    onSuggestionClick={sendMessage}
+                    onSupportClick={() => handleLinkClick(SUPPORT_PAGE_PATH)}
+                    onBackClick={handleBackToMenu}
+                    showOptions={message.role === "assistant"}
+                    showBack={message.role === "assistant" && !isMenu}
+                    excludeSuggestions={isMenu ? [] : askedSuggestions}
+                  />
+                );
+              })}
               {loading && (
                 <div className="kahe-chat__bubble kahe-chat__bubble--assistant">
                   <div className="kahe-chat__typing">
@@ -1127,24 +1216,6 @@ export default function Chatbot() {
                 </button>
               </div>
             )}
-
-            <form
-              className="kahe-chat__composer"
-              onSubmit={(e) => {
-                e.preventDefault();
-                sendMessage(input);
-              }}
-            >
-              <input
-                value={input}
-                onChange={(e) => setInput(e.target.value)}
-                placeholder="Ask about admissions, courses, campus..."
-                disabled={loading}
-              />
-              <button type="submit" disabled={loading || !input.trim()}>
-                Send
-              </button>
-            </form>
           </div>
         </div>
       )}

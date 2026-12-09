@@ -26,8 +26,6 @@ export const VERIFIED_CHAT_OPTIONS = [
   "Placement & Career",
   "Campus & Facilities",
   "Fees & Scholarships",
-  "What is the eligibility for B.Tech",
-  "What is the eligibility for MBA",
   "How to apply",
   "List of courses",
   "Hostel facilities",
@@ -42,18 +40,16 @@ export const VERIFIED_CHAT_OPTIONS = [
   "UG programmes",
   "PG programmes",
   "List B.Tech programmes",
-  "List PG programmes",
   "How to apply for MBA",
   "B.Tech eligibility",
   "MBA eligibility",
   "Placement details",
-  "Recruiting companies",
-  "Training and Placement Cell",
-  "Sports facilities",
-  "NCC and NSS",
-  "Health facilities",
   "Fee refund policy",
   "Lateral entry admission",
+  "About KAHE",
+  "Research",
+  "International Affairs",
+  "Library",
   "Support",
 ];
 
@@ -79,11 +75,22 @@ const ALIAS_TO_VERIFIED = new Map(
     "how to apply at kahe": "How to apply",
     "application form": "How to apply",
     "apply now": "How to apply",
+    "what is the eligibility for b tech": "B.Tech eligibility",
+    "what is the eligibility for btech": "B.Tech eligibility",
+    "what is the eligibility for mba": "MBA eligibility",
+    "eligibility for mba": "MBA eligibility",
+    "eligibility for b tech": "B.Tech eligibility",
+    "eligibility for btech": "B.Tech eligibility",
+    "b tech eligibility": "B.Tech eligibility",
     "list of courses": "List of courses",
     "ug programs": "UG programmes",
     "pg programs": "PG programmes",
+    "list pg programmes": "PG programmes",
+    "list ug programmes": "UG programmes",
     "undergraduate programmes": "UG programmes",
     "postgraduate programmes": "PG programmes",
+    "post graduate programmes": "PG programmes",
+    "under graduate programmes": "UG programmes",
     "scholarship opportunities": "Scholarship information",
     scholarships: "Scholarship information",
     "hostel and accommodation": "Hostel facilities",
@@ -169,22 +176,22 @@ export const INITIAL_CATEGORIES = [
   "Fees & Scholarships",
 ];
 
-/** Classic quick questions (also on first screen). */
+/** Deeper prompts — used as follow-ups after a category, not on first screen. */
 export const INITIAL_QUICK_PROMPTS = [
-  "What is the eligibility for B.Tech",
-  "What is the eligibility for MBA",
+  "B.Tech eligibility",
+  "MBA eligibility",
   "How to apply",
   "List of courses",
   "Hostel facilities",
   "Bus schedule",
-  "Scholarship information",
+  "Fee refund policy",
   "Admissions contact",
 ];
 
-export const WELCOME_SUGGESTIONS = [
-  ...INITIAL_CATEGORIES,
-  ...INITIAL_QUICK_PROMPTS,
-].filter((label) => Boolean(matchVerifiedOption(label)));
+/** First screen: main visitor topics only (student / parent / anyone). */
+export const WELCOME_SUGGESTIONS = [...INITIAL_CATEGORIES].filter((label) =>
+  Boolean(matchVerifiedOption(label))
+);
 
 /** Normalize to a comparable chip key (uses verified label when possible). */
 export function suggestionKey(raw = "") {
@@ -193,8 +200,72 @@ export function suggestionKey(raw = "") {
 }
 
 /**
+ * Chips that resolve to the same/overlapping chatbot answer.
+ * Asking one excludes the whole family from follow-up options.
+ */
+const SAME_RESPONSE_GROUPS = [
+  // Same placement answer
+  ["Placement & Career", "Placement details"],
+  // Campus hub vs campus-life siblings (keep Hostel / Bus as separate)
+  ["Campus life", "Sports facilities", "NCC and NSS", "Health facilities"],
+  // Same courses hub answer
+  ["Courses & Academics", "List of courses"],
+  // Same programme-list wording
+  ["PG programmes", "List PG programmes"],
+  ["UG programmes", "List UG programmes"],
+  // Same eligibility wording
+  ["MBA eligibility", "What is the eligibility for MBA"],
+  ["B.Tech eligibility", "What is the eligibility for B.Tech"],
+];
+
+/** Collapse near-duplicate chips (e.g. long eligibility wording → short label). */
+function suggestionDedupKey(label = "") {
+  const key = normalizeOption(label);
+  if (/eligib/.test(key) && /\bmba\b/.test(key)) return "mba eligibility";
+  if (/eligib/.test(key) && (/b\s*tech|btech|\bbe\b/.test(key)))
+    return "b tech eligibility";
+  if (/how to apply/.test(key) && /\bmba\b/.test(key)) return "how to apply for mba";
+  if (/^how to apply$/.test(key)) return "how to apply";
+  if (/\bpg\b/.test(key) && /program/.test(key)) return "pg programmes";
+  if (/\bug\b/.test(key) && /program/.test(key)) return "ug programmes";
+  if (/b\s*tech|btech/.test(key) && /list|program/.test(key) && !/eligib/.test(key))
+    return "list b tech programmes";
+  if (/placement/.test(key) && /(career|details|recruit|training|cell)/.test(key))
+    return "placement topic";
+  if (
+    /campus\s*(and|&)?\s*facilit|campus life|sports facilit|ncc|nss|health facilit/.test(
+      key
+    )
+  ) {
+    return "campus topic";
+  }
+  if (/courses\s*(and|&)?\s*academic|list of courses/.test(key))
+    return "courses hub topic";
+  return key;
+}
+
+function expandSameResponseExcludes(raw = "") {
+  const matched = matchVerifiedOption(raw) || String(raw || "").trim();
+  if (!matched) return [];
+  const key = suggestionDedupKey(matched);
+  const out = new Set([suggestionKey(matched), key].filter(Boolean));
+
+  for (const group of SAME_RESPONSE_GROUPS) {
+    const hits = group.some(
+      (label) => suggestionDedupKey(label) === key || suggestionKey(label) === suggestionKey(matched)
+    );
+    if (!hits) continue;
+    for (const label of group) {
+      out.add(suggestionKey(label));
+      out.add(suggestionDedupKey(label));
+    }
+  }
+  return [...out];
+}
+
+/**
  * Keep only verified website follow-ups / category chips that have a real answer.
- * Drops speculative Mistral chips and options the user already asked in this chat.
+ * Drops speculative Mistral chips, already-asked topics, and same-response siblings.
  */
 export function sanitizeSuggestions(
   list = [],
@@ -204,15 +275,20 @@ export function sanitizeSuggestions(
   const cleaned = [];
   const seen = new Set();
   const excluded = new Set(
-    (exclude || []).map((x) => suggestionKey(x)).filter(Boolean)
+    (exclude || []).flatMap((x) => expandSameResponseExcludes(x))
   );
 
   const push = (raw) => {
     const matched = matchVerifiedOption(raw);
     if (!matched) return;
-    const key = normalizeOption(matched);
+    const key = suggestionDedupKey(matched);
     if (seen.has(key) || excluded.has(key)) return;
+    // Also block if any expanded family key already excluded
+    for (const k of expandSameResponseExcludes(matched)) {
+      if (excluded.has(k) || seen.has(k)) return;
+    }
     seen.add(key);
+    for (const k of expandSameResponseExcludes(matched)) seen.add(k);
     cleaned.push(matched);
   };
 
