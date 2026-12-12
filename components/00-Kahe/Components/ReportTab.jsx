@@ -35,12 +35,20 @@ const ReportTab = ({ tabSections, tabContent }) => {
     (item) => item.tab == "SDG" && item?.title == "SDG5"
   );
 
+  const SDG6 = tabContent.find(
+    (item) => item.tab == "SDG" && item?.title == "SDG6"
+  );
+
   const SDG7 = tabContent.find(
     (item) => item.tab == "SDG" && item?.title == "SDG7"
   );
 
   const SDG10 = tabContent.find(
     (item) => item.tab == "SDG" && item?.title == "SDG10"
+  );
+
+  const SDG12 = tabContent.find(
+    (item) => item.tab == "SDG" && item?.title == "SDG12"
   );
 
   const SDG17 = tabContent.find(
@@ -178,6 +186,19 @@ const ReportTab = ({ tabSections, tabContent }) => {
           </section>
         )}
 
+        {SDG6 && (
+          <section className="" id="SDG">
+            {SDG6?.title && <h2 className="decor-ti ">SDG 6</h2>}
+            {SDG6?.SDG6?.map((item, index) => (
+              <SliderContent
+                key={index}
+                data={item}
+                order={index % 2 === 0 ? "imageFirst" : ""}
+              />
+            ))}
+          </section>
+        )}
+
         {SDG7 && (
           <section className="" id="SDG">
             {SDG7?.title && <h2 className="decor-ti ">SDG 7</h2>}
@@ -195,6 +216,19 @@ const ReportTab = ({ tabSections, tabContent }) => {
           <section className="" id="SDG">
             {SDG10?.title && <h2 className="decor-ti ">SDG 10</h2>}
             {SDG10?.SDG10?.map((item, index) => (
+              <SliderContent
+                key={index}
+                data={item}
+                order={index % 2 === 0 ? "imageFirst" : ""}
+              />
+            ))}
+          </section>
+        )}
+
+        {SDG12 && (
+          <section className="" id="SDG">
+            {SDG12?.title && <h2 className="decor-ti ">SDG 12</h2>}
+            {SDG12?.SDG12?.map((item, index) => (
               <SliderContent
                 key={index}
                 data={item}

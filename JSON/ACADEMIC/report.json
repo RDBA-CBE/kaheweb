@@ -113,19 +113,15 @@
       "title": "IQAC",
       "IQAC": [
         {
-          "content": [                   
-          
-          
+          "content": [
             {
               "subtitle": "IQAC Report",
               "id": 1,
               "list": [
                 {
-                 
                   "title": "IQAC Report",
                   "item": "View",
                   "url": "/administration/iqac"
-                
                 }
               ]
             }
@@ -140,7 +136,6 @@
         {
           "content": [
             {
-             
               "id": 1,
               "list": [
                 {
@@ -358,97 +353,136 @@
     },
     {
       "tab": "SDG",
-      "title": "SDG",
-      "SDG": [
+      "title": "SDG1",
+      "SDG1": [
         {
           "content": [
             {
-              "subtitle": "Current collaborations with health institutions",
+              "subtitle": "Campus Food Waste Tracking",
               "id": 1,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.2.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Health outreach programmes",
+              "subtitle": "Student Food Insecurity and Hunger",
               "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.3.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Shared sports facilities",
+              "subtitle": "Students Hunger Interventions",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.3.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Sexual and reproductive health care services for students",
+              "subtitle": "Sustainable Food Choices on Campus",
               "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.3.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Mental health support for students",
+              "subtitle": "Healthy and Affordable Food Choices",
               "id": 5,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.3.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Smoke-free policy",
+              "subtitle": "Staff Hunger Interventions",
               "id": 6,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/policy/Smoke-Free-Campus-Policy-2023.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.3.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Mental health support for staff",
+              "subtitle": "Access to Food Security Knowledge",
               "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/3.3.7.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.5.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Events for Local Farmers and Food Producers",
+              "id": 8,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.5.2.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "University Access to Local Farmers and Food Producers",
+              "id": 9,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.5.3.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Sustainable Food Purchases",
+              "id": 10,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/2.5.4.pdf",
                   "target": "_blank"
                 }
               ]
@@ -459,136 +493,97 @@
     },
     {
       "tab": "SDG",
-      "title": "SDG1",
-      "SDG1": [
+      "title": "SDG",
+      "SDG": [
         {
           "content": [
             {
-              "subtitle": "Campus food waste tracking",
+              "subtitle": "Current Collaborations with Health Institutions",
               "id": 1,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.2.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Student food insecurity and hunger",
-              "id": 1,
+              "subtitle": "Health Outreach Programmes",
+              "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.3.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Students hunger interventions",
-              "id": 1,
+              "subtitle": "Shared Sports Facilities",
+              "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.3.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Sustainable food choices on campus",
-              "id": 1,
+              "subtitle": "Sexual and Reproductive Health Care Services for Students",
+              "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.3.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Healthy and affordable food choices",
-              "id": 1,
+              "subtitle": "Mental Health Support for Students",
+              "id": 5,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.3.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Staff hunger interventions",
-              "id": 1,
+              "subtitle": "Smoke-Free Policy",
+              "id": 6,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.3.5.pdf",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Smoke-Free-Campus-Policy-2023.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Access to food security knowledge",
-              "id": 1,
+              "subtitle": "Mental Health Support for Staff",
+              "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.5.1.pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "Events for local farmers and food producers",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "SDG",
-                  "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.5.2.pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "University access to local farmers and food producers",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "SDG",
-                  "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.5.3.pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "Sustainable food purchases",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "SDG",
-                  "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/2.5.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/3.3.7.pdf",
                   "target": "_blank"
                 }
               ]
@@ -604,20 +599,20 @@
         {
           "content": [
             {
-              "subtitle": "Tracking access measures",
+              "subtitle": "Tracking Access Measures",
               "id": 1,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.3.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.3.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Policy for women applications and entry",
+              "subtitle": "Policy for Women Applications and Entry",
               "id": 2,
               "list": [
                 {
@@ -630,33 +625,33 @@
               ]
             },
             {
-              "subtitle": "Women’s access schemes",
+              "subtitle": "Women’s Access Schemes",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.3.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.3.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Women’s application in underrepresented subjects",
+              "subtitle": "Women’s Application in Underrepresented Subjects",
               "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.3.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.3.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Policy of non-discrimination against women",
+              "subtitle": "Policy of Non-Discrimination Against Women",
               "id": 5,
               "list": [
                 {
@@ -669,7 +664,7 @@
               ]
             },
             {
-              "subtitle": "Non-discrimination policies for transgender",
+              "subtitle": "Non-Discrimination Policies for Transgender",
               "id": 6,
               "list": [
                 {
@@ -682,7 +677,7 @@
               ]
             },
             {
-              "subtitle": "Maternity policy",
+              "subtitle": "Maternity Policy",
               "id": 7,
               "list": [
                 {
@@ -695,59 +690,59 @@
               ]
             },
             {
-              "subtitle": "Childcare facilities for students",
+              "subtitle": "Childcare Facilities for Students",
               "id": 8,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.6.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.6.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Childcare facilities for staff and faculty",
+              "subtitle": "Childcare Facilities for Staff and Faculty",
               "id": 9,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.6.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.6.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Women’s mentoring schemes",
+              "subtitle": "Women’s Mentoring Schemes",
               "id": 10,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.6.6.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.6.6.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Track women’s graduation rate",
+              "subtitle": "Track Women’s Graduation Rate",
               "id": 11,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/5.6.7.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/5.6.7.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Policies protecting those reporting discrimination",
+              "subtitle": "Policies Protecting Those Reporting Discrimination",
               "id": 12,
               "list": [
                 {
@@ -760,7 +755,7 @@
               ]
             },
             {
-              "subtitle": "Paternity policy",
+              "subtitle": "Paternity Policy",
               "id": 13,
               "list": [
                 {
@@ -778,12 +773,204 @@
     },
     {
       "tab": "SDG",
+      "title": "SDG6",
+      "SDG6": [
+        {
+          "content": [
+            {
+              "subtitle": "Water Consumption Tracking",
+              "id": 1,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.2.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Wastewater Treatment",
+              "id": 2,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.3.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Preventing Water System Pollution",
+              "id": 3,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.3.2.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Free Drinking Water Provided",
+              "id": 4,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.3.3.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Water-Conscious Building Standards",
+              "id": 5,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.3.4.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Water-Conscious Planting",
+              "id": 6,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.3.5.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Water Reuse Policy",
+              "id": 7,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.4.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Water Reuse Measurement",
+              "id": 8,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.4.2.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Water Management Educational Opportunities",
+              "id": 9,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Off-Campus Water Conservation Support",
+              "id": 10,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.3.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Sustainable Water Extraction on Campus",
+              "id": 11,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.4.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Cooperation on Water Security",
+              "id": 12,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.5.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Promoting Conscious Water Usage on Campus",
+              "id": 13,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.6.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Promoting Conscious Water Usage in the Wider Community",
+              "id": 14,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/6.5.7.pdf",
+                  "target": "_blank"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "SDG",
       "title": "SDG7",
       "SDG7": [
         {
           "content": [
             {
-              "subtitle": "Energy-efficient renovation and building",
+              "subtitle": "Energy-Efficient Renovation and Building",
               "id": 1,
               "list": [
                 {
@@ -796,59 +983,59 @@
               ]
             },
             {
-              "subtitle": "Upgrade buildings to higher energy efficiency",
+              "subtitle": "Upgrade Buildings to Higher Energy Efficiency",
               "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.2.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.2.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Carbon reduction and emission reduction process",
+              "subtitle": "Carbon Reduction and Emission Reduction Process",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.2.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.2.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Plan to reduce energy consumption",
+              "subtitle": "Plan to Reduce Energy Consumption",
               "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.2.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.2.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Energy wastage identification",
+              "subtitle": "Energy Wastage Identification",
               "id": 5,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.2.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.2.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Divestment policy",
+              "subtitle": "Divestment Policy",
               "id": 6,
               "list": [
                 {
@@ -861,66 +1048,66 @@
               ]
             },
             {
-              "subtitle": "Local community outreach for energy efficiency",
+              "subtitle": "Local Community Outreach for Energy Efficiency",
               "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.4.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.4.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "100% renewable energy pledge",
+              "subtitle": "100% Renewable Energy Pledge",
               "id": 8,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.4.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.4.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Energy efficiency services for industry",
+              "subtitle": "Energy Efficiency Services for Industry",
               "id": 9,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.4.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.4.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Policy development for clean energy technology",
+              "subtitle": "Policy Development for Clean Energy Technology",
               "id": 10,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.4.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.4.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Assistance to low-carbon innovation",
+              "subtitle": "Assistance to Low-Carbon Innovation",
               "id": 11,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/7.4.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/7.4.5.pdf",
                   "target": "_blank"
                 }
               ]
@@ -936,7 +1123,7 @@
         {
           "content": [
             {
-              "subtitle": "Non-discriminatory admissions policy",
+              "subtitle": "Non-Discriminatory Admissions Policy",
               "id": 1,
               "list": [
                 {
@@ -949,33 +1136,33 @@
               ]
             },
             {
-              "subtitle": "Access to university track underrepresented groups applications",
+              "subtitle": "Access to University Track Underrepresented Groups Applications",
               "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Access to university underrepresented groups recruit",
+              "subtitle": "Access to University Underrepresented Groups Recruit",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Anti-discrimination policies",
+              "subtitle": "Anti-Discrimination Policy",
               "id": 4,
               "list": [
                 {
@@ -988,72 +1175,72 @@
               ]
             },
             {
-              "subtitle": "University diversity officer",
+              "subtitle": "University Diversity Officer",
               "id": 5,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Support for underrepresented groups",
+              "subtitle": "Support for Underrepresented Groups",
               "id": 6,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.6.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.6.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Accessible facilities",
+              "subtitle": "Accessible Facilities",
               "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.7.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.7.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Disability support services",
+              "subtitle": "Disability Support Services",
               "id": 8,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.8.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.8.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Disability access scheme",
+              "subtitle": "Disability Access Scheme",
               "id": 9,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/10.6.9.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/10.6.9.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Disability accommodation policy",
+              "subtitle": "Disability Accommodation Policy",
               "id": 10,
               "list": [
                 {
@@ -1066,7 +1253,7 @@
               ]
             },
             {
-              "subtitle": "Anti-harassment policy",
+              "subtitle": "Anti-Harassment Policy",
               "id": 11,
               "list": [
                 {
@@ -1084,58 +1271,185 @@
     },
     {
       "tab": "SDG",
-      "title": "SDG17",
-      "SDG17": [
+      "title": "SDG12",
+      "SDG12": [
         {
           "content": [
             {
-              "subtitle": "Relationships with regional NGOs and government for SDG policy",
+              "subtitle": "Ethical Sourcing Policy",
               "id": 1,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.2.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Cross sectoral dialogue about SDGs",
+              "subtitle": "Policy Waste Disposal - Hazardous Materials",
               "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.2.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "International collaboration data gathering for SDG",
+              "subtitle": "Policy Waste Disposal - Landfill Policy",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.2.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Collaboration for SDG best practice",
+              "subtitle": "Policy for Minimisation of Plastic Use",
               "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.2.4.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.5.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Policy for Minimisation of Disposable Items",
+              "id": 5,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.6.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Disposable Policy: Extensions to Services",
+              "id": 6,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.6.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Minimisation Policies Extended to Suppliers",
+              "id": 7,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.2.5.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Waste Tracking",
+              "id": 8,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/12.3.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Publication of a Sustainability Report",
+              "id": 9,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.12.pdf",
+                  "target": "_blank"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "SDG",
+      "title": "SDG17",
+      "SDG17": [
+        {
+          "content": [
+            {
+              "subtitle": "Relationships with Regional NGOs and Government for SDG Policy",
+              "id": 1,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.2.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Cross Sectoral Dialogue About SDGs",
+              "id": 2,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.2.2.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "International Collaboration Data Gathering for SDG",
+              "id": 3,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.2.3.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Collaboration for SDG Best Practice",
+              "id": 4,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.2.4.pdf",
                   "target": "_blank"
                 }
               ]
@@ -1148,137 +1462,280 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.2.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.2.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 2 report",
+              "subtitle": "SDG 1 Annual Report",
               "id": 6,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.1.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 3 report",
+              "subtitle": "SDG 2 Annual Report",
               "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.2.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 5 report",
+              "subtitle": "SDG 3 Annual Report",
               "id": 8,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.5.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.3.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 7 report",
+              "subtitle": "SDG 4 Annual Report",
               "id": 9,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.7.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.4.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 9 report",
+              "subtitle": "SDG 5 Annual Report",
               "id": 10,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.9.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.5.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 10 report",
+              "subtitle": "SDG 6 Annual Report",
               "id": 11,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.10.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.6.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "SDG 17 report",
+              "subtitle": "SDG 7 Annual Report",
               "id": 12,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.3.17.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.7.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Education for SDGs commitment to meaningful education",
+              "subtitle": "SDG 8 Annual Report",
               "id": 13,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.4.1.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.8.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Education for SDGs specific courses on sustainability",
+              "subtitle": "SDG 9 Annual Report",
               "id": 14,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.4.2.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.9.pdf",
                   "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Education for SDGs in the wider community",
+              "subtitle": "SDG 10 Annual Report",
               "id": 15,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "SDG",
                   "item": "View",
-                  "url": "https://kahedu.edu.in/SDG/2025/17.4.3.pdf",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.10.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 11 Annual Report",
+              "id": 16,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.11.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 12 Annual Report",
+              "id": 17,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.12.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 13 Annual Report",
+              "id": 18,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.13.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 14 Annual Report",
+              "id": 19,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.14.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 15 Annual Report",
+              "id": 20,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.15.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 16 Annual Report",
+              "id": 21,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.16.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "SDG 17 Annual Report",
+              "id": 22,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.3.17.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Education for SDGs Commitment to Meaningful Education",
+              "id": 23,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.4.1.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Education for SDGs Specific Courses on Sustainability",
+              "id": 24,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.4.2.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Education for SDGs in the Wider Community",
+              "id": 25,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.4.3.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Sustainability Literacy",
+              "id": 26,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "title": "SDG",
+                  "item": "View",
+                  "url": "https://kahedu.edu.in/SDG/2026/17.4.4.pdf",
                   "target": "_blank"
                 }
               ]
