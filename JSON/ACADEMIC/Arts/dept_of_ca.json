@@ -96,26 +96,12 @@
           }
         },
         {
-          "type": "programme-coordinator",
-          "items": {
-            "content": [
-              {
-                "title1": "Programme Coordinator",
-                "title": "Dr. R. Gunasundari, Computer Science Stream",
-                "caption": "Professor & Programme Coordinator",
-                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
-                "src": "/images/Kahe/team-13.png"
-              }
-            ]
-          }
-        },
-        {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. G. Devika , Department of Computer Applications",
+                "title": "",
                 "caption": "Professor and Head",
                 "content": "It is my distinct honour to serve as the Head of the Department of such an amazing and exciting place, and along with all our faculty members we welcome you to our home. It is my goal everyday to lead the Computing Streams towards an unmatched commitment to student success, the pursuit of research discoveries, and to support of our industry and community partners. In addition to our world-class degree programs, many of our students participate in extracurricular activities including regional programming contests, technical competitions, internships, and faculty directed research projects",
                 "src": "/images/Kahe/team-13.png"
@@ -177,11 +163,7 @@
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/05/BCA-Syllabus-2025-2028.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/BCA-Syllabus-2026-2027.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/BCA-Syllabus-2025-2026.pdf"
               }
             ]
           },
@@ -221,11 +203,7 @@
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/05/MCA-Syllabus-2025-2027.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/MCA-SYLLABUS-09-08-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/MCA-Syllabus-2025-2026-04.12.2025.pdf"
               }
             ]
           }
@@ -237,7 +215,7 @@
       "slug": "department-of-computer-application",
       "basic": {
         "title": "Faculty",
-        "description": "The Department of Computer Applications is supported by dedicated and experienced faculty who combine strong academic knowledge with practical expertise. We focus on outcome-based education, hands-on learning, and personalized mentoring to equip students with the skills needed to succeed in the evolving IT industry.",
+        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus architecto magnam, eius, labore vel enim eveniet officiis veritatis reiciendis expedita ab odit nobis, itaque aspernatur suscipit odio inventore consectetur autem",
         "src": "/images/Kahe/general/faculty.webp",
         "buttonText": "View All Faculty"
       },
@@ -1020,91 +998,91 @@
           "content": [
             "Athira O M1, R Gunasundari 2025, Advanced Osteoporosis Prediction from Knee X-rays via Residual Convolution and Recurrent Networks, International Journal of Intelligent Engineering and Systems, Vol.18, No.6,2025.",
             "R Gunasundari, Bharathi Gopalsamy,2025,Crop growth and disease prediction using deep learning techniques, 6th International Conference on Computational Intelligence and Digital Technology, Volume 3260, Issue 1.",
-            "R Gunasundari, D. Sakthivel,2025 Analysis and Prediction of Water Access and Hygiene on Resource Data Using Machine Learning, volume 1317 &267–281.",
+            "R Gunasundari, D. Sakthivel,2025 Analysis and Prediction of Water Access and Hygiene on Resource Data Using Machine Learning, volume 1317 & 267–281.",
             "R Gunasundari, G Jeyabharathi,2024, Cognitive Disorder Detection Used for Early Autism Screening Using Deep Learning, volume 1317 239-251.",
-            "Kiruba S. Mercy, R. Gunasundari, 2025,A study on business intelligence and its comparison with business analytics, Applications of Mathematics in Science and Technology, CRC Press, Pages 5.",
+            "Kiruba S. Mercy, R. Gunasundari, 2025, A study on business intelligence and its comparison with business analytics, Applications of Mathematics in Science and Technology, CRC Press, Pages 5.",
             "Kumar N. Praveen, R. Gunasundari, 2025 Job portal with chatbot using NLP with socket, Applications of Mathematics in Science and Technology, CRC Press, Pages 5.",
-            "R. Bhavadharani, R. Gunasundari,2025,Android-based sign language conversion using message service system, Book Applications of Mathematics in Science and Technology,Edition1st,,Pages 4.",
+            "R. Bhavadharani, R. Gunasundari, 2025, Android-based sign language conversion using message service system, Book Applications of Mathematics in Science and Technology, Edition1st, Pages 4.",
             "Gunasundari R, Rose Mary Mathew, Sujesh P Lal, June 2025. Assessing the Models with Resampled Data Using Explainable Artificial Intelligence Techniques, Journal of Soft Computing and Data Mining, Vol. 14, No. 2, pp. 405-415.",
-            "K.S. Praveenkumar & Gunasundari R.2025 , Optimizing Type II Diabetes Prediction Through Hybrid Big Data Analytics and H-SMOTE Tree Methodology, International Journal of Computational and Experimental Science and Engineering (IJCESEN), Vol. 11-No.1.",
-            "R. Chennappan ,, A. Vinitha, S. Vinitha , R. Gunasundari ,Automated Disaster Monitoring Through Social Media Posts Using Whale Optimization and ANN and Source Title: Innovations in Optimization and Machine LearningCopyright: © 2025 |Pages: 24.",
-            "R. Gunasundari,D. Sakthive, July 2025, Analysis and Prediction of Water Access and Hygiene on Resource Data Using Machine Learning, Fourth International Conference on Computing and Communication Networks, LNNS,volume 1317, pp 267–281"
+            "K.S. Praveenkumar & Gunasundari R. 2025, Optimizing Type II Diabetes Prediction Through Hybrid Big Data Analytics and H-SMOTE Tree Methodology, International Journal of Computational and Experimental Science and Engineering (IJCESEN), Vol. 11-No.1.",
+            "R. Chennappan, A. Vinitha, S. Vinitha, R. Gunasundari, Automated Disaster Monitoring Through Social Media Posts Using Whale Optimization and ANN, Innovations in Optimization and Machine Learning, Pages: 24.",
+            "R. Gunasundari, D. Sakthive, July 2025, Analysis and Prediction of Water Access and Hygiene on Resource Data Using Machine Learning, Fourth International Conference on Computing and Communication Networks, LNNS, volume 1317, pp 267–281."
           ]
         },
         {
           "faculty_name": "Dr. G. Devika",
           "content": [
-            "Real-Time Quality Assurance of Fruits and Vegetables using Hybrid Distance based MKELM Devika G.2023,",
-            "Prediction Of Fake Instagram Profiles Using Machine Learning (10-3) Journal of Emerging Technologies and Innovative Research",
-            "Devika, ,” Review on m-Health Care Monitoring System A International Conference on Emerging Vistas of Soft Computing and Advanced Communication Technology, 978-93-91077- 47-1 SKRGC Publication",
-            "G.Devika, “ Burrows Wheeler Transform For Satellite Image Compression Using Whale Optimization Algorithm”Advances and Applications in Mathematical Sciences Volume 20, Issue 11, September 2021, Pages 2627-2634© 2021 Mili Publications",
-            "G.Devika, Performance Analysis Of Automated Diagnosis Of Lung Parenchyma Using A Novel Approach (CFSFCM)”Advances and Applications in Mathematical Sciences Volume 20, Issue 11, September 2021, Pages 2599-2605© 2021 Mili Publications",
-            "G. Devika “Efficiency of Self Organizing Map in High Dimensional Data” IJRAR June 2020, Volume 6, Issue 2 www.ijrar.org (E-ISSN 2348-1269, P- ISSN 2349-5138)",
-            "G. Devika, “Expert System in Determining Baby Disease using Web Mobile-based Weighted Product Method”, International Journal of Recent Technology and Engineering (IJRTE) ISSN: 2277-3878, Volume-8, Issue-1, May 2019",
-            "G. Devika, “Decision Support System for Determining Lecturer Scholarships for Doctoral Study Using CBR (Case-Based Reasoning) Method”, International Journal of Recent Technology and Engineering (IJRTE) ISSN: 2277-3878, Volume-8, Issue-1, May 2019",
-            "Devika, G & Parthasarathy, S 2018 “Optimized Transformation Model for Contrast Enhancement of Satellite Images Using Modified Whale Optimization” International Journal of Image and Data fusion. https://doi.org/10.1080/19479832.2018.1538060",
-            "Devika, G & Parthasarathy, S 2018, ‘Fuzzy statistics-based affinity propagation technique for lustering in satellite cloud image’, European Journal of Remote Sensing (Annexure I) Print ISSN: 2279-7254. DOI: 10.1080/22797254.2018.1482731",
-            "G.Devika, A.Kaveena Rebecca ,”Performance Inspection of Apache Spark and Map reduce Analyzing Through KMeans”, Journal of Advance Research in Dynamical & Control Systems, Vol. 10, 02-Special Issue, 2018",
-            "G. Devika, K. Shankar & M.Ilayaraja, ” Optimal Radial Basis Neural Network (ORB-NN) For Effective Classification of Clouds in Satellite Images with Features ‘ , International Journal of Pure and Applied Mathematics Vol. 116 No. 10 2017, p p.309-329. ISSN: 1311-8080 (printed version); ISSN: 1314-3395 (on-line version) url: http://www.ijpam.eu",
-            "G. Devika, & M. Ilayaraja, “Secure and Efficient Multi-Secret Image Sharing Scheme based on Boolean Operations and Elliptic Curve Cryptography’, International Journal of Pure and Applied Mathematics Vol. 116 No. 10 2017, pp.293-300. ISSN: 1311-8080 (printed version); ISSN: 1314- 3395 (on-line version) url: http://www.ijpam.eu",
-            "G. Devika,” A Modified Symmetric Key Cryptography Method for Secure Data Transmission Network (ORB-NN) For Effective Classification of Clouds in Satellite Images with Features’ , International Journal of Pure and Applied Mathematics Vol. 116 No. 10 2017, pp.301-308 ISSN: 1311-8080 (printed version); ISSN: 1314-3395 (on-line version) url: http://www.ijpam.eu",
-            "Devika. G & Parthasarathy, S 2016, ‘Modified approach of support vector machine for classification of AVHRR image data’, Asian Journal of Information Technology (Annexure I). Print ISSN: 1682 -3915, E- ISSN: 1993-5994. vol. 15, no. 2, pp. 199-210.",
-            "Devika, G & Parthasarathy, S 2015, ‘Fuzzy topology based satellite cloud image classification using support vector machine’, Australian Journal of Basic and Applied Sciences (Annexure II) (Version 2014.2), ISSN: 1991-8178. vol. 9, no. 2, pp. 292-303.",
-            "Devika, G & Parthasarathy, S 2015, ‘Domain adaptation based active learning approach for classification of satellite images’, International Journal of Emerging Technology in Computer Science & Electronics, ISSN: 0976-1353. vol. 12, no. 2, pp. 42-47.",
-            "Devika, G & Parthasarathy, S 2014, ‘Improved kernel support vector machine with fast training (IKSVMFT) integrated fuzzy topology technique for cloud image classification’, International Journal of Applied Engineering Research (Annexure II) (Version 2014.2), ISSN: 0973-4562. vol. 9, no. 26 pp. 8811-8814."
+            "Real-Time Quality Assurance of Fruits and Vegetables using Hybrid Distance based MKELM Devika G. 2023.",
+            "Prediction Of Fake Instagram Profiles Using Machine Learning, Journal of Emerging Technologies and Innovative Research.",
+            "Devika, Review on m-Health Care Monitoring System, International Conference on Emerging Vistas of Soft Computing and Advanced Communication Technology.",
+            "G. Devika, Burrows Wheeler Transform For Satellite Image Compression Using Whale Optimization Algorithm, Advances and Applications in Mathematical Sciences, Volume 20, Issue 11, September 2021, Pages 2627-2634.",
+            "G. Devika, Performance Analysis Of Automated Diagnosis Of Lung Parenchyma Using A Novel Approach (CFSFCM), Advances and Applications in Mathematical Sciences, Volume 20, Issue 11, September 2021, Pages 2599-2605.",
+            "G. Devika, Efficiency of Self Organizing Map in High Dimensional Data, IJRAR June 2020, Volume 6, Issue 2.",
+            "G. Devika, Expert System in Determining Baby Disease using Web Mobile-based Weighted Product Method, IJRTE, Volume-8, Issue-1, May 2019.",
+            "G. Devika, Decision Support System for Determining Lecturer Scholarships for Doctoral Study Using CBR, IJRTE, Volume-8, Issue-1, May 2019.",
+            "Devika, G & Parthasarathy, S 2018, Optimized Transformation Model for Contrast Enhancement of Satellite Images Using Modified Whale Optimization.",
+            "Devika, G & Parthasarathy, S 2018, Fuzzy statistics-based affinity propagation technique for clustering in satellite cloud image.",
+            "G. Devika, A. Kaveena Rebecca, Performance Inspection of Apache Spark and Map Reduce Analyzing Through KMeans, 2018.",
+            "G. Devika, K. Shankar & M. Ilayaraja, Optimal Radial Basis Neural Network (ORB-NN) For Effective Classification of Clouds in Satellite Images, 2017.",
+            "G. Devika & M. Ilayaraja, Secure and Efficient Multi-Secret Image Sharing Scheme, 2017.",
+            "G. Devika, A Modified Symmetric Key Cryptography Method for Secure Data Transmission Network, 2017.",
+            "Devika, G & Parthasarathy, S 2016, Modified approach of support vector machine for classification of AVHRR image data.",
+            "Devika, G & Parthasarathy, S 2015, Fuzzy topology based satellite cloud image classification using support vector machine.",
+            "Devika, G & Parthasarathy, S 2015, Domain adaptation based active learning approach for classification of satellite images.",
+            "Devika, G & Parthasarathy, S 2014, Improved kernel support vector machine with fast training integrated fuzzy topology technique."
           ]
         },
         {
           "faculty_name": "Dr. S. Hemalatha",
           "content": [
-            "Seenia Joseph, S. Hemalatha 2025, Aspect-based Sentiment Analysis on Product Reviews, Journal of Wireless Mobile Networks, Volume 16 – Issue, 2, 579-590.",
-            "Suhaila M. P., Hemalatha S.,The International Journal of Informatics and Communication Technology (IJ-ICT),,Automated Rice Leaf Disease Detection Using Artificial Intelligence Deep Learning, ISSN 2252-8776, e-ISSN 2722-2616.",
-            "Sandhya Chandrabhanu,Shanmugam Hemalatha, 2024,CGAN Facilitated Data Augmentation of Voice and Speech Parameters for Detecting Parkinson’s Disease in the Prodromal Phase, Brain Broad Research In Artificial Intelligence And Neuroscience,15(3):208.",
-            "DIVYA P; Hemalatha S,Leveraging 2025, Deep Learning for Depression Diagnosis in Women: A Hybrid CNNGRU-MLP Fusion Model, International Journal of Intelligent Engineering and Systems, Vol.18, No.4, Pg:603-621.",
-            "Seenia Joseph; S. Hemalatha; D. Tamilvannan,2024,Image based Bird Species Identification using CNN 2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS), ISBN:979-8-3503-6841-3."
+            "Seenia Joseph, S. Hemalatha 2025, Aspect-based Sentiment Analysis on Product Reviews, Journal of Wireless Mobile Networks, Volume 16 – Issue 2, 579-590.",
+            "Suhaila M. P., Hemalatha S., Automated Rice Leaf Disease Detection Using Artificial Intelligence Deep Learning, IJ-ICT.",
+            "Sandhya Chandrabhanu, Shanmugam Hemalatha, 2024, CGAN Facilitated Data Augmentation of Voice and Speech Parameters for Detecting Parkinson’s Disease.",
+            "Divya P; Hemalatha S, 2025, Deep Learning for Depression Diagnosis in Women: A Hybrid CNNGRU-MLP Fusion Model.",
+            "Seenia Joseph; S. Hemalatha; D. Tamilvannan, 2024, Image based Bird Species Identification using CNN."
           ]
         },
         {
           "faculty_name": "Mr. C. Balakumar",
           "content": [
-            "C. Balakumar,G. Surya,2025,Trust and Reinforcement Learning-Based Security Model (TRLS) for Mitigating Black Hole Attacks in Vehicular Ad Hoc Networks, (pp.297-310).",
-            "C. Balakumar ,B. Akashpriyan ,2025,A Secure Data Dissemination in VANET Using Trust and Random Forest Algorithm, volume 1317&283–296.",
-            "C. Balakumar & U. Priyatharshini ,2025SDN-Enabled Secure Data Communication in 5G VANETS Using ECC Algorithm volume 1317&283–296.",
-            "C. Balakumar, M. Kalaimani, S. Nagaraj, 2025,Protocol models in emergency data transmission services: A survey, Applications of Mathematics in Science and Technology, Edition1st ,Pages5.",
-            "C. Balakumar, N. Arrthy, G. Sujatha,2025,IMBP-EDT: Intelligent multi HOP broadcast protocol for emergency data transmission services, BookApplications of Mathematics in Science and Technology,Edition1st First Published2025,Pages5."
+            "C. Balakumar, G. Surya, 2025, Trust and Reinforcement Learning-Based Security Model for Mitigating Black Hole Attacks in VANETs.",
+            "C. Balakumar, B. Akashpriyan, 2025, Secure Data Dissemination in VANET Using Trust and Random Forest Algorithm.",
+            "C. Balakumar & U. Priyatharshini, 2025, SDN-Enabled Secure Data Communication in 5G VANETS Using ECC Algorithm.",
+            "C. Balakumar, M. Kalaimani, S. Nagaraj, 2025, Protocol models in emergency data transmission services: A survey.",
+            "C. Balakumar, N. Arrthy, G. Sujatha, 2025, IMBP-EDT: Intelligent multi HOP broadcast protocol for emergency data transmission services."
           ]
         },
         {
           "faculty_name": "Mr. S. Prabhu",
           "content": [
-            "Chandru S; Prabhu S,2025, Tomato Plant Disease Recognition Using Efficient Det, ISBN:979-8-3315-1485-3.",
-            "S. Vignesh; S. Prabhu; R. Sampathkumar; M. Thillai Rani; J. Rejina Parvin; G. Uma Maheswari,2024,An Intelligent Method for Detecting Jute Pests Using Deep Convolutional Neural Networks, International Conference on IoT Based Control Networks and Intelligent Systems ISBN:979-8-3315-1809-7.",
-            "K Rajchandar; M. Ramesh; Anuj Tyagi; S Prabhu; Doddavarapu Sreenu Babu; A. Roniboss Edge Computing in Network-based Systems: Enhancing Latency-Sensitive Applications th International Conference on Contemporary Computing and Informatics (IC3I),ISBN:979-8-3503-5006-7."
+            "Chandru S; Prabhu S, 2025, Tomato Plant Disease Recognition Using Efficient Det.",
+            "S. Vignesh; S. Prabhu; et al., 2024, Intelligent Method for Detecting Jute Pests Using Deep CNN.",
+            "K. Rajchandar; M. Ramesh; Anuj Tyagi; S. Prabhu; et al., Edge Computing in Network-based Systems."
           ]
         },
         {
           "faculty_name": "Ms. N. Sneha",
           "content": [
-            "S. Swamynathan; N. Sneha; S. P. Ramesh; R. Niranjana; D. David Neels Ponkumar; R. Saravanakumar ,2024,A Machine Learning Approach for Predicting Air Quality Index in Smart Cities, ISBN:979-8-3315-1809-7.",
-            "Karthikadevi M; Sneha N,2025, Early Chronic Kidney Disease Detection Using Machine Learning Techniques, ISBN:979-8-3315-0574-5."
+            "S. Swamynathan; N. Sneha; et al., 2024, Machine Learning Approach for Predicting Air Quality Index in Smart Cities.",
+            "Karthikadevi M; Sneha N, 2025, Early Chronic Kidney Disease Detection Using Machine Learning Techniques."
           ]
         },
         {
           "faculty_name": "Ms. P. Shalini",
           "content": [
-            "R. Karthick; P. Shalini; D. David Neels Ponkumar,2025,Deep Learning-Based Image Annotation Methods for Fruit Calorie Measurement and Classification, ISBN:979-8-3315-0172-3."
+            "R. Karthick; P. Shalini; D. David Neels Ponkumar, 2025, Deep Learning-Based Image Annotation Methods for Fruit Calorie Measurement."
           ]
         },
         {
           "faculty_name": "Mr. S. Sasikumar",
           "content": [
-            "S. Sasikumar, G. Ravishankar ,P. Poongothai, and Suresh Palarimath , 2025,sentiment Analysis of Guardian Metaverse Articles With Leximancer Tool Using HSVMPSo Technique, Innovations in Optimization and Machine Learning,,Pages: 28."
+            "S. Sasikumar, G. Ravishankar, P. Poongothai, Suresh Palarimath, 2025, Sentiment Analysis of Guardian Metaverse Articles."
           ]
         },
         {
           "faculty_name": "Mr. G. Ravishankar",
           "content": [
-            "M. Ram Prasath; G. Ravishankar; K. Rajesh Kumar; M. Preethi Ram; M. Stella Inba Mary; S. Jeya Lakshmi2025,Clustering Techniques for Machine Learning with Electronic Healthcare Data, International Conference on Computing Methodologies and Communication (ICCMC), ISBN:979-8-3315-1211-8."
+            "M. Ram Prasath; G. Ravishankar; et al., 2025, Clustering Techniques for Machine Learning with Electronic Healthcare Data."
           ]
         }
       ]
@@ -1200,14 +1178,19 @@
           "title": "Dr.G. Devika acted an Examiner for Ph.D. Viva Voce on 12th August 2025 at Providence College, Kunnoor.",
           "images": [
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-4-1.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-1-1.png",
               "alt": "event-1",
-              "title": ""
+              "title": "Mr. G. Arun Kumar, Head and SAP Consultant, Mini University, addressing the participants in the Skill Development Program on “Advanced Business Application Programming on HANA.”"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-5-1.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-2-1.png",
               "alt": "event-2",
-              "title": ""
+              "title": "An engaged audience of students attentively absorbing the insights shared by the guest speaker."
+            },
+            {
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/event-3-1.jpg",
+              "alt": "event-3",
+              "title": "BITBLAZE Association Inauguration"
             }
           ]
         },
@@ -1274,135 +1257,126 @@
         }
       ],
       "items": [
-    {
-      "title": "Events",
-      "multiContent": [
         {
-          "contentList": [
-            "Extension Event for Community Engagement Programme on Rural Development Programs on 18.09.2026, under the auspices of the National Service Scheme (NSS) and the Department of Computer Applications at Arisipalayam Village along with 60 students Volunteers from II BCA B and 2 faculty members to participate in this Program.",
-            "Extension Event for Community Engagement Programme on Social Media Usage and Safety on 17.09.2026, under the auspices of the National Service Scheme (NSS) and the Department of Computer Applications at Nachipalayam Village along with 59 students Volunteers from II BCA C and 2 faculty members to participate in this Program.",
-            "Extension Programme on Awareness on Central/State Government Scheme at Malumichampatti on 16.09.2026 along with 61 students Volunteers from II BCA A and and 2 faculty members to participate in this Program.",
-            "IBM Skills Build Training Program for final-year students of the Computer Science stream from 24.08.2026 to 29.08.2026 along with 60 final year students to participate in the 30-hour training Programme.",
-            "Commence Club Inauguration on “Tech Dynamos” for all the Computer Science Streams on 17.07.2026.",
-            "Commence Association Inauguration on “Bitblaze” for the Department of Computer Applications on 16.07.2026.",
-            "State Level Symposium Infosium 2026 on 20.02.2026",
-            "Hands-on-Training Programme on “Hands-on Network Security with Wireshark” on 12.02.2026.",
-            "One Day First National Conference on 29.01.2026",
-            "The Department of Computer Applications, Karpagam Academy of Higher Education, Coimbatore, organized a five-day Faculty Development Programme (FDP) on “Dynamic Artificial Intelligence & Hybrid Cloud” from 25th November 2025 to 29th November 2025. The objective of the programme was to enhance the academic, research, and pedagogical skills of faculty members and to equip them with the latest developments in teaching–learning methodologies.",
-            "Conducted a Skill Development Programme titled “ABAP (Advanced Business Application Programming) on HANA (High Performance Analytic Appliance)” on 26th August 2025. Mr. G. Arunkumar, Head & Consultant at Mini University, Coimbatore, was the resource person.",
-            "The Department of Computer Applications Association BITBLAZE was inaugurated on 20th August 2025. Mr. Nisar Mohamed, Software Engineer, CISCO, Bangalore, was the resource person for the occasion.",
-            "Field visit to Origin CADD Infotech, Peelamedu for KAHE BCA students on 6th August 2025.",
-            "Organized a field visit to Southern Railway, Signal and Telecommunication Workshop for BCA students on 8th August 2025.",
-            "PG Induction Programme was conducted on 6th August 2025. The inauguration was graced by the esteemed presence of the Chief Guest Mr. Surya Chinnaraj, Chief Technology Officer, Web Bytes Infotech Pvt. Ltd., Jodhpur, Rajasthan, who shared insightful thoughts on the future of technology and research, emphasizing innovation and interdisciplinary learning.",
-            "World Wide Web (WWW) Day was celebrated on 1st August 2025. The programme aimed to engage students in activities highlighting the significance of the internet and focused on educating participants about the history, impact, and evolution of the World Wide Web.",
-            "Hands-on training on “Simplified and Secure Connectivity with eSIM and IoT” was conducted on 29th July 2025. Mrs. Hemalatha, Embedded Developer, Mayugam Info Tech, Coimbatore, served as the resource person.",
-            "Organized a memorable Alumni Meet on 26th July 2025 for MCA (2023–2025 batch), bringing together former students. The meet featured inspiring talks from alumni sharing their professional achievements, challenges, and personal and academic experiences.",
-            "Organized an Alumni Talk with two resource persons on 8th July 2025. Mr. U. Eswaramoorthi delivered an insightful session on career planning with a focus on the banking sector, followed by Mr. R. Kabilan, who shared experiences from the IT industry.",
-            "Organized a guest lecture titled “Blockchain Technology: Real-World Use Cases” on 26th June 2025. Dr. L. Thara, Associate Professor, PSG College of Arts and Science, Coimbatore, was the resource person.",
-            "National Conference on “Emerging Technologies: Robotics and IoT” (NCET 2020) was conducted on 28th February 2020. Mr. Sarathkumar Karunakaran, Software Developer, Cognis GmbH, Bonn, Germany, was the resource person.",
-            "State-Level Technical Symposium “Infosium 2020” was organized on 12th February 2020."
+          "title": "Events",
+          "multiContent": [
+            {
+              "contentList": [
+                "State Level Symposium Infosium 2026 on 20.02.2026",
+                "Hands-on-Training Programme on “Hands-on Network Security with Wireshark” on 12.02.2026.",
+                "State Level Symposium Infosium 2026 on 20.02.2026",
+                "The Department of Computer Applications, Karpagam Academy of Higher Education, Coimbatore, organized a five-day Faculty Development Programme (FDP) on “Dynamic Artificial Intelligence & Hybrid Cloud” from 25th November 2025 to 29th November 2025.",
+                "The objective of the programme was to enhance the academic, research, and pedagogical skills of faculty members and to equip them with the latest developments in teaching–learning methodologies.",
+                "Conducted a Skill Development Programme titled",
+                "“ABAP (Advanced Business Application Programming) on HANA (High Performance Analytic Appliance)” on 26th August 2025.",
+                "Mr. G. Arunkumar, Head & Consultant at Mini University, Coimbatore, was the resource person.",
+                "The Department of Computer Applications Association BITBLAZE was inaugurated on 20th August 2025.",
+                "Mr. Nisar Mohamed, Software Engineer, CISCO, Bangalore, was the resource person for the occasion.",
+                "Field visit to Origin CADD Infotech, Peelamedu for KAHE BCA students on 6th August 2025.",
+                "Organized a field visit to Southern Railway, Signal and Telecommunication Workshop for BCA students on 8th August 2025.",
+                "PG Induction Programme was conducted on 6th August 2025.",
+                "The inauguration was graced by the esteemed presence of the Chief Guest",
+                "Mr. Surya Chinnaraj, Chief Technology Officer, Web Bytes Infotech Pvt. Ltd., Jodhpur, Rajasthan,",
+                "who shared insightful thoughts on the future of technology and research, emphasizing innovation and interdisciplinary learning.",
+                "World Wide Web (WWW) Day was celebrated on 1st August 2025.",
+                "The programme aimed to engage students in activities highlighting the significance of the internet and focused on educating participants about the history, impact, and evolution of the World Wide Web.",
+                "Hands-on training on “Simplified and Secure Connectivity with eSIM and IoT” was conducted on 29th July 2025.",
+                "Mrs. Hemalatha, Embedded Developer, Mayugam Info Tech, Coimbatore, served as the resource person.",
+                "Organized a memorable Alumni Meet on 26th July 2025 for MCA (2023–2025 batch), bringing together former students.",
+                "The meet featured inspiring talks from alumni sharing their professional achievements, challenges, and personal and academic experiences.",
+                "Organized an Alumni Talk with two resource persons on 8th July 2025.",
+                "Mr. U. Eswaramoorthi delivered an insightful session on career planning with a focus on the banking sector, followed by Mr. R. Kabilan, who shared experiences from the IT industry.",
+                "Organized a guest lecture titled “Blockchain Technology: Real-World Use Cases” on 26th June 2025.",
+                "Dr. L. Thara, Associate Professor, PSG College of Arts and Science, Coimbatore, was the resource person.",
+                "National Conference on “Emerging Technologies: Robotics and IoT” (NCET 2020) was conducted on 28th February 2020.",
+                "Mr. Sarathkumar Karunakaran, Software Developer, Cognis GmbH, Bonn, Germany, was the resource person.",
+                "State-Level Technical Symposium “Infosium 2020” was organized on 12th February 2020."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Conference",
+          "multiContent": [
+            {
+              "contentList": [
+                "National conference on “Emerging  Technologies: Robotics and IOT” (NCET ‘2020) conducted on February 28, 2020. Mr.Sarathkumar Karunakaran, Software Developer, Cognis gmbh, Bonn, Germany, was the resource person.",
+                "National conference on “Recent Trends and Advances in the Field of Information Technology” conducted on September 27, 2019. Dr.M.Sundaresan, Professor, Department of  IT, Bharathiar University, Coimbatore was the resource person.",
+                "National Conference on “Emerging Trends in Computing and Communication” (NCCC 17)  was conducted on February 17, 2017. Dr.M.Hanumanthappa Professor & Chairman, Department of Computer Science & Applications, Bangalore University, Bangalore was the resource person.",
+                "Karpagam Academy of Higher Education sponsored the 4th National Conference on “Recent Trends and Advances in Information Technology” on September 23, 2016.  Dr. Devi, Bharathiar University Coimbatore was the resource person. More than  250 participated in the grand event. ."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Seminars",
+          "multiContent": [
+            {
+              "contentList": [
+                "National Seminar on “Script Language – JOOMLA” on January 27, 2017. Mr. Sunil Jose, Director, Amulya Info Tech, Coimbatore was the resource person.",
+                "National Seminar on “Tools And Techniques To Do A Research & To Improve Scholarly Writing Skills” was conducted on July 30, 2016. Dr.B.Ramdoss, Former Head & Professor, Dept. of Computer Applications, National Institute of Technology, Tiruchirappalli was the resource person."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Workshops",
+          "multiContent": [
+            {
+              "contentList": [
+                "Two days workshop on “Developing Android Apps” by Entrepreneurship Cell of IIT Roorkee from 05.03.2018 to 06.03.2018.",
+                "Two days state level workshop on “Computer Training for Mobile Applications and Tools” for School Headmasters and Teachers from May 29, 2017 to May 30, 2017.",
+                "State level workshop on “Internet of Things (IoT)” Programme for School Headmasters and Teachers on April 15, 2017.",
+                "National Workshop on “Cyber Security” was conducted on March 03, 2017. Mr. C. Balan, Joint director, CDAC, Thiruvananthapuram,was the resource person.",
+                "One Day National Level Workshop on “Software Testing Tool- Selenium” on 07.01.2017. Mr. A. Prakash, Software Tester, Accent Techno Soft, Coimbatore was the resource person.",
+                "Mr. Gowtham Shanmugam, Technical Head, Accent Techno Soft, Coimbatore, conducted an One day Hands on Training on September 02, 2016, Mobile Application Development using Android.",
+                "Mr. Mohammed Sarwar Sharif, IIT Kharagpur conducted  the  workshop on “Network Security Championship”  from 11-3-2016 to 12-3-2016.",
+                "Dr.R.Jayasudha. Assistant Professor, Sri Krishna College of Engineering and Technology, Coimbatore conducted one day Hands on Training on JQuery, Json,AJAX on 28-1-2016.",
+                "Mr.M.Easwaran, Software Engineer, Poras Technologies India Pvt ltd, Coimbatore, conducted a Workshop on “Android in Mobile Application” on February 21, 2015 for 150 students of Department of Computer Science."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Technical Symposium",
+          "multiContent": [
+            {
+              "contentList": [
+                "State Level Technical Symposium “Infosium 2020”organised on February 12, 2020.",
+                "National Level Technical Symposium “Infosium 2K18”organised on February 09, 2018.",
+                "State Level Technical Symposium “Infosium 2017” organised  on February 28, 2017.",
+                "Conducted state level technical Symposium “Infosium 2K16” on March 02, 2016, Jointly organized by Department of Computer Science, Computer Applications, Information Technology ."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Guest Lectures",
+          "multiContent": [
+            {
+              "contentList": [
+                "Conducted a Guest Lecture on the topic “Introduction to Gaming” on 11th January, 2021  by Mr. M. Tamilselvam, CEO,  Yellow Tree Academy, Coimbatore.",
+                "Conducted a Guest Lecture on the topic “Text Prediction using LSTM – Deep Neural Networks and NLP domain” on December 10, 2020. Dr.K.Ramalakshmi, Assistant professor, Department of Computer Science Engineering, Karunya Institute of Technology & Sciences, Coimbatore.",
+                "Conducted a Guest Lecture on the topic “Sardar Vallabhbhai Patel Day” by Dr.Radha, Assistant Professor Information Technology Government Arts and Science College, Coimbatore on October 31, 2020.",
+                "Conducted a Guest Lecture  on the topic “International Internet Day” by Dr.P.Shanmugavadivu, Professor and Head Computer Science and Applications, Gandhigram Rural Institute – Deemed to be University, Gandhigram, Dindugal, Tamilnadu on  October 29, 2020",
+                "Conducted a Guest Lecture on the topic “Career Opportunities for IT & ITES Sector” by Vaishneevi Balaji Founder ICT Academy on January 25, 2020.",
+                "Conducted a Guest Lecture on the topic “Struts Framework” by Mr.Nathan S.M, Technical Director, Accent Techno Soft, Coimbatore on August 22, 2019.",
+                "Conducted Project Training  on Citizen Centric Mobile App for   e-Governance service. Mr, V.Karthi, Senior Software Developer, NIC, Chennai, was the resource person on July 29, 2017.",
+                "Conducted a Guest Lecture on the topic Advanced Java, Servlets and JavaBeans. Mr.Senthil, Senior Trainer, Sri Krishna I-Tech, Coimbatore was the resource person on July 13, 2017.",
+                "Conducted a Guest Lecture on the topic Advanced Trends in DOT NET Technologies Mr.K.Jeeva, Senior Software Engineer, ASCENTZ Technologies, Coimbatore was the resource person on June 30, 2017.",
+                "One day Seminar on “Script Language – JOOMLA” on January 27, 2017. Mr.Sunil Jose, Director, Amulya Infotech India Pvt.Ltd, Coimbatore was the resource person.",
+                "Conducted a Guest Lecture on  Real Time Applications of Operations Research on January 06, 2017. Dr.T.Amudha, Assistant Professor, Department of Computer Science, Bharathiar University, Coimbatore was the resource person.",
+                "Conducted a Guest Lecture on “Big Data” on March 10, 2016. Mr.Ravi Venkatraman, Senior Consultant & Head of Deliver Excellence, HP Software University, Coimbatore acted as resource person.",
+                "Guest Lecture on E- Learning on September 27, 2016 by Mrs. V.Rachel, Assistant Professor,  Department of Computer Science,  Avinashilingam University for Women,  Coimbatore was the resource person.",
+                "Conducted a Guest Lecture on “Internet of Things” on August 23, 2016. Mr.P.S.Felix, Senior Project Manager of CG-VAK Software & Exports Ltd.,Coimbatore was the resource person.",
+                "Conducted a Guest Lecture on “Big Data on September 23, 2016. Ms.B.Ashwini, Project Leader, Accent TechnoSoft, Coimbatore was the resource person.",
+                "Conducted a Guest Lecture on Problem solving Techniques for Programming Languages on February 06, 2015. Ms.Shanthini, Associate Professor, Department of Computer Applications, Sri Ramakrishna Institute of Technology, Coimbatore was the resource person.",
+                "Conducted guest Lecture in  Internet of Things on December 15, 2015. Dr. R. Lawrance, Director, Department of MCA, Ayya Nadar Janaki Ammal College, Sivakasi  acted as resource person."
+              ]
+            }
           ]
         }
       ]
-    },
-    {
-      "title": "Conference",
-      "multiContent": [
-        {
-          "contentList": [
-            "National conference on “Emerging Technologies: Robotics and IOT” (NCET ‘2020) conducted on February 28, 2020. Mr.Sarathkumar Karunakaran, Software Developer, Cognis gmbh, Bonn, Germany, was the resource person.",
-            "National conference on “Recent Trends and Advances in the Field of Information Technology” conducted on September 27, 2019. Dr.M.Sundaresan, Professor, Department of IT, Bharathiar University, Coimbatore was the resource person.",
-            "National Conference on “Emerging Trends in Computing and Communication” (NCCC 17) was conducted on February 17, 2017. Dr.M.Hanumanthappa Professor & Chairman, Department of Computer Science & Applications, Bangalore University, Bangalore was the resource person.",
-            "Karpagam Academy of Higher Education sponsored the 4 th National Conference on “Recent Trends and Advances in Information Technology” on September 23, 2016. Dr. Devi, Bharathiar University Coimbatore was the resource person. More than 250 participated in the grand event. ."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Seminars",
-      "multiContent": [
-        {
-          "contentList": [
-            "Alumni Talk on “IT Technologies for Shaping the Future” on 01.09.2026 by our Alumni (2020 – 2023 batch) Mr.G.M.Kishor, Senior Salesforce Developer, Nubis IT Services, Coimbatore.",
-            "Seminar on “Career Navigation Through Innovative Project Based Learning” for the students of III BCA on 12.08.2026.",
-            "Seminar on “Angel Investment” on 01.07.2026 for III BCA students.",
-            "National Seminar on “Script Language – JOOMLA” on January 27, 2017. Mr. Sunil Jose, Director, Amulya Info Tech, Coimbatore was the resource person.",
-            "National Seminar on “Tools And Techniques To Do A Research & To Improve Scholarly Writing Skills” was conducted on July 30, 2016. Dr.B.Ramdoss, Former Head & Professor, Dept. of Computer Applications, National Institute of Technology, Tiruchirappalli was the resource person."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Workshops",
-      "multiContent": [
-        {
-          "contentList": [
-            "Two days workshop on “Developing Android Apps” by Entrepreneurship Cell of IIT Roorkee from 05.03.2018 to 06.03.2018.",
-            "Two days state level workshop on “Computer Training for Mobile Applications and Tools” for School Headmasters and Teachers from May 29, 2017 to May 30, 2017.",
-            "State level workshop on “Internet of Things (IoT)” Programme for School Headmasters and Teachers on April 15, 2017.",
-            "National Workshop on “Cyber Security” was conducted on March 03, 2017. Mr. C. Balan, Joint director, CDAC, Thiruvananthapuram,was the resource person.",
-            "One Day National Level Workshop on “Software Testing Tool- Selenium” on 07.01.2017. Mr. A. Prakash, Software Tester, Accent Techno Soft, Coimbatore was the resource person.",
-            "Mr. Gowtham Shanmugam, Technical Head, Accent Techno Soft, Coimbatore, conducted an One day Hands on Training on September 02, 2016, Mobile Application Development using Android.",
-            "Mr. Mohammed Sarwar Sharif, IIT Kharagpur conducted the workshop on “Network Security Championship” from 11-3-2016 to 12-3-2016.",
-            "Dr.R.Jayasudha. Assistant Professor, Sri Krishna College of Engineering and Technology, Coimbatore conducted one day Hands on Training on JQuery, Json,AJAX on 28-1-2016.",
-            "Mr.M.Easwaran, Software Engineer, Poras Technologies India Pvt ltd, Coimbatore, conducted a Workshop on “Android in Mobile Application” on February 21, 2015 for 150 students of Department of Computer Science."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Technical Symposium",
-      "multiContent": [
-        {
-          "contentList": [
-            "State Level Technical Symposium “Infosium 2020”organised on February 12, 2020.",
-            "National Level Technical Symposium “Infosium 2K18”organised on February 09, 2018.",
-            "State Level Technical Symposium “Infosium 2017” organised on February 28, 2017.",
-            "Conducted state level technical Symposium “Infosium 2K16” on March 02, 2016, Jointly organized by Department of Computer Science, Computer Applications, Information Technology ."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Guest Lectures",
-      "multiContent": [
-        {
-          "contentList": [
-            "Guest Lecture on “Innovations in Mobile Application Development” for the III BCA students on 17.06.2026.",
-            "Guest Lecture on “Artificial Intelligence in Education is Empowerment or Erosion of Learning” for the I UG students on 03.03.2026.",
-            "Conducted a Guest Lecture on the topic “Introduction to Gaming” on 11 th January, 2021 by Mr. M. Tamilselvam, CEO, Yellow Tree Academy, Coimbatore.",
-            "Conducted a Guest Lecture on the topic “Text Prediction using LSTM – Deep Neural Networks and NLP domain” on December 10, 2020. Dr.K.Ramalakshmi, Assistant professor, Department of Computer Science Engineering, Karunya Institute of Technology & Sciences, Coimbatore.",
-            "Conducted a Guest Lecture on the topic “Sardar Vallabhbhai Patel Day” by Dr.Radha, Assistant Professor Information Technology Government Arts and Science College, Coimbatore on October 31, 2020.",
-            "Conducted a Guest Lecture on the topic “International Internet Day” by Dr.P.Shanmugavadivu, Professor and Head Computer Science and Applications, Gandhigram Rural Institute – Deemed to be University, Gandhigram, Dindugal, Tamilnadu on October 29, 2020",
-            "Conducted a Guest Lecture on the topic “Career Opportunities for IT & ITES Sector” by Vaishneevi Balaji Founder ICT Academy on January 25, 2020.",
-            "Conducted a Guest Lecture on the topic “Struts Framework” by Mr.Nathan S.M, Technical Director, Accent Techno Soft, Coimbatore on August 22, 2019.",
-            "Conducted Project Training on Citizen Centric Mobile App for e-Governance service. Mr, V.Karthi, Senior Software Developer, NIC, Chennai, was the resource person on July 29, 2017.",
-            "Conducted a Guest Lecture on the topic Advanced Java, Servlets and JavaBeans. Mr.Senthil, Senior Trainer, Sri Krishna I-Tech, Coimbatore was the resource person on July 13, 2017.",
-            "Conducted a Guest Lecture on the topic Advanced Trends in DOT NET Technologies Mr.K.Jeeva, Senior Software Engineer, ASCENTZ Technologies, Coimbatore was the resource person on June 30, 2017.",
-            "One day Seminar on “Script Language – JOOMLA” on January 27, 2017. Mr.Sunil Jose, Director, Amulya Infotech India Pvt.Ltd, Coimbatore was the resource person.",
-            "Conducted a Guest Lecture on Real Time Applications of Operations Research on January 06, 2017. Dr.T.Amudha, Assistant Professor, Department of Computer Science, Bharathiar University, Coimbatore was the resource person.",
-            "Conducted a Guest Lecture on “Big Data” on March 10, 2016. Mr.Ravi Venkatraman, Senior Consultant & Head of Deliver Excellence, HP Software University, Coimbatore acted as resource person.",
-            "Guest Lecture on E- Learning on September 27, 2016 by Mrs. V.Rachel, Assistant Professor, Department of Computer Science, Avinashilingam University for Women, Coimbatore was the resource person.",
-            "Conducted a Guest Lecture on “Internet of Things” on August 23, 2016. Mr.P.S.Felix, Senior Project Manager of CG-VAK Software & Exports Ltd.,Coimbatore was the resource person.",
-            "Conducted a Guest Lecture on “Big Data on September 23, 2016. Ms.B.Ashwini, Project Leader, Accent TechnoSoft, Coimbatore was the resource person.",
-            "Conducted a Guest Lecture on Problem solving Techniques for Programming Languages on February 06, 2015. Ms.Shanthini, Associate Professor, Department of Computer Applications, Sri Ramakrishna Institute of Technology, Coimbatore was the resource person.",
-            "Conducted guest Lecture in Internet of Things on December 15, 2015. Dr. R. Lawrance, Director, Department of MCA, Ayya Nadar Janaki Ammal College, Sivakasi acted as resource person."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Training Programs",
-      "multiContent": [
-        {
-          "contentList": [
-            "Three days Skill Training Programme on “Grand Challenge on Secure & Privacy-Preserving Web Platforms” for the students of III BCA Students from 13.10.2026 to 15.10.2026"
-          ]
-        }
-      ]
-    }
-  ]
-
     },
     {
       "tab": "contact",
@@ -1451,17 +1425,17 @@
             {
               "img": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/stud-3-250x250.png",
               "title": "",
-              "desc": "The Department of Computer Applications at Karpagam Academy of Higher Education (KAHE) doesn’t just teach programming—it nurtures creators, innovators, and future entrepreneurs. The department’s commitment to providing a collaborative and inspiring academic environment motivates students to push their limits and think beyond traditional learning. The Computer Applications program strikes a perfect balance between core computing concepts, modern technologies, and entrepreneurial thinking. With a strong emphasis on hands-on projects, industry collaboration, and innovation, the program equips students with the confidence and competence to face real-world challenges.Whether aspiring for higher education, product innovation, or launching their own ventures, students gain the essential tools, technical skills, and growth mindset needed for success."
+              "desc": "The Department of Computer Applications at Karpagam Academy of Higher Education (KAHE) doesn’t just teach programming—it nurtures creators, innovators, and future entrepreneurs. The department’s commitment to providing a collaborative and inspiring academic environment motivates students to push their limits and think beyond traditional learning. The Computer Applications program strikes a perfect balance between core computing concepts, modern technologies, and entrepreneurial thinking. With a strong emphasis on hands-on projects, industry collaboration, and innovation, the program equips students with the confidence and competence to face real-world challenges."
             },
             {
               "img": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/stud-4-250x250.png",
               "title": "",
-              "desc": "I am truly grateful for the enriching academic experience I have had at Karpagam Academy of Higher Education (KAHE). The Department of Computer Applications provided a well-structured curriculum that seamlessly blended theoretical knowledge with practical applications, greatly enhancing my technical and analytical skills. The faculty members were highly knowledgeable, supportive, and always willing to provide guidance. The placement cell also played a pivotal role by offering continuous support, which helped me secure a position that perfectly aligns with my career aspirations.Overall, my UG journey at KAHE has been a transformative experience—one that has equipped me with the confidence, skills, and mindset required to excel in the ever-evolving IT industry."
+              "desc": "I am truly grateful for the enriching academic experience I have had at Karpagam Academy of Higher Education (KAHE). The Department of Computer Applications provided a well-structured curriculum that seamlessly blended theoretical knowledge with practical applications, greatly enhancing my technical and analytical skills. The faculty members were highly knowledgeable, supportive, and always willing to provide guidance. The placement cell also played a pivotal role by offering continuous support, which helped me secure a position that perfectly aligns with my career aspirations."
             },
             {
               "img": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/stud-5-250x250.png",
               "title": "",
-              "desc": "Choosing Karpagam Academy of Higher Education (KAHE) has truly been one of the best decisions of my life. The Department of Computer Applications offers exceptional academic guidance and unwavering faculty support that continuously motivates students to excel. The vibrant and diverse campus environment has broadened my perspective and helped me grow both personally and professionally. The emphasis on hands-on learning, innovation, and career development has set me on a clear path toward achieving my goals.I am proud to be part of a community that consistently inspires creativity, growth, and excellence—a place where every day brings new opportunities to learn, innovate, and lead"
+              "desc": "Choosing Karpagam Academy of Higher Education (KAHE) has truly been one of the best decisions of my life. The Department of Computer Applications offers exceptional academic guidance and unwavering faculty support that continuously motivates students to excel. The vibrant and diverse campus environment has broadened my perspective and helped me grow both personally and professionally. The emphasis on hands-on learning, innovation, and career development has set me on a clear path toward achieving my goals."
             }
           ]
         }

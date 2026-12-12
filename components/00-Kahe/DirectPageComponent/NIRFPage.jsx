@@ -32,9 +32,6 @@ const NIRFPage = () => {
                       <SliderContent data={data?.nirf} />
                     </section>
                     <section >
-                      <SliderContent data={data?.nirf2026} />
-                    </section>
-                    <section >
                       <SliderContent data={data?.nirf2025} />
                     </section>
                      <section >

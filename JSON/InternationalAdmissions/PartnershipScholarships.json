@@ -753,7 +753,6 @@
                 "Offer of academic courses and curriculum",
                 "Exchange of students and faculty members",
                 "Exchange of journals and research materials",
-                "Materials, and the results of teaching and research",
                 "Joint research and publications",
                 "Joint conferences and cultural exchange",
                 "Study tours, summer schools, and work placements",
@@ -761,9 +760,7 @@
                 "Articulation and progression arrangements",
                 "Online teaching and webinars",
                 "Joint programs (UG/PG levels)",
-                "Offer of Academic Courses and Training for continuing education",
-                "Sponsorships and Industrial Awards",
-                "Other exchange and collaborative activities agreed upon by both"
+                "Sponsorships and Industrial Awards"
               ]
             }
           },
@@ -807,13 +804,10 @@
             "col5": {
               "list": [
                 "Student exchange for upskilling and Twinning/Dual degrees",
-                "i. Upskilling in UG and graduate programs as non-degree   seeking exchange students and",
-                "ii. Twinning, Join degree or Dual degree programs with credit transfer facilities",
                 "Faculty and student exchange for lectures and seminars",
                 "Joint academic activities (conferences, workshops)",
                 "Development of programs and learning content",
-                "Joint research in common interest areas",
-                "Cooperate and collaborate in other forms agreed by both Parties"
+                "Joint research in common interest areas"
               ]
             }
           },
@@ -902,13 +896,9 @@
               "list": [
                 "Faculty visits for teaching and research",
                 "Exchange of students for upskilling and Twinning/Dual degrees",
-                "i.  Upskilling in UG and graduate programs as non-degree seeking exchange students ",
-                "ii. Twinning, Join degree or Dual degree programs with credit transfer facilities and",
-                "iii. Student Mobility through scholarships and/or internships.",
                 "Student Mobility through scholarships/internships",
                 "Foster exchange of publications",
-                "Joint research conferences and community outreach",
-                "To promote other academic activities which enhance the aforementioned goals."
+                "Joint research conferences and community outreach"
               ]
             }
           },
@@ -967,8 +957,6 @@
               "list": [
                 "Faculty visits for teaching and research",
                 "Student exchange for upskilling and Twinning/Dual degrees",
-                "i. Upskilling in UG and graduate programs as non-degree seeking exchange students and",
-                "ii. Twinning, Joint degree or Dual degree programs with credit transfer facilities",
                 "Foster exchange of academic publications",
                 "Promote other academic activities"
               ]
@@ -1038,8 +1026,7 @@
                 "Academic programs collaborations",
                 "Joint publication and research",
                 "Exchange of academic materials",
-                "Scholarly activities (courses, seminars, conferences)",
-                "Other activities and programs as may be mutually agreed upon by the Parties."
+                "Scholarly activities (courses, seminars, conferences)"
               ]
             }
           },
@@ -1062,8 +1049,7 @@
                 "Faculty and researcher exchanges",
                 "Summer school and visiting lecturers",
                 "Joint research projects and conferences",
-                "Exchange of information and publications",
-                "Other activities mutually agreed upon by the two institutions."
+                "Exchange of information and publications"
               ]
             }
           },
@@ -1260,8 +1246,7 @@
                 "Mutual educational visits by faculty and staff",
                 "Exchange Students and visiting scholars",
                 "Hold joint international conferences",
-                "Conduct joint research projects",
-                "Engages in other activities to better enhance mutual understanding and cooperation."
+                "Conduct joint research projects"
               ]
             }
           },
@@ -1284,8 +1269,7 @@
                 "UG and graduate student exchange",
                 "Joint research projects and symposia",
                 "Academic materials and information sharing",
-                "Joint/double degree program",
-                "Other agreements on educational and academic activities."
+                "Joint/double degree program"
               ]
             }
           },
@@ -1355,8 +1339,7 @@
                 "Assistance in staff scientific qualification",
                 "Exchange of publications",
                 "Sharing teaching methods and techniques",
-                "Joint symposia and conferences",
-                "To realise in the case of possibilities and mutual interet in joint research programs and projects."
+                "Joint symposia and conferences"
               ]
             }
           },
@@ -3161,57 +3144,6 @@
                 "To foster the exchange of academic publications and Scholarly information.",
                 "To Collaborate on possible sustainable Development goals.",
                 "To promote other academic activities which enhance the aforementioned goals."
-              ]
-            }
-          }
-        ]
-      }
-    ]
-  },
-  "AustraliaList": {
-    "subTitle": "Australia",
-    "content": [
-      {
-        "head": [
-          {
-            "id": "col1",
-            "label": "Sl No"
-          },
-          {
-            "id": "col2",
-            "label": "Partner Institution"
-          },
-          {
-            "id": "col3",
-            "label": "Country Name"
-          },
-          {
-            "id": "col4",
-            "label": "Department"
-          },
-          {
-            "id": "col5",
-            "label": "Scope of Collaboration"
-          }
-        ],
-        "data": [
-          {
-            "col1": { "text": "1" },
-            "col2": { "text": "James Cook University" },
-            "col3": { "text": "Australia" },
-            "col4": {
-              "text": "SONG-Lab, Electrical Engineering and Computer science department, Daytone Beach Campus"
-            },
-            "col5": {
-              "list": [
-                "Promote study tours, field trips and cross-culture events.",
-                "Joint research activities and publications.",
-                "Establishment of student exchange agreement fostering academic and cultural enrichment.",
-                "Establishment of study abroad agreement facilitating learning opportunities allowing students from KAHE to attend courses at JCUA and JCUS.",
-                "Explore opportunities to establish articulation arrangements for KAHE students to undertake undergraduate and postgraduate studies at JCUA and JCUS via advanced standing.",
-                "Exchange of faculty members, professors, and staff for development of all parties.",
-                "Collaboration in organising seminars, webinars, symposia or conferences.",
-                "Other similar activities as determined from time to time."
               ]
             }
           }

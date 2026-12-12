@@ -33,6 +33,9 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# chatbot enquiry submissions (local)
+/data/chatbot/enquiries.json
+
 # vercel
 .vercel
 

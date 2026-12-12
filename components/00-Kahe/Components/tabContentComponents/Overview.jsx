@@ -21,14 +21,7 @@ const Overview = ({ overviewContent }) => {
   const highlightItem = overviewContent?.find(
     (item) => item.type === "highlights"
   );
-  const pcItem = overviewContent?.find(
-    (item) => item.type === "programme-coordinator"
-  );
   const hodItem = overviewContent?.find((item) => item.type === "hod");
-
-  const programCoord = overviewContent?.find(
-    (item) => item.type === "programme-coordinator"
-  );
 
   const [splitLimit, setSplitLimit] = useState(350);
   const [splitResult, setSplitResult] = useState({
@@ -132,26 +125,6 @@ const Overview = ({ overviewContent }) => {
           <CounterStyle data={highlightItem?.items} />
         </section>
       )}
-
-      {pcItem && (
-        <section className="section-wid section-bg1">
-          <ImageLink
-            data={pcItem?.items}
-            firstParaLimit={970}
-            firstParaSplit={970}
-          />
-        </section>
-      )}
-
-      {/* {programCoord && (
-        <section className="section-wid section-bg1">
-          <ImageLink
-            data={programCoord?.items}
-            firstParaLimit={9999}
-            firstParaSplit={9999}
-          />
-        </section>
-      )} */}
 
       {hodItem && (
         <section className="section-wid section-bg1">

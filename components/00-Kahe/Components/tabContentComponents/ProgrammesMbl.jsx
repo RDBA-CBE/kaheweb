@@ -281,25 +281,15 @@ const ProgrammesMbl = ({ programmeContent }) => {
 
               {openAccordion === index && (
                 <div className="curriculum-content">
-                  {item.items.map((batchObj, j) => {
-                    const hasValidLink =
-                      typeof batchObj === "object" &&
-                      batchObj !== null &&
-                      (typeof batchObj.link === "string" || typeof batchObj.link === "number");
-                    return hasValidLink ? (
-                      <p
-                        key={j}
-                        className="batch-link"
-                        onClick={() => navigateToBatch(batchObj.link)}
-                      >
-                        {batchObj.year || batchObj} →
-                      </p>
-                    ) : (
-                      <p key={j} className="batch-item">
-                        {typeof batchObj === "string" ? batchObj : batchObj?.year}
-                      </p>
-                    );
-                  })}
+                  {item.items.map((batchObj, j) => (
+                    <p
+                      key={j}
+                      className="batch-link"
+                      onClick={() => navigateToBatch(batchObj.link)}
+                    >
+                      {batchObj.year} →
+                    </p>
+                  ))}
                 </div>
               )}
             </div>

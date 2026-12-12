@@ -10,7 +10,6 @@ const Gal_Pub_Event = ({
   laboratoryContent,
   placementContent,
   researchFacilities,
-  journalContent
   
 }) => {
   const router = useRouter();
@@ -58,12 +57,6 @@ const Gal_Pub_Event = ({
     sessionStorage.setItem("placementData", JSON.stringify(placementContent));
     sessionStorage.setItem("placementUrl", window.location.href);
     router.push(`/kahe/placements/${placementContent.slug}`);
-  };
-
-   const goToJournals = () => {
-    sessionStorage.setItem("journalsData", JSON.stringify(journalContent));
-    sessionStorage.setItem("journalsUrl", window.location.href);
-    router.push(`/kahe/journals/${journalContent.slug}`);
   };
 
   return (
@@ -277,38 +270,6 @@ const Gal_Pub_Event = ({
                   </div>
                   <div className="content">
                     <h5 className="title"> Placements</h5>
-
-                    <div className="read-more-btn">
-                      <span className="rbt-btn-link">
-                        View <i className="feather-arrow-right"></i>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-           {journalContent && (
-            <div
-            id="journals"
-              className="col-lg-4 col-md-6 col-sm-6 col-12"
-              onClick={goToJournals} // 👈 On click push to /events
-              style={{ cursor: "pointer" }} // 👈 To indicate clickable
-            >
-              <div className="rbt-cat-box rbt-cat-box-1 image-overlaping-content on-hover-content-visible">
-                <div className="inner">
-                  <div className="thumbnail">
-                    <Image
-                      src="/images/Kahe/Innerpages/infra-1.jpg"
-                      width={300}
-                      height={300}
-                      priority
-                      alt="Icons Images"
-                    />
-                  </div>
-                  <div className="content">
-                    <h5 className="title"> Journals</h5>
 
                     <div className="read-more-btn">
                       <span className="rbt-btn-link">

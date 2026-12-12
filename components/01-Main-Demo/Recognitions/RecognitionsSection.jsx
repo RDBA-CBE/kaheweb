@@ -13,7 +13,7 @@ export default function RecognitionsSection() {
       <RecognitionCards />
 
       <div className="know-more-wrap">
-  <a href="/about-us">
+  <a href="/kahe/about-us">
     <button className="know-more">KNOW MORE</button>
   </a>
 </div>

@@ -97,14 +97,12 @@ const Eventspage = ({ eventsContent }) => {
                             )}
 
                             {item?.contentList && (
-                              <ol
-                              //  className="rbt-course-main-content liststyle"
-                               >
+                              <ul className="rbt-course-main-content liststyle">
                                 {item.contentList.map((list, subIndex) => (
                                   <li key={subIndex}>
                                     <div>
-                                      <div className="course-content-left align-items-start">
-                                        {/* <i className="feather-file-text"></i> */}
+                                      <div className="course-content-left">
+                                        <i className="feather-file-text"></i>
 
                                         <span
                                           className="text"
@@ -116,7 +114,7 @@ const Eventspage = ({ eventsContent }) => {
                                     </div>
                                   </li>
                                 ))}
-                              </ol>
+                              </ul>
                             )}
 
                             {item?.table && <TableCom data={item?.table} />}
@@ -144,14 +142,12 @@ const Eventspage = ({ eventsContent }) => {
                       </section> */}
 
                       {item?.content && (
-                        <ol 
-                        // className="rbt-course-main-content liststyle"
-                        >
+                        <ul className="rbt-course-main-content liststyle">
                           {item.content.map((list, subIndex) => (
                             <li key={subIndex}>
                               <div>
-                                <div className="course-content-left align-items-start">
-                                  {/* <i className="feather-file-text"></i> */}
+                                <div className="course-content-left">
+                                  <i className="feather-file-text"></i>
 
                                   <span
                                     className="text"
@@ -161,7 +157,7 @@ const Eventspage = ({ eventsContent }) => {
                               </div>
                             </li>
                           ))}
-                        </ol>
+                        </ul>
                       )}
                     </div>
                   </div>

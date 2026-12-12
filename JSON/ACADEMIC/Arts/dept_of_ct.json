@@ -62,26 +62,12 @@
           ]
         },
         {
-          "type": "programme-coordinator",
-          "items": {
-            "content": [
-              {
-                "title1": "Programme Coordinator",
-                "title": "Dr. R. Gunasundari, Computer Science Stream",
-                "caption": "Professor & Programme Coordinator",
-                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science. With over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development. A distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars. Her research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
-                "src": "/images/Kahe/team-13.png"
-              }
-            ]
-          }
-        },
-        {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr.K. Devasenapathy , Department of Computer Technology",
+                "title": "Dr.K. Devasenapathy",
                 "caption": "Professor and Head",
                 "content": "Welcome to the Department of Computer Technology — a space where knowledge, innovation, and purpose converge to inspire the technology leaders of tomorrow. We are committed to nurturing curiosity, encouraging creativity, and empowering learners to transform their aspirations into meaningful achievements.Our department offers three programmes—Computer Technology, Cognitive Systems, and Cyber Security—that blend strong computing foundations with advanced technological domains. This integrated approach empowers students to build intelligent systems, secure digital environments, and explore emerging frontiers in the digital world.With a vibrant learning ecosystem, modern laboratories, specialised facilities, and a dedicated faculty team, students are immersed in real-time problem solving, AI-driven applications, and project-based learning that reflect the demands of today’s global tech landscape. Each programme is thoughtfully designed to prepare adaptable, innovative, and industry-ready professionals capable of contributing to a rapidly evolving digital future.As you start your journey with us, I encourage you to explore with enthusiasm, reason with depth, and innovate with purpose. Allow your curiosity to uncover new insights, and your vision to contribute to a smarter and more connected world",
                 "src": "/images/Kahe/team-13.png"
@@ -214,10 +200,6 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCyber-Security-2025-2026-Syllabus.pdf"
-              },
-              {
-                "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Cyber_Syllabus-2026-2027.pdf"
               }
             ]
           }
@@ -254,7 +236,7 @@
         {
           "name": "Dr K Devasenapathy",
           "designation": "HOD & Associate Professor",
-          "qualification": ["MCA,", "M.Phil,", "Ph.D"],
+          "qualification": ["MCA", "M.Phil", "Ph.D"],
           "specialization": [],
           "email": ["ct.hod@kahedu.edu.in"],
           "src": "",
@@ -264,7 +246,7 @@
         {
           "name": "Dr A Faritha Banu",
           "designation": "Assistant Professor",
-          "qualification": ["MCA,", "M.Phil", "M.E", "Ph.D"],
+          "qualification": ["MCA", "M.Phil", "M.E", "Ph.D"],
           "specialization": [],
           "email": ["farithabanu.ahamedsheriff@kahedu.edu.in"],
           "src": "",
@@ -274,7 +256,7 @@
         {
           "name": "Mr K Prabu",
           "designation": "Assistant Professor",
-          "qualification": ["M.Sc,", "M.Phil"],
+          "qualification": ["M.Sc", "M.Phil"],
           "specialization": [],
           "email": ["kkprabu21@gmail.com"],
           "src": "",
@@ -294,7 +276,7 @@
         {
           "name": "Mrs H Gunavathi",
           "designation": "Assistant Professor",
-          "qualification": ["M.Sc (CS),", "M.Phil (CS),", "(Ph.D)"],
+          "qualification": ["M.Sc (CS)", "M.Phil (CS)", "(Ph.D)"],
           "specialization": [],
           "email": ["gunavathy.sakthivel@kahedu.edu.in"],
           "src": "",
@@ -304,7 +286,7 @@
         {
           "name": "Ms R Sivaranjani",
           "designation": "Assistant Professor",
-          "qualification": ["BCA,", "MCA"],
+          "qualification": ["BCA", "MCA"],
           "specialization": [],
           "email": ["sivaranjani.rajakumar@kahedu.edu.in"],
           "src": "",
@@ -314,7 +296,7 @@
         {
           "name": "Ms A S Deeppana",
           "designation": "Assistant Professor",
-          "qualification": ["MCA,", "Ph.D"],
+          "qualification": ["MCA", "Ph.D"],
           "specialization": [],
           "email": ["deeppana.asubramaniam@kahedu.edu.in"],
           "src": "",
@@ -324,7 +306,7 @@
         {
           "name": "Dr K Lakshmipriya",
           "designation": "Associate Professor",
-          "qualification": ["M.Sc (CS),", "M.Phil,", "Ph.D"],
+          "qualification": ["M.Sc (CS)", "M.Phil", "Ph.D"],
           "specialization": [],
           "email": ["lakshmipriya.krishnan@kahedu.edu.in"],
           "src": "",
@@ -334,7 +316,7 @@
         {
           "name": "Mrs R Poongodi",
           "designation": "Assistant Professor",
-          "qualification": ["M.Sc,", "M.Phil"],
+          "qualification": ["M.Sc", "M.Phil"],
           "specialization": [],
           "email": ["poongodi.rajan@kahedu.edu.in"],
           "src": "",
@@ -344,7 +326,7 @@
         {
           "name": "Mr G Santhana Krishnan",
           "designation": "Assistant Professor",
-          "qualification": ["MCA,", "SET,", "(Ph.D)"],
+          "qualification": ["MCA", "SET", "(Ph.D)"],
           "specialization": [],
           "email": ["santhanakrishnan.gurusaminathan@kahedu.edu.in"],
           "src": "",
@@ -354,7 +336,7 @@
         {
           "name": "Mrs R Menaka",
           "designation": "Assistant Professor",
-          "qualification": ["M.Sc (SS),", "M.Phil"],
+          "qualification": ["M.Sc (SS)", "M.Phil"],
           "specialization": [],
           "email": ["menaka.rasan@kahedu.edu.in"],
           "src": "",
@@ -364,7 +346,7 @@
         {
           "name": "Ms V Kiruthiga",
           "designation": "Assistant Professor",
-          "qualification": ["M.Sc (IT),", "B.Ed,", "(Ph.D)"],
+          "qualification": ["M.Sc (IT)", "B.Ed", "(Ph.D)"],
           "specialization": [],
           "email": ["kiruthigavenkateshp@gmail.com"],
           "src": "",
@@ -383,7 +365,7 @@
           "content": "The Department of Computer Technology offers well-structured academic and laboratory facilities that support effective teaching and hands-on learning."
         },
         {
-          "type": "laboratories",
+          "type": "laboratory",
           "title": "Center of Excellence in Cyber Security",
           "desc": "The department hosts a dedicated Center of Excellence (CoE) in Cyber Security, providing advanced training in ethical hacking, network security, digital forensics, and related emerging technologies. The CoE equips students with industry-relevant tools and practical exposure to real-world cybersecurity challenges."
         },
@@ -432,74 +414,74 @@
         {
           "faculty_name": "Dr K DEVASENAPATHY",
           "content": [
-            "Devasenapathy K, (2025), Sales Prediction Using LSTM and BiL STM Models: A Deep Learning Approach for Time Series Forecasting Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications (JoWUA) ,393- 402 Sep – 2025, DOI: //doi.org/10.52783/cana.v32.2348, Issue: 3 Volume No.16, ISSN: 2093-5374 / E- ISSN: 2093-5382 (Scopus)",
-            "Devasenapathy K, (2025), Detection of Confirmation Bias In Horoscope Texts Using Random Forest Classifier, International Journal of Applied Mathematics ,393- 402 Sep – 2025, DOI: https://doi.org/10.52783/cana.v32.2348, Issue: 2S, Volume No.38, ISSN: 1311-1728; ISSN: 1314-8060 (Scopus)",
-            "Devasenapathy K, (2025), Self-adaptive Transient Generalized Functional Regressive Cryptosystem Based Authentication For Secured Data Transmission in Personal Area Network, Journal of Theoretical and Applied Information Technology,5204 – 5215 July – 2025, Issue: 14, Volume No.103, ISSN: 1992-8645(Scopus)",
-            "Devasenapathy K, (2024), Performance Comparison of Deep Learning Algorithm for Autism Spectrum Disorder Prediction, Communication and Applied nonlinear Analysis,622- 631 Jan – 2025, DOI: https://doi.org/10.52783/cana.v32.2348, Issue: 1 Volume No.32, ISSN: 1074—133X (Scopus)",
-            "Devasenapathy K, (2024), Beyond the Zodiac: Investigating Confirmation Bias in Newspaper Horoscopes via Machine Learning Techniques, Frontiers in Health Informatics, 5673-5679 April – 2024, Issue: 3 Volume No.13, ISSN-Online: 2676-7104 (Scopus)"
+            "Devasenapathy K. (2025). Sales Prediction Using LSTM and BiLSTM Models: A Deep Learning Approach for Time Series Forecasting. Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications, 16(3), 393–402.",
+            "Devasenapathy K. (2025). Detection of Confirmation Bias in Horoscope Texts Using Random Forest Classifier. International Journal of Applied Mathematics, 38(2S).",
+            "Devasenapathy K. (2025). Self-adaptive Transient Generalized Functional Regressive Cryptosystem Based Authentication for Secured Data Transmission in Personal Area Network. Journal of Theoretical and Applied Information Technology, 103(14), 5204–5215.",
+            "Devasenapathy K. (2024). Performance Comparison of Deep Learning Algorithm for Autism Spectrum Disorder Prediction. Communication and Applied Nonlinear Analysis, 32(1), 622–631.",
+            "Devasenapathy K. (2024). Beyond the Zodiac: Investigating Confirmation Bias in Newspaper Horoscopes via Machine Learning Techniques. Frontiers in Health Informatics, 13(3), 5673–5679."
           ]
         },
         {
           "faculty_name": "Dr A FARITHA BANU",
           "content": [
-            "M. Priyadharshini, A. Faritha Banu, Bhisham Sharma, Subrata Chowdhury, Khaled Rabie and Thokozani Shongwe, “Hybrid Multi-Label Classification Model for Medical Applications Based on Adaptive Synthetic Data and Ensemble Learning”, Sensors 2023 Volume 23, Issue 15, ISSN: 6836. https://doi.org/10.3390/ s23156836, (Scopus Indexed Journal)",
-            "Dr.V.S.Lavanya, A.Faritha banu, “Machine Learning with Ensemble Classifier Algorithm for Imbalanced Data Classification” Tuijin Jishu/ Journal of Propulsion Technology (scopus), Vol.44, No.5(2023), ISSN : 1001-4055.",
-            "A.Faritha banu, Dr.V.S.Lavanya, “A Survey on Different Methods For Imbalanced Data Classification” Zeichen Journal”, Vol.8, No.10(2022), ISSN : 1001-4055.",
-            "A.Faritha banu, Dr.V.S.Lavanya, “Imbalanced Data Classification Using Improved Grey Wolf Optimization and Enhanced Artificial Neural Network Algorithm” The International Journal of Interdisciplinary Organizational Studies” Vol.19, No.1(2024).",
-            "M. Priyadharshini, A. Faritha Banu, M.Hemagowri, Srinidhi.K, Murugesh.V “Advanced Cyberbullying Detection: A Hybrid Model Integrated with Naïve Bayes”, 2024, 3rd International Conference on Electrical Electronics Information and Communication Technologies (ICEEICT 2024)."
+            "Priyadharshini M., Faritha Banu A., et al. (2023). Hybrid Multi-Label Classification Model for Medical Applications Based on Adaptive Synthetic Data and Ensemble Learning. Sensors, 23(15).",
+            "Lavanya V.S., Faritha Banu A. (2023). Machine Learning with Ensemble Classifier Algorithm for Imbalanced Data Classification. Journal of Propulsion Technology, 44(5).",
+            "Faritha Banu A., Lavanya V.S. (2022). A Survey on Different Methods for Imbalanced Data Classification. Zeichen Journal, 8(10).",
+            "Faritha Banu A., Lavanya V.S. (2024). Imbalanced Data Classification Using Improved Grey Wolf Optimization and Enhanced ANN Algorithm. International Journal of Interdisciplinary Organizational Studies, 19(1).",
+            "Priyadharshini M., Faritha Banu A., et al. (2024). Advanced Cyberbullying Detection: A Hybrid Model Integrated with Naïve Bayes. ICEEICT 2024."
           ]
         },
         {
           "faculty_name": "Mr K PRABHU",
           "content": [
             "Menge H.O., Prabu K. (2024). Machine Learning–Based Early Type 2 Diabetes Detection. ICERCS 2024, Karpagam Academy of Higher Education.",
-            "K. Prabu, T. Ayyapparaj. “Decoding Liver Fibrosis: An AI-Powered Path to Early Cirrhosis Diagnosis.”in Karpagam, JCS Volume: 20 | Issue: 4 | Year: 2025"
+            "Prabu K., Ayyapparaj T. (2025). Decoding Liver Fibrosis: An AI-Powered Path to Early Cirrhosis Diagnosis. Karpagam Journal of Computer Science, 20(4)."
           ]
         },
         {
           "faculty_name": "Ms P ARCHANA",
           "content": [
-            "Mrs. S. Sharmila, B. Vignesh, P. Archana, DATA MINING TECHNIQUES AND APPLICATION, Journal of the Maharaja Sayajirao University of Baroda ISSN :0025- 0422"
+            "Sharmila S., Vignesh B., Archana P. Data Mining Techniques and Application. Journal of the Maharaja Sayajirao University of Baroda. ISSN: 0025-0422."
           ]
         },
         {
           "faculty_name": "Mrs H GUNAVATHY",
           "content": [
-            "H. Gunavathy, “A Survey: Data Security in Cloud Using Cryptography and Steganography,” International Research Journal of Engineering and Technology (IRJET), vol. 6, no. 5, 2019. ISSN: 2395-0056. (Peer-reviewed).",
-            "H. Gunavathy, “A Survey on Flying AD-HOC Network (FANET),” Indian Journal of Natural Sciences, vol. 15, issue 85, 2024. ISSN: 0976-0997. (Peer-reviewed; SJIF 2023:6.057).",
-            "H. Gunavathy, “Dragonfly-Inspired OLSR Protocol for Interference-Aware Seamless Connectivity in FANET,” Journal of Theoretical and Applied Information Technology, vol. 103, no. 13, pp. 4607–4630, 2025. ISSN: 1992-8645. (Scopus Indexed; SJR 2024:0.168)."
+            "Gunavathy H. (2019). A Survey: Data Security in Cloud Using Cryptography and Steganography. International Research Journal of Engineering and Technology, 6(5).",
+            "Gunavathy H. (2024). A Survey on Flying Ad-Hoc Network (FANET). Indian Journal of Natural Sciences, 15(85).",
+            "Gunavathy H. (2025). Dragonfly-Inspired OLSR Protocol for Interference-Aware Seamless Connectivity in FANET. Journal of Theoretical and Applied Information Technology, 103(13)."
           ]
         },
         {
           "faculty_name": "Dr K LAKSHMIPRIYA",
           "content": [
-            "K. Lakshmipriya, “Anomaly Detection: Spotting the Unusual with Machine Learning and Deep Learning,” Nanotechnology Perceptions, vol. 20, no. S11, pp. 683–689, 2024, ISSN: 1660-6795. (Scopus Indexed).",
-            "K. Lakshmipriya, “A Novel Entropy-Based Cascaded Capsule Neural Network With an Optimized LSTM for Anomaly Segmentation and Classification,” Journal of Theoretical and Applied Information Technology, vol. 103, no. 8, pp. 3516–3520, Apr. 30, 2025.ISSN: 1269-6935, E-ISSN: 2116-7087. (Scopus Indexed, SJR: 0.168).",
-            "K. Lakshmipriya, “X2_PDDVnet: An Explainable AI-Based Dual Path Dense Dilated Vision Transformer Network Based Anomaly Detection,” Journal Européen des Systèmes Automatisés, vol. 58, no. 4, pp. 669–687, Apr. 2025. ISSN: 1992-8645, E-ISSN:1817-3195. (Scopus Indexed, SJR: 0.227).",
-            "K. Lakshmipriya, “Anomaly Detection in Complex Systems Using Machine Learning and an Improved Fish Swarm Optimizer,” IEEE, Sep. 2025. (Scopus Indexed).",
-            "K. Lakshmipriya, “A Survey on Privacy-Aware AI Approaches for Early Mental Health Detection and Support,” International Journal of Creative Research Thoughts, vol. 13, no. 7, pp. 975–979, Jul. 30, 2025. ISSN: 2320-2882. (UGC Care)."
+            "Lakshmipriya K. (2024). Anomaly Detection Using Machine Learning and Deep Learning. Nanotechnology Perceptions, 20(S11).",
+            "Lakshmipriya K. (2025). Entropy-Based Cascaded Capsule Neural Network with Optimized LSTM. Journal of Theoretical and Applied Information Technology, 103(8).",
+            "Lakshmipriya K. (2025). X2_PDDVnet: Explainable AI-Based Dual Path Vision Transformer Network. Journal Européen des Systèmes Automatisés, 58(4).",
+            "Lakshmipriya K. (2025). Anomaly Detection in Complex Systems Using Improved Fish Swarm Optimizer. IEEE.",
+            "Lakshmipriya K. (2025). Privacy-Aware AI Approaches for Early Mental Health Detection. International Journal of Creative Research Thoughts, 13(7)."
           ]
         },
         {
           "faculty_name": "Mr G SANTHANAKRISHNAN",
           "content": [
-            "G, Santhanakrishnan and Kumaravel, Dr.S.”, Generating Sign Language by Utilizing the LSTM Algorithm to Process and Convert Spoken Language Inputs into Corresponding ISL”(August 05, 2024). Available at SSRN: https://ssrn.com/abstract=4973124 or http://dx.doi.org/10.2139/ssrn.4973124",
-            "V. Ganesan, G. Santhanakrishnan, R. Sangeethapriya, B. Rajani, S. Paramasivam and G. Ulaganathan, “Revolutionizing Medical Decision-Making: Predictive Technologies using AI and the Internet of Medical Things,” 2025 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA), Tirupur, India, 2025, pp. 596-602, doi: 10.1109/ICIMIA67127.2025.11200627.",
-            "G. Santhanakrishnan and S. Kumaravel, “Voice to Sign Language,” IOSR Journal of Computer Engineering (IOSR-JCE), e-ISSN: 2278-0661, p-ISSN: 2278-8727, pp. 17–19"
+            "Santhanakrishnan G., Kumaravel S. (2024). Generating Sign Language Using LSTM for Spoken Language Conversion. SSRN.",
+            "Ganesan V., Santhanakrishnan G., et al. (2025). Predictive Technologies Using AI and IoMT. ICIMIA 2025.",
+            "Santhanakrishnan G., Kumaravel S. Voice to Sign Language. IOSR Journal of Computer Engineering."
           ]
         },
         {
           "faculty_name": "Mrs R MENAKA",
           "content": [
-            "R. Menaka and G. Padmavathi, “Selection of Robust Text-Based CAPTCHA Using TensorFlow Object Detection Method,” in Proceedings of Data Analytics and Management (ICDAM 2023), Lecture Notes in Networks and Systems, vol. 787, Abhishek Swaroop, Zdzisław Polkowski, Sérgio Duarte Correia, and Bal Virdee, Eds. Springer, 2023, pp."
+            "Menaka R., Padmavathi G. (2023). Selection of Robust Text-Based CAPTCHA Using TensorFlow Object Detection. ICDAM 2023, Springer LNNS."
           ]
         },
         {
           "faculty_name": "Ms V KIRUTHIGA",
           "content": [
-            "V. Kiruthiga and K. Lakshmipriya, “A Survey on Privacy-Aware AI Approaches for Early Mental Health Detection and Support,” International Journal of Creative Research Thoughts (IJCRT), vol. 13, no. 7, pp. (not provided), Jul. 2025",
-            "V. Kiruthiga and K. Lakshmipriya, “A Privacy-Preserving Framework for Mental Health Prediction Using Federated Learning,” International Journal for Research in Applied Science and Engineering Technology (IJRASET), vol. 13, no. 7, Jul. 2025.",
-            "V. Kiruthiga and K. Lakshmi Priya, “Comparison of Multimodal vs. Unimodal Learning for Privacy-Aware Mental Health Prediction,” International Journal of Innovative Science and Research Technology (IJISRT), vol. 10, no. 10, pp. 1021–1027, Oct. 2025. doi: 10.38124/ijisrt/25oct657."
+            "Kiruthiga V., Lakshmipriya K. (2025). Privacy-Aware AI Approaches for Early Mental Health Detection. IJCRT, 13(7).",
+            "Kiruthiga V., Lakshmipriya K. (2025). Privacy-Preserving Mental Health Prediction Using Federated Learning. IJRASET, 13(7).",
+            "Kiruthiga V., Lakshmipriya K. (2025). Multimodal vs Unimodal Learning for Mental Health Prediction. IJISRT, 10(10), 1021–1027."
           ]
         }
       ]
@@ -524,45 +506,46 @@
           "label": "Events"
         }
       ],
-       "items": [
-    {
-      "title": "Events",
-      "multiContent": [
+      "items": [
         {
-          "title": "Seminar",
-          "contentList": [
-            "A seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” was conducted on 18-09-2025 and 19-09-2025, featuring Mr. S. Sabari Prakash, Software Development and Business Executive, Seattle Technologies, Coimbatore, and Mrs. A. Hema Ambiha, Assistant Professor, Department of Artificial Intelligence and Data Science, Karpagam Academy of Higher Education, Coimbatore."
+          "title": "Events",
+          "multiContent": [
+            {
+              "title": "Seminar",
+              "contentList": [
+                "A seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” was conducted on 18-09-2025 and 19-09-2025, featuring Mr. S. Sabari Prakash, Software Development and Business Executive, Seattle Technologies, Coimbatore, and Mrs. A. Hema Ambiha, Assistant Professor, Department of Artificial Intelligence and Data Science, Karpagam Academy of Higher Education, Coimbatore."
+              ]
+            },
+            {
+              "title": "Workshop",
+              "contentList": [
+                "A workshop on “Innovation-Driven Cybersecurity Careers: AI Trends and Student Pathways” was conducted on 04-07-2025, facilitated by Dr. S. Dhanaraj, Founder and Director of SecForgTek Solutions, Coimbatore.",
+                "A workshop on “Cloud Infrastructure and Optimization” was conducted on 20-11-2025 and 21-11-2025, featuring Dr. K. S. Maharasan, Associate Professor and Mrs. P. Sathyapriya, Assistant Professor."
+              ]
+            },
+            {
+              "title": "Extension Activity",
+              "contentList": [
+                "An awareness camp on Coronavirus (COVID-19) prevention on 12.12.2020 at Arisipalayam, Nachipalayam, and Muthumalai villages. The awareness camp was jointly organized by the National Service Scheme and Department of Microbiology of Karpagam Academy of Higher Education, Coimbatore.",
+                "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on September 27, 2019.",
+                "Department of Microbiology & NCC organised Awareness Campaign on 12 Step Hand Wash demo to infection prevention for Nachipalayam and Malumichampatti people, Coimbatore on November 28, 2018.",
+                "Department of Microbiology organised Awareness Campaign to control Dengue to Arisipalayam Village people, Coimbatore on October 13, 2017.",
+                "Department of Microbiology organised Awareness Campaign to control Malaria & Dengue to Achiptty Village people, Pollachi, on January 31, 2017.",
+                "Department of Microbiology organised Awareness Campaign on Health and Hygiene for the employees of Vellalore waste dumping yard, Coimbatore on January 22, 2016."
+              ]
+            },
+            {
+              "title": "Faculty Development Programme",
+              "contentList": [
+                "A Faculty Development Programme on Cloud Computing and Security, in association with E&Y, was conducted from 25.08.2025 to 09.09.2025.",
+                "A Faculty Development Programme on Cyber Security, in association with E&Y, was conducted from 18.08.2025 to 22.09.2025.",
+                "A hands-on training programme on Cyber Security, in association with E&Y, was conducted on 11-12-2025."
+              ]
+            }
           ]
         },
         {
-          "title": "Workshop",
-          "contentList": [
-            "A workshop on “Innovation-Driven Cybersecurity Careers: AI Trends and Student Pathways” was conducted on 04-07-2025, facilitated by Dr. S. Dhanaraj, Founder and Director of SecForgTek Solutions, Coimbatore.",
-            "A workshop on “Cloud Infrastructure and Optimization” was conducted on 20-11-2025 and 21-11-2025, featuring Dr. K. S. Maharasan, Associate Professor and Mrs. P. Sathyapriya, Assistant Professor."
-          ]
-        },
-        {
-          "title": "Guest lecture",
-          "contentList": [
-            "A guest lecture on “Design Thinking: A Social Perspective” was delivered on 30-07-2025 by Dr. K. S. Maharasan, Associate Professor.",
-            "A guest lecture on “UPSC: A Gateway to Government Jobs” was delivered on 04-08-2025 by Mr. K. S. Gokul Prasadh, Founder and Director of Noyyal IAS Academy, Coimbatore."
-          ]
-        },
-        {
-          "title": "Faculty Development Programme",
-          "contentList": [
-            "A Faculty Development Programme on Cloud Computing and Security, in association with E&Y, was conducted from 25.08.2025 to 09.09.2025.",
-            "A Faculty Development Programme on Cyber Security, in association with E&Y, was conducted from 18.08.2025 to 22.09.2025.",
-            "A hands-on training programme on Cyber Security, in association with E&Y, was conducted on 11-12-2025."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Event Organised",
-      "multiContent": [
-        {
-          "title": "",
+          "title": "Event Organised",
           "table": {
             "content": [
               {
@@ -632,7 +615,7 @@
                       "text": "4"
                     },
                     "col2": {
-                      "text": "25.08.2025 to 09.09.2025"
+                      "text": "25-08-2025 to 09-09-2025"
                     },
                     "col3": {
                       "text": "FDP"
@@ -646,7 +629,7 @@
                       "text": "5"
                     },
                     "col2": {
-                      "text": "18.08.2025 to 22.09.2025"
+                      "text": "18-08-2025 to 22-09-2025"
                     },
                     "col3": {
                       "text": "FDP"
@@ -701,41 +684,32 @@
               }
             ]
           }
+        },
+        {
+          "title": "Seminar",
+          "content": [
+            "Seminar on “Recent Trends in HR and its impact on Employee wellbeing for the Sustainable Business Growth” on 23.02.2026.",
+            "One-day Seminar on “Emerging Technology Trends Shaping the Future of Innovation” for the students of I B.Sc. CT & I B.Sc. CS (Cyber Security) on 12.02.2026.",
+            "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
+            "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
+            "Two-day seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” on 18.09.2025 and 19.09.2025.",
+            "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025.",
+            "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
+          ]
+        },
+        {
+          "title": "Others",
+          "content": [
+            "Hackathon on AI and Cyber Security on 04.03.2026.",
+            "Alumni Talk on “From Campus to Corporate” on 23.02.2026 by our Alumni Mr.J. Irish Aaron (2020-2023 batch) is working as a Quality Analyst-Zoho, Chennai.",
+            "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",
+            "Two days’ Workshop on “Design of Cloud Infrastructure and Optimization” on 20.11.2025 and 21.11.2025.",
+            "Association Inauguration on 19.08.2025.",
+            "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025.",
+            "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
+          ]
         }
       ]
-    },
-    {
-      "title": "Seminars",
-      "content": [
-        "One day Seminar on “IPR Management for Startups and Entrepreneurs” for the students of II B.Sc Computer Technology and II B.Sc Computer Science (Cyber Security) on 29.06.2026.",
-        "One-day Seminar on “Design Thinking: Designing Smart Solutions Using Artificial Intelligence” for the students of III B.Sc Cyber Security on 25.06.2026.",
-        "Seminar on “Recent Trends in HR and its impact on Employee wellbeing for the Sustainable Business Growth” on 23.02.2026.",
-        "One-day Seminar on “Digital Marketing & AI: Driving Innovation Through Intelligent Insights” on 07.02.2026.",
-        "One-day Seminar on “Design Thinking: Role of AI in Modern Banking” on 09.02.2026.",
-        "One-day Seminar on “Emerging Technology Trends Shaping the Future of Innovation” for the students of I B.Sc. CT & I B.Sc. CS (Cyber Security) on 12.02.2026.",
-        "Two-day seminar on “Innovation in Cloud Computing: Transforming the Future of Digital Infrastructure” on 18.09.2025 and 19.09.2025.",
-        "Seminar on “UPSC: A Gateway to Government Jobs” on 04.08.2025",
-        "Seminar on “Design Thinking: A Social Perspective” on 31.07.2025."
-      ]
-    },
-    {
-      "title": "Others",
-      "content": [
-        "1-day training under Level 2 activity of Quarter 1, for the staff and Students of III B.Sc CS (cyber Security), Faculty of Arts, Science, Commerce and Management, Karpagam Academy of Higher Education on 5.10.2026 .",
-        "“Cyber Safety Awareness Quiz Competition” on behalf of the Cyber Nexus Club for the students of FASCM on 07.10.2026.",
-        "Two days soft skill training program on “Leading with Influence: Building Soft Skills for Career Success” for the students of II B.Sc. CS (Cyber Security) on 19.08.2026 and 20.08.2026.",
-        "Cyber Jagrukta Diwas and the Inauguration of the Cyber Awareness Club”.",
-        "Association inauguration for the Department of Cyber Security and Cognitive Systems on 18.08.2026.",
-        "Skill Development program on “Transforming Data into Insights Using Tableau” for the students of II B.Sc (Cyber Security)-C (58 students) of Karpagam Academy of Higher Education on 13.08.2026 and 14.08.2026.",
-        "Hackathon on AI and Cyber Security on 04.03.2026.",
-        "Alumni Talk on “From Campus to Corporate” on 23.02.2026 by our Alumni Mr.J. Irish Aaron (2020-2023 batch) is working as a Quality Analyst-Zoho, Chennai.",
-        "Two-day Workshop on “Design Thinking in Action: Designing Smarter Days with Agentic AI” on 12.02.2026 and 13.02.2026.",
-        "Two days’ Workshop on “Design of Cloud Infrastructure and Optimization” on 20.11.2025 and 21.11.2025.",
-        "Association Inauguration on 19.08.2025."
-      ]
-    }
-  ]
-
     },
     {
       "tab": "gallery",
@@ -752,7 +726,7 @@
         },
         {
           "label": "Department of Computer Technology",
-          "href": "academics/arts-science-and-humanities/department-of-microbiology"
+          "href": "/academics/arts-science-and-humanities/department-of-microbiology"
         },
         {
           "label": "Gallery"
@@ -760,42 +734,90 @@
       ],
       "images": [
         {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Exibition.jpg",
+          "alt": "Exibition",
+          "title": "Exhibition"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Microinnovata-1024x768.jpg",
+          "alt": "Microinnovata",
+          "title": "Microinnovata"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Guest-lecture-on-Sustainable-Waste-Management-through-Microbial-Interventions-1024x540.jpg",
+          "alt": "Guest lecture on Sustainable Waste Management through Microbial Interventions",
+          "title": "Guest lecture on Sustainable Waste Management through Microbial Interventions"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/National-Conference-on-Strategies-to-combat-the-Strategies-to-Combat-the-Menace-of-Multidrug-Resistant-MDR-Pathogens-2-1024x769.jpg",
+          "alt": "National Conference on Strategies to Combat MDR Pathogens-2",
+          "title": "National Conference on Strategies to Combat MDR Pathogens"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/National-Conference-on-Strategies-to-combat-the-Strategies-to-Combat-the-Menace-of-Multidrug-Resistant-MDR-Pathogens-1-1024x769.jpg",
+          "alt": "National Conference on Strategies to Combat MDR Pathogens-1",
+          "title": "National Conference on Strategies to Combat MDR Pathogens"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/National-Conference-on-Strategies-to-combat-the-Strategies-to-Combat-the-Menace-of-Multidrug-Resistant-MDR-Pathogens-1024x769.jpg",
+          "alt": "National Conference on Strategies to Combat MDR Pathogens",
+          "title": "National Conference on Strategies to Combat MDR Pathogens"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture4-2-1024x768.jpg",
+          "alt": "Picture4"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture3-2-768x1024.jpg",
+          "alt": "Picture3"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture2-2-768x1024.jpg",
+          "alt": "Picture2"
+        },
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Picture1-1-1-1024x768.jpg",
+          "alt": "Picture1"
+        },
+        {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-8-1024x576.jpg",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-8",
+          "title": "CT-GAL-8"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-1.png",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-1",
+          "title": "CT-GAL-1"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-2.png",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-2",
+          "title": "CT-GAL-2"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-3-1024x772.jpg",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-3",
+          "title": "CT-GAL-3"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-4.jpg",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-4",
+          "title": "CT-GAL-4"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-5.jpg",
-          "alt": "",
-          "title": ""
+          "alt": "CT-GAL-5",
+          "title": "CT-GAL-5"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-6-1024x459.jpg",
-          "alt": ""
+          "alt": "CT-GAL-6",
+          "title": "CT-GAL-6"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/CT-GAL-7.jpg",
-          "alt": ""
+          "alt": "CT-GAL-7",
+          "title": "CT-GAL-7"
         }
       ]
     }

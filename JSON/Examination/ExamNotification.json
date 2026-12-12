@@ -16,52 +16,6 @@
           },
           {
             "id": "col2",
-            "label": "ESE FEE CIRCULAR FOR FADP – JUNE 2026"
-          }
-        ],
-        "data": [
-          {
-            "col1": { "text": "1" },
-            "col2": {
-              "text": "ARCH , B.DES , M.PLAN UG and PG",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/04/FADPARCH-B.DES-M.PLAN-UG-PG-ESE-FEE-CIRCULAR-JUNE-2026.pdf",
-              "img_icon": "/images/Kahe/Innerpages/file.png",
-              "target": "__blank"
-            }
-          }
-        ]
-      },
-      {
-        "head": [
-          {
-            "id": "col1",
-            "label": "S. No."
-          },
-          {
-            "id": "col2",
-            "label": "ESE FEE CIRCULAR APRIL 2026"
-          }
-        ],
-        "data": [
-          {
-            "col1": { "text": "1" },
-            "col2": {
-              "text": "FASCM I PG 2025 BATCH",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/FASCM-I-PG-2025-BATCH-ESE-FEE-CIRCULAR-APRIL-2026.pdf",
-              "img_icon": "/images/Kahe/Innerpages/file.png",
-              "target": "__blank"
-            }
-          }
-        ]
-      },
-      {
-        "head": [
-          {
-            "id": "col1",
-            "label": "S. No."
-          },
-          {
-            "id": "col2",
             "label": "ARREAR EXAM FEE CIRCULAR - FEBERARY 2026"
           }
         ],
@@ -614,22 +568,22 @@
       {
         "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
         "title": "Exam Notification",
-        "url": "/examinations/exam-notification"
+        "url": "/kahe/examinations/exam-notification"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/forms.svg",
         "title": "Forms",
-        "url": "/examinations/forms"
+        "url": "/kahe/examinations/forms"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
         "title": "CIA",
-        "url": "/examinations/cia-test"
+        "url": "/kahe/examinations/cia-test"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/ese.svg",
         "title": "ESE",
-        "url": "/examinations/ese-test"
+        "url": "/kahe/examinations/ese-test"
       },
       {
         "src": "/images/Kahe/icons/examination/overview/results.svg",

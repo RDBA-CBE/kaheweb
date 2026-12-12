@@ -64,64 +64,39 @@ const FacultyPage = ({ facultyContent }) => {
                   />
                 </div>
 
-                <div className="content p-3 py-5 text-start">
+                <div className="content p-3 py-5 ">
                   <p className="main-sub-ti fw-semibold mb-2">{data.name}</p>
 
                   {data.designation && <p>{data.designation}</p>}
 
-                  {data.qualification &&
-                    (Array.isArray(data.qualification) ? (
-                      data.qualification.map((item, index) => (
-                        <span key={index} className="team-form ">
-                          <img
-                            src={data?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                            alt="icon"
-                            width={30}
-                            height={30}
-                          />
-                          <span className="location ms-2">{item}</span>
-                        </span>
-                      ))
-                    ) : (
-                      <span className="team-form">
-                        <img
-                          src={data?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                          alt="icon"
-                          width={30}
-                          height={30}
-                        />
-                        <span className="location ms-2">{data.qualification}</span>
+                  {data.qualification && (
+                    <span className="team-form">
+                      <img
+                        src={
+                          data?.iconSrc ||
+                          "/images/Kahe/Innerpages/education.png"
+                        }
+                        alt="icon"
+                        width={30}
+                        height={30}
+                      />
+                      <span className="location ms-2">
+                        {data.qualification}
                       </span>
-                    ))}
+                    </span>
+                  )}
 
-                  {data.specialization &&
-                    data.specialization.map((item, index) => (
-                      <span className="team-form" key={index}>
-                        <i className="feather-star me-3"></i>
-                        <span className="location" style={{ wordBreak: "break-word" }}>
-                          {item}
-                        </span>
+                  {data.email && (
+                    <span className="team-form ">
+                      <i className="feather-mail me-3"></i>
+                      <span
+                        className="location"
+                        style={{ wordBreak: "break-word" }}
+                      >
+                        {data.email}
                       </span>
-                    ))}
-
-                  {data.email &&
-                    (Array.isArray(data.email) ? (
-                      data.email.map((item, index) => (
-                        <span className="team-form " key={index}>
-                          <i className="feather-mail me-3"></i>
-                          <span className="location" style={{ wordBreak: "break-word" }}>
-                            {item}
-                          </span>
-                        </span>
-                      ))
-                    ) : (
-                      <span className="team-form ">
-                        <i className="feather-mail me-3"></i>
-                        <span className="location" style={{ wordBreak: "break-word" }}>
-                          {data.email}
-                        </span>
-                      </span>
-                    ))}
+                    </span>
+                  )}
 
                   {data.profile && (
                     <div className="read-more-btn mt-auto">
@@ -187,59 +162,34 @@ const FacultyPage = ({ facultyContent }) => {
 
                   {data.designation && <p>{data.designation}</p>}
 
-                  {data.qualification &&
-                    (Array.isArray(data.qualification) ? (
-                      data.qualification.map((item, index) => (
-                        <span key={index} className="team-form ">
-                          <img
-                            src={data?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                            alt="icon"
-                            width={30}
-                            height={30}
-                          />
-                          <span className="location ms-2">{item}</span>
-                        </span>
-                      ))
-                    ) : (
-                      <span className="team-form">
-                        <img
-                          src={data?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                          alt="icon"
-                          width={30}
-                          height={30}
-                        />
-                        <span className="location ms-2">{data.qualification}</span>
+                  {data.qualification && (
+                    <span className="team-form">
+                      <img
+                        src={
+                          data?.iconSrc ||
+                          "/images/Kahe/Innerpages/education.png"
+                        }
+                        alt="icon"
+                        width={30}
+                        height={30}
+                      />
+                      <span className="location ms-2">
+                        {data.qualification}
                       </span>
-                    ))}
+                    </span>
+                  )}
 
-                  {data.specialization &&
-                    data.specialization.map((item, index) => (
-                      <span className="team-form " key={index}>
-                        <i className="feather-star me-3"></i>
-                        <span className="location" style={{ wordBreak: "break-word" }}>
-                          {item}
-                        </span>
+                  {data.email && (
+                    <span className="team-form ">
+                      <i className="feather-mail me-3"></i>
+                      <span
+                        className="location"
+                        style={{ wordBreak: "break-word" }}
+                      >
+                        {data.email}
                       </span>
-                    ))}
-
-                  {data.email &&
-                    (Array.isArray(data.email) ? (
-                      data.email.map((item, index) => (
-                        <span className="team-form " key={index}>
-                          <i className="feather-mail me-3"></i>
-                          <span className="location" style={{ wordBreak: "break-word" }}>
-                            {item}
-                          </span>
-                        </span>
-                      ))
-                    ) : (
-                      <span className="team-form ">
-                        <i className="feather-mail me-3"></i>
-                        <span className="location" style={{ wordBreak: "break-word" }}>
-                          {data.email}
-                        </span>
-                      </span>
-                    ))}
+                    </span>
+                  )}
 
                   {data.profile && (
                     <div className="read-more-btn mt-auto">
@@ -285,49 +235,34 @@ const FacultyPage = ({ facultyContent }) => {
 
                         {item.designation && <p>{item.designation}</p>}
 
-                        {item.qualification &&
-                          (Array.isArray(item.qualification) ? (
-                            item.qualification.map((i, index) => (
-                              <span key={index} className="team-form ">
-                                <img
-                                  src={item?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                                  alt="icon"
-                                  width={30}
-                                  height={30}
-                                />
-                                <span className="location ms-2">{i}</span>
-                              </span>
-                            ))
-                          ) : (
-                            <span className="team-form">
-                              <img
-                                src={item?.iconSrc || "/images/Kahe/Innerpages/education.png"}
-                                alt="icon"
-                                width={30}
-                                height={30}
-                              />
-                              <span className="location ms-2">{item.qualification}</span>
+                        {item.qualification && (
+                          <span className="team-form">
+                            <img
+                              src={
+                                item?.iconSrc ||
+                                "/images/Kahe/Innerpages/education.png"
+                              }
+                              alt="icon"
+                              width={30}
+                              height={30}
+                            />
+                            <span className="location ms-2">
+                              {item.qualification}
                             </span>
-                          ))}
+                          </span>
+                        )}
 
-                        {item.email &&
-                          (Array.isArray(item.email) ? (
-                            item.email.map((i, index) => (
-                              <span className="team-form " key={index}>
-                                <i className="feather-mail me-3"></i>
-                                <span className="location" style={{ wordBreak: "break-word" }}>
-                                  {i}
-                                </span>
-                              </span>
-                            ))
-                          ) : (
-                            <span className="team-form ">
-                              <i className="feather-mail me-3"></i>
-                              <span className="location" style={{ wordBreak: "break-word" }}>
-                                {item.email}
-                              </span>
+                        {item.email && (
+                          <span className="team-form ">
+                            <i className="feather-mail me-3"></i>
+                            <span
+                              className="location"
+                              style={{ wordBreak: "break-word" }}
+                            >
+                              {item.email}
                             </span>
-                          ))}
+                          </span>
+                        )}
 
                         {item.profile && (
                           <div className="read-more-btn mt-auto">

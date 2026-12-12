@@ -25,40 +25,6 @@
     ]
   },
 
-  "nirf2026": {
-    "title": "NIRF 2026",
-    "content": [
-      {
-        "id": 1,
-
-        "subtitle": "Overall",
-        "list": [
-          {
-            "src": "/images/Kahe/Innerpages/file.png",
-
-            "item": "View",
-            "url": "https://karpagam.com/fpdf/kahe/01/kahe-overall/",
-            "target": "_blank"
-          }
-        ]
-      },
-      {
-        "id": 2,
-
-        "subtitle": "Sustainable Institution",
-        "list": [
-          {
-            "src": "/images/Kahe/Innerpages/file.png",
-
-            "item": "View",
-            "url": "https://karpagam.com/fpdf/kahe/01/Kahe-sustainable-institution/",
-            "target": "_blank"
-          }
-        ]
-      }
-    ]
-  },
-
   "nirf2025": {
     "title": "NIRF 2025",
     "content": [

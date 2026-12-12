@@ -40,7 +40,7 @@
       "src": "/images/Kahe/admissions/Overview/overview-admissionsofficer.png",
 
       "btn": "Apply Now",
-      "btnLink": "/admissions/admission-details/how-to-apply"
+      "btnLink": "/kahe/admissions/admission-details/how-to-apply"
     },
 
     "address": {
@@ -373,7 +373,6 @@
           ]
         }
       ]
-      
     }
   }
 }

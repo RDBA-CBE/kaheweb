@@ -9,7 +9,7 @@
     "title": "Ph.D Programmes",
     "content": [
       {
-        "tabTi": "Arts, Science, Commerce and Management",
+        "tabTi": "Arts & Science",
         "tabId": "arts-science",
         "title": "Faculty of Arts, Science, Commerce and Management",
         "items1": [
@@ -116,15 +116,11 @@
           {
             "src": "/images/Kahe/admissions/small-img/phd-programmes/performingart/1.webp",
             "content": "Music"
-          },
-           {
-            "src": "/images/Kahe/admissions/small-img/phd-programmes/performingart/1.webp",
-            "content": "Bharathanatyam"
           }
         ]
       }
     ],
-    "image":"https://kahedu.edu.in/n/wp-content/uploads/2026/11/Research-Ad-16X12-Final.webp",
+    "image":"/images/Kahe/Innerpages/research-programme.png",
     "apply_link":"https://admissions.kifees.com/phd"
   }
 }

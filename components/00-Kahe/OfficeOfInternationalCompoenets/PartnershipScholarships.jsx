@@ -62,9 +62,6 @@ const PartnershipScholarships = () => {
           <section className="section-wid section-bg1">
             <PaginationTable data={InterAdmin?.AmericaList} />
           </section>
-          <section className="section-wid section-bg1">
-            <PaginationTable data={InterAdmin?.AustraliaList} />
-          </section>
           
 
           <Sidebar2 subMenu={OfficeOfInternationalAffairsJson} />

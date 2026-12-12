@@ -130,30 +130,16 @@
             ]
           }
         },
-          {
-          "type": "programme-coordinator",
-          "items": {
-            "content": [
-              {
-                "title1": "PROGRAMME COORDINATOR",
-                "title": "Dr. A. Sangilimuthu - Programme Coordinator, Department of Physics",
-                "caption": "Programme Coordinator, Department of Mathematics",
-               "content": "Dr. A. Sangilimuthu (M.Sc., B.Ed., M.Phil., Ph.D.) is a Professor of Biotechnology and the Programme Coordinator for the Basic Science and Life Science Stream (FASCM) at the Karpagam Academy of Higher Education. In his administrative role, he directs academic planning and coordinates programs across five key departments: Biotechnology, Chemistry, Mathematics, Microbiology, and Biochemistry. With a university-level teaching career spanning over 17 years, he has played a pivotal role in advancing academic excellence, curriculum design, program administration, and faculty mentoring. As an accomplished researcher specializing in phyto-pharmaceuticals, Dr. Sangilimuthu has secured ₹106.42 lakhs in major research and conference grants from premier funding bodies like the DST and INSA. His scholarly output includes 75 published research articles and 5 book chapters in reputable journals and publishing houses. Additionally, he has successfully organized numerous academic conferences, workshops, and training sessions throughout his career. Dr. Sangilimuthu is also actively engaged in institutional quality-enhancement initiatives—including NAAC, IQAC, and research activities while offering visionary leadership in academic strategy, Research and institutional growth. His extensive expertise continues to drive high standards in teaching, research, and administration within the Life and Basic Sciences Streams.",
-                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
-              }
-            ]
-          }
-        },
         {
           "type": "hod",
           "items": {
             "content": [
               {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr.B.Janarthanan – Professor and Head",
+                "title": "",
                 "caption": "Professor and Head",
                 "content": "I am pleased to welcome you to the Department of Physics under the Faculty of Arts, Science, Commerce and Management. Our department was established in 2003, along with the inception of our University and our vision is to ignite and nurture enthusiasm, interests, and passion in young minds for pure and applied physics, and build a foundation for excellence in fundamental and applied research. As the Head of the Department, I am proud to be part of a team of dedicated and talented individuals who are not only committed to excellence in teaching but also highly committed to research which is evident from their publications in peer-reviewed journals, patents, and research grants sponsored by DST-SERB CRG and TARE. The Department offers PG and Doctoral programmes with curricula that conforms to the requirement of Academia and R & D Organizations along with exposure to Industrial atmosphere / research institutes through internships and publishable quality dissertation work in final semester which is the added advantage to our students to further excel in the research field.I invite you to explore our website to learn more about all that our department has to offer. You will find a wealth of information about our faculty, research programs, courses, posts, and upcoming events. Thank you for your interest in the Physics Department.",
-                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/hod-of-physics-251x300.jpg"
+                "src": "/images/Kahe/team-13.png"
               }
             ]
           }
@@ -173,8 +159,8 @@
             "type": "programme"
           },
           {
-            "key": "pg",
-            "title": "Post Graduate Programme",
+            "key": "res",
+            "title": "Post Programme",
             "img": "/images/Kahe/academics/arts-and-science/physics/studentprogrammes.webp",
             "items": ["M.Sc. Physics (Strength: 60)"],
             "type": "programme"
@@ -718,139 +704,135 @@
         }
       ],
       "items": [
-    {
-      "title": "Events Conducted from January 2020 – October 2025",
-      "content": [
-        "“Hands-On-Training program on Embedded Systems” Mr. K. Jeevananth, Managing Director, Academy (Electrical, Electronics, Mechanical and Robotics), Coimbatore-23 on 28.10.2025",
-        "One Day Workshop On “Synthesis of Nanomaterials via Chemical Method” by Dr. L. Bruno Chandrasekar, Assistant Professor, Department of Physics, Karpagam Academy of Higher Education, Coimbatore – 641021 on 18.09.2025",
-        "Quiz competition on the Eve of “Safe Landing of Indian Astronaut Subhanshu Shukla, Axiom- 4 Commander Peggy Whitson as Dragon Spacecraft from Iss” on 16.07.2025.",
-        "Inauguration of Physics Association “Physica – 2025” by Dr. Y. L. Jayachandran, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore – 641021 on 20.08.2025",
-        "Department of physics organized Alumni Talk on “Career Opportunities for Physics Students in Medical Field” by Mr. V. Pradeep Kumar, Medical Physicist, American Oncology Institute, Rajasthan, India on 13.08.2025.",
-        "Department of physics & skill development cell organized “Five Days Skill And Training Program On Ndt Level1 Certification” Resource Person : Mr. V. Krishnamoorthi Sr. QA/AC Welding/Piping/NDT/Painting Inspector, The Engineers Edge Institute of NDT, Civil Aerodrome Road, Coimbatore from 7.02.2025 & 21.02.2025.",
-        "Department of physics Guest Lecture “A Fortune to Materials Characterization Through Analytical Tools” by Dr. S. Gunasekaran, Dean, R & D, TANSA Awardee, St. Peter’s Institute of Higher Education and Research, Chennai",
-        "Department of physics Alumni Talk on “Versatile Practicing Techniques To Prepare for GATE and CSIR-NET Examinations” by Mr. O. L. Lenin, Ph.D Research Scholar, Department of Physics NIT Goa.",
-        "Department of physics organized Guest Lecture on “Fundamentals of Spectroscopic and Microscopic Analysis of Materials” by Dr. Y. L. Jayachandran, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore",
-        "Alumni talk on “PHYSICS FOR MUSIC” by Sam Monova Founder and Director Blessing Audios and Musical Instruments, Coimbatore",
-        "Department of Physics & Astronomy club Celebration of “National Space Day”. “National Space Day” to commemorate the success of Chandrayaan-3 mission, which accomplished safe and soft-landing of Vikram Lander at ‘Shiv Shakti’point and deployment of Pragyaan Rover on the lunar surface on 23rd August 2023",
-        "Department of physics have organized Alumni talk on “Versatile job openings in physics”. Dr. Naidu Dhanpal Jayram, Assistant Professor from Department of Physics, Kalasalingam Academy of Research and Education, Coimbatore – 641021",
-        "Department of Physics, have organized the Five Days Faculty Development Program entitled “Recent Advancement in Sustainable Energy Sources – Research and Development” during the period from 26.02.2024 to 01.03.2024. Total five resource persons from various institutions had given talks including Dr. S. Arungalai Vendan, Professor, School of Engineering, Dayananda Sagar University, Bengaluru, Dr. J. Shanthi, Professor And Head, Department of Physics, Avinashilingam Institute for Home Science & Higher Education for Women, Dr. S. Shanmugan, Associate Professor, Department of Physics, K.L University, Dr. R. Easwara Moorthy, Scientist – E, ARCI, Hyderabad, Dr. P. Maadeswaran, Assistant Professor, Department of Energy science and technology, Periyar University",
-        "Department of Physics have conducted a one-day workshop entitled “Wise Time Management to Enhance the Skills for Successful Career” for the students of Department of Physics on 22.12.2023. Mr. Karthik Rengarajan, Skill Development Trainer, is the key person to conduct the workshop and conducted with activities to enhance the skills of the students",
-        "Department of Physics, Chemistry and Mathematics have organized a Guest Lecture on “Introductory Plasma Physics and Non-linear Partial Differential Equation” for the students of Maths, Physics and Chemistry on 28.11.2023. Dr. R. Sakthivel Professor, Department of Mathematics, Bharathiar University, Coimbatore – 641046 and Dr. Md. Golam Hafez Professor, Department of Mathematics Chittagong University of Engineering and Technology, Bangladesh. have given invited talks on the Simulation studies (LYAPUNOV Stability Theory) in Mathematics and Physics of Plasma.",
-        "Department of Physics has inaugurated the Physics Association “Physica – 2023” on 18.10.2023. Dr. R. Easwaramoorthy, Scientist ‘E’, Center for Solar Energy Materials, International Advanced Research Center, Hyderabad be the chief guest of the inauguration.",
-        "Department of Physics has organized a two days hands-on training program entitled “Two-day hands-on Training on PCB Layout and circuit simulation” on 24 and 25th August 2023. The training has been given by TRIOX Technology, Industrial and Automation technology, Coimbatore – 641021. The Porteous Simulation Software Workshop was a resounding success, providing valuable education and practical experience to all participants. It served as an excellent platform for individuals from diverse backgrounds to come together, share knowledge, and explore the exciting world of simulation software",
-        "Department of Physics has organized a skill development program entitled “Two Days Skill and Training Program on Fundamentals of Non-Destructive Testing with Practical Demonstrations” for the students of the Department of Physics and Mechanical Engineering to deliver the knowledge about the Non-Destructive Testing with theory and practical.",
-        "Department of Physics has organized a program under IIC to deliver the knowledge about the design thinking to flourish for the students of Department of Physics on 24.07.2023 Mr. Daniel Das A Chief Guest",
-        "One day Guest lecture was arranged by the Department on the topic “Structural analysis and refinement of materials using X-ray Diffraction techniques” on 06th March, 2023. Dr.R.Thiyagarajan, Senior Researcher, Materials Science Research Centre, Department of Physics, IIT-Madras be the Resource person",
-        "Department of Physics celebrated Einstein 134th Birthday by arranging a guest lecture on the topic “Opportunities in Physics” on 17th March, 2023. Dr.K.Kulathuraan, Associate Professor, Arulmigu Palaniandavar College of Arts and Culture, Palani be the Chief guest of the session",
-        "Department of Physics organized a one-day Technical Symposium on PHYSICA’23 on 22.2.2023 for our Physics students",
-        "Department of Physics in association with Center for Career Counselling & Competitive Examination has conducted a special lecture on 31st January, 2020 by Mr. Deepak Samam Singh, Alumni of Department of Physics, Karpagam Academy of Higher Education. His motivational talk regarding the UPSC Examination inspired the students to prepare for the exam.",
-        "Conducted One Day District Level Science Exhibition KAHESTECH 2020 for School students on 4th February 2020.",
-        "Conducted Two-day Hands-on Training on March 2 and 3, 2020 on Mobile servicing and training provided by New technology, Coimbatore.",
-        "A National Seminar entitled “Advanced Materials and its Applications” for two days (March 5 and 6, 2020) has been conducted and the seminar was divided into four technical sessions chaired by a group of learned Professors.",
-        "National Science Day (FEST 2020) and Astro Club inauguration has been done on February 28, 2020 with a delivery of special lecture by Prof. Dr. Sakthivel, Founder, Coimbatore Astronomy Club.",
-        "Quiz Competition was conducted on behalf of the Astronomy Club Activity on February 28, 2020.",
-        "Einstein’s Birthday was celebrated by Department of Physics, KAHE on March 14, 2020 and Dr. K. Muthu Kumaran has delivered an invited talk on “Future Energy Careers”.",
-        "Organized a series of Webinars with the Alumnus Dr. Ambili Vipin, Dr. Naidu Dhanpal Jayram and Dr. Sanoj Varghese of KAHE entitled “Spectroscopy in Medical Diagnosis”, “Understanding the Term Nano” and “Physics in Medical Field” during 6th to 9th June 2020.",
-        "Webinar on \"Spectroscopy in Medical Diagnosis\" conducted during 06 to 09 June 2020",
-        "Webinar on \"Understanding the Term Nano\" conducted during 06 to 09 June 2020",
-        "Webinar on \"Physics in Medical Field\" conducted during 06 to 09 June 2020",
-        "Summer Webinar Series Lecture on 12 May 2020 by Dr. S. Esakki Muthu on Science and Technology",
-        "Summer Webinar Series Lecture on 13 May 2020 by Dr. B. Janarthanan on Solar Energy and its Applications",
-        "Summer Webinar Series Lecture on 14 May 2020 by Dr. S. Yuvaraj on Magnetic Materials",
-        "Summer Webinar Series Lecture on 15 May 2020 by Dr. S. Karuppusamy on Melt Growth of Crystals",
-        "Summer Webinar Series Lecture on 18 May 2020 by Dr. N. Padmanathan on How to face CSIR and GATE Examination",
-        "Summer Webinar Series Lecture on 19 May 2020 by Mr. J. Thirupathy on Fundamentals of Photoacoustic Spectrophotometer",
-        "Summer Webinar Series Lecture on 20 May 2020 by Mr. V. Thayanithi on Solution Growth of Crystal",
-        "Summer Webinar Series Lecture on 21 May 2020 by Dr. E. Sivasenthil on Space Science",
-        "Summer Webinar Series Lecture on 22 May 2020 by Dr. K. Mohan Rangam Kadiresan on Nanomaterials",
-        "Summer Webinar Series Lecture on 24 May 2020 by Dr. S. Sharmila on Non-Destructive Testing Method",
-        "Department of Physics, KAHE conducted Virtual Alumni Meet on 26 August 2020",
-        "Guest Lecture on \"Wireless Power Transmission and its Applications\" conducted online on 30.11.2020 by Dr. Libin Baby, Assistant Professor, PSG Arts and Science College, Coimbatore",
-        "Virtual Endowment Lecture on \"Human Rights and Welfare\" conducted on 10 December 2020 by Dr. G. Vasanthimala, Associate Professor, Department of Tamil, PSG College of Arts and Science, Coimbatore",
-        "Astronomy Club and Department of Physics in collaboration with Tamil Nadu Science Forum, Coimbatore observed the Great Conjunction of Jupiter and Saturn on 21 December 2020",
-        "Guest Lecture on \"Classical Nonlinear Dynamics\" conducted on 23 December 2020 by Mr. B. Rajesh, Assistant Professor, Department of Physics, The American College, Madurai",
-        "Guest Lecture on \"An Overview of Synthesis and Material Characterization of Nanostructures\" conducted on 24 December 2020 by Dr. A. Saranya, Assistant Professor, Department of Physics, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai",
-        "Guest Lecture on \"Physics Today\" conducted on 28 December 2020 by Dr. R. Shankar, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore",
-        "Guest Lecture on 30th December 2020 on \"Optics and Optical Instruments\" by Dr. K. Sathish Kumar, Assistant Professor, Department of Physics, SRMV College of Arts and Science, Coimbatore, who served as the Chief Guest of the session"
+        {
+          "title": "Events Conducted from January 2020 – October 2025",
+          "content": [
+            "“Hands-On-Training program on Embedded Systems” Mr. K. Jeevananth, Managing Director, Academy (Electrical, Electronics, Mechanical and Robotics), Coimbatore-23 on 28.10.2025",
+            "One Day Workshop On “Synthesis of Nanomaterials via Chemical Method” by Dr. L. Bruno Chandrasekar, Assistant Professor, Department of Physics, Karpagam Academy of Higher Education, Coimbatore – 641021 on 18.09.2025",
+            "Quiz competition on the Eve of “Safe Landing of Indian Astronaut Subhanshu Shukla, Axiom- 4 Commander Peggy Whitson as Dragon Spacecraft from Iss” on 16.07.2025.",
+            "Inauguration of Physics Association “Physica – 2025” by Dr. Y. L. Jayachandran, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore – 641021 on 20.08.2025",
+            "Department of physics organized Alumni Talk on “Career Opportunities for Physics Students in Medical Field” by Mr. V. Pradeep Kumar, Medical Physicist, American Oncology Institute, Rajasthan, India on 13.08.2025.",
+            "Department of physics & skill development cell organized “Five Days Skill And Training Program On Ndt Level1 Certification” Resource Person : Mr. V. Krishnamoorthi Sr. QA/AC Welding/Piping/NDT/Painting Inspector, The Engineers Edge Institute of NDT, Civil Aerodrome Road, Coimbatore from 7.02.2025 & 21.02.2025.",
+            "Department of physics Guest Lecture “A Fortune to Materials Characterization Through Analytical Tools” by Dr. S. Gunasekaran, Dean, R & D, TANSA Awardee, St. Peter’s Institute of Higher Education and Research, Chennai",
+            "Department of physics Alumni Talk on “Versatile Practicing Techniques To Prepare for GATE and CSIR-NET Examinations” by Mr. O. L. Lenin, Ph.D Research Scholar, Department of Physics NIT Goa.",
+            "Department of physics organized Guest Lecture on “Fundamentals of Spectroscopic and Microscopic Analysis of Materials” by Dr. Y. L. Jayachandran, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore",
+            "Alumni talk on “PHYSICS FOR MUSIC” by Sam Monova Founder and Director Blessing Audios and Musical Instruments, Coimbatore",
+            "Department of Physics & Astronomy club Celebration of “National Space Day”. “National Space Day” to commemorate the success of Chandrayaan-3 mission, which accomplished safe and soft-landing of Vikram Lander at ‘Shiv Shakti’point and deployment of Pragyaan Rover on the lunar surface on 23rd August 2023",
+            "Department of physics have organized Alumni talk on “Versatile job openings in physics”. Dr. Naidu Dhanpal Jayram, Assistant Professor from Department of Physics, Kalasalingam Academy of Research and Education, Coimbatore – 641021",
+            "Department of Physics, have organized the Five Days Faculty Development Program entitled “Recent Advancement in Sustainable Energy Sources – Research and Development” during the period from 26.02.2024 to 01.03.2024. Total five resource persons from various institutions had given talks including Dr. S. Arungalai Vendan, Professor, School of Engineering, Dayananda Sagar University, Bengaluru, Dr. J. Shanthi, Professor And Head, Department of Physics, Avinashilingam Institute for Home Science & Higher Education for Women, Dr. S. Shanmugan, Associate Professor, Department of Physics, K.L University, Dr. R. Easwara Moorthy, Scientist – E, ARCI, Hyderabad, Dr. P. Maadeswaran, Assistant Professor, Department of Energy science and technology, Periyar University",
+            "Department of Physics have conducted a one-day workshop entitled “Wise Time Management to Enhance the Skills for Successful Career” for the students of Department of Physics on 22.12.2023. Mr. Karthik Rengarajan, Skill Development Trainer, is the key person to conduct the workshop and conducted with activities to enhance the skills of the students",
+            "Department of Physics, Chemistry and Mathematics have organized a Guest Lecture on “Introductory Plasma Physics and Non-linear Partial Differential Equation” for the students of Maths, Physics and Chemistry on 28.11.2023. Dr. R. Sakthivel Professor, Department of Mathematics, Bharathiar University, Coimbatore – 641046 and Dr. Md. Golam Hafez Professor, Department of Mathematics Chittagong University of Engineering and Technology, Bangladesh. have given invited talks on the Simulation studies (LYAPUNOV Stability Theory) in Mathematics and Physics of Plasma.",
+            "Department of Physics has inaugurated the Physics Association “Physica – 2023” on 18.10.2023. Dr. R. Easwaramoorthy, Scientist ‘E’, Center for Solar Energy Materials, International Advanced Research Center, Hyderabad be the chief guest of the inauguration.",
+            "Department of Physics has organized a two days hands-on training program entitled “Two-day hands-on Training on PCB Layout and circuit simulation” on 24 and 25th August 2023. The training has been given by TRIOX Technology, Industrial and Automation technology, Coimbatore – 641021. The Porteous Simulation Software Workshop was a resounding success, providing valuable education and practical experience to all participants. It served as an excellent platform for individuals from diverse backgrounds to come together, share knowledge, and explore the exciting world of simulation software",
+            "Department of Physics has organized a skill development program entitled “Two Days Skill and Training Program on Fundamentals of Non-Destructive Testing with Practical Demonstrations” for the students of the Department of Physics and Mechanical Engineering to deliver the knowledge about the Non-Destructive Testing with theory and practical.",
+            "Department of Physics has organized a program under IIC to deliver the knowledge about the design thinking to flourish for the students of Department of Physics on 24.07.2023 Mr. Daniel Das A Chief Guest",
+            "One day Guest lecture was arranged by the Department on the topic “Structural analysis and refinement of materials using X-ray Diffraction techniques” on 06th March, 2023. Dr.R.Thiyagarajan, Senior Researcher, Materials Science Research Centre, Department of Physics, IIT-Madras be the Resource person",
+            "Department of Physics celebrated Einstein 134th Birthday by arranging a guest lecture on the topic “Opportunities in Physics” on 17th March, 2023. Dr.K.Kulathuraan, Associate Professor, Arulmigu Palaniandavar College of Arts and Culture, Palani be the Chief guest of the session",
+            "Department of Physics organized a one-day Technical Symposium on PHYSICA’23 on 22.2.2023 for our Physics students",
+            "Department of Physics in association with Center for Career Counselling & Competitive Examination has conducted a special lecture on 31st January, 2020 by Mr. Deepak Samam Singh, Alumni of Department of Physics, Karpagam Academy of Higher Education. His motivational talk regarding the UPSC Examination inspired the students to prepare for the exam.",
+            "Conducted One Day District Level Science Exhibition KAHESTECH 2020 for School students on 4th February 2020.",
+            "Conducted Two-day Hands-on Training on March 2 and 3, 2020 on Mobile servicing and training provided by New technology, Coimbatore.",
+            "A National Seminar entitled “Advanced Materials and its Applications” for two days (March 5 and 6, 2020) has been conducted and the seminar was divided into four technical sessions chaired by a group of learned Professors.",
+            "National Science Day (FEST 2020) and Astro Club inauguration has been done on February 28, 2020 with a delivery of special lecture by Prof. Dr. Sakthivel, Founder, Coimbatore Astronomy Club.",
+            "Quiz Competition was conducted on behalf of the Astronomy Club Activity on February 28, 2020.",
+            "Einstein’s Birthday was celebrated by Department of Physics, KAHE on March 14, 2020 and Dr. K. Muthu Kumaran has delivered an invited talk on “Future Energy Careers”.",
+            "Organized a series of Webinars with the Alumnus Dr. Ambili Vipin, Dr. Naidu Dhanpal Jayram and Dr. Sanoj Varghese of KAHE entitled “Spectroscopy in Medical Diagnosis”, “Understanding the Term Nano” and “Physics in Medical Field” during 6th to 9th June 2020.",
+            "Webinar on \"Spectroscopy in Medical Diagnosis\" conducted during 06 to 09 June 2020",
+            "Webinar on \"Understanding the Term Nano\" conducted during 06 to 09 June 2020",
+            "Webinar on \"Physics in Medical Field\" conducted during 06 to 09 June 2020",
+            "Summer Webinar Series Lecture on 12 May 2020 by Dr. S. Esakki Muthu on Science and Technology",
+            "Summer Webinar Series Lecture on 13 May 2020 by Dr. B. Janarthanan on Solar Energy and its Applications",
+            "Summer Webinar Series Lecture on 14 May 2020 by Dr. S. Yuvaraj on Magnetic Materials",
+            "Summer Webinar Series Lecture on 15 May 2020 by Dr. S. Karuppusamy on Melt Growth of Crystals",
+            "Summer Webinar Series Lecture on 18 May 2020 by Dr. N. Padmanathan on How to face CSIR and GATE Examination",
+            "Summer Webinar Series Lecture on 19 May 2020 by Mr. J. Thirupathy on Fundamentals of Photoacoustic Spectrophotometer",
+            "Summer Webinar Series Lecture on 20 May 2020 by Mr. V. Thayanithi on Solution Growth of Crystal",
+            "Summer Webinar Series Lecture on 21 May 2020 by Dr. E. Sivasenthil on Space Science",
+            "Summer Webinar Series Lecture on 22 May 2020 by Dr. K. Mohan Rangam Kadiresan on Nanomaterials",
+            "Summer Webinar Series Lecture on 24 May 2020 by Dr. S. Sharmila on Non-Destructive Testing Method",
+            "Department of Physics, KAHE conducted Virtual Alumni Meet on 26 August 2020",
+            "Guest Lecture on \"Wireless Power Transmission and its Applications\" conducted online on 30.11.2020 by Dr. Libin Baby, Assistant Professor, PSG Arts and Science College, Coimbatore",
+            "Virtual Endowment Lecture on \"Human Rights and Welfare\" conducted on 10 December 2020 by Dr. G. Vasanthimala, Associate Professor, Department of Tamil, PSG College of Arts and Science, Coimbatore",
+            "Astronomy Club and Department of Physics in collaboration with Tamil Nadu Science Forum, Coimbatore observed the Great Conjunction of Jupiter and Saturn on 21 December 2020",
+            "Guest Lecture on \"Classical Nonlinear Dynamics\" conducted on 23 December 2020 by Mr. B. Rajesh, Assistant Professor, Department of Physics, The American College, Madurai",
+            "Guest Lecture on \"An Overview of Synthesis and Material Characterization of Nanostructures\" conducted on 24 December 2020 by Dr. A. Saranya, Assistant Professor, Department of Physics, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai",
+            "Guest Lecture on \"Physics Today\" conducted on 28 December 2020 by Dr. R. Shankar, Assistant Professor, Department of Physics, Bharathiar University, Coimbatore",
+            "Guest Lecture on 30th December 2020 on \"Optics and Optical Instruments\" by Dr. K. Sathish Kumar, Assistant Professor, Department of Physics, SRMV College of Arts and Science, Coimbatore, who served as the Chief Guest of the session"
+          ]
+        },
+        {
+          "title": "Hands on Training / Activities / Guest Lecture",
+          "content": [
+            "Hands-on-Training Program on “PCB Layout and Designing” for the Physics students on 29.01.2026.",
+            "Hands-on Workshop on “Scientific Data Handling with SQL: From Lab Records to Big Data” for PG students of Basic and Life Sciences on 24th November 2025 at the Physics Lab.",
+            "Department of Physics organized a Guest Lecture on “Non-linear optics” on 29th January 2021 from 11:30AM to 12:30 PM through Google meet under Institutional Innovation Center (IIC). R. Bharathi Kannan, Associate Professor, Department of Physics, Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore is the resource person. The lecture was attended by 75 students and 8 Faculty members of Physics Department.",
+            "International Seminar on Physics and Chemistry of Materials was organized by Department of Physics on 06.02.2021. Dr. R. Thiyagarajan, Institute of solid state and Materials Physics, Technical University of Dresden, Germany delivered a lecture on the topic “Pressure effects on magnetocaloric property of manganites.” Followed by Dr. G. Paramaguru, CAS-PIFI Researcher Laboratory Of Advanced Functional Materials, Xiamen Institute Of Rare Earth Materials, Chinese Academy Of Sciences, China explained about “Molecular engineering of Donor Acceptor molecules for light harvesting and light emitting applications”.",
+            "Department of Physics Conducted International Virtual Seminar on Nano Research and Development on 16.3.2021. Dr. Mahendran Sekar, Associate Professor, Head, Faculty of Pharmacy and Health Science, Universiti Kuala Lumpur, Royal College of Medicine Perak, Malaysia and Ramu Manikandan, Post-Doctoral Researcher, Sunchon National University, South Korea were the Resource persons.",
+            "Department of Physics organized a career counseling Webinar on “Roadmap on Researcher” on 10th March, 2021 through Google meet. Dr. V. Manikandan, Assistant Professor, Department of Physics, Sri Krishna College of Technology, Kovaipudur, Coimbatore was the expert.",
+            "Department of Physics, in association with the Center for Career Counselling & Competitive Examination, has conducted a special lecture on 31st January 2020 by Mr. Deepak Samam Singh, Alumni of Department of Physics, Karpagam Academy of Higher Education. His motivational talk regarding the UPSC Examination inspired the students to prepare for the exam.",
+            "Conducted Two-day Hands-on Training on March 2 and 3, 2020, Mobile servicing and training provided by New technology, Coimbatore.",
+            "A National Seminar entitled “Advanced Materials and its Applications” for two days (March 5 and 6, 2020) has been conducted, and the seminar was divided into four technical sessions chaired by a group of learned Professors.",
+            "National Science Day (FEST 2020) and Astro Club inauguration has been done on 28th February 2020, with a delivery of a special lecture by Prof. Dr. Sakthivel, Founder, Coimbatore Astronomy Club.",
+            "Quiz Competition was conducted on behalf of the Astronomy Club Activity on 28th February 2020.",
+            "Einstein’s Birthday was celebrated by the Department of Physics, KAHE on 14th March 2020, and Dr. K. Muthu Kumaran has delivered an invited talk on “Future Energy Careers.”",
+            "Organized a series of Webinars with the Alumnus Dr. Ambili Vipin, Dr. Naidu Dhanpal Jayram, and Dr. Sanoj Varghese of KAHE entitled “Spectroscopy in Medical Diagnosis,” “Understanding the Term Nano” and “Physics in Medical Field” from 6th to 9th June 2020.",
+            "Department of Physics, KAHE conducted Virtual Alumni Meet on 26th August 2020.",
+            "Online Student Induction Program organized by Internal Quality Assurance Cell for First-year UG students from 31.8.2020 to 7.9.2020. Various programs and activities were conducted to kindle their knowledge and their interest other than curriculum. The students also actively take part in the program and attend all the sessions.",
+            "Guest Lecture was organized on “Wireless Power Transmission and its Applications” on November 2020. Dr. Libin Baby, Assistant Professor, PSG Arts and Science Coimbatore, was the resource person.",
+            "A virtual Endowment lecture on “Human Rights & welfare” was organized to commemorate International Human Rights Day on 10th December 2020. Dr. G. Vasanthimala, Associate Professor from Department of Tamil, PSG College of Arts and Science, Coimbatore, was the resource person.",
+            "Astronomy Club & Department of Physics, in collaboration with Tamil Nadu Science forum Coimbatore, jointly organised great event conjunction of Jupiter and Saturn was observed on 21st December 2020.",
+            "An online Student Induction Program conducted for I MSc Physics from 21.11.2020 to 4.12.2020. Special lectures were given by our faculty members and Eminent faculties in and around Coimbatore and also by our Alumni.",
+            "A Guest Lecture was organized on “Classical Nonlinear Dynamics” on 23rd December 2020. Mr. B. Rajesh, Assistant Professor, Department of Physics, The American College, Madurai, was the resource person.",
+            "A Guest Lecture was organized on “An Overview of Synthesis and Material Characterization of Nanostructures” on 24th December 2020. Dr. A. Saranya, Assistant Professor, Department of Physics, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai, was the resource person.",
+            "A Guest Lecture was organized on “Physics Today” on 28th December 2020. R. Shankar, Assistant Professor from Department of Physics, Bharathiar University, Coimbatore, was the resource person.",
+            "A Guest Lecture was organized on “Optics and Optical Instruments” on 30th December 2020. Dr. K. Sathish Kumar, Assistant Professor from Department of Physics, SRMV College of Arts and Science, Coimbatore, was the resource person.",
+            "Human Rights Day organized on December 10, 2019.",
+            "Nuclear Physics and its Applications on December 13, 2019.",
+            "Physics Based Earthquake Prediction on November 27, 2019.",
+            "MEMS and its Applications on September 03, 2019.",
+            "Nobel Laureates in Physics and Nobel Facts on August 24, 2019.",
+            "Nanotechnology-An Overview on August 02, 2019.",
+            "Fundamental Understanding and Descriptive Sense of Relative Basic Characteristics on February 14, 2019.",
+            "Mobile Servicing and Training from January 03, 2019 to January 04, 2019."
+          ]
+        },
+        {
+          "title": "Workshop",
+          "content": [
+            "Conducted a workshop on “Synthesis of Nanomaterials via Chemical Method” for the students of I M.Sc. and II M.Sc. Physics, on 18.09.2025.",
+            "Critical Thinking, Decision making and Assertiveness on August 01, 2019."
+          ]
+        },
+        {
+          "title": "National Conference&Seminar",
+          "content": [
+            "National Seminar of Material Science on March 05, 2020 and March 06, 2020."
+          ]
+        },
+        {
+          "title": "Exhibition",
+          "content": [
+            "KAHESTECH 2020 Science & Technology Exhibition for School and Polytechnic Students on February 04, 2020.",
+            "KAHESTECH 2020 Science & Technology Exhibition for School and Polytechnic Students on October 10, 2019."
+          ]
+        },
+        {
+          "title": "Coaching for Competitive Examination",
+          "content": [
+            "1.NET (National Eligibility Test) class conducted regularly after the classes by Dr. B. Janarthanan (Assoc. Prof) Dr. N. Padmanathan (Assoc. Prof) Department of Physics, Karpagam Academy of Higher Education, Coimbatore"
+          ]
+        },
+        {
+          "title": "Others",
+          "content": [
+            "Five-days Skill Development Program on Solar Energy Technology Fundamentals to Device Fabrication from 15.12.2025 to 19.12.2025 at the Central Electrochemical Research Institute, Karaikudi",
+            "Faculty Development Program on Role of Physics in Engineering Technology, Advanced Computational Methods and Experimental Research through hybrid mode (offline and online) from 25th to 29th November,2025 along with Staff members of the Department of Physics in both FASCM and FOE and Ph.D.Scholars",
+            "One day Hands-On-Training on Embedded Systems for our students of M.Sc and II M.Sc Physics on 28.10.2025",
+            "Inaugurate Physics Association on Physica-2025 on 20.08.2025",
+            "Quiz Competition and informative sessions splash down of Dragon Spacecraft from ISS on 16.07.2025"
+          ]
+        }
       ]
-    },
-    {
-      "title": "Hands on Training / Activities / Guest Lecture",
-      "content": [
-        "Guest Lecture on “Intellectual Property Rights: Protecting Innovation and Creativity” on 23.07.2026.",
-        "Guest Lecture on “Two Dimensional Materials for Energy Storage – Theoretical Perspective” on 29.06.2026.",
-        "Hands-on-Training Program on “PCB Layout and Designing” for the Physics students on 29.01.2026.",
-        "Hands-on Workshop on “Scientific Data Handling with SQL: From Lab Records to Big Data” for PG students of Basic and Life Sciences on 24th November 2025 at the Physics Lab.",
-        "Department of Physics organized a Guest Lecture on “Non-linear optics” on 29th January 2021 from 11:30AM to 12:30 PM through Google meet under Institutional Innovation Center (IIC). R. Bharathi Kannan, Associate Professor, Department of Physics, Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore is the resource person. The lecture was attended by 75 students and 8 Faculty members of Physics Department.",
-        "International Seminar on Physics and Chemistry of Materials was organized by Department of Physics on 06.02.2021. Dr. R. Thiyagarajan, Institute of solid state and Materials Physics, Technical University of Dresden, Germany delivered a lecture on the topic “Pressure effects on magnetocaloric property of manganites.” Followed by Dr. G. Paramaguru, CAS-PIFI Researcher Laboratory Of Advanced Functional Materials, Xiamen Institute Of Rare Earth Materials, Chinese Academy Of Sciences, China explained about “Molecular engineering of Donor Acceptor molecules for light harvesting and light emitting applications”.",
-        "Department of Physics Conducted International Virtual Seminar on Nano Research and Development on 16.3.2021. Dr. Mahendran Sekar, Associate Professor, Head, Faculty of Pharmacy and Health Science, Universiti Kuala Lumpur, Royal College of Medicine Perak, Malaysia and Ramu Manikandan , Post-Doctoral Researcher, Sunchon National University, South Korea were the Resource persons.",
-        "Department of Physics organized a career counseling Webinar on “ Roadmap on Researcher ” on 10th March, 2021 through Google meet. Dr. V. Manikandan, Assistant Professor, Department of Physics, Sri Krishna College of Technology, Kovaipudur, Coimbatore was the expert.",
-        "Department of Physics, in association with the Center for Career Counselling & Competitive Examination, has conducted a special lecture on 31st January 2020 by Mr. Deepak Samam Singh, Alumni of Department of Physics, Karpagam Academy of Higher Education. His motivational talk regarding the UPSC Examination inspired the students to prepare for the exam.",
-        "Conducted Two-day Hands-on Training on March 2 and 3, 2020, Mobile servicing and training provided by New technology, Coimbatore.",
-        "A National Seminar entitled “Advanced Materials and its Applications” for two days (March 5 and 6, 2020) has been conducted, and the seminar was divided into four technical sessions chaired by a group of learned Professors.",
-        "National Science Day (FEST 2020) and Astro Club inauguration has been done on 28th February 2020, with a delivery of a special lecture by Prof. Dr. Sakthivel, Founder, Coimbatore Astronomy Club.",
-        "Quiz Competition was conducted on behalf of the Astronomy Club Activity on 28th February 2020.",
-        "Einstein’s Birthday was celebrated by the Department of Physics, KAHE on 14th March 2020, and Dr. K. Muthu Kumaran has delivered an invited talk on “Future Energy Careers.”",
-        "Organized a series of Webinars with the Alumnus Dr. Ambili Vipin, Dr. Naidu Dhanpal Jayram, and Dr. Sanoj Varghese of KAHE entitled “Spectroscopy in Medical Diagnosis,” “Understanding the Term Nano” and “Physics in Medical Field” from 6th to 9th June 2020.",
-        "Department of Physics, KAHE conducted Virtual Alumni Meet on 26th August 2020.",
-        "Online Student Induction Program organized by Internal Quality Assurance Cell for First-year UG students from 31.8.2020 to 7.9.2020. Various programs and activities were conducted to kindle their knowledge and their interest other than curriculum. The students also actively take part in the program and attend all the sessions.",
-        "Guest Lecture was organized on “Wireless Power Transmission and its Applications” on November 2020. Dr. Libin Baby, Assistant Professor, PSG Arts and Science Coimbatore, was the resource person.",
-        "A virtual Endowment lecture on “Human Rights & welfare” was organized to commemorate International Human Rights Day on 10th December 2020. Dr. G. Vasanthimala, Associate Professor from Department of Tamil, PSG College of Arts and Science, Coimbatore, was the resource person.",
-        "Astronomy Club & Department of Physics, in collaboration with Tamil Nadu Science forum Coimbatore, jointly organised great event conjunction of Jupiter and Saturn was observed on 21st December 2020.",
-        "An online Student Induction Program conducted for I MSc Physics from 21.11.2020 to 4.12.2020. Special lectures were given by our faculty members and Eminent faculties in and around Coimbatore and also by our Alumni.",
-        "A Guest Lecture was organized on “Classical Nonlinear Dynamics” on 23rd December 2020. Mr. B. Rajesh, Assistant Professor, Department of Physics, The American College, Madurai, was the resource person.",
-        "A Guest Lecture was organized on “An Overview of Synthesis and Material Characterization of Nanostructures” on 24th December 2020. Dr. A. Saranya, Assistant Professor, Department of Physics, Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai, was the resource person.",
-        "A Guest Lecture was organized on “Physics Today” on 28th December 2020. R. Shankar, Assistant Professor from Department of Physics, Bharathiar University, Coimbatore, was the resource person.",
-        "A Guest Lecture was organized on “Optics and Optical Instruments” on 30th December 2020. Dr. K. Sathish Kumar, Assistant Professor from Department of Physics, SRMV College of Arts and Science, Coimbatore, was the resource person.",
-        "Human Rights Day organized on December 10, 2019.",
-        "Nuclear Physics and its Applications on December 13, 2019.",
-        "Physics Based Earthquake Prediction on November 27, 2019.",
-        "MEMS and its Applications on September 03, 2019.",
-        "Nobel Laureates in Physics and Nobel Facts on August 24, 2019.",
-        "Nanotechnology-An Overview on August 02, 2019.",
-        "Fundamental Understanding and Descriptive Sense of Relative Basic Characteristics on February 14, 2019.",
-        "Mobile Servicing and Training from January 03, 2019 to January 04, 2019."
-      ]
-    },
-    {
-      "title": "Workshop",
-      "content": [
-        "Conducted a workshop on “Synthesis of Nanomaterials via Chemical Method” for the students of I M.Sc. and II M.Sc. Physics, on 18.09.2025.",
-        "Critical Thinking, Decision making and Assertiveness on August 01, 2019."
-      ]
-    },
-    {
-      "title": "National Conference&Seminar",
-      "content": [
-        "National Seminar of Material Science on March 05, 2020 and March 06, 2020."
-      ]
-    },
-    {
-      "title": "Exhibition",
-      "content": [
-        "KAHESTECH 2020 Science & Technology Exhibition for School and Polytechnic Students on February 04, 2020.",
-        "KAHESTECH 2020 Science & Technology Exhibition for School and Polytechnic Students on October 10, 2019."
-      ]
-    },
-    {
-      "title": "Coaching for Competitive Examination",
-      "content": [
-        "1.NET (National Eligibility Test) class conducted regularly after the classes by Dr. B. Janarthanan (Assoc. Prof) Dr. N. Padmanathan (Assoc. Prof) Department of Physics, Karpagam Academy of Higher Education, Coimbatore"
-      ]
-    },
-    {
-      "title": "Others",
-      "content": [
-        "Extension Activity on “Promoting Clean Energy and Environmental Sustainability” at Seerapalayam Village on 11.09.2026 along with I M.Sc. and II M.Sc. Physics Students.",
-        "Five-days Skill Development Program on Solar Energy Technology Fundamentals to Device Fabrication from 15.12.2025 to 19.12.2025 at the Central Electrochemical Research Institute, Karaikudi",
-        "Faculty Development Program on Role of Physics in Engineering Technology, Advanced Computational Methods and Experimental Research through hybrid mode (offline and online) from 25th to 29th November,2025 along with Staff members of the Department of Physics in both FASCM and FOE and Ph.D.Scholars",
-        "One day Hands-On-Training on Embedded Systems for our students of M.Sc and II M.Sc Physics on 28.10.2025",
-        "Inaugurate Physics Association on Physica-2025 on 20.08.2025",
-        "Quiz Competition and informative sessions splash down of Dragon Spacecraft from ISS on 16.07.2025"
-      ]
-    }
-  ]
-
     },
     {
       "tab": "Laboratory",
