@@ -59,7 +59,6 @@
         }
       ]
     },
-
     {
       "tab": "Programme",
       "programmes": {
@@ -69,14 +68,18 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Biotechnology/biotechnology-studentprogrammes.png",
-            "items": ["B.Tech Biotechnology (Strength: 60)"],
+            "items": [
+              "B.Tech Biotechnology (Strength: 60)"
+            ],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programme",
             "img": "/images/Kahe/academics/engineering/Biotechnology/biotechnology-studentprogrammes.png",
-            "items": ["Ph.D Biotechnology (Engineering)"],
+            "items": [
+              "Ph.D Biotechnology (Engineering)"
+            ],
             "type": "programme"
           }
         ]
@@ -113,6 +116,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/B.Tech-Biotech-Curriculum-and-Syllabus-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Tech-Biotech-Curriculum-and-Syllabus-2026-2027.pdf"
               }
             ]
           },
@@ -145,13 +152,16 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/PhD-Biotech-Engineering-Curriculum-and-Syllabus-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/PhD-Biotech-Engineering-Curriculum-and-Syllabus-2026-2027.pdf"
               }
             ]
           }
         ]
       }
     },
-
     {
       "tab": "Faculty",
       "slug": "engineering-biotechnology",
@@ -181,183 +191,612 @@
       "faculty": [
         {
           "name": "Dr. M. Jaya Kumar",
-          "qualification": "",
           "designation": "Associate Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         },
         {
           "name": "Dr. S. Karthikeyan",
-          "qualification": "M.Tech., Ph.D",
           "designation": "Associate Professor",
-          "email": "arthikeyan.sangapillai@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "karthikeyan.sangapillai@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/S-Karthikeyan.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms.A.Brindha Lakshmi",
-          "qualification": "M.Tech.",
           "designation": "Assistant Professor",
-          "email": "brindhalakshmi.anandhakumar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "brindhalakshmi.anandhakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/bio-data/engineering/biotechnology/One%20Page%20Bio%20Data%20Brindha%20Lakshmi.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr.Abiram Karanam Rathankumar",
-          "qualification": "M.Tech.,Ph.D",
           "designation": "Assistant Professor",
-          "email": "abiram.rathankumar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "abiram.rathankumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Abiram-K-R.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms.P.Thamarai",
-          "qualification": "M.Tech.",
           "designation": "Assistant Professor",
-          "email": "thamarai.packiyam@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "thamarai.packiyam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/THAMARAI.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. V. Sowfika Dharshini",
-          "qualification": "M.Tech.",
           "designation": "Assistant Professor",
-          "email": "sowfikadharshini.varatharaj@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "sowfikadharshini.varatharaj@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2022/06/SowfikaDharshini_BTECH.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Mr. R. A. Mohan",
-          "qualification": "M.Tech.",
           "designation": "Assistant Professor",
-          "email": "mohan.annamalai@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "mohan.annamalai@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2022/06/mohan_BTECH_ENGINEERING.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. J. Sherly",
-          "qualification": "",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         },
         {
           "name": "Ms. K. Kalaivani",
-          "qualification": "",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         },
         {
           "name": "Dr. M. Gomathi",
-          "qualification": "",
           "designation": "Assistant Professor",
-          "email": "gomathi.mohan@kahedu.edu.in",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "gomathi.mohan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms. Kaushika S",
-          "qualification": "",
           "designation": "Assistant Professor",
-          "email": "kaushika.shanmugam@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/One-page-biodata-Reshma-Suresh.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "kaushika.shanmugam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr. S. Satheesh Kumar",
-          "qualification": "M.Tech",
           "designation": "Assistant Professor",
-          "email": "satheesh.sasidharan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "satheesh.sasidharan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/S-Satheesh-kumar.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. M.Deepika",
-          "qualification": "M.Tech",
           "designation": "Assistant Professor",
-          "email": "deepika.muthusamy@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "deepika.muthusamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Deepika-M.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. K.S. Devika",
-          "qualification": "M.Tech",
           "designation": "Assistant Professor",
-          "email": "devika.ksunilkumar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "devika.ksunilkumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Devika-K-S.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. R. Asuvini",
-          "qualification": "M.Tech",
           "designation": "Assistant Professor",
-          "email": "asuvini.rajasekar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "asuvini.rajasekar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Asuvini-R.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Ms. N. Annalakshmi",
-          "qualification": "M.Tech",
           "designation": "Assistant Professor",
-          "email": "annalakshmi.nagendran@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "annalakshmi.nagendran@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/N.Annalakshmi.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         }
       ]
     },
-
     {
       "tab": "Infrastructure",
       "items": [
@@ -396,44 +835,44 @@
           ],
           "images": [
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs1.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs1-350x339.png",
               "alt": "",
-              "title": ""
+              "title": "Students-at-the-Biochemistry-and-Micro-biology-Labs1"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs2.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs2-375x327.png",
+              "alt": "Karpagam Academy of Higher Education | Top Pharmacy Colleges in Coimbatore",
+              "title": "Students-at-the-Biochemistry-and-Micro-biology-Labs2"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs4.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Biochemistry-and-Micro-biology-Labs4-400x339.png",
+              "alt": "Karpagam Academy of Higher Education | best pharmacy colleges in coimbatore",
+              "title": "Students-at-the-Biochemistry-and-Micro-biology-Labs4"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Teaching-Laboratory2.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-at-the-Teaching-Laboratory2-400x392.png",
+              "alt": "Karpagam Academy of Higher Education | best colleges for bcom in coimbatore",
+              "title": "Students-at-the-Teaching-Laboratory2"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-Fluorimeter-and-Nephelometer.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-Fluorimeter-and-Nephelometer-233x340.png",
+              "alt": "Karpagam Academy of Higher Education | bsc computer technology colleges in coimbatore",
+              "title": "Students-operating-Fluorimeter-and-Nephelometer"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-the-Fluidized-and-Packed-bed-Colums.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-the-Fluidized-and-Packed-bed-Colums-450x348.png",
+              "alt": "Karpagam Academy of Higher Education | b tech artificial intelligence colleges in coimbatore",
+              "title": "Students-operating-the-Fluidized-and-Packed-bed-Colums"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-the-Fluidized-and-Packed-bed-Colums1.png",
-              "alt": "",
-              "title": ""
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-operating-the-Fluidized-and-Packed-bed-Colums1-350x348.png",
+              "alt": "Karpagam Academy of Higher Education | best engineering colleges in coimbatore",
+              "title": "Students-operating-the-Fluidized-and-Packed-bed-Colums1"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Students-working-at-the-Rotary-Drum-Filter-500x382.png",
-              "alt": "",
-              "title": ""
+              "alt": "Karpagam Academy of Higher Education | top mba colleges in coimbatore",
+              "title": "Students-working-at-the-Rotary-Drum-Filter"
             }
           ]
         }
@@ -467,7 +906,7 @@
           "content": [
             "Hosseini-Zare MS, Sarhadi M, Zarei M, Thilagavathi R, Selvam C. Synergistic effects of curcumin and its analogs with other bioactive compounds: A comprehensive review. Eur J Med Chem. 2021 Jan 15; 210:113072. Epub 2020 Dec 3. PMID: 33310285. Impact Factor: 5.5",
             "Selvam C, Mock CD, Mathew OP, Ranganna K, Thilagavathi R. Discovery of Vascular Endothelial Growth Factor Receptor-2 (VEGFR-2) Inhibitors by Ligand-based Virtual High Throughput Screening. Mol Inform. 2020 Jul; 39(7):e1900150. Epub 2020 Mar 13. PMID: 32147949. Impact Factor: 2.7",
-            "Maryam S. Hosseini-Zare,   Ramasamy Thilagavathi and  Chelliah Selvam. Targeting severe acute respiratory syndrome-coronavirus (SARS-CoV-1) with structurally diverse inhibitors: a comprehensive review. RSC Adv., 2020, 10, 28287. Impact Factor: 3.07",
+            "Maryam S. Hosseini-Zare, Ramasamy Thilagavathi and Chelliah Selvam. Targeting severe acute respiratory syndrome-coronavirus (SARS-CoV-1) with structurally diverse inhibitors: a comprehensive review. RSC Adv., 2020, 10, 28287. Impact Factor: 3.07",
             "Selvam, C., Prabu, S. L., Jordan, B. C., Purushothaman, Y., Umamaheswari, A., Hosseini Zare, M. S., Thilagavathi, R. Molecular mechanisms of curcumin and its analogs in colon cancer prevention and treatment: Life Sciences, 2019, 239:117032 (Impact factor: 3.44)",
             "Selvam, C., Jordan, B.C., Prakash, S., Mutisya, D., Thilagavathi, R. Pterocarpan scaffold: A natural lead molecule with diverse pharmacological properties, European journal of Medicinal Chemistry, 2017, 128, 219-236. (Impact factor: 4.519)."
           ]
@@ -475,8 +914,8 @@
         {
           "faculty_name": "Mrs. V. Vijayalakshmi",
           "content": [
-            "Vijayalakshmi, Mayya Varsha, P. Vishnupriya, S. Sri Sowmiya, and S. Arun Karthi, Synthesis and characterization of Ch–PEG–Ag nanoparticles using Ficus caricafor the application of medical textiles, AIP Conference Proceedings, 2240, 080001 (2020).",
-            "Vijayalakshmi Varadarajan, Mayya Varsha, Keerthiga Vijayasekaran andShinde Vaibhav Shankar, Comparative studies of hydroxyapatite (HAp) nanoparticles synthesized by using different green templates, AIP Conference Proceedings, 2240, 080002 (2020).",
+            "Vijayalakshmi , Mayya Varsha , P. Vishnupriya , S. Sri Sowmiya , and S. Arun Karthi, Synthesis and characterization of Ch–PEG–Ag nanoparticles using Ficus carica for the application of medical textiles, AIP Conference Proceedings, 2240, 080001 (2020).",
+            "Vijayalakshmi Varadarajan , Mayya Varsha , Keerthiga Vijayasekaran andShinde Vaibhav Shankar, Comparative studies of hydroxyapatite (HAp) nanoparticles synthesized by using different green templates, AIP Conference Proceedings, 2240, 080002 (2020).",
             "Vijayalakshmi, P.A. Hina Kousar, Sukhi Das. Optimization and Characterization Of Chitosan Based Nanocarrier for The Application Of Cancer Drug Delivery. Journal of Critical Reviews ISSN-2394-5125 Vol 7, Issue 7, 2020.",
             "Kumararaja, G., Sundaraganapathy, R., Constantine, I., Vijayalakshmi, V., & Rahim, S. F. A. (2019). Comparative studies on synthesized silver nanoparticles using Artemisia vulgaris Linn., and Cinnamomum zeylanicum Nees., for their antifungal activity. Journal of Pharmaceutical Sciences and Research, 11(7), 2558-2565."
           ]
@@ -523,8 +962,18 @@
       ],
       "items": [
         {
+          "title": "FDP",
+          "content": [
+            "One-week online Faculty Development Programme (FDP) on “AI-Powered Biomedical Innovations: From Intelligent Medical Devices to Precision Diagnostics” from 30.11.2026 to 04.12.2026."
+          ]
+        },
+        {
           "title": "Seminar",
           "content": [
+            "Seminar on “Innovating Biotechnology: The Role of Artificial Intelligence” for the students on 07.08.2026.",
+            "Seminar on “Diverse Career Opportunities in Biotechnology: Academia, Industry & Innovation” on 10.06.2026.",
+            "Technical Seminar on “Bioprocess Engineering for the Future: Industry Readiness & Entrepreneurial Growth” on 13.03.2026.",
+            "Half- day seminar on “Career Opportunities in Medical Coding: Scope, Skills, and Future Prospects” on 08.01.2026.",
             "Half-day seminar on “GATE Way to Get Excellent Career Opportunities” on 10.12.2025 for the beneficiaries of the students",
             "Half -day technical seminar on “Innovating by Design: Pharmaceutical approaches in Diabetics through Genetics” on 18.09.2025.",
             "Seminar on “Building Safe Science: Industrial GMP and Career Navigation in Biotech” on 15.09.2025.",
@@ -537,11 +986,11 @@
         {
           "title": "Symposium",
           "content": [
-            "TVASTA 2021 was organized on 30th Mar, 2021 – Guest speaker: Dr. Deepa Kolaseri, Scientific Director, Cancer Research Translational Initiative at Masonic Cancer Center, University of Minnesota, USA.",
+            "TVASTA 2021 was organized on 30 th Mar, 2021 – Guest speaker: Dr. Deepa Kolaseri, Scientific Director, Cancer Research Translational Initiative at Masonic Cancer Center, University of Minnesota, USA.",
             "Tvasta 2020 was organized on February 18, 2020 – Guest: B. Ashok Kumar from Madurai Kamaraj University, Madurai",
             "Tvasta’19 was conducted on February 19, 2019 – Guest: R. Ramaswamy from Madurai Kamaraj University, Madurai",
             "Tvasta’18 was organized on March 02, 2018 – Guest: P. Varalakshmi from Madurai Kamaraj University, Madurai",
-            "Klonazura’17 was conducted on February 03, 2017 – Guest:P.Renuka Devi from Anna University, Coimbatore.",
+            "Klonazura’17 was conducted on February 03, 2017 – Guest: P.Renuka Devi from Anna University, Coimbatore.",
             "Klonazura’16 was organized on February 04, 2016 – Guest: Joshy Cherian from Omega Ecotech Products, Coimbatore."
           ]
         },
@@ -549,15 +998,16 @@
           "title": "Conference",
           "content": [
             "One-day National level Conference on “Integrating Life Sciences and Engineering: Innovations in Biotechnology for Sustainable Development” (ILE 2026) on 05th March, 2026.",
-            "Two days Virtual International Conference “Innovation and Trends in Drug Discovery (IITD’21) was conducted on 31st Mar – 1st Apr, 2021. Guest speakers: Dr. Qiao-Hong Chen, Associate Professor, California State University, Fresno; Dr. Praveen Nekkar Rao, Associate Professor, University of Waterloo, Canada; Dr Neha S. Gandhi Advance Queensland Industry Research Fellow, Australia and Dr. V. Ravikumar, Associate professor & Head, Bharathidasan University, Trichy.",
+            "Two days Virtual International Conference “Innovation and Trends in Drug Discovery (IITD’21) was conducted on 31 st Mar – 1 st Apr, 2021. Guest speakers: Dr. Qiao-Hong Chen, Associate Professor, California State University, Fresno; Dr. Praveen Nekkar Rao , Associate Professor, University of Waterloo, Canada; Dr Neha S. Gandhi Advance Queensland Industry Research Fellow, Australia and Dr. V. Ravikumar , Associate professor & Head, Bharathidasan University, Trichy.",
             "Two-day conference on “Impact of Biotechnology on health sector” was conducted on 12.03.2020 – 13.03.2020. Guest Speakers: Dr. G. Chellappa, CEO, Genomatics Pvt. Ltd., PSG STEP, Coimbatore., Dr. Muniasamy Neerathilingam, Faculty Scientist (Senior Research Scientist), Institute of Bioinformatics, Bangalore, Dr. Aneesh Nair, Scientist; Head-Operations, Biozone Research Technologies Pvt.Ltd., Chennai, Dr. V. Chandrasekar, Director, Bioline Laboratory Research, Coimbatore and Dr. R. Subramanian, Senior Manager, Syngene International Limited (Biocon), Bangalore",
             "Two days National Conference on Big data and Machine learning in biomedical and health informatics: Contemporary uses and prospective challengers were conducted on September 12, 2019 and September 13, 2019. Guest Speakers: G. Chellappa, Chief Executive Officer,, Genomatics Private Limited, PSG STEP, Coimbatore; Dr.N.Jeyakumar, Professor & Head, Department of Bioinformatics, Bharathiar University; Dr. J.Jeyakanthan, Professor and Head, Department of Bioinformatics, Alagappa University, Karaikudi; Dr. Ayyavu Mahesh, Director, Stem cell and cancer genomics, AMI biosciences, Coimbatore and Mr. Akash Murthy, Co- Founder & CTO, Euprime, Bangalore.",
             "Two days National Conference and workshop on “New Paradigms in the Development of Biotechnology in Healthcare & Emerging Nanomaterials for Healthcare Applications” was organized on February 15, 2017 and February 16, 2017. Guest Speakers: Dr. Hannah Rachel Vasanthi, Associate Professor, School of lifescience, Pondicherry University, Pondicherry; N. Shanthi, Professor and HoD, Department of Pharmacology, CMC, Coimbatore; Dr. V. Vettriselvi, Associate Professor, Sri Ramakrishna University, Chennai; Dr. Sankar Natesan, Professor, Department of Genetic Engineering, School of Biotechnology, Madurai Kamaraj University, Madurai; Dr. M. Sivakumar, Professor, Nanoscience and Technology Program, BIT campus, Trichy and Dr. Shilpa Devasena pathy, Virtis Biolabs, Salem."
           ]
         },
         {
-          "title": "Guest Lecture",
+          "title": "Guest lecture",
           "content": [
+            "Guest Lecture on “Innovative Design Strategies for Cancer Diagnostics and Therapeutics” on 16.03.2026.",
             "One-day guest lecture on “The reality of scientific Entrepreneurship: Passion, Struggle and National growth” on 13.02.2026.",
             "Guest Lecture on “Innovations in Next -Generation Sequencing: Importance, Adaptability & Market Potential” on 04.12.2025.",
             "Guest lecture on “Nano Innovation: Small Science, Big Change for Tomorrow” on 22.09.2025.",
@@ -612,16 +1062,17 @@
             "Overview of Metabolic diseases by Dr. V. Hariharan, KFMSR, Coimbatore on July 11, 2016.",
             "Control of micro organisms by Dr. V. Hariharan, KFMSR, Coimbatore on August 24, 2015.",
             "Microbiology by Dr. V. Hariharan, KFMSR, Coimbatore on February 17, 2015.",
-            "Bioinformatics by Dr. N. Jeyakumar, Bharathiyar University, Coimbatore on  March 10, 2015.",
+            "Bioinformatics by Dr. N. Jeyakumar, Bharathiyar University, Coimbatore on March 10, 2015.",
             "Guest lecture on Plant Biotechnology by Dr. R. Sathishkumar, Bharathiyar University, Coimbatore on February 05, 2016.",
             "Instrumental methods of analysis by Dr. C. Sankar, KMCH College of Pharmacy, Coimbatore on January 27, 2016.",
             "Enzymology and enzyme technology by Mr. V. Rajasekar, GCT, Coimbatore on February 10, 2016."
           ]
         },
         {
-          "title": "Workshop / Skill based training",
+          "title": "Workshop/ Skill based training",
           "content": [
-            "Two day skill development program on “Beyond the Label: Uncovering the Technology of your Food” from 25.09.2025 to 26.09.2025.",
+            "Event on “BioStart 2026: Three-Day Mentoring Workshop on Developing and Presenting Innovative Biotechnology Start-up Ideas” for the students of Biotechnology from 27.08.2026 to 29.08.2026.",
+            "Two day skill development program on “Beyond the Label: Uncovering the Technology of your Food” from 25.09.2025 to 26.09.2025. A sum",
             "Online workshop on “Entrepreneurship and Innovation as Career Opportunity” organized on 09.12.2020 in association with IIC KAHE. Guest Speaker: Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
             "Webinar cum hands-on-training: Computational Approaches for Anti-microbial Drug Development on 21.08.2020. Guest Speakers: Sanjeev Kumar Singh, Professor, Department of Bioinformatics, Alagappa University, Karaikudi, and Dr. Ayyavu Mahesh, Director, Centre for Stem Cell & Cancer Genomics, AMI BioScience, Coimbatore.",
             "Hands-on Training on Homology modeling & Flexible Docking organized on 03.02.2020. Guest Speaker: Dr.T.Sivaraman, Professor, Department of Biotechnology (FASH), KAHE.",
@@ -636,7 +1087,15 @@
         {
           "title": "Others",
           "content": [
-            "Basic Food Safety Training & Certification Programme as per Food Safety and Standards Authority of India (FSSAI) on 10.03.2026 and 11.03.2026 through online assessment for certification",
+            "Two-Day IIC Programme under the Level 3 activities of Quarter 1 on “Applied Innovation Programme on Waste-to-Value and Circular Bioeconomy Solutions” for the B.Tech., Biotechnology students of Karpagam Academy of Higher Education on 19.11.2026 to 20.11.2026.",
+            "One-day programme under the Level 1 activities of IIC Quarter 1 titled “IPR and Patenting in Biotechnology and Bio-based Products” on 16.11.2026 for the B.Tech. Biotechnology students of Karpagam Academy of Higher Education.",
+            "Two-day workshop under IIC Level 3 activities of Quarter 1, focusing on Pre-Incubation and Incubation Management tiled on “Prototype Development Programme on Biobased Product Development and MVP Creation “on 27.11.2026 and 28.11.2026 for the B.Tech., Biotechnology students of Karpagam Academy of Higher Education.",
+            "Extension Activity on “Municipal Waste Management: Mass Cleaning Campaign and Community Awareness for Sustainable Waste Disposal” at Seerapalayam Village, Coimbatore on 11.09.2026 along with 123 students, 4 faculty members and 1 non-teaching staff member to participate in this program.",
+            "Alumni Talk on “Future-Ready Biotechnology Graduates: Skills for Career Success” on 13.08.2026 for the second year B. Tech.Biotechnology students by our Alumni (Batch: 2017 – 2021 B.Tech. Biotechnology) Ms. Kajol Golchha, Trainer, Digital South Trust, Tamil Nadu.",
+            "Alumni Meet for the 2022 Batch B.Tech. Biotechnology students on 12.07.2026 in the Department of Biotechnology.",
+            "Skill Development Program on “Design of PCR Assays for Molecular Biology and Diagnostic Applications” from 17.03.2026 to 18.03.2026 for third year B.Tech Biotechnology students.",
+            "One-day Skill Development Program on Food and Water Quality Assessment and Safety to our B.Sc., & M.Sc., Biotechnology students on 06.03.2026.",
+            "Basic Food Safety Training & Certification Programme as per Food Safety and Standards Authority of India (FSSAI) on 10.03.2026 and 11.03.2026 through online assessment for certification",
             "Alumni Talk on “Scope of Clinical Data Management” by our 2019 batch Alumni Mr. Harish Subramanian, Founder of Gene Z Learning LLP, Karur, Tamil Nadu, on 18.12.2025 for the beneficiaries of third year B.Tech Biotechnology students.",
             "Awareness Programme on “World Nature Conservation Day on 28.07.2025"
           ]

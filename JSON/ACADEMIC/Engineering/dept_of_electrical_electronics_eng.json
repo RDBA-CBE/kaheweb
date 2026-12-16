@@ -36,7 +36,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Electrical and Electronics Engineering offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering. Research programmes include Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well-equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members with industry as well as academic experience.",
+          "contents": "The Department of Electrical and Electronics Engineering, offers Bachelor of Engineering in Electrical and Electronics Engineering and Master of Engineering in Power Systems Engineering Research programmes: Ph.D. in Electrical and Electronics Engineering. The research specializations of the department are Power Systems, High Voltage Engineering, Power Electronics and Drives, Control and Instrumentation, Embedded System Technology, Electric Drives and Embedded Control. The Department has well equipped Machines, Power Electronics and Power System Laboratories and a team of dedicated faculty members who have experience in the Industry as well as Academic.",
           "image": "/images/Kahe/academics/engineering/EEE/eee-overview.png"
         },
         {
@@ -44,7 +44,7 @@
           "subTitle": "Vision",
           "src": "/images/Kahe/icons/academics/vision.svg",
           "content": [
-            "To evolve as a Centre of Excellence for Teaching–Learning and Research in Electrical and Electronics Engineering."
+            "To evolve as Centre of Excellence for Teaching -Learning and Research in Electrical and Electronics Engineering."
           ]
         },
         {
@@ -53,8 +53,8 @@
           "src": "/images/Kahe/icons/academics/mission.svg",
           "content": [
             "Providing quality education through state-of-the-art laboratories, innovative and value-based teaching methodologies.",
-            "Establishing a Centre of Excellence in prominent areas of Electrical and Electronics Engineering and supporting faculty members and students to actualize interdisciplinary research.",
-            "Facilitating Institute–Industry interaction for content delivery, curriculum development, and research projects."
+            "Establishing Centre of Excellence in prominent areas of Electrical and Electronics Engineering and supporting faculty members and students to actualize interdisciplinary research.",
+            "Facilitating Institute Industry Interaction for content delivery, curriculum development and research projects."
           ]
         }
       ]
@@ -77,14 +77,18 @@
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
-            "items": ["M.E. Power Systems Engineering (Strength: 6)"],
+            "items": [
+              "M.E. Power Systems Engineering (Strength: 6)"
+            ],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programme",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
-            "items": ["Ph.D. Electrical and Electronics Engineering"],
+            "items": [
+              "Ph.D"
+            ],
             "type": "programme"
           }
         ]
@@ -94,7 +98,7 @@
         "content": [
           {
             "key": "be-ft",
-            "title": "BE Electrical and Electronics Engineering – FT",
+            "title": "BE Electrical and Electronics Engineering",
             "img": "/images/Kahe/academics/engineering/EEE/eee-studentprogrammes.png",
             "type": "curriculum",
             "items": [
@@ -121,6 +125,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/EEE-UG-syllabus-20825-final.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/UG-syllabus-modified-110826.pdf"
               }
             ]
           },
@@ -177,6 +185,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/M.E.-syllabus-25-26-final-13825.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PG-syllabus-2026-final-060826-1.pdf"
               }
             ]
           },
@@ -233,6 +245,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/Phd-Course-Work-2025.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Phd-syll_merged-2026-final.pdf"
               }
             ]
           }
@@ -269,13 +285,50 @@
         {
           "name": "Dr.A.Amudha",
           "qualification": "M.E., Ph.D.",
-          "designation": "Dean / FOE",
+          "designation": "Dean/FOE",
           "email": "amudha.a@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Dr.A.Amudha.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "amudha.a@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.V.Vanitha",
@@ -286,7 +339,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "vanitha.venkataranan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.J.Karpagam",
@@ -297,7 +387,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "karpagam.jagadeesan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.K.Balachander",
@@ -308,7 +435,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "balachander.k@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.V.J.Vijayalakshmi",
@@ -319,18 +483,92 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "vijayalakshmi.vjaganathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.D.Sathish Kumar",
-          "qualification": "M.E., Ph.D.",
+          "qualification": "M.E., Ph.D.,",
           "designation": "Associate Professor",
           "email": "sathishkumar.dhamodharan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Dr.D.Sathishkumar.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.,",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "sathishkumar.dhamodharan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.S.Divyapriya",
@@ -341,7 +579,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "divyapriya.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.G.Ravivarman",
@@ -352,7 +627,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "ravivarman.govindarajulu@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.P.Nagaveni",
@@ -363,7 +675,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "nagavenieee@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Bharanidharan",
@@ -374,29 +723,140 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "bharanidharan.ravishankar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.T.Selvaganapathi",
-          "qualification": "Ph.D.",
+          "qualification": "Ph.D",
           "designation": "Assistant Professor",
           "email": "selvaganapathi.thangakaleeswaran@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/Mr.T.Selvaganapathy.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "Ph.D",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "selvaganapathi.thangakaleeswaran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.S.Shobana",
-          "qualification": "M.E.",
+          "qualification": "M.E",
           "designation": "Assistant Professor",
           "email": "shobanas.selvaraj@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/S.Shobana.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "shobanas.selvaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.K.Elavarasi",
@@ -407,18 +867,92 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "elavarasi.kovalan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.R.V.Arunmozhi",
-          "qualification": "M.E.",
+          "qualification": "M.E.,",
           "designation": "Assistant Professor",
           "email": "arunmozhi.vikraman@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Mrs.R-V-Arunmozhi.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E.,",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "arunmozhi.vikraman@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Sethuraman",
@@ -429,7 +963,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "sethuraman.ragunathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.M.Ponrekha",
@@ -440,7 +1011,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "ponrekha.manoharan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.A.S.F.Subhamathi",
@@ -451,7 +1059,44 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "subhamathi.arockiadass@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.U.ArunKumar",
@@ -462,18 +1107,92 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E., Ph.D.",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "arunkumar.udayakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.M.K.Karthikeyan",
-          "qualification": "M.E.",
+          "qualification": "M.E.,",
           "designation": "Assistant Professor",
           "email": "karthikeyan.kannan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Mr.Karthikeyan.pdf",
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "key": "Qualification",
+              "value": "M.E.,",
+              "type": "text"
+            },
+            {
+              "key": "Teaching Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Research Experience",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Specialization",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Publication",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Ph.D. Produced",
+              "value": "Not provided",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "karthikeyan.kannan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -492,49 +1211,55 @@
             "Engineering Practices Laboratory"
           ]
         },
-
         {
           "type": "equipment",
           "title": "Research Facility - Hardware",
-          "content": ["Power Quality Analyzer"]
+          "content": [
+            "Power Quality Analyzer"
+          ]
         },
         {
           "type": "LibrarySections",
           "title": "Research Facility - Software",
-          "content": ["PSCAD (25 user)", "ETAP (10 user)"]
+          "content": [
+            "PSCAD (25 user)",
+            "ETAP (10 user)"
+          ]
         },
-
         {
           "type": "library",
           "title": "Department Library",
-
           "content": [
             "The department library has a total of 150 books in various electrical and electronics streams.",
             "Project reports done by final year students are stacked in the department library for student’s reference."
           ]
         },
-
         {
           "type": "connectivity",
           "title": "Skill Development Center",
-
-          "content": ["LED Tube Light Assembly and Testing"]
+          "content": [
+            "LED Tube Light Assembly and Testing"
+          ]
         },
         {
           "type": "gallery",
           "slug": "electrical-electronics-engineering",
           "breadcrumbItems": [
-            { "label": "Academics", "href": "academics" },
+            {
+              "label": "Academics",
+              "href": "academics"
+            },
             {
               "label": "Engineering",
               "href": "academics/engineering/"
             },
-
             {
               "label": "Department of Electrical and Electronics Engineering",
               "href": "/academics/engineering/electrical-electronics-engineering/"
             },
-            { "label": "Infrastructure" }
+            {
+              "label": "Infrastructure"
+            }
           ],
           "images": [
             {
@@ -610,21 +1335,24 @@
       "tab": "Publications",
       "slug": "electrical-electronics-engineering",
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Engineering",
           "href": "academics/engineering/"
         },
-
         {
           "label": "Department of Electrical and Electronics Engineering",
           "href": "/academics/engineering/electrical-electronics-engineering/"
         },
-        { "label": "Publications" }
+        {
+          "label": "Publications"
+        }
       ],
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper publications by the Faculty Members",
-
       "content": [
         {
           "faculty_name": "Dr. Amudha A",
@@ -724,11 +1452,11 @@
           "multiContent": [
             {
               "contentList": [
-                "Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
-                "Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. An Efficient Battery Management System for Electric Vehicles. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
-                "Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
-                "Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
-                "Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
+                "Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S., Elavarisi, K., Selvaganapathi, T. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
+                "An Efficient Battery Management System for Electric Vehicles Shobana, S., Amudha, A., Gowtham, S., Thirumalai Nambi Rajan, M., Arunmozhi, R.V. 2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems, AICERA/ICIS 2023, 2023",
+                "Microgrid Energy Management and Monitoring Systems Powered by Fuzzy Logic Maximum Power Point Tracking Vijayalakshmanan, M., Emayavaramban, G., Amudha, A., Shobana, S., Elavarasi, K., Sivaraju, S.S. Proceedings of the 5th International Conference on Inventive Research in Computing Applications, ICIRCA 2023, 2023, pp. 1727–1732",
+                "Design of an Efficient Controller for an Enhanced Gain DC-DC Converter using APICs for Micro Grid Rishikesan, C., Selvaganapathi, T., Amudha, A., Shobana, S., Nagaveni, P. 2023 4th International Conference on Electronics and Sustainable Communication Systems, ICESC 2023 – Proceedings, 2023, pp. 282–290",
+                "Effective Battery Thermal Management System For Electric Vehicle Mohanty, P., Shobana, S., Amudha, A., Selvaganapathi, T., Elavarasi, K. International Conference on Innovative Data Communication Technologies and Application, ICIDCA 2023 – Proceedings, 2023, pp. 912–915"
               ]
             }
           ]
@@ -738,7 +1466,7 @@
           "multiContent": [
             {
               "contentList": [
-                "Arunmozhi RV, Subhamathi AS, Shobana S, Sethuraman R, Elavarisi K, Selvaganapathi T. Streamlining the Identification and Selection of Generation Sites via Generation Expansion Planning Utilizing a Variety of Optimization Techniques. In2023 International Conference on Emerging Research in Computational Science (ICERCS) 2023 Dec 7 (pp. 1-7). IEEE.",
+                "Arunmozhi RV, Subhamathi AS, Shobana S, Sethuraman R, Elavarisi K, Selvaganapathi T. Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques. In2023 International Conference on Emerging Research in Computational Science (ICERCS) 2023 Dec 7 (pp. 1-7). IEEE.",
                 "Sethuraman R, Amudha A, Emayavaramban G, Selvaganapathi T, Elavarasi K, Arunmozhi RV. Solar Pv Based Micro Grid Integrated With Battery Energy Storage System Converter. In2023 International Conference on Emerging Research in Computational Science (ICERCS) 2023 Dec 7 (pp. 1-8). IEEE.",
                 "Shobana S, Amudha A, Gowtham S, Nagarajan N, Shanmugam R, Arunmozhi RV. An Efficient Battery Management System for Electric Vehicles. In2023 Annual International Conference on Emerging Research Areas: International Conference on Intelligent Systems (AICERA/ICIS) 2023 Nov 16 (pp. 1-7). IEEE"
               ]
@@ -781,7 +1509,7 @@
                 "FEM Based Investigation of Electrical Charecteristics in Three Phase Transformers ,Krishnan, K., Elavarasi, K., Bharanidharan, R., Amudha, A., Maheshwari, R.V. 7th International Conference on Electronics, Communication and Aerospace Technology, ICECA 2023 – Proceedings, 2023, pp. 7–12",
                 "A Review on EMG-based Pattern Identification Methods for Effective Controlling of Hand Prostheses Ramkumar, Elavarasi K S., Rema, D., Devi, T.A.,Selvaganapathi, T., Gokila, S. 3rd International Conference on Innovative Mechanisms for Industry Applications, ICIMIA 2023 – Proceedings, 2023, pp. 517–523",
                 "Streamlining the Identification and Selection of Generation Sites for Bilateral Transactions via Generation Expansion Planning Utilizing a Variety of Optimization Techniques Arunmozhi, R.V., Subhamathi, A.S.F., Shobana, S.,Elavarasi, K., Selvaganapathi, T. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023.",
-                "Solar Pv Based Micro Grid Integrated With Battery Energy Storage System Converter ,Sethuraman, R., Amudha, A., Emayavaramban, G., ... Elavarasi, K., Arunmozhi, R.V. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023"
+                "Solar Pv Based Micro Grid Integrated With Battery Energy Storage System Converter ,Sethuraman, R., Amudha, A., Emayavaramban, G., … Elavarasi, K., Arunmozhi, R.V. 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023"
               ]
             }
           ]
@@ -804,17 +1532,21 @@
       "tab": "Events",
       "slug": "electrical-electronics-engineering",
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Engineering",
           "href": "academics/engineering/"
         },
-
         {
           "label": "Department of Electrical and Electronics Engineering",
           "href": "/academics/engineering/electrical-electronics-engineering/"
         },
-        { "label": "Events" }
+        {
+          "label": "Events"
+        }
       ],
       "items": [
         {
@@ -822,15 +1554,16 @@
           "multiContent": [
             {
               "contentList": [
+                "International Conference on “AI-Driven Sustainable Energy, Electric Mobility and Smart Grids (ICASEMSG 2027)” on 06.01.2027 through hybrid mode (offline and online).",
                 "9th National Conference on “Clean and Green Energy” (NCCGE’26) on 27.02.2026 through hybrid mode (Offline and Online)",
                 "7th National Conference of Clean and Green Energy’2024 (NCCGE’2024) on February 10, 2024. Dr. Ravi Samikannu, an esteemed Associate Professor from the Faculty of Engineering and Technology at the Botswana International University of Science and Technology, Botswana, delivered the keynote session on “Smart Grid Technologies and Challenges,” offering a thorough exploration of the field’s latest developments and potential obstacles.",
                 "6th National Conference of Clean and Green Energy 2022 on 21st December 2022. Dr.P.Anbalagan Head Department of EEE, Anna University, BIT Campus, Tiruchirappalli, delivered keynote address.",
                 "5th National Conference on Clean and Green Energy 2022 on 18th Feb 2022. Dr. P. Vijayarajan M.E., Ph.D.Associate Professor, EEE, Anna University, BIT Campus, Trichy, delivered keynote address.",
-                "4th National Conference on Clean and Green Energy 2021 on 19th March 2021. Dr.A.Soundararajan M.E., Ph.D.Professor, EEE, PSG College of Technology, Avinashi Road, Peelamedu, Coimbatore – 641 004, delivered keynote address.",
-                "3rd National Conference on Clean and Green Energy 2020 on 29th Feb 2020. Dr. J. Devi Shree M.E., Ph.D., Associate Professor, Department of Electrical Electronics Engineering, Coimbatore Institute of Technology, Avinashi Road, Coimbatore. delivered keynote address.",
-                "Department of EEE Organized 3rd National Conference on Clean and Green Energy- 2020” on 29th Feb 2020. Dr. J. Devi Shree, Associate Professor, Dept. of EEE, Coimbatore Institute of Technology, Coimbatore was a keynote speaker.",
+                "4th National Conference on Clean and Green Energy 2021 on 19 th March 2021. Dr.A.Soundararajan M.E., Ph.D.Professor, EEE, PSG College of Technology, Avinashi Road, Peelamedu, Coimbatore – 641 004, delivered keynote address.",
+                "3rd National Conference on Clean and Green Energy 2020 on 29 th Feb 2020. Dr. J. Devi Shree M.E., Ph.D., Associate Professor, Department of Electrical Electronics Engineering, Coimbatore Institute of Technology, Avinashi Road, Coimbatore. delivered keynote address.",
+                "Department of EEE Organized 3 rd National Conference on Clean and Green Energy- 2020” on 29 th Feb 2020. Dr. J. Devi Shree, Associate Professor, Dept. of EEE, Coimbatore Institute of Technology, Coimbatore was a keynote speaker.",
                 "Organized National Conference titled “National Conference on Clean and Green Energy- 2019” on March 09, 2019 and the Chief Guest was Prof. Dr. S.S. Sivaraju, Head-EEE, RVS College of Engineering and Technology, Coimbatore.",
-                "Organized National Conference titled “National Conference on Clean and Green Energy - 2016” on April 11, 2016 and the Chief Guest was Er. P. Sivakumar, Manager – Electrical Maintenance, M/s. ElGI Equipment, Coimbatore."
+                "Organized National Conference titled “National Conference on Clean and Green Energy – 2016” on April 11, 2016 and the Chief Guest was Er. P. Sivakumar, Manager – Electrical Maintenance, M/s. ElGI Equipment, Coimbatore."
               ]
             }
           ]
@@ -841,7 +1574,7 @@
             {
               "contentList": [
                 "The Department of Electrical and Electronics Engineering hosted the National Level Technical Fest “Electtricco 2k24” on 8th February, 2024. Er. M. RanjithKumar, M.E., (PhD), Training Officer and Superintending Engineer at PSG Institutions, served as the keynote speaker, delivering a speech on emerging technologies in electrical engineering. Additionally, Ms. P. Nagaveni conducted a workshop on Power Quality Measurement in Electrical Systems using Fluke Meter. A total of 127 students from over 20 colleges registered for both online and offline participation. Four technical events were coordinated.",
-                "The Department of EEE has organized “National Level Technical Symposium – “Electtricco 2k23” on 10th Feb 2023. Conducted various technical and non technical events like Paper Presentation, Project Presentation, Technical Quiz, Photography, Circuit debugging, Connections and Best Manager. More than 500 participants were participated from various colleges and won the prizes. Er. S. Jawahar, Superintending Engineer, TANGEDCO and Er. KRN Manoj, Director - Operations, M/s. Pumo Technovation India Pvt Ltd, Coimbatore were the Chief Guest and Resource person of the event.",
+                "The Department of EEE has organized “National Level Technical Symposium – “Electtricco 2k23” on 10th Feb 2023. Conducted various technical and non technical events like Paper Presentation, Project Presentation, Technical Quiz, Photography, Circuit debugging, Connections and Best Manager. More than 500 participants were participated from various colleges and won the prizes. Er. S. Jawahar, Superintending Engineer, TANGEDCO and Er. KRN Manoj, Director – Operations, M/s. Pumo Technovation India Pvt Ltd, Coimbatore were the Chief Guest and Resource person of the event.",
                 "One day national level Virtual Symposium (ELECTTRICO 2K22 ) was conducted on 24.03.2022 through Google meet. Welcome address was given by Dr.A.Amudha, Professor & HOD, Department of EEE, KAHE and vote of thanks given by Dr.G.Emayavaramban, Assistant Professor, EEE Department, Organizing secretary, KAHE.",
                 "One Day National Level Technical Symposium and Workshop ELECTTRICO 2K20 on 30.01.2020.",
                 "EEE Department organized Students Technical Symposium “Electrrico2k20” on January 30, 2020 and the chief guest was Er. R. Balachandran, Technical – Head, M/s. RYS Systems Private Ltd., Chennai.",
@@ -866,29 +1599,29 @@
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Design Thinking for Product Development” on 29.08.2022 by 11.00 am to 12.00pm. Mr. Timothy Dhayakar Paul, Assistant Professor.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Wireless Sensor and IOT Application in Industry” on 22.08.2022 by 10.00 am to 11.00am. Mr. Prasath A, Project Manager.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Opportunities and Challenges in Startups” on 10.08.2022 by 10.00 am to 11.00am. Mr. B. Bala Senthil Kumar, Founder and Managing Director.",
-                "The Department of EEE has organized a special talk on “Innovation” by S.V. Anand Sr. Technical Sales Manager, M/s. Effica Automation A division of CPF Ltd on 12th Nov 2021.",
+                "The Department of EEE has organized a special talk on “ Innovation ” by S.V. Anand Sr. Technical Sales Manager, M/s. Effica Automation A division of CPF Ltd on 12th Nov 2021.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “PCB Design and Hardware Implementation Techniques” on 26.07.2022 by 11.00 am to 12.00pm. Mr. K. Kaliraj, Senior CADD Engineer.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Reactive Power Compensation in AC Transmission Line” on 25.07.2022 by 11.00 am to 12.00pm. Mr. D. Babu, Assistant Executive Engineer.",
                 "The Department of Electrical and Electronics was organized Guest Lecture on “Introduction to Design Thinking” by M. Sivaramkumar on 21.02. 2022 by 12.00 pm to 1.00pm.",
-                "The Department of EEE has organized a special talk on “Entrepreneurship’s opportunities in Electrical Engineering” by Mr. Nair Vishal Vijay, Master Trainer -EDII- TN, Head Operations- Krossway Solutions on 12th Nov 2021. Dr. M.Siva Ramkumar was a Coordinator.",
-                "The Department of EEE has organized a special talk on “Introduction to Design Thinking” by Mr.R.Vijayakumar M.E, Assistant Professor, Department of Electrical and Electronics Engineering, SNS College of Technology, Coimbatore on 27th Oct 2021.",
-                "On the Occasion of Engineers Day 2021 Celebration Department of EEE has organized an Online Special Lecture titled “Industrial Safety” on 15th September 2021 (11-12.30PM). Er. K. S. Santhosh Kumar M.E. (Ph. D), Senior Vice President – Technical Inspection, M/s. Dr. Amin Controllers Private Limited, Khar, (West), Mumbai – 400 052 was the resource person.",
-                "The Department of EEE has organized a special talk on “Invited Talk with Start-Up Founder” by Rtr. PP. P. Sathish Kumar. B.E, Founder of THIMIL Groups on 23rd Aug 2021.",
-                "The Department of EEE has organized a webinar on “Recent Trends in Power System” on 14th August, 2021. Dr. M. Siva Ramkumar was assigned as Co-ordinator. Er. S. Vivekanadan M.E., (Ph. D), Assistant Engineer in TNEB, was the resource person for the session.",
+                "The Department of EEE has organized a special talk on “ Entrepreneurship’s opportunities in Electrical Engineering ” by Mr. Nair Vishal Vijay, Master Trainer -EDII- TN, Head Operations- Krossway Solutions on 12th Nov 2021. Dr. M.Siva Ramkumar was a Coordinator.",
+                "The Department of EEE has organized a special talk on “ Introduction to Design Thinking ” by Mr.R.Vijayakumar M.E, Assistant Professor, Department of Electrical and Electronics Engineering, SNS College of Technology, Coimbatore on 27th Oct 2021.",
+                "On the Occasion of Engineers Day 2021 Celebration Department of EEE has organized an Online Special Lecture titled “ Industrial Safety ” on 15th September 2021 (11-12.30PM). Er. K. S. Santhosh Kumar M.E. (Ph. D), Senior Vice President – Technical Inspection, M/s. Dr. Amin Controllers Private Limited, Khar, (West), Mumbai – 400 052 was the resource person.",
+                "The Department of EEE has organized a special talk on “ Invited Talk with Start-Up Founder ” by Rtr. PP. P. Sathish Kumar. B.E, Founder of THIMIL Groups on 23rd Aug 2021.",
+                "The Department of EEE has organized a webinar on “ Recent Trends in Power System ” on 14th August, 2021. Dr. M. Siva Ramkumar was assigned as Co-ordinator. Er. S. Vivekanadan M.E., (Ph. D), Assistant Engineer in TNEB, was the resource person for the session.",
                 "The Department of EEE has organized Webinar on “Solution for Employability in Construction Industry” by Er. Anand T, Founder and CEO, M/s. Swifterz Creative Services LLP, Coimbatore on 19th July 2021 by 11.00 am.",
-                "Department of EEE has organized an Online Endowment Lecture on “Emerging trends in Solar Energy” on 9th Dec 2020. The main objective of this session was to get a complete idea on Solar energy, recent developments in solar technology and applications. Er. M. M. Nambidass, Managing Director, M/s. Solar Business Solutions, Coimbatore was the resource person.",
-                "The Dept. of EEE has organized an Online Special Lecture on “Awareness about Corruption” in connection with International Anti-corruption Day on 9th Dec 2020 by Er. Durai Kumaravelu, President, Anti-corruption Movement, CBE Unit, Coimbatore. The main objective of this session was to get a complete awareness of Corruption and Malpractices.",
-                "The Department of Electrical and Electronics Engineering organized “Session on Industrial Automation using PLC” on 09th Dec 2020. Er. P. Gugankumar B.E, MBA, Managing Director, M/s. Manfree Technologies, Tamil Nadu was the resource person for the session.",
-                "The Dept. of EEE organized an “Energy Efficient Life Style” on 18th Dec 2020. Er. S. Jawahar, Superintending Engineer, Distribution, TANGEDCO was the resource person for the session.",
-                "The EEE Department organized a workshop titled “Design Thinking, Critical Thinking and Innovation Design” on 26th Nov 2020 and Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd., Master Trainer, Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
-                "The Department of Electrical and Electronics Engineering has organized a webinar on “Electricity and Safety Measures” on 19th Nov 2020. Er. R. Kanagasundaram, Assistant engineer, TNEB, Tamil Nadu was the resource person for the session. He has vast experience in maintenance of electricity standards and safety measures.",
-                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer – Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
-                "The EEE department has organized an “Energy Conservation and Electrical Safety” on 28th Oct 2020. Mr. S. Vivekanadan, AE, TNEB was the resource person for the session.",
-                "The Department of EEE organized an Online Special Lecture on “9 Mantras to Save One Unit Per Day” on 22 nd Oct 2020. Dr. G. Murugananth M.E., Ph. D, Prof. & Head, Dept. of EEE, Ahalia School of Engineering and Technology, was the resource person for the session.",
+                "Department of EEE has organized an Online Endowment Lecture on “Emerging trends in Solar Energy” on 9 th Dec 2020. The main objective of this session was to get a complete idea on Solar energy, recent developments in solar technology and applications. Er. M. M. Nambidass, Managing Director, M/s. Solar Business Solutions, Coimbatore was the resource person.",
+                "The Dept. of EEE has organized an Online Special Lecture on “Awareness about Corruption” in connection with International Anti-corruption Day on 9 th Dec 2020 by Er. Durai Kumaravelu, President, Anti-corruption Movement, CBE Unit, Coimbatore. The main objective of this session was to get a complete awareness of Corruption and Malpractices.",
+                "The Department of Electrical and Electronics Engineering organized “Session on Industrial Automation using PLC” on 09 th Dec 2020. Er. P. Gugankumar B.E, MBA, Managing Director, M/s. Manfree Technologies, Tamil Nadu was the resource person for the session.",
+                "The Dept. of EEE organized an “Energy Efficient Life Style” on 18 th Dec 2020. Er. S. Jawahar, Superintending Engineer, Distribution, TANGEDCO was the resource person for the session.",
+                "The EEE Department organized a workshop titled “Design Thinking, Critical Thinking and Innovation Design” on 26 th Nov 2020 and Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd., Master Trainer, Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
+                "The Department of Electrical and Electronics Engineering has organized a webinar on “Electricity and Safety Measures” on 19 th Nov 2020. Er. R. Kanagasundaram, Assistant engineer, TNEB, Tamil Nadu was the resource person for the session. He has vast experience in maintenance of electricity standards and safety measures.",
+                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12 th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer – Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
+                "The EEE department has organized an “Energy Conservation and Electrical Safety” on 28 th Oct 2020. Mr. S. Vivekanadan, AE, TNEB was the resource person for the session.",
+                "The Department of EEE organized an Online Special Lecture on “9 Mantras to Save One Unit Per Day” on 22 nd Oct 2020. Dr. G. Murugananth M.E., Ph. D, Prof. &amp; Head, Dept. of EEE, Ahalia School of Engineering and Technology, was the resource person for the session.",
                 "The Department of EEE has organized an “Alumni Webinar” on 09 th Oct 2020. Mr. S. Johnson Felix S (Alumini, 2015 Batch), Software Development Engineer, M/s. AlfaTKG India Pvt Ltd, Chennai was the resource person for the session.",
-                "Department of EEE organized One day National Webinar on “Energy Audit and its Management” in association with Indian Association of Energy Management Professionals (IAEMP) on 22nd Aug 2020.",
+                "Department of EEE organized One day National Webinar on “Energy Audit and its Management” in association with Indian Association of Energy Management Professionals (IAEMP) on 22 nd Aug 2020.",
                 "Department of EEE organized National Level Quiz on Basics of Yoga’ in the occasion of International Day of Yoga, 21st June 2020.",
-                "Department of EEE organized National Level short course titled “Learn to Design your own Solar Home System” and conducted a Quiz on “Become Energy Literate” in association with Energy Swaraj Foundation on 1st June 2020",
+                "Department of EEE organized National Level short course titled “Learn to Design your own Solar Home System” and conducted a Quiz on “Become Energy Literate” in association with Energy Swaraj Foundation on 1 st June 2020",
                 "EEE Department organized Guest Lecture on the topic of “How to Start a Stratup in Legal and in Ethical Way” Jinu Mathew, Chief Marketing Executive. On 13.03.2020.",
                 "EEE Department organized Guest Lecture on the topic of “BMI”,Er.Shanker Trainer Swifterz, Coimbatore. On 12.03.2020",
                 "EEE Department organized Guest Lecture on the topic of “IES GATE Academy Coimbatore Center” Trainer D.Siva Kumar, Coimbatore. On 11.03.2020",
@@ -912,7 +1645,7 @@
                 "Organized 2 days Hands on Training and Services on “Bio-Medical Instruments” by A.P.Thaniadurai, Research Assistant, M/S. The Scientific Engineering Company, Coimbatore on February 05, 2018and February 06,2018.",
                 "Organized 2 Days National Level Workshop on “Internet of Things using Ardiuno” byMr.S.Naveen, Project Engineer, PantechProEd Pvt Ltd, Ramnagar, Coimbatore on January 29, 2018 and January 30, 2018.",
                 "Organized Guest Lecture titled “Recent Trends Energy Conservation” by Er. Vivekandhan, AE/TANGEDCO/SIDCO, Cbe on January 24,2018.",
-                "Organized National Level Workshop on “Solar PRO-Design and Simulation Software” by Er. V. M.Ramkrishnan, Sales & Service Engineer-Solar Division, Coimbatore on September 23, 2017.",
+                "Organized National Level Workshop on “Solar PRO-Design and Simulation Software” by Er. V. M.Ramkrishnan, Sales & amp; Service Engineer-Solar Division, Coimbatore on September 23, 2017.",
                 "Seminar on PLC and Its Application by Mr.Saivignesh, Asst. Manager – Sales, M/s. AxisGlobal Institute of Industrial Training, Coimbatore on September 18, 2017.",
                 "Guest Lecture organized – Solar Pro Simulation Softwareby V. M. Ramakrishnan, M/s. RogressTechno Pvt Ltd, Coimbatore on July 24,2017.",
                 "Organized Guest Lecture titled “PIC Microcontroller” by Er. Illanchelyan , Technicalmanager, M/s. Prolific systems and technologies, Coimbatore on July 5, 2017.",
@@ -931,24 +1664,24 @@
           "multiContent": [
             {
               "contentList": [
+                "One Day Seminar on “Creative Thinking and Innovation through a Design Thinking Approach” on 08.09.2026.",
                 "Seminar on “Career Guidance & Awareness Program on SSC and IBPS” on 25.08.2025.",
                 "The Department of Electrical and Electronics Engineering at Karpagam Academy of Higher Education, Coimbatore, hosted a seminar titled ‘Recent Trends and Innovation in Power Converters’ on 2nd February, 2024. Dr. S. Selvaperumal, Professor and Dean of Research at Mohamed Sathak Engineering College, delivered a lecture during this seminar, emphasizing the advantages of the program in terms of placement opportunities within the field of Power Converters.",
                 "The KAHE-IIC, in collaboration with the Department of EEE, organized a seminar titled “Start-up Planning and Ethical Practices in Electrical Engineering” aimed at exploring and deliberating on the advancements shaping the future of the electrical domain. This event, which took place on 24th January, 2024, sought to offer insights into the ethical considerations crucial within this sphere. Dr.G.Emayavaramban, an Assistant Professor in the Department of Electrical and Electronics Engineering at KAHE, Coimbatore, was the keynote speaker.",
                 "The KAHE-IIC and the Department of EEE collaborated to host a seminar titled “Entrepreneurial Skills for New Ventures” on 08th January, 2024. The primary goal of the seminar was to inspire students to pursue successful entrepreneurship endeavours. Dr. Padmaavathy.PA., a seasoned entrepreneur and motivational speaker, served as the keynote speaker.",
-                "Through a collaborative effort between the KAHE-IIC - Department of EEE and the E-Nexa Association, an enlightening seminar took place on 6th January 2024, centered around ” Design Thinking on a Roadmap to Problem Solving.” Leading us through the intricate terrain of design thinking was Dr. Rathi M A, a respected academician serving as an Assistant Professor, as well as Head (i/c) and IIC Innovation Ambassador at the Department of Biochemistry, FASCM, Karpagam Academy of Higher Education.",
+                "Through a collaborative effort between the KAHE-IIC – Department of EEE and the E-Nexa Association, an enlightening seminar took place on 6th January 2024, centered around ” Design Thinking on a Roadmap to Problem Solving.” Leading us through the intricate terrain of design thinking was Dr. Rathi M A, a respected academician serving as an Assistant Professor, as well as Head (i/c) and IIC Innovation Ambassador at the Department of Biochemistry, FASCM, Karpagam Academy of Higher Education.",
                 "The KAHE-IIC, in partnership with the Department of EEE, hosted a seminar titled “Recent Trends and Innovations in Electric Vehicles” to delve into and examine the advancements shaping the future of electric mobility. Held on January 5th January, 2024, the event aimed to shed light on the latest developments in the electric vehicle (EV) industry. Dr. K. Ramash Kumar, an esteemed Professor of Electrical and Electronics Engineering at Dr. N.G.P. Institute of Technology, Coimbatore, was the keynote speaker for the seminar.",
                 "The KAHE-IIC was organised one day seminar on” Entrepreneurships opportunities for electrical engineers”, on 05.10.2023. The objective of the seminar was to create awareness about the entrepreneurship options for electrical ideas and project.",
                 "The Department of EEE has organized Seminar titled “Entrepreneurship Development” on 22th Feb 2023 by Mr. C. Ponmurugan, Managing Director, M/s. Maylil Mark Samba Ravai, Coimbatore. This Seminar helps in understanding the concepts of Recent Trends in Entrepreneurship.",
                 "The Department of EEE has organized Seminar titled “Fundamentals of IPR” on 13th Feb 2023 by Ms. T. Archana Devi, Assistant Professor, Department of Food Technology, Karpagam Academy of Higher Education, Coimbatore-641 021.",
                 "The Department of EEE has organized a Seminar on “Design Thinking” on 27th Feb 2023 by Dr. A. Soundarajan, Professor, EEE, PSG College of Technology, Coimbatore. The objective of the seminar was to create awareness about creating innovative idea.",
                 "The Department of EEE has organized a One Day Seminar on “Patentability for Electrical Engineers” on 20th Feb 2023. The objective of the seminar was to create awareness about Patent options for Electrical Ideas & Projects. Mr. Vignesh. G, Registered Indian Patent Agent (INPA 4382) and Assistant Professor, Dept. of Mechanical Engineering, KAHE, Coimbatore was the resource person. He has vast experience in Patent filling and holding 30+granted patents.",
-                "In a collaborative endeavor between the KAHE-IIC - Department of EEE and the E-Nexa Association, a captivating seminar took place on 7th January, 2023, with a focus on “Design Thinking on a Human Pscycology”. This intellectually stimulating event aimed to uncover the strategic methodologies inherent in design thinking and their application in creative problem-solving. Dr. Muthu Laxmi V, a distinguished Assistant Professor from the Department of Microbiology-FASCM at Karpagam Academy of Higher Education, Coimbatore, served as the resource person for the seminar.",
+                "In a collaborative endeavor between the KAHE-IIC – Department of EEE and the E-Nexa Association, a captivating seminar took place on 7th January, 2023, with a focus on “Design Thinking on a Human Pscycology”. This intellectually stimulating event aimed to uncover the strategic methodologies inherent in design thinking and their application in creative problem-solving. Dr. Muthu Laxmi V, a distinguished Assistant Professor from the Department of Microbiology-FASCM at Karpagam Academy of Higher Education, Coimbatore, served as the resource person for the seminar.",
                 "The Department of Electrical and Electronics was organized seminar on “Recent Trends in Entrepreneurship” on 28th Nov 2022 by Mr.Balaguru Samuthirakani, SAS Engineer& Entrepreneur trainer, Scope & isosceles, Pune.411035;This Seminar helps in understanding the concepts of Recent Trends in Entrepreneurship."
               ]
             }
           ]
         },
-
         {
           "title": "Webinars",
           "multiContent": [
@@ -967,27 +1700,27 @@
                 "Mr.Sarathi.U, Technical Skill Trainer, E-trainers, Coimbatore was the resource person and the session topic was “Recent trends and innovations in design of AC motors”.",
                 "The Department of Electrical and Electronics was organized IIC webinar on Intellectual property Rights for Academic & Research visibility on 17th Feb 2022 by K.G.Balaji Venkatesan ME MSc LL.B Alumini 2009-2013 Batch EEE.",
                 "Karpagam Academy of Higher Education, Faculty of Engineering, Department of EEE has organized online Special Lecture on “Awareness about Anti-corruption” to commemorate “International Anti-corruption Day” on 9th Dec 2021.",
-                "Webinar on “Entrepreneurship’s opportunities in Electrical Engineering” on 12th Nov 2021 organized by EEE Department, Faculty of Engineering, Karpagam Academy of Higher Education. The Resource person was Mr. Nair Vishal Vijay is Master Trainer - EDII -TN, Head Operations -Krossway Solutions.",
+                "Webinar on “Entrepreneurship’s opportunities in Electrical Engineering” on 12th Nov 2021 organized by EEE Department, Faculty of Engineering, Karpagam Academy of Higher Education. The Resource person was Mr. Nair Vishal Vijay is Master Trainer – EDII -TN, Head Operations -Krossway Solutions.",
                 "The KAHE-IIC was organized an Online Webinar on “Future of Robotics and Automation: An Innovation” on 12.11.2021. The objective of the webinar was to create awareness about recent trend and innovation about robotics and automation field.",
-                "The IIC - KAHE has organized an Online Special Lecture on “Intellectual Property Rights (IPR) & Patent Process” on 20th Oct 2021 by Dr. L. Hariprasanth, Associate Professor, Dept of Biochemistry and Head, Centre for IPR, KAHE. Dr. K. Balachander was assigned as Co-ordinator.",
+                "The IIC – KAHE has organized an Online Special Lecture on “Intellectual Property Rights (IPR) & Patent Process” on 20th Oct 2021 by Dr. L. Hariprasanth, Associate Professor, Dept of Biochemistry and Head, Centre for IPR, KAHE. Dr. K. Balachander was assigned as Co-ordinator.",
                 "The department of EEE has organized a webinar on “Recent Trends in Power System” on 14th August, 2021. Dr. M. Siva Ramkumar was assigned as Co-ordinator. Er. S. Vivekanadan M.E., (Ph. D), Assistant Engineer in TNEB, was the resource person for the session.",
                 "The Department of Electrical and Electronics was organized Webinar on “Solution for Employability in Construction Industry” by on 19th July 2021 by 11.00 am. He has vast experience in Building Service Management Systems and he also conducted various MEP training courses.",
-                "Faculty of Engineering, Centre For Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-III\" by Dr. C. Krishnaraj, Professor and Head, Dept. of Mechanical Engineering, Karpagam College of Engineering, Coimbatore and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 24th June 2021.",
-                "Faculty of Engineering, Centre For Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-II\" by Prof. Nitin P Mawale, E&TC Engineering, AISSMS College of Engineering, Pune and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 24th June 2021.",
+                "Faculty of Engineering, Centre For Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-III” by Dr. C. Krishnaraj, Professor and Head, Dept. of Mechanical Engineering, Karpagam College of Engineering, Coimbatore and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 24th June 2021.",
+                "Faculty of Engineering, Centre For Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-II” by Prof. Nitin P Mawale, E&TC Engineering, AISSMS College of Engineering, Pune and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 24th June 2021.",
                 "The Department of Electrical and Electronics organized Webinar for 12th standard Students on “Industry Demands and Values in Core Engineering” by Er. Anand T, Founder and CEO, M/s. Swifterz Creative Services LLP, Coimbatore and Dr. A. Amudha, Prof. & Head/EEE, KAHE on 24th June 2021. The session discussed about the Need of Core Engineering, Reason for Employability gap and Placement criteria. Nearly 50 school students and parents were attended.",
                 "The Department of Electrical and Electronics was organized Webinar on “Review of MEP – Building Management Services” by Er. Anand T, Founder and CEO, M/s. Swifterz Creative Services LLP, Coimbatore on 23rd June 2021. He has vast experience in Building Service Management Systems and he also conducted various MEP training courses.",
-                "Faculty of Engineering, Centre for Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-I\" by Dr. A. Amudha, Prof. & Head, Dept. of EEE, Faculty of Engineering, Karpagam Academy of Higher Education and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 16th June 2021.",
+                "Faculty of Engineering, Centre for Production and Service Facility and Department of Electrical and Electronics Engineering jointly organized Webinar on “OBE- In Pursuit of Academic Excellence-I” by Dr. A. Amudha, Prof. & Head, Dept. of EEE, Faculty of Engineering, Karpagam Academy of Higher Education and Dr. K. Thirunavukkarasu, Margdarshak – AICTE, Sr. Prof., Dept. of Mechanical Engineering, Faculty of Engineering, Karpagam Academy of Higher Education on 16th June 2021.",
                 "The Department of EEE organized an Online Special Lecture an “Don’t just learn to code, Learn to create- IoT beyond Imagination” on 13.03.2021. Mr.Sakthi Thamlimani, Robert Bosch Engineering and Business Solutions, Bengaluru, was the resource person for the session.",
                 "The Department of EEE organized an Online Special Lecture on Factory Automation using Industrial robotics for Manufacturing Division on 10.03.2021. Mr.Vignesh Ramadoss, Technical Coordinator, Axis Global Automation, Tamil Nadu was the resource person for the session.",
                 "The Department of EEE organized an Online Special Lecture an “Industrial Application using PLC and Embedded Systems” on 02.03.2021. Mr.P.Gugankumar B.E,MBA, Managing Director, Manfree Technologies, Tamil Nadu was the resource person for the session.",
                 "The Department of EEE organized an Online Special Lecture an “Selection of Sensors” on 24.02.2021. Er. C. Sivakumar, Senior Trainer, M/s. MAS Solar Private Limited (MoU signed company), Coimbatore was the resource person for the session.",
-                "The Department of EEE organized an Online Special Lecture on “PV - Battery Design” on 23.02.2021. Er. C. Sivakumar, Senior Trainer, M/s. MAS Solar Private Limited (MoU signed company), Coimbatore was the resource person for the session.",
+                "The Department of EEE organized an Online Special Lecture on “PV – Battery Design” on 23.02.2021. Er. C. Sivakumar, Senior Trainer, M/s. MAS Solar Private Limited (MoU signed company), Coimbatore was the resource person for the session.",
                 "The Dept. of EEE organized an “Energy Efficient Life Style” on 18th Dec 2020. Er. S. Jawahar, Superintending Engineer, Distribution, TANGEDCO was the resource person for the session. He has 28 years’ experience in Electricity Board. Thirty Students are benefited by this webinar.",
                 "The Dept. of EEE has organized an Online Special Lecture on “Awareness about Corruption” in connection with International Anti-corruption Day on 9th Dec 2020 by by Er. Durai Kumaravelu, President, Anti-corruption Movement, CBE Unit, Coimbatore. The main objective of this session was to get a complete awareness of Corruption and Malpractices.",
                 "The Department of Electrical and Electronics Engineering has organized a webinar on “Electricity and Safety Measures” on 19th Nov 2020. Er. R. Kanagasundaram, Assistant engineer, TNEB, Tamil Nadu was the resource person for the session. He has vast experience in maintenance of electricity standards and safety measures. 45 Students are benefited by this webinar.",
                 "The EEE department has organized an “Energy Conservation and Electrical Safety” on 28th Oct 2020. Mr. S. Vivekanadan, AE, TNEB was the resource person for the session. He has vast experience in HV transformer erection and installation.",
                 "The Department of EEE organized an Online Special Lecture on “9 Mantras to Save One Unit Per Day” on 22nd Oct 2020. Dr. G. Murugananth M.E., Ph. D, Prof. & Head, Dept. of EEE, Ahalia School of Engineering and Technology, was the resource person for the session.",
-                "Department of EEE in association with Indian Association of Energy Management Professionals (IAEMP) organized a One-day National Webinar on \"Energy Audit and its Management” on 22nd Aug 2020."
+                "Department of EEE in association with Indian Association of Energy Management Professionals (IAEMP) organized a One-day National Webinar on “”Energy Audit and its Management” on 22nd Aug 2020."
               ]
             }
           ]
@@ -997,10 +1730,14 @@
           "multiContent": [
             {
               "contentList": [
+                "Three -Day Level 4 Innovation Hackathon for all -year students of Karpagam Academy of Higher Education from 26.11.2026 to 28.11.2026.(more than 18 contact hours over three days).",
+                "Level 2, 6 hours hands-on Workshop on “Entrepreneurship & Startup Development: Building Cleantech and EV Infrastructure Startups” under Quarter 1 for the students of Karpagam Academy of Higher Education on 17.11.2026.",
+                "P.Nagaveni, Assistant Professor to attend the NPTEL SPOC Felicitation and Awareness Workshop at in IIT Madras, Chennai on 10.07.2026 (Half Day) and 11.07.2026.",
                 "The Department of Electrical and Electronics Engineering organized a seminar titled “Arduino and its IoT Applications” from 20th to 22nd March 2024. Er. T. Ramesh and Mr. A. Prasath from Triox Technology, a company with which an MOU has been signed, were invited as delegates to conduct the training program. The primary objective of this training program was to develop hardware models using IoT and Arduino technologies.",
                 "Department of EEE has organized One day Workshop on “PCB Designing, Fabrication and Troubleshooting” on 3rd Aug 2023. The experts was M/s. Mr. A. Prasath,Triox Technology (MoU Signed Company), Coimbatore.",
                 "The Department of Electrical and Electronics Engineering was organized a one day Workshop on “Domestic Wiring Procedure” on 20.10.2022. Dr.A.Amudha, Professor & Head, Department of Electrical and Electronics Engineering welcome the participants and introduced the delegate. Then Mr.T.Selvaganapathi/AP/EEE/KAHE. conduct a Practical Session about the design of Transformer winding.",
-                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer - Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
+                "The Department of Electrical and Electronics Engineering was organized a one day Workshop on “Domestic Wiring Procedure” on 20.10.2022. Dr.A.Amudha, Professor & Head, Department of Electrical and Electronics Engineering welcome the participants and introduced the delegate. Then Mr.T.Selvaganapathi/AP/EEE/KAHE. conduct a Practical Session about the design of Transformer winding.",
+                "The Department of EEE organized an “Session on Problem Solving and Ideation Workshop” on 12th Nov 2020. Mr. Vishal Nair, Co-Founder, M/s. LightNSalt Pvt. Ltd, Master Trainer – Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session.",
                 "The EEE Department organized a workshop titled “Design Thinking, Critical Thinking and Innovation Design” on 26th Nov 2020 and Mr. Vishal Nair, Co-Founder, M/s. Light NSalt Pvt. Ltd., Master Trainer, Entrepreneurship Development Innovation Institute, Tamil Nadu was the resource person for the session."
               ]
             }
@@ -1011,9 +1748,11 @@
           "multiContent": [
             {
               "contentList": [
-                "Skill training program on “Industrial Automation Using PLC” for 40 students from II-Electrical and Electronics Engineering from 23.02.2026 to 26.02.2026. ",
+                "Skill Training Program on “Smart Robotics and Edge AI Intensive: Industry-Oriented Hands-on Training” for 54 students from III-EEE and II -EEE from 07.12.2026 to 11.12.2026.",
+                "Skill Training Program on “Modern Electrical Design Using MEP Tools” for 50 students from II-EEE from 17.08.2026 to 21.08.2026",
+                "Skill training program on “Industrial Automation Using PLC” for 40 students from II-Electrical and Electronics Engineering from 23.02.2026 to 26.02.2026.",
                 "Four Days Skill Training Programme on “Industrial Based Embedded System and IoT” for 47 students from III-EEE from 16.12.2025 to 19.12.2025.",
-                "The Department of Electrical and Electronics Engineering, in collaboration with the Skill Development Centre at Karpagam Academy of Higher Education, Coimbatore, conducted a Skill Development Programme titled 'SOLAR PV INSTALLATION' on 31st January, 2024. Mr. M. Muthukumar, Director and Manager Trustee of HONEY BEES Skill and Social Explore Foundation, Coimbatore, provided guidance to students during the hands-on solar PV installation session in the field.",
+                "The Department of Electrical and Electronics Engineering, in collaboration with the Skill Development Centre at Karpagam Academy of Higher Education, Coimbatore, conducted a Skill Development Programme titled ‘SOLAR PV INSTALLATION’ on 31st January, 2024. Mr. M. Muthukumar, Director and Manager Trustee of HONEY BEES Skill and Social Explore Foundation, Coimbatore, provided guidance to students during the hands-on solar PV installation session in the field.",
                 "Department of EEE organised Skill Development on Transformer winding on 26.07.2023. The resource Person is Mr.T. Selvaganapathy, AP/EEE. He conducted this skill training session about the design of transformer winding.",
                 "The Department of EEE and Skill Development centre was organized an one day Skill Training on “Design of Transformer winding” on 14th Mar 2023 by Mr. T. Selvaganapathi, Assistant Professor/EEE/KAHE.",
                 "The Department of EEE and Skill Development centre was organized an 2 days Skill Development Workshop on “Selection of Components, Sensors, Circuit Design Parameters, Simple circuit board Layout” by Er. Prasath, Proprietor, Er. Ramesh T, Sr. Engineer M/s. Triox Technology (MoU Signed Company), 100 feet Road,",
@@ -1042,6 +1781,8 @@
           "multiContent": [
             {
               "contentList": [
+                "Alumni Talk on “Turning Engineering Skills into Entrepreneurial Success” on 17.11.2026 by our alumni student (2011–2015 batch), Mr.K. Shiva, CEO, Sky Fabs, Coimbatore.",
+                "Alumni Talk on “Role of PLC in Modern Core Engineering Industries” on 13.03.2026 from 10.00 AM to 12.00 PM by our Alumni Mr.Ramvikesh V, (BE Electrical and Electronics Engineering – 2024) Electrical Engineer in Ausweg info Controls Pvt., Ltd., Coimbatore.",
                 "Alumni Talk on “Role of a Material Planner Engineer in Modern Manufacturing Industries” on 25.02.2026, 10.00 AM to 12.00 PM in online mode.",
                 "Alumni Talk on “Hackathon Ideas to Enhance Agricultural Efficiency Using Tractors” on 14.02.2026 10.00 AM to 12.00 PM in online mode.",
                 "Alumni meeting on 26th July 2025 from 2.30 PM to 3.30 PM.",
@@ -1061,10 +1802,61 @@
           "multiContent": [
             {
               "contentList": [
-                "The Department of EEE has organized an Online Endowment Lecture on “Electric Vehicle” on 04th Sept 2021. Dr. B. Ezhilavan, Managing Director, M/s. Vei Technologies, Chennai was the resource person.",
-                "The Endowment Online Lecture “Emerging trends in Solar Energy” was organized on 9th Dec 2020 by Department of EEE. The session was carried out by M. M. Nambidass, Managing Director, M/s. Solar Business Solutions, Coimbatore.",
-                "EEE Department organized Endowment Guest Lecture titled \"Non-Conventional Energy\" by Er. D. Babu/AEE/TNEB on December 09, 2019.",
-                "Endowment Guest Lecture organized - “Electric/Automobile Vehicle” by Er. T. Balachander, Proprietor, M/s. Goodwill Systems, Coimbatore September 04,2019."
+                "The Department of EEE has organized an Online Endowment Lecture on “ Electric Vehicle” on 04th Sept 2021. Dr. B. Ezhilavan, Managing Director, M/s. Vei Technologies, Chennai was the resource person.",
+                "The Endowment Online Lecture “Emerging trends in Solar Energy” was organized on 9 th Dec 2020 by Department of EEE. The session was carried out by M. M. Nambidass, Managing Director, M/s. Solar Business Solutions, Coimbatore.",
+                "EEE Department organized Endowment Guest Lecture titled “Non-Conventional Energy” by Er. D. Babu/AEE/TNEB on December 09, 2019.",
+                "Endowment Guest Lecture organized – “Electric/Automobile Vehicle” by Er. T. Balachander, Proprietor, M/s. Goodwill Systems, Coimbatore September 04,2019."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Career Based Aptitude Test (CBAT)",
+          "multiContent": [
+            {
+              "contentList": [
+                "Career Guidance Program on “Career Opportunities and Future Scope in Internet of Things (IoT)” on 15.09.2026.",
+                "CBAT Aptitude test was conducted for the students of CSE, EEE &amp; ECE Departments in association with M/s. Livewire, Coimbatore on February 02,2019."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Energy Conservation Day Celebrations",
+          "multiContent": [
+            {
+              "contentList": [
+                "27 th National Energy Conservation Day celebrated, various competitions were conducted and guest lecture delivered by Er. P. Senram/CE/TNEB on December 14, 2017."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Training",
+          "multiContent": [
+            {
+              "contentList": [
+                "Hands-on Training on “IoT Application Development Using Embedded Linux” for the students on 11.07.2026.",
+                "Department of EEE was organized Six days Online Professional Development Programme on “Introduction to Programmable Logic Controllers” on 04 th to 9 th Jan 2021. Mr. P. Gugankumar, Managing Director, M/s. Manfree Technologies, Coimbatore was a resource person.",
+                "Organized 10 days training course on “Solar PV Technician” in association with M/s. MAS Solar Systems Private Limited, Coimbatore from January 8, 2018 to January 13, 2018.",
+                "Organized One Day Hands on Training on “AC machine windings” by July 2017 by Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
+                "Organized One Day Hands on Training on 3D Printing & E CAD by July 2017 Er. T. Sarathi, Technical Manager, M/s. E-Trainers, Thudiyalur, Coimbatore.",
+                "Organized One Day Hands on Training on “Variable Frequency Drive and SCADA” by September 17",
+                "Organized one day Hands on Training on “Industrial Automation – SCADA” in association with M/s. Prolific Systems & Technologies Private Limited, Coimbatore on November 27, 2017.",
+                "Organized NSDC Sponsored, ESSI Qualification Level – 4 short term course on “Solar Panel Installation Technician” inassociation with M/s. MAS Solar Systems Private Limited, Coimbatore on September 06, 2016 and September 12,2016.",
+                "Organized NSDC & Govt of India Certified Six Days Short term training course on Robotics and Automation, January 02, 2016 and January 07, 2016.",
+                "Organized two days hands on training on “AC machine windings” by July 2016.",
+                "Organized two days hands on training on “IoT using Arduino” by December 2016."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Project Exhibition",
+          "multiContent": [
+            {
+              "contentList": [
+                "EEE department Organized National level Project Exhibition “Karpagam Innovation and Technology Exposition 2015 (KITE 2015) on February 16, 2015 and February 17, 2015."
               ]
             }
           ]
@@ -1074,6 +1866,16 @@
           "multiContent": [
             {
               "contentList": [
+                "Career Counselling Program on “Career Counselling Programme for SSC and RRB Aspirants” on 25.11.2026.",
+                "Celebrate the National Education Day on 11.11.2026 to highlight the importance of education in nation building and societal development on the theme” The Role of Education in Nation Building”.",
+                "Extension Activity on “Powering Homes with Solar Energy: Awareness on Rooftop Solar Systems” on 28.08.2026 at Eachanari Temple area 10.00 am to 12.30 pm for the students of II year Electrical and Electronics Engineering.",
+                "Capacity Development Program on “Engineering Data Intelligence with Power BI: Smart Grid, IoT, and Energy Analytics” on 13.07.2026.",
+                "Career Guidance Program on “Future Career Opportunities in Robotics and Autonomous Mobile Robot Technologies” on 14.07.2026.",
+                "Career Counselling Program on “Career Horizons in Electrical Engineering” on 19.06.2026.",
+                "Career Counselling Program on “Opportunities for Graduates Through TNEB: A Career Development Perspective” on 11.06.2026.",
+                "Skill Development Program on “Basic Electrical Wiring” at Government ITI Coimbatore from 16.03.2026 to 21.03.2026.",
+                "Career Counselling Program on “From Campus to Industry-Exploring Career Opportunities for Electrical Engineers” on 12.03.2026.",
+                "Extension activity on “Go Electric: Building Awareness for Sustainable Transport” on 11.03.2026 at Eachanari Temple area.",
                 "IIC Program on “Application of Embedded System in Electrical Engineering” on 25.02.2026.",
                 "Career Counselling Program on “AI powered Mobile Apps and AI agents for career growth” on 30.01.2026.",
                 "National Energy Audit Competition at VIT, Vellore along with faculty mentor, Mrs. P, Nagaveni and 5 Students from 09.01.2026 to 10.01.2026.",

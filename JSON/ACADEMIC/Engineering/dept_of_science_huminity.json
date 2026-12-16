@@ -59,113 +59,391 @@
       ],
       "basic": {
         "title": "Faculty",
-        "description": "The Engineering Biotechnology faculty integrates engineering approaches with biological systems to develop scalable bioprocesses. They emphasize hands-on experimentation, process optimization, and research-led learning for careers in biotechnology and environmental solutions.",
+        "description": "Faculty members of Science and Humanities support engineering education through Mathematics, English, Physics and Chemistry, building foundational knowledge and interdisciplinary skills.",
         "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
-
       "faculty": [
         {
           "name": "Dr.C.Selvamani",
-          "qualification": "Ph.D.",
-          "designation": "Professor",
+          "qualification": "Ph.D.,",
+          "designation": "Professor Mathematics",
           "email": "selvamani.c@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-selva.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "selvamani.c@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.M.Deivanayaki",
-          "qualification": "M.Sc., M.Phil., Ph.D., PGDCA.",
-          "designation": "Associate Professor",
+          "qualification": "M.Sc., M.Phil., Ph.D., PGDCA.,",
+          "designation": "Associate Professor Mathematics",
           "email": "deivanayaki.m@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Deivanayaki.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D., PGDCA.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "deivanayaki.m@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.B.Deepa",
           "qualification": "M.Sc., M.Phil., Ph.D, PGDCA",
-          "designation": "Assistant Professor",
+          "designation": "Assistant Professor Mathematics",
           "email": "deepa.b@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Deepa-B.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D, PGDCA"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "deepa.b@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.V.Vijayalakshmi",
           "qualification": "M.Sc., M.Phil., Ph.D",
-          "designation": "Assistant Professor",
+          "designation": "Assistant Professor Mathematics",
           "email": "vijayalakshmi.sh@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Vijiyalakshmi.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "vijayalakshmi.sh@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.N.Nithya devi",
           "qualification": "M.Sc., M.Phil., Ph.D",
-          "designation": "Assistant Professor",
+          "designation": "Assistant Professor Mathematics",
           "email": "nithyadevi.natarajan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/One-page-Biodata-Nithya-1.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "nithyadevi.natarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mrs.P.Usha",
-          "qualification": "M.Sc., B.Ed., M.Phil., (Ph.D).",
-          "designation": "Assistant Professor",
+          "qualification": "M.Sc., B.Ed., M.Phil., (Ph.D).,",
+          "designation": "Assistant Professor Mathematics",
           "email": "usha.palanisamy@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-USHA.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., B.Ed., M.Phil., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "usha.palanisamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.V.Nirmala",
           "qualification": "BSc, MSc, MBA(IB), M.Phil, DOA, DCP",
-          "designation": "Assistant Professor",
+          "designation": "Assistant Professor Mathematics",
           "email": "nirmala.viswanathan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Nirmala.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "BSc, MSc, MBA(IB), M.Phil, DOA, DCP"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "nirmala.viswanathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.V.Savithiri",
           "qualification": "MSc, M.Phil",
-          "designation": "Assistant Professor",
+          "designation": "Assistant Professor Mathematics",
           "email": "savithiri.vijayakumar@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/Savithiri-ONE-PAGE-BIODATA-.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MSc, M.Phil"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "savithiri.vijayakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. M. Janaki",
-          "qualification": "M.Sc, B.Ed, M.Phil.",
+          "name": "Ms.M.Janaki",
+          "qualification": "M.Sc, B.Ed, M.Phil.,",
           "designation": "Assistant Professor Mathematics",
           "email": "janaki.murugaraj@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/biodata-Janaki.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc, B.Ed, M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "janaki.murugaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. N. Maheshkumar",
+          "name": "Dr.N.Maheshkumar",
           "qualification": "M.Sc., M.Phil., B.Ed., Ph.D",
           "designation": "Assistant Professor Mathematics",
           "email": "maheshkumar.natarajan@kahedu.edu.in",
@@ -173,21 +451,83 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., B.Ed., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "maheshkumar.natarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. G. Shanthi",
-          "qualification": "M.Sc., M.Phil.",
+          "name": "Ms.G.Shanthi",
+          "qualification": "M.Sc., M.Phil.,",
           "designation": "Assistant Professor Mathematics",
           "email": "shanthi.gnanasivam@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-format-Shanthi.G.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "shanthi.gnanasivam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. A. Kalaivani",
+          "name": "Ms.A.Kalaivani",
           "qualification": "M.Sc, M.Phil., B.Ed",
           "designation": "Assistant Professor Mathematics",
           "email": "kalaivani.arumugam@kahedu.edu.in",
@@ -195,32 +535,125 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc, M.Phil., B.Ed"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kalaivani.arumugam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. M. Nithya",
-          "qualification": "B.Sc., M.Sc., M.Phil.",
+          "name": "Ms.M.Nithya",
+          "qualification": "B.Sc., M.Sc., M. Phil.,",
           "designation": "Assistant Professor Mathematics",
           "email": "nithya.murugesan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Nithya-M.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "B.Sc., M.Sc., M. Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "nithya.murugesan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. R. Janagaraj",
-          "qualification": "M.Sc., M.Phil., Ph.D",
+          "name": "Mr.R.Janagaraj",
+          "qualification": "M.Sc., M.Phil.,Ph.D",
           "designation": "Assistant Professor Mathematics",
           "email": "janagaraj.rajendran@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Janagaraj.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "janagaraj.rajendran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. S. Pragathi",
+          "name": "Dr.S.Pragathi",
           "qualification": "M.Sc., Ph.D",
           "designation": "Assistant Professor Mathematics",
           "email": "pragathi.subramaniam@kahedu.edu.in",
@@ -228,54 +661,209 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "pragathi.subramaniam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mrs. V. Savithri",
-          "qualification": "M.Phil.",
+          "name": "Mrs.V.Savithri",
+          "qualification": "M.Phil.,",
           "designation": "Assistant Professor Mathematics",
           "email": "savithri.vijayakumar@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-SAVITHRI.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "savithri.vijayakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. N. Karthikadevi",
-          "qualification": "M.Sc., M.Phil.",
+          "name": "Ms.N.Karthikadevi",
+          "qualification": "M.Sc., M.Phil.,",
           "designation": "Assistant Professor Mathematics",
           "email": "karthikadevinagarajan16@gmail.com",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-N.Karthikadevi.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "karthikadevinagarajan16@gmail.com",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. T. Deepika",
-          "qualification": "M.Sc., PGDOR, PGDCA, Ph.D.",
+          "name": "Dr.T.Deepika",
+          "qualification": "M.Sc., PGDOR, PGDCA, Ph.D.,",
           "designation": "Assistant Professor Mathematics",
           "email": "",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Deepika.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., PGDOR, PGDCA, Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. B. Arun",
-          "qualification": "M.Sc., M.Phil., PGDCA, (Ph.D)",
+          "name": "Mr.B.Arun",
+          "qualification": "M.Sc., M.Phil., PGDCA, (Ph. D)",
           "designation": "Assistant Professor Mathematics",
           "email": "arun.b@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-ARUN.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., PGDCA, (Ph. D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "arun.b@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. D. Ramsingh Prabhu",
+          "name": "Dr.D.Ramsingh prabhu",
           "qualification": "M.A, M.Phil., B.Ed, Ph.D",
           "designation": "Assistant Professor English",
           "email": "ramsinghprabhu.dass@kahedu.edu.in",
@@ -283,10 +871,41 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A, M.Phil., B.Ed, Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "ramsinghprabhu.dass@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. M. Murugan",
+          "name": "Mr.M.Murugan",
           "qualification": "M.A., M.Phil., (Ph.D)",
           "designation": "Assistant Professor English",
           "email": "murugan.munusamy@kahedu.edu.in",
@@ -294,21 +913,83 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A., M.Phil., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "murugan.munusamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. V. Kaladevi",
-          "qualification": "M.A, M.Phil., M.Ed, DOM, DTP",
+          "name": "Ms.V.Kaladevi",
+          "qualification": "M.A, M.Phil., M.Ed,DOM,DTP",
           "designation": "Assistant Professor English",
           "email": "kaladevi.velusamy@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-kaladevi.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A, M.Phil., M.Ed,DOM,DTP"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kaladevi.velusamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. C. Leenas Magna",
+          "name": "Ms.C.Leenas Magna",
           "qualification": "M.A, B.Ed",
           "designation": "Assistant Professor English",
           "email": "leenasmagna.cyrilarockiadoss@kahedu.edu.in",
@@ -316,10 +997,41 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A, B.Ed"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "leenasmagna.cyrilarockiadoss@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. K. Aruna",
+          "name": "Ms.K.Aruna",
           "qualification": "M.A, B.Ed",
           "designation": "Assistant Professor English",
           "email": "aruna.kaladharan@kahedu.edu.in",
@@ -327,32 +1039,125 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A, B.Ed"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "aruna.kaladharan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. P. Lakshavarthini",
-          "qualification": "M.A, English Literature (NET)",
+          "name": "Ms.P.Lakshavarthini",
+          "qualification": "M.A, English Literature(NET)",
           "designation": "Assistant Professor English",
           "email": "lakshavarthini.poonsolai@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-lakshavarthini.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A, English Literature(NET)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "lakshavarthini.poonsolai@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mrs. C. J. Angelin Sagaya Rani",
-          "qualification": "M.A., M.Phil.",
+          "name": "Mrs.C.J.Angelin Sagaya Rani",
+          "qualification": "M.A., M.Phil.,",
           "designation": "Assistant Professor English",
           "email": "angelinsagayarani.jaikumar@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Angelin.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "angelinsagayarani.jaikumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. S. Swathi",
+          "name": "Ms.S.Swathi",
           "qualification": "M.A English & Comparative Literature",
           "designation": "Assistant Professor English",
           "email": "swathi.sathyan@kahedu.edu.in",
@@ -360,21 +1165,83 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A English & Comparative Literature"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "swathi.sathyan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. V. Saranya",
-          "qualification": "M.Sc., M.Phil.",
+          "name": "Ms.V.Saranya",
+          "qualification": "M.Sc., M.Phil.,",
           "designation": "Assistant Professor Physics",
           "email": "saranya.v@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/Saranya-biodata-format-1.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "saranya.v@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. V. Gokila",
+          "name": "Ms.V.Gokila",
           "qualification": "M.Sc., M.Phil., (Ph.D)",
           "designation": "Assistant Professor Physics",
           "email": "gokila.viswanathan@kahedu.edu.in",
@@ -382,98 +1249,377 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "gokila.viswanathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. Kavi Rasu",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Dr.K.Kavi Rasu",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "kavirasu.k@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/KAVI-RASU-biodata-format.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kavirasu.k@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. P. Kurinjinathan",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Mr.P.Kurinjinathan",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "kurinjinathan.panneerselvam@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/biodata-format_Kurinji.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kurinjinathan.panneerselvam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. N. Dineshbabu",
-          "qualification": "M.Sc., B.Ed., M.Phil., Ph.D.",
+          "name": "Dr.N.Dineshbabu",
+          "qualification": "M.Sc, B.Ed, M.Phil.,Ph,D",
           "designation": "Assistant Professor Physics",
           "email": "dineshbabu.nagarajan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/biodata-Dr.-Dineshbabu.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc, B.Ed, M.Phil.,Ph,D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "dineshbabu.nagarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. Perumal",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
+          "name": "Dr.K.Perumal",
+          "qualification": "MSc, M.Phil., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "perumal.kaliappan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/PERUMAL-ONE-PAGE-BIO-DATA.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MSc, M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "perumal.kaliappan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. D. Vinoth Pandi",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Dr.D.Vinoth Pandi",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "vinothpandi.dharmalingam@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/biodata-Vinoth-29.04.2024.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "vinothpandi.dharmalingam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. Devika",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
+          "name": "Dr.Devika",
+          "qualification": "M.Sc., M.Phil., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "devika.veluchamy@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-devika.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "devika.veluchamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. Karthika",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Dr.K.Karthika",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Physics",
           "email": "karthika.kumarasamy@kahedu.eu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-K.-Karthika.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "karthika.kumarasamy@kahedu.eu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. P. Sakthivel",
-          "qualification": "M.Sc., M.Phil., Ph.D., M.Tech.",
+          "name": "Dr.P.Sakthivel",
+          "qualification": "M.Sc., M.Phil., Ph.D., M.Tech.,",
           "designation": "Associate Professor Physics",
           "email": "sakthivel.p@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-P.-Sakthivel.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D., M.Tech.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sakthivel.p@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. S. Anand",
+          "name": "Dr.S.Anand",
           "qualification": "Ph.D. (Thesis submitted)",
           "designation": "Assistant Professor Physics",
           "email": "anand.sekar@kahedu.edu.in",
@@ -481,21 +1627,83 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D. (Thesis submitted)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "anand.sekar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. R. Sathiyabama",
-          "qualification": "M.Phil.",
+          "name": "Ms.R.Sathiyabama",
+          "qualification": "M.Phil.,",
           "designation": "Assistant Professor Physics",
           "email": "Sathiyabama.ramanujam@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-sathiyabama.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "Sathiyabama.ramanujam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. A. Shameem",
+          "name": "Mr.A.Shameem",
           "qualification": "M.Sc., B.Ed., Ph.D.",
           "designation": "Assistant Professor Physics",
           "email": "shameem.abdulsamad@kahedu.edu.in",
@@ -503,10 +1711,41 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., B.Ed., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "shameem.abdulsamad@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. M. Vahini",
+          "name": "Dr.M.Vahini",
           "qualification": "M.Sc., Ph.D",
           "designation": "Assistant Professor Physics",
           "email": "vahini.manoharqb@kahedu.edu.in",
@@ -514,43 +1753,167 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "vahini.manoharqb@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. S. Sruthi",
-          "qualification": "M.Sc., B.Ed., M.Phil.",
+          "name": "Ms.S.Sruthi",
+          "qualification": "M.Sc, B.Ed, M.Phil.,",
           "designation": "Assistant Professor Chemistry",
           "email": "sruthichemistry@gmail.com",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/biodata-Sruthi.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc, B.Ed, M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sruthichemistry@gmail.com",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. S. Hemalatha",
-          "qualification": "Ph.D.",
+          "name": "Dr.S.Hemalatha",
+          "qualification": "Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "hemalatha.sokkappan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Hemalatha.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "hemalatha.sokkappan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. B. Archana",
-          "qualification": "M.Sc., M.Phil., B.Ed., Ph.D.",
+          "name": "Dr.B.Archana",
+          "qualification": "M.Sc.,M.Phil., B.Ed., Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "archana.bellan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Dr.-B.-Archana.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,M.Phil., B.Ed., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "archana.bellan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. B. Preethi",
+          "name": "Dr.B.Preethi",
           "qualification": "M.Sc., M.Phil., Ph.D",
           "designation": "Assistant Professor Chemistry",
           "email": "preethi.balakrishnan@kahedu.edu.in",
@@ -558,21 +1921,83 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "preethi.balakrishnan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. C. Sivakumar",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Dr.C.Sivakumar",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "sivakumar.chickiyan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Sivakumar-c.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sivakumar.chickiyan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. T. Rajkumar",
+          "name": "Dr.T.Rajkumar",
           "qualification": "M.Sc., Ph.D",
           "designation": "Assistant Professor Chemistry",
           "email": "rajkumar.thangavel@kahedu.edu.in",
@@ -580,10 +2005,41 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "rajkumar.thangavel@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. Surya",
+          "name": "Dr.K.Surya",
           "qualification": "Ph.D",
           "designation": "Assistant Professor Chemistry",
           "email": "surya.karuppanan@kahedu.edu.in",
@@ -591,40 +2047,164 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "surya.karuppanan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. A. Mani",
-          "qualification": "M.Sc., Ph.D.",
+          "name": "Mr.A.Mani",
+          "qualification": "M.Sc., Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "mani.ayyandurai@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-A.-Mani.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "mani.ayyandurai@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. P. Greeshma",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
+          "name": "Dr.K.P.Greeshma",
+          "qualification": "M.Sc., M.Phil., Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "greeshma.prakasan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Greeshma.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "greeshma.prakasan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. D. Jovitha Jane",
-          "qualification": "Ph.D.",
+          "name": "Dr.D.Jovitha Jane",
+          "qualification": "Ph.D.,",
           "designation": "Assistant Professor Chemistry",
           "email": "jovithajane.davidmanickaraj@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/One-page-biodata-Jovitha.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "jovithajane.davidmanickaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -643,10 +2223,9 @@
         },
         {
           "type": "LibrarySections",
-          "title": "English lab",
+          "title": "English Lab",
           "desc": "A well equipped language laboratory with 61 systems and a full time programmer exists to provide access to each and every student with systems so as to enhance the employability skills of the students by importing both verbal and non verbal skills."
         },
-
         {
           "type": "gallery",
           "slug": "science-and-humanities",
@@ -667,20 +2246,19 @@
               "label": "Gallery"
             }
           ],
-
           "images": [
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Physics-Lab-623x411.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Physics-Lab-150x150.png",
               "alt": "Physics Lab - MSc Physics Colleges in Coimbatore",
               "title": "Physics-Lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Chemistry-Lab-621x412.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Chemistry-Lab-150x150.png",
               "alt": "Chemistry Lab at KAHE - Best college for Chemistry",
               "title": "Chemistry-Lab"
             },
             {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Language-Lab-740x535.png",
+              "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Language-Lab-150x150.png",
               "alt": "Language Lab - Best Languages college in India",
               "title": "Language-Lab"
             }
@@ -784,7 +2362,7 @@
                           "text": "2"
                         },
                         "col2": {
-                          "text": "S Pinelas, M Arunkumar, N Mahesh Kumar, E Sathya"
+                          "text": "S Pinelas, M Arunkumar, N Mahesh Kumar , E Sathya"
                         },
                         "col3": {
                           "text": "Stability of general quadratic-cubic-quartic functional equation in quasi beta Banach space via two dissimilar methods",
@@ -895,8 +2473,7 @@
                           "text": "M Raju and C Selvamani"
                         },
                         "col3": {
-                          "text": "Fixed solutions of second order nonlinear difference equations",
-                          "join_link": ""
+                          "text": "Fixed solutions of second order nonlinear difference equations"
                         },
                         "col4": {
                           "text": "IOP Conference Series: Journal of Physics"
@@ -922,8 +2499,7 @@
                           "text": "C Selvamani and C Loganathan"
                         },
                         "col3": {
-                          "text": "Nonlocal problems for controllability of functional differential equation",
-                          "join_link": ""
+                          "text": "Nonlocal problems for controllability of functional differential equation"
                         },
                         "col4": {
                           "text": "IOP Conference Series: Journal of Physics"
@@ -946,14 +2522,13 @@
                           "text": "8"
                         },
                         "col2": {
-                          "text": "K Loganathan, C Selvamani, A Charles Sagayaraj"
+                          "text": "K Loganathan,C Selvamani, A Charles Sagayaraj"
                         },
                         "col3": {
-                          "text": "Second Law Analysis of Williamson Nanofluid Flow in Attendance of Radiation and Heat Generation with Cattaneo-Christov (C-C) Heat Flux",
-                          "join_link": ""
+                          "text": "Second Law Analysis of Williamson Nanofluid Flow in Attendance of Radiation and Heat Generation with Cattaneo-Christov (C-C) Heat Flux"
                         },
                         "col4": {
-                          "text": "Advanced Applications of Computational Mathematics - River Publishers"
+                          "text": "Advanced Applications of Computational Mathematics-River Publishers"
                         },
                         "col5": {
                           "text": "2022"
@@ -973,11 +2548,10 @@
                           "text": "9"
                         },
                         "col2": {
-                          "text": "N. Manjunatha, R. Sumithra, Nazek Alessa, K. Loganathan, C. Selvamani and Sonam Gyeltshen"
+                          "text": "N. Manjunatha,R. Sumithra,Nazek Alessa,K. Loganathan,C. Selvamani and Sonam Gyeltshen"
                         },
                         "col3": {
-                          "text": "Influence of Temperature Gradients and Heat Source in a Combined Layer on Double Component-Magneto-Marangoni-Convection",
-                          "join_link": ""
+                          "text": "Influence of Temperature Gradients and Heat Source in a Combined Layer on Double Component-Magneto-Marangoni-Convection"
                         },
                         "col4": {
                           "text": "Journal of Mathematics"
@@ -1003,8 +2577,7 @@
                           "text": "K Manimekalai, P Umadevi, K Loganathan, C Selvamani"
                         },
                         "col3": {
-                          "text": "Bioconvective flow of Maxwell nanofluid with swimming of gyrotactic microorganisms with triple stratification",
-                          "join_link": ""
+                          "text": "Bioconvective flow of Maxwell nanofluid with swimming of gyrotactic microorganisms with triple stratification"
                         },
                         "col4": {
                           "text": "Elsevier Materials Today: Proceedings"
@@ -1027,11 +2600,10 @@
                           "text": "11"
                         },
                         "col2": {
-                          "text": "K. Kavi Rasu, S. Moorthy Babu"
+                          "text": "K.Kavi Rasu , S.Moorthy Babu"
                         },
                         "col3": {
-                          "text": "Impact of Eu3+ concentration on the fluorescence properties of the LiGd(W0.5Mo0.5O4)2 novel red phosphors",
-                          "join_link": ""
+                          "text": "Impact of Eu 3+ concentration on the fluorescence properties of the LiGd(W 0.5 Mo 0.5 O 4 ) 2 novel red phosphors"
                         },
                         "col4": {
                           "text": "Solid State Sciences"
@@ -1054,11 +2626,10 @@
                           "text": "12"
                         },
                         "col2": {
-                          "text": "S. Rajkumar, K. Kavi Rasu, K. Vijayarangamuthu"
+                          "text": "S.Rajkumar, K.Kavi Rasu , K.Vijayarangamuthu"
                         },
                         "col3": {
-                          "text": "A type – II MoS2/ZnO heterostructure with enhanced photocatalytic activity",
-                          "join_link": ""
+                          "text": "A type – II MoS 2 /Zno heterostructure with enhanced photocatalytic activity"
                         },
                         "col4": {
                           "text": "Materials Letters"
@@ -1081,11 +2652,10 @@
                           "text": "13"
                         },
                         "col2": {
-                          "text": "K. Kavi Rasu, P. Sakthivel, P. Muthukrishnan, G. K. D. Prasanna Venkatesan"
+                          "text": "K.Kavi Rasu , P.Sakthivel, P.Muthukrishnan, GKD. Prasanna Venkatesan"
                         },
                         "col3": {
-                          "text": "Investigation on the structural and optical properties of Mn2+ doped MgS nanoparticles synthesized by hydrothermal method",
-                          "join_link": ""
+                          "text": "Investigation on the structural and optical properties of Mn 2+ doped MgS nanoparticles synthesized by hydrothermal method"
                         },
                         "col4": {
                           "text": "Optik"
@@ -1108,11 +2678,10 @@
                           "text": "14"
                         },
                         "col2": {
-                          "text": "K. Kavi Rasu, P. Sakthivel, G. K. D. Prasanna Venkatesan"
+                          "text": "K.Kavi Rasu , P.Sakthivel, GKD. Prasanna Venkatesan"
                         },
                         "col3": {
-                          "text": "Effect of Pd2+ co-doping on the structural and optical properties of Mn2+: ZnS nanoparticles",
-                          "join_link": ""
+                          "text": "Effect of Pd 2+ co-doping on the structural and optical properties of Mn 2+ : ZnS nanoparticles"
                         },
                         "col4": {
                           "text": "Optics & Laser Technology"
@@ -1135,11 +2704,10 @@
                           "text": "15"
                         },
                         "col2": {
-                          "text": "K. Kavi Rasu, S. Moorthy Babu, K. Vijayarangamuthu"
+                          "text": "K.Kavi Rasu , S.Moorthy Babu, K.Vijayarangamuthu"
                         },
                         "col3": {
-                          "text": "Synthesis and photoluminescence properties of Sm3+ doped LiGd(WO4)2 phosphors with high color purity",
-                          "join_link": ""
+                          "text": "Synthesis and photoluminescence properties of Sm 3+ doped LiGd(WO 4 ) 2 phosphors with high color purity"
                         },
                         "col4": {
                           "text": "Optical Materials"
@@ -1154,7 +2722,7 @@
                           "text": "–"
                         },
                         "col8": {
-                          "text": "102:109804"
+                          "text": "102: 109804"
                         }
                       },
                       {
@@ -1162,11 +2730,10 @@
                           "text": "16"
                         },
                         "col2": {
-                          "text": "J. Alzabut, S. R. Grace, A. George Maria Selvam, R. Janagaraj"
+                          "text": "J. Alzabut, S.R.Grace, A. George Maria Selvam, R. Janagaraj"
                         },
                         "col3": {
-                          "text": "Nonoscillatory Solutions of Discrete Fractional Order Equations with Positive and Negative Terms",
-                          "join_link": ""
+                          "text": "Nonoscillatory Solutions of Discrete Fractional Order Equations with Positive and Negative Terms"
                         },
                         "col4": {
                           "text": "Mathematica Bohemica"
@@ -1192,8 +2759,7 @@
                           "text": "Ozlem Ak Gumus, A. George Maria Selvam, R. Janagaraj"
                         },
                         "col3": {
-                          "text": "Dynamics of the Mathematical Model Related to COVID-19 Pandemic",
-                          "join_link": ""
+                          "text": "Dynamics of the Mathematical Model Related to COVID-19 Pandemic"
                         },
                         "col4": {
                           "text": "Thai Journal of Mathematics"
@@ -1216,11 +2782,11 @@
                           "text": "18"
                         },
                         "col2": {
-                          "text": "G. E. Chatzarakis, A. George Maria Selvam, R. Janagaraj, G. N. Miliaras"
+                          "text": "G. E. Chatzarakis, A. George Maria Selvam, R. Janagaraj , G.N. Miliaras",
+                          "join_link": "https://www.scopus.com/authid/detail.uri?authorId=6602378212"
                         },
                         "col3": {
-                          "text": "Oscillation Behaviour of Solutions for a Class of a Discrete Nonlinear Fractional-Order Derivatives",
-                          "join_link": ""
+                          "text": "Oscillation Behaviour of Solutions for a Class of a Discrete Nonlinear Fractional-Order Derivatives"
                         },
                         "col4": {
                           "text": "Tatra Mountains Mathematical Publications"
@@ -1243,11 +2809,11 @@
                           "text": "19"
                         },
                         "col2": {
-                          "text": "M. Higazy, A. George Maria Selvam, R. Janagaraj"
+                          "text": "M. Higazy , A. George Maria Selvam, R.Janagaraj",
+                          "join_link": "https://www.scopus.com/authid/detail.uri?authorId=55888268900"
                         },
                         "col3": {
-                          "text": "Chaotic Dynamics of A Novel 2D Discrete Fractional Order Ushiki Map",
-                          "join_link": ""
+                          "text": "Chaotic Dynamics of A Novel 2D Discrete Fractional Order Ushiki Map"
                         },
                         "col4": {
                           "text": "Fractals"
@@ -1270,11 +2836,11 @@
                           "text": "20"
                         },
                         "col2": {
-                          "text": "G. E. Chatzarakis, A. George Maria Selvam, R. Janagaraj, G. N. Miliaras"
+                          "text": "G. E. Chatzarakis, A. George Maria Selvam, R.Janagaraj, G.N. Miliaras",
+                          "join_link": "https://www.scopus.com/authid/detail.uri?authorId=6602378212"
                         },
                         "col3": {
-                          "text": "Oscillation Criteria for a Class of Nonlinear Discrete Fractional Order Equations with Damping Term",
-                          "join_link": ""
+                          "text": "cillation Criteria for a Class of Nonlinear Discrete Fractional Order Equations with Damping Term"
                         },
                         "col4": {
                           "text": "Mathematica Slovaca"
@@ -1297,10 +2863,10 @@
                           "text": "21"
                         },
                         "col2": {
-                          "text": "G.Sivashanmugam, K.Lakshmi, B.Preethi, S.Nelson, and M.Sathiyaseelan"
+                          "text": "G.Sivashanmugam, K.Lakshmi, B.Preethi , S.Nelson, and M.Sathiyaseelan,"
                         },
                         "col3": {
-                          "text": "CTAB- templated formation of CuCo2O4/CuO nanorods and nanosheets for high-performance supercapacitor applications"
+                          "text": "CTAB- templated formation of CuCo2O4/CuO nanorods and nanosheets for high-performance supercapacitor applications”"
                         },
                         "col4": {
                           "text": "Journal of Materials Science: Materials in Electronics"
@@ -1349,10 +2915,10 @@
                           "text": "23"
                         },
                         "col2": {
-                          "text": "B.Preethi, K. Buvaneswari, G. K. Ayyadurai, S. Kutti Rani, R. Jayaprakash"
+                          "text": "B.Preethi , K. Buvaneswari, G. K. Ayyadurai, S. Kutti Rani, R. Jayaprakash"
                         },
                         "col3": {
-                          "text": "In-silico Docking approach of Vitex negundo (Nochi plant) Leaf Chemical Constituents against Covid-19 Main Protease"
+                          "text": "In-silico “Docking approach of Vitex negundo (Nochi plant) Leaf Chemical Constituents against Covid-19 Main Protease"
                         },
                         "col4": {
                           "text": "Indian Journal of Natural Sciences"
@@ -1361,7 +2927,7 @@
                           "text": "2022"
                         },
                         "col6": {
-                          "text": "Vol.13"
+                          "text": ".Vol.13"
                         },
                         "col7": {
                           "text": "Issue 71"
@@ -1375,13 +2941,13 @@
                           "text": "24"
                         },
                         "col2": {
-                          "text": "B. Preethi, Sarojkumar Sha, R. Jayaprakash, S. Kutti Rani, and S. Hemalatha"
+                          "text": "B. Preethi, Sarojkumar Sha, R. Jayaprakash, S. Kutti Rani, and S. Hemalatha,"
                         },
                         "col3": {
                           "text": "Synthesis, characterization and biological studies on 4-Bromo-2-{(z)-[(furan-2-ylmethyl) imino] methyl} phenol praseodymium complex"
                         },
                         "col4": {
-                          "text": "Rasayan J. Chem."
+                          "text": "Rasayan J. Chem.,"
                         },
                         "col5": {
                           "text": "2019"
@@ -1393,7 +2959,7 @@
                           "text": "No. 3"
                         },
                         "col8": {
-                          "text": "1455-1462"
+                          "text": "1455 – 1462"
                         }
                       },
                       {
@@ -1404,16 +2970,16 @@
                           "text": "B. Preethi, R. Jayaprakash, S. Kutti Rani, N.Vijayakumar"
                         },
                         "col3": {
-                          "text": "Characterization, Molecular Docking, Antimicrobial and Anticancer Studies on 5-Bromo Salicylaldehyde – Furan-2-yl-metha"
+                          "text": "Characterization, Molecular Docking, Antimicrobial and Anticancer Studies on 5-Bromo Salicylaldehyde – Furan-2-yl- metha"
                         },
                         "col4": {
-                          "text": "Asian Journal of Chemistry"
+                          "text": "asian jounal of chemistry"
                         },
                         "col5": {
                           "text": "2021"
                         },
                         "col6": {
-                          "text": "Vol. 33"
+                          "text": "Vol. 33,"
                         },
                         "col7": {
                           "text": "No. 9"
@@ -1701,7 +3267,7 @@
                         },
                         "col3": {
                           "text": "An M/M/1/N Queue with Working Breakdowns and Vacations",
-                          "join_link": "https://scholar.google.com/scholar?cluster=12719362540318166081"
+                          "join_link": "https://scholar.google.com/scholar?cluster=12719362540318166081&hl=en&oi=scholarr"
                         },
                         "col4": {
                           "text": "International Journal of Pure and Applied Mathematics"
@@ -1728,7 +3294,7 @@
                         },
                         "col3": {
                           "text": "The Markovian Vacation Queues with a Waiting Server and Geometric Abandonments",
-                          "join_link": "https://scholar.google.com/scholar?cluster=3690226891375634960"
+                          "join_link": "https://scholar.google.com/scholar?cluster=3690226891375634960&hl=en&oi=scholarr"
                         },
                         "col4": {
                           "text": "International Journal of Pure and Applied Mathematics"
@@ -1754,7 +3320,7 @@
                           "text": "B Deepa, K Kalidass, V Vijayalakshmi"
                         },
                         "col3": {
-                          "text": "An M/M/1/N Queue with Working Breakdowns and Vacations-An Approach to Cost Analysis",
+                          "text": "An M/M/1/N Queue with Working Breakdowns and Vacations-An Approach to Cost Analysis Intuitionistic fuzzy stability results of additive functional equation by two different approaches",
                           "join_link": "https://iopscience.iop.org/article/10.1088/1742-6596/1850/1/012069/meta"
                         },
                         "col4": {
@@ -1857,13 +3423,13 @@
                           "text": "42"
                         },
                         "col2": {
-                          "text": "T Brindha, R Rathinam, S Dheenadhayalan, M Sunitha, V Gokila"
+                          "text": "T Brindha1 , R Rathinam2 , S Dheenadhayalan3,*, M Sunitha2 and V Gokila"
                         },
                         "col3": {
                           "text": "Electrochemical and Quantum Chemical Evaluation on the Corrosion Protection Efficiency of Gum Exudates of Astragalus Genus for Mild Steel Corrosion in HCL Medium"
                         },
                         "col4": {
-                          "text": "Rasayan J. Chem."
+                          "text": "Rasayan J.Chem."
                         },
                         "col5": {
                           "text": "2023"
@@ -1883,7 +3449,7 @@
                           "text": "43"
                         },
                         "col2": {
-                          "text": "K. Vinutha, Manoj Kumar Niranjan, B. Natarajan, V. Nirmala"
+                          "text": "K.Vinutha, Manoj Kumar Niranjan,B.Natarajan and V.Nirmala"
                         },
                         "col3": {
                           "text": "A Machine Learning based Facial Expression and Emotion Recognition for Human Computer Interaction through Fuzzy Logic System"
@@ -1909,7 +3475,7 @@
                           "text": "44"
                         },
                         "col2": {
-                          "text": "P Vasanthi, S Ranganayaki, R Kasthuri, K Kavithamani, V Nirmala, S Girija"
+                          "text": "P VasanthiS Ranganayaki R KasthuriK.KavithamaniV.NirmalaS.Girija"
                         },
                         "col3": {
                           "text": "Purchasing Model with Fuzzy Cost Parameters"
@@ -1935,7 +3501,7 @@
                           "text": "45"
                         },
                         "col2": {
-                          "text": "A. Ibrahim, V. Nirmala"
+                          "text": "A. Ibrahim and V. Nirmala"
                         },
                         "col3": {
                           "text": "Positive And Associative Implicative Filters Of Residuated Lattice Wajsberg Algebras"
@@ -1961,7 +3527,7 @@
                           "text": "46"
                         },
                         "col2": {
-                          "text": "S. Panayappan, V. Nirmala"
+                          "text": "S. Panayappan , V. Nirmala"
                         },
                         "col3": {
                           "text": "Stability of Evolutionary Functional Homomorphisms"
@@ -1987,13 +3553,13 @@
                           "text": "47"
                         },
                         "col2": {
-                          "text": "V. Nirmala, Mythili Gnaapriya, K. Kavithamani, R. Kasthuri"
+                          "text": "Dr.V.Nirmala, Dr.Mythili Gnaapriya, Dr.K.Kavithamani, Dr.R.kasthuri"
                         },
                         "col3": {
-                          "text": "Strong Implicative Filters of Residuated Lattice Wajsberg Algebras"
+                          "text": "Strong Implicative Filters of Residuated Lattice Wajsberg algebras"
                         },
                         "col4": {
-                          "text": "Jundishapur Journal of Microbiology"
+                          "text": "Jundishapur journal of micro biology"
                         },
                         "col5": {
                           "text": "2022"
@@ -2016,7 +3582,7 @@
                           "text": "D. Ramsingh Prabhu"
                         },
                         "col3": {
-                          "text": "Equality in Treating Feminine and Masculine Gender in Chetan Bhagat’s Novel, Langlit"
+                          "text": "Equality in Treating Feminine and Masculine gender in Chetan Bhagat’s Novel, Langlit"
                         },
                         "col4": {
                           "text": "An International Peer Reviewed Open Access"
@@ -2042,10 +3608,10 @@
                           "text": "D. Ramsingh Prabhu"
                         },
                         "col3": {
-                          "text": "A Study on Effects of Undeveloped Super-Ego with Illustration in Selected Novels of Chetan Bhagat"
+                          "text": "A Study on Effects of Undeveloped Super-Ego with Illustration in Selected Novels of Chetan Bhagat."
                         },
                         "col4": {
-                          "text": "Journal of Interdisciplinary Cycle Research"
+                          "text": "Journal of Interdisciplinary Cycle Research,"
                         },
                         "col5": {
                           "text": "2019"
@@ -2065,13 +3631,13 @@
                           "text": "50"
                         },
                         "col2": {
-                          "text": "D. Ramsingh Prabhu"
+                          "text": "D. Ramsingh Prabhu,"
                         },
                         "col3": {
-                          "text": "Students’ Culture in Present Educational Scenario with reference of the Novel Five Point Someone by Chetan Bhagat"
+                          "text": "Students’ Culture in Present Educational Scenario with reference of the Novel “Five Point Someone” by Chetan Bhagat, Pune Research World"
                         },
                         "col4": {
-                          "text": "An International Journal of Interdisciplinary Studies"
+                          "text": "An International Journal of Interdisciplinary Studies, 3.02."
                         },
                         "col5": {
                           "text": "2020"
@@ -2091,10 +3657,10 @@
                           "text": "51"
                         },
                         "col2": {
-                          "text": "Ramsingh Prabhu"
+                          "text": "Ramsingh Prabhu,"
                         },
                         "col3": {
-                          "text": "Premarital Sex Has to Be or not to Be in our Society with Instance of Chetan Bhagat’s Selected Novels"
+                          "text": "Premarital Sex Has to Be or not to Be in our Society, with Instance of Chetan Bhagat’s Selected Novels, Pune Research World"
                         },
                         "col4": {
                           "text": "An International Journal in English"
@@ -2120,10 +3686,10 @@
                           "text": "C Sivakumar"
                         },
                         "col3": {
-                          "text": "Hydroxyl-terminated hyperbranched aromatic poly (ether-ester)s: Synthesis, characterization, end-group modification, and optical properties"
+                          "text": "Hydroxyl-terminated hyperbranched aromatic poly (ether-ester) s: Synthesis, characterization, end-group modification, and optical properties."
                         },
                         "col4": {
-                          "text": "Journal of Polymer Science Part A: Polymer Chemistry"
+                          "text": "AS Nasar Journal of Polymer Science Part A: Polymer Chemistry"
                         },
                         "col5": {
                           "text": "2008"
@@ -2143,13 +3709,13 @@
                           "text": "53"
                         },
                         "col2": {
-                          "text": "C Sivakumar"
+                          "text": "C Sivakumar,"
                         },
                         "col3": {
-                          "text": "Poly (ε-caprolactone)-based hyperbranched polyurethanes prepared via A2+B3 approach and its shape-memory behaviour"
+                          "text": "Poly (ε-caprolactone)-based hyperbranched polyurethanes prepared via A2+ B3 approach and its shape-memory behaviour."
                         },
                         "col4": {
-                          "text": "European Polymer Journal"
+                          "text": "AS Nasar European polymer journal,"
                         },
                         "col5": {
                           "text": "2009"
@@ -2172,10 +3738,10 @@
                           "text": "C Sivakumar"
                         },
                         "col3": {
-                          "text": "Hydroxyl and amine-terminated hyperbranched polyurethanes using AB2-type azide monomers"
+                          "text": "Hydroxyl and amine-terminated hyperbranched polyurethanes using AB 2 -type azide monomers: Synthesis, characterization, fluorescence, and charge-transfer"
                         },
                         "col4": {
-                          "text": "Journal of Polymer Science Part A: Polymer Chemistry"
+                          "text": "AS Nasar Journal of Polymer Science Part A: Polymer Chemistry"
                         },
                         "col5": {
                           "text": "2009"
@@ -2198,10 +3764,10 @@
                           "text": "C Sivakumar"
                         },
                         "col3": {
-                          "text": "Shape-memory polyurethanes minimally crosslinked with hydroxyl-terminated AB2-type hyperbranched polyurethanes"
+                          "text": "Shape-memory polyurethanes minimally crosslinked with hydroxyl-terminated AB 2 type hyperbranched polyurethanes"
                         },
                         "col4": {
-                          "text": "Journal of Applied Polymer Science"
+                          "text": "A Sultan Nasar Journal of Applied Polymer Science"
                         },
                         "col5": {
                           "text": "2011"
@@ -2224,7 +3790,7 @@
                           "text": "C Sivakumar"
                         },
                         "col3": {
-                          "text": "Salicylic acid based hyperbranched polyester: Synthesis, characterization, optical properties and antimicrobial activity"
+                          "text": "Salicylic acid based Hyperbranched polyester: Synthesis, characterization, optical properties and antimicrobial activity S Prabu, AS Nasar"
                         },
                         "col4": {
                           "text": "Macromolecular Research"
@@ -2247,7 +3813,7 @@
                           "text": "57"
                         },
                         "col2": {
-                          "text": "K. Natarajan, R. Karvembu, S. Hemalatha, R. Prabhakaran"
+                          "text": "K.Natarajan R. Karvembu, S. Hemalatha, R. Prabhakaran"
                         },
                         "col3": {
                           "text": "Synthesis, characterization and catalytic activities of ruthenium complexes containing triphenylphosphine/triphenylarsine and tetradentate Schiff bases"
@@ -2273,10 +3839,10 @@
                           "text": "58"
                         },
                         "col2": {
-                          "text": "S. Hemalatha, M. Makeswari"
+                          "text": "S. Hemalatha and M. Makeswari"
                         },
                         "col3": {
-                          "text": "Green synthesis, characterization and antibacterial studies of CuO nanoparticles from Eichhornia crassipes"
+                          "text": "Green synthesis, characterization and antibacterial studies of CuO nanoparticles from eichhornia crassipes"
                         },
                         "col4": {
                           "text": "Rasayan J. Chem"
@@ -2299,10 +3865,10 @@
                           "text": "59"
                         },
                         "col2": {
-                          "text": "N. Balasundaram, S. Hemalatha, V. Venugopalan"
+                          "text": "Dr. N. Balasundaram S. Hemalatha V. Venugopalan"
                         },
                         "col3": {
-                          "text": "Comparative Study on Biogas Production from Cow Dung, Food Waste and Organic Wastes"
+                          "text": "COMPARATIVE STUDY ON BIOGAS PRODUCTION FROM COW DUNG, FOOD WASTE AND ORGANIC WASTES"
                         },
                         "col4": {
                           "text": "International Journal of Civil Engineering and Technology (IJCIET)"
@@ -2325,13 +3891,13 @@
                           "text": "60"
                         },
                         "col2": {
-                          "text": "S. Hemalatha, M. Makeswari"
+                          "text": "S. Hemalatha* and M. Makeswari"
                         },
                         "col3": {
                           "text": "Photocatalytic Degradation of Vat Red 13 by Green Synthesized Copper Oxide Nanocatalyst"
                         },
                         "col4": {
-                          "text": "Asian Journal of Chemistry"
+                          "text": "Asian journal of chemistry"
                         },
                         "col5": {
                           "text": "2018"
@@ -2351,10 +3917,10 @@
                           "text": "61"
                         },
                         "col2": {
-                          "text": "Arunachalam Chinnathambi, Sulaiman Ali Alharbi, Deepika Joshi, Saranya V, G.K. Jhanani, Ruangwong On-uma, Kumchai Jutamas, Wongchai Anupong"
+                          "text": "Arunachalam Chinnathambi a, Sulaiman Ali Alharbi a, Deepika Joshi b, *Saranya V* c, G.K. Jhanani d, Ruangwong On-uma e h, Kumchai Jutamas f h, Wongchai Anupong g h"
                         },
                         "col3": {
-                          "text": "Synthesis of AgNPs from leaf extract of Naringi crenulata and evaluation of its antibacterial activity against multidrug resistant bacteria"
+                          "text": "Synthesis of AgNPs from leaf extract of Naringi crenulata and evaluation of its antibacterial activity against multidrug resistant bacteria Journal name: Environmental Research"
                         },
                         "col4": {
                           "text": "Environmental Research"
@@ -2380,7 +3946,7 @@
                           "text": "P Sakthivel, V Gokila, V Saranya, K Kavi Rasu"
                         },
                         "col3": {
-                          "text": "Influence of Cu2+ and Sn2+ ions on optical properties of MgS Nanoparticles: A comparative Analysis"
+                          "text": "Influence of Cu2+ and Sn2+ ions on optical properties of MgS Nanoparticles: A comparative Analysis Journal name: Journal of Physics: Conference Series"
                         },
                         "col4": {
                           "text": "Journal of Physics: Conference Series"
@@ -2403,10 +3969,10 @@
                           "text": "63"
                         },
                         "col2": {
-                          "text": "Mourad Kchaou, M. Mubeen Tajudeen, M. Syed Ali, Grienggrai Rajchakit, G. Shanthi, Jinde Cao"
+                          "text": "Mourad Kchaou a, M. Mubeen Tajudeen b,c, M. Syed Ali c, Grienggrai Rajchakit d,∗, G. Shanthi e, Jinde Cao f,g"
                         },
                         "col3": {
-                          "text": "Asynchronous H∞ control for IT2 fuzzy networked system subject to hybrid attacks via improved event-triggered scheme"
+                          "text": "Asynchronous 𝐻∞ control for IT2 fuzzy networked system subject to hybrid attacks via improved event-triggered scheme"
                         },
                         "col4": {
                           "text": "Information Sciences"
@@ -2432,10 +3998,10 @@
                           "text": "Kurinjinathan P"
                         },
                         "col3": {
-                          "text": "Enhancement in supercapacitive performance of calcium phosphate nanoneedles through Ni-ion incorporation: Insights into atomic and electronic structures"
+                          "text": "Enhancement in supercapacitive performance of calcium phosphate nanoneedles through Ni-ion incorporation: Insights into atomic and electronic structures."
                         },
                         "col4": {
-                          "text": "Materials Today Sustainability"
+                          "text": "Materials Today Sustainability."
                         },
                         "col5": {
                           "text": "2024"
@@ -2608,11 +4174,9 @@
       "items": [
         {
           "title": "Workshop/ Seminar/Guest Lecture",
-
           "multiContent": [
             {
-              "title": " Academic Year: 2023-2024",
-
+              "title": "Academic Year: 2026-2027",
               "table": {
                 "content": [
                   {
@@ -2649,7 +4213,71 @@
                     "data": [
                       {
                         "col1": {
-                          "text": "1"
+                          "text": "1."
+                        },
+                        "col2": {
+                          "text": "27.08.2026"
+                        },
+                        "col3": {
+                          "text": "2026-2027"
+                        },
+                        "col4": {
+                          "text": "Exploring Github Repository"
+                        },
+                        "col5": {
+                          "text": "Workshop"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Academic Year: 2023-2024",
+              "table": {
+                "content": [
+                  {
+                    "head": [
+                      {
+                        "id": "col1",
+                        "label": "Sl No"
+                      },
+                      {
+                        "id": "col2",
+                        "label": "Event Date"
+                      },
+                      {
+                        "id": "col3",
+                        "label": "Academic Year"
+                      },
+                      {
+                        "id": "col4",
+                        "label": "Title of the Event"
+                      },
+                      {
+                        "id": "col5",
+                        "label": "Programme"
+                      },
+                      {
+                        "id": "col6",
+                        "label": "Resource Person"
+                      },
+                      {
+                        "id": "col7",
+                        "label": "No. of Participants"
+                      }
+                    ],
+                    "data": [
+                      {
+                        "col1": {
+                          "text": "1."
                         },
                         "col2": {
                           "text": "09.02.2024"
@@ -2664,7 +4292,7 @@
                           "text": "Conference"
                         },
                         "col6": {
-                          "text": "Dr. Jayapratha, Associate Professor, Dept. of Chemistry, AVIT Campus, Chennai"
+                          "text": "Dr.Jayapratha, Associate professor, Dept. of chemistry, AVIT Campus, Chennai."
                         },
                         "col7": {
                           "text": "105"
@@ -2672,7 +4300,7 @@
                       },
                       {
                         "col1": {
-                          "text": "2"
+                          "text": "2."
                         },
                         "col2": {
                           "text": "14.03.2024"
@@ -2687,7 +4315,7 @@
                           "text": "Extension Activity"
                         },
                         "col6": {
-                          "text": "Ms. P. Usha, AP/Mathematics, KAHE, Coimbatore"
+                          "text": "Ms.P.Usha, AP/Mathematics, Karpagam Academy of Higher Education, Coimbatore."
                         },
                         "col7": {
                           "text": "26"
@@ -2695,7 +4323,7 @@
                       },
                       {
                         "col1": {
-                          "text": "3"
+                          "text": "3."
                         },
                         "col2": {
                           "text": "05.12.2024"
@@ -2710,7 +4338,7 @@
                           "text": "Seminar"
                         },
                         "col6": {
-                          "text": "Mr. S. P. Sudhan Nayakraj, Managing Director, Olive Green Construction, Coimbatore"
+                          "text": "Mr.S.P.Sudhan Nayakraj, Managing Director,Olive Green Construction,Coimbatore."
                         },
                         "col7": {
                           "text": "180"
@@ -2718,7 +4346,7 @@
                       },
                       {
                         "col1": {
-                          "text": "4"
+                          "text": "4."
                         },
                         "col2": {
                           "text": "30.11.2023"
@@ -2733,7 +4361,7 @@
                           "text": "Lecture"
                         },
                         "col6": {
-                          "text": "Dr. R. Suresh, Associate Professor, KAHE, Coimbatore"
+                          "text": "Dr.R.Suresh, Associate professor, Karpagam Academy of Higher Education, Coimbatore."
                         },
                         "col7": {
                           "text": "60"
@@ -2741,7 +4369,7 @@
                       },
                       {
                         "col1": {
-                          "text": "5"
+                          "text": "5."
                         },
                         "col2": {
                           "text": "02.11.2023"
@@ -2756,7 +4384,7 @@
                           "text": "Seminar"
                         },
                         "col6": {
-                          "text": "Dr. M. Siva Ramkumar, IIC Innovation Ambassador, AP/EEE, KAHE"
+                          "text": "Dr.M.Siva Ramkumar, IIC Innovation Ambassador, AP/EEE, Karpagam Academy of Higher Education, Coimbatore."
                         },
                         "col7": {
                           "text": "90"
@@ -2805,7 +4433,7 @@
                     "data": [
                       {
                         "col1": {
-                          "text": "1"
+                          "text": "1."
                         },
                         "col2": {
                           "text": "27.02.2023 & 28.02.2023"
@@ -2814,13 +4442,13 @@
                           "text": "2022-2023"
                         },
                         "col4": {
-                          "text": "Awareness on Ill Effects due to Food Adulteration"
+                          "text": "Awareness on III Effects due to Food Adulteration"
                         },
                         "col5": {
                           "text": "Workshop"
                         },
                         "col6": {
-                          "text": "Dr. R. Sayee Kannan, Associate Professor, Thiagarajar College, Madurai"
+                          "text": "Dr.r.Sayee Kannan, Associate professor, Dept. of chemistry, Thiagarajar College, Madurai"
                         },
                         "col7": {
                           "text": "186"
@@ -2828,7 +4456,7 @@
                       },
                       {
                         "col1": {
-                          "text": "2"
+                          "text": "2."
                         },
                         "col2": {
                           "text": "28.02.2023"
@@ -2837,13 +4465,13 @@
                           "text": "2022-2023"
                         },
                         "col4": {
-                          "text": "Nano Science and Technology for Human Welfare"
+                          "text": "Nano science and Technology for Human welfare"
                         },
                         "col5": {
                           "text": "Lecture"
                         },
                         "col6": {
-                          "text": "Dr. N. Dharmaraj, Professor, Bharathiar University"
+                          "text": "Dr.N.Dharmaraj, Professor, Dept. of chemistry, Bharathiar University"
                         },
                         "col7": {
                           "text": "141"
@@ -2851,7 +4479,7 @@
                       },
                       {
                         "col1": {
-                          "text": "3"
+                          "text": "3."
                         },
                         "col2": {
                           "text": "17.02.2023"
@@ -2866,7 +4494,7 @@
                           "text": "Seminar"
                         },
                         "col6": {
-                          "text": "Dr. R. Veerapathiran, Assistant Professor, KAHE"
+                          "text": "Dr.R.Veerapathiran, Assistant Professor, Department of Languages, KAHE, Coimbatore."
                         },
                         "col7": {
                           "text": "180"
@@ -2874,7 +4502,7 @@
                       },
                       {
                         "col1": {
-                          "text": "4"
+                          "text": "4."
                         },
                         "col2": {
                           "text": "16.02.2023"
@@ -2889,7 +4517,7 @@
                           "text": "Workshop"
                         },
                         "col6": {
-                          "text": "Dr. S. Manivannan, SDC Coordinator, KAHE"
+                          "text": "Dr.S. Manivannan,SDC Coordinator,KAHE, Coimbatore."
                         },
                         "col7": {
                           "text": "89"
@@ -2897,7 +4525,7 @@
                       },
                       {
                         "col1": {
-                          "text": "5"
+                          "text": "5."
                         },
                         "col2": {
                           "text": "16.02.2023"
@@ -2912,7 +4540,7 @@
                           "text": "Seminar"
                         },
                         "col6": {
-                          "text": "Dr. G. Mahadevan, Professor, Gandhigram Rural Institute"
+                          "text": "Dr.G.Mahadevan, Professor, Dept. of Mathematics, Gandhigram Rural Institute."
                         },
                         "col7": {
                           "text": "142"
@@ -2920,7 +4548,7 @@
                       },
                       {
                         "col1": {
-                          "text": "6"
+                          "text": "6."
                         },
                         "col2": {
                           "text": "11.01.2023"
@@ -2935,34 +4563,10 @@
                           "text": "Conference"
                         },
                         "col6": {
-                          "text": "Dr. I. V. Muthuvijayan Enoch, Professor, Karunya Institute of Technology and Science"
+                          "text": "Dr.I.V.Muthuvijayan Enoch, Professor, Centre for Nano Science and Genomics, Karunya Institute of Technology and Science."
                         },
                         "col7": {
                           "text": "250"
-                        }
-                      }
-                    ]
-                  }
-                ]
-              }
-            },
-
-            {
-              "table": {
-                "content": [
-                  {
-                    "head": [
-                      {
-                        "id": "col1",
-                        "label": "Guest Lecture/Seminar Archives"
-                      }
-                    ],
-                    "data": [
-                      {
-                        "col1": {
-                          "text": "Guest Lecture/Seminar Archives",
-                          "url": "https://kahedu.edu.in/academics/engineering/science-and-humanities/guest-lecture-seminar-archives/",
-                          "target": "_blank"
                         }
                       }
                     ]
@@ -3007,20 +4611,20 @@
         },
         {
           "type": "Extension Activity",
-          "title": "Science Day",
+          "title": "Extension Activity",
           "content": [
             "Two-day extension activity on “Young Learner’s English Skill Development Programme” from 25.02.2026 to 26.02.2026 in association with IIC, ISTE in Government Higher Secondary School, Othakkalmandapam.",
-            "On 73<sup>rd</sup> Republic day Celebration Tree plantation is organised on January 26, 2021 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of Institutions",
-            "On 72<sup>nd</sup> Republic day Celebration Tree plantation is organised on January 26, 2020 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
-            "On 71<sup>st</sup> Independence day Celebration Tree plantation is organised on August 15, 2019 in presence of R. Vasantha Kumar, President, Karpagam Group of&nbsp; Institutions.",
+            "On 73 rd Republic day Celebration Tree plantation is organised on January 26, 2021 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of Institutions",
+            "On 72 nd Republic day Celebration Tree plantation is organised on January 26, 2020 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "On 71 st Independence day Celebration Tree plantation is organised on August 15, 2019 in presence of R. Vasantha Kumar, President, Karpagam Group of  Institutions.",
             "Department of Science and Humanities organised Extension Activity at Government Elementary School, Malumichampatti on February 27, 2019.",
-            "On 71<sup>st</sup> Republic day Celebration Tree plantation is organised on January 26, 2019 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
-            "Department of Science and Humanities organised Tree plantation on August 15, 2018, 70<sup>th</sup>&nbsp; Independence day Celebration in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
-            "On 70<sup>th</sup> Republic day Celebration Tree plantation is organised on January 26, 2018 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "On 71 st Republic day Celebration Tree plantation is organised on January 26, 2019 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "Department of Science and Humanities organised Tree plantation on August 15, 2018, 70 th Independence day Celebration in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "On 70 th Republic day Celebration Tree plantation is organised on January 26, 2018 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
             "Department of Mathematics organized an extension programme, titled “Extension Activity in Teaching Mathematics by Play way Method” at Government Elementary School, Seerapalayam on December 13, 2017.",
-            "On 69<sup>th</sup> Independence day Celebration Tree plantation is organised on August 15, 2017 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
-            "On 69<sup>th</sup> Republic day Celebration Tree plantation is organised on January 26, 2017 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
-            "On 68<sup>th</sup> Independence day Celebration Tree plantation is organised on August 15, 2016 in presence of&nbsp; R. Vasantha Kumar, President, Karpagam Group of&nbsp; Institutions."
+            "On 69 th Independence day Celebration Tree plantation is organised on August 15, 2017 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "On 69 th Republic day Celebration Tree plantation is organised on January 26, 2017 in presence of Dr. R. Vasantha Kumar, President, Karpagam Group of",
+            "On 68 th Independence day Celebration Tree plantation is organised on August 15, 2016 in presence of  R. Vasantha Kumar, President, Karpagam Group of  Institutions."
           ]
         },
         {
@@ -3043,11 +4647,17 @@
           "type": "content",
           "title": "Others",
           "content": [
-            "Seminar on “From Equations to Innovations: Mathematics in Engineering Design” on 02.03.2026.",
-            "Two-day Skill Development Program on “Power Up with Calculator Pro Skills” from 25.02.2026 to 26.02.2026 in association with IIC, ISTE & Skill Development Centre for B.E./B.Tech students.",
+            "Two days Skill Development Program on “From Machines to Intelligence: How AI and Smart Sensors Are Redefining Mechanical Engineering” for B.E students from 21.08.2026 to 22.08.2026.",
+            "Guest Lecture on “The Power of Reading in Shaping Future Engineers & Reading Pledge Ceremony” on 17.07.2026.",
+            "Five-days Faculty Development Programme on “Technology Driven Interdisciplinary Approaches to Higher Education and Research” from 29.06.2026 to 03.07.2026.",
+            "Guest Lecture on “Emotional Intelligence for Professional Excellence” on 06.07.2026.",
+            "Guest Lecture on “Drug Discoveries: Building careers in the era of AI and Genome mining” on 22.06.2026.",
+            "Three-days workshop on “Grow Green, Live Clean – Practical Paths to Sustainable Farming” from 13.03.2026 to 16.03.2026 (excluding Sunday).",
+            "Seminar on “From Equations to Innovations: Mathematics in Engineering Design” on 02.03.2026.",
+            "Two-day Skill Development Program on “Power Up with Calculator Pro Skills” from 25.02.2026 to 26.02.2026 in association with IIC, ISTE & Skill Development Centre for B.E./B.Tech students.",
             "One day Faculty Development Programme on “Calculator Skills Training for Academic and Professional Excellence” on 24.02.2026.",
             "An Endowment lecture on “Science-Driven Innovation: Pathways to Entrepreneurship” for the academic year-2025-2026 on 28.02.2026.",
-            "One-day seminar on “Eco-Friendly Innovations from Textile Waste” on 31.01.2026. ",
+            "One-day seminar on “Eco-Friendly Innovations from Textile Waste” on 31.01.2026.",
             "Seminar on “Transforming Challenges in to Opportunities: A Growth Journey for Engineers” on 28.01.2026.",
             "One day Hands-on-Training in association with Skill Development Centre on “Working and Fabrication of Third Generation Solar Cells – DSSC” to be held on 27.11.2025.",
             "One-day National Conference on “Role of Technology in Environmental Sustainability”- 2026 (RTES’26) on 30.01.2026 through Hybrid mode.",

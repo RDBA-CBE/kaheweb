@@ -41,7 +41,6 @@
         }
       ]
     },
-
     {
       "tab": "Programme",
       "programmes": {
@@ -51,7 +50,9 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Chemical-Eng/chemicalengineering-studentprogrammes.png",
-            "items": ["B.Tech. Chemical Engineering"],
+            "items": [
+              "B.Tech. Chemical Engineering"
+            ],
             "type": "programme"
           }
         ]
@@ -74,7 +75,6 @@
         ]
       }
     },
-
     {
       "tab": "Faculty",
       "slug": "department-of-chemical-engineering",
@@ -111,7 +111,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "viswanathan.t@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Ramalingam",
@@ -122,7 +153,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "ramalingam.ramamoorthi@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms. Sreebavya",
@@ -133,11 +195,40 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         }
       ]
     },
-
     {
       "tab": "Infrastructure",
       "items": [
@@ -177,33 +268,33 @@
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/che4-1-241x180.png",
-              "alt": "",
-              "title": ""
+              "alt": "b tech information technology colleges in coimbatore fees structure",
+              "title": "che4"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/CHE5-1-251x194.png",
-              "alt": "",
-              "title": ""
+              "alt": "top 10 placement engineering colleges in coimbatore, tamilnadu",
+              "title": "CHE5"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/che6-1-279x212.png",
-              "alt": "",
-              "title": ""
+              "alt": "best mca colleges in tamilnadu,India",
+              "title": "che6"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/chem1-1-309x233.png",
-              "alt": "",
-              "title": ""
+              "alt": "mechatronics engineering colleges in coimbatore",
+              "title": "chem1"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/chem2-307x225.png",
-              "alt": "",
-              "title": ""
+              "alt": "KAHE, Top 10 Pharmacy Colleges in Coimbatore",
+              "title": "chem2"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/che3-251x200.png",
-              "alt": "",
-              "title": ""
+              "alt": "top bcom business process services college in india",
+              "title": "che3"
             }
           ]
         }
@@ -314,9 +405,14 @@
         {
           "title": "Webinar",
           "content": [
-            "One day National Level Webinar on “ROLE OF IONIC LIQUIDS IN HEAVY METALS EXTRACTIONS”  was delivered by Dr.A. Brindha Lakshmi, Assistant Professor (Sl. Gr), Department of Chemical Engineering, AC Tech, Anna University campus, Chennai on 25.07.2020.",
-            "Webinar on “Post-Harvest Technologies”  was delivered by the chief guest, Mr.T.Venkatesh, Scientist, CSIR-NIIST, Thiruvananthapuram on 10.09.2020.",
-            "Webinar on “RECENT TRENDS IN WASTEWATER TREATMENT”  was delivered by the chief guest, Ms.R. Kanimozhi, Assistant Professor, Department of Chemical Engineering, Kalasalingam University on 27.06.2020",
+            "Online Guest Lecture on “Design Thinking of Active Pharmaceutical Ingredients in Pharmaceutical Industries” was delivered by Anthem Biosciences Pvt Ltd, Bangalore on 30.10.2021.",
+            "Online Guest Lecture on “Need for Design and Innovation of Alternate Fuel Sources in Current Scenario” was delivered by Mr. V. Santhosh, Assistant Professor, Department of Chemical Engineering, Erode Sengunthar Engineering College, on 30.09.2021.",
+            "Online Guest Lecture on “Start-up in Paint Industries and Career Opportunities” was delivered by Mr. Srinivasan, G.M, Founder & CEO, Sriluck Paints, Dharmapuri on 31.07.2021.",
+            "Online Guest Lecture on “An overview of Biological Waste Water Treatment” was delivered by Mr. Balaji.D, Associate Professor, Department of Chemical Engineering, SSN College of Engineering, Chennai on 24.06.2021.",
+            "Online Guest Lecture on “Open Foam – A free CFD software” delivered by Dr. Sachin. L. Borse, Professor, Department of Chemical Engineering, Imperial College of Engineering and Research, Pune on 19.06.2021.",
+            "One day National Level Webinar on “ROLE OF IONIC LIQUIDS IN HEAVY METALS EXTRACTIONS” was delivered by Dr.A. Brindha Lakshmi, Assistant Professor (Sl. Gr), Department of Chemical Engineering, AC Tech, Anna University campus, Chennai on 25.07.2020.",
+            "Webinar on “Post-Harvest Technologies” was delivered by the chief guest, Mr.T.Venkatesh, Scientist, CSIR-NIIST, Thiruvananthapuram on 10.09.2020.",
+            "Webinar on “RECENT TRENDS IN WASTEWATER TREATMENT” was delivered by the chief guest, Ms.R. Kanimozhi, Assistant Professor, Department of Chemical Engineering, Kalasalingam University on 27.06.2020",
             "Webinar on “How to write research paper” was delivered by Dr. M. Laxmi Deepak Bhatlu, Associate Professor & Head, Department of Chemical Engineering, Karpagam Academy of Higher Education, Coimbatore on 24.05.2020",
             "Webinar on “Heavy Metal removal using Microbes” was delivered by Mrs.Neethu Jayan, Assistant Professor, Department of Chemical Engineering, Karpagam Academy of Higher Education, Coimbatore on 05.2020",
             "Webinar on “Unit Operations” was delivered by Mr. T. Viswanathan, Assistant Professor, Department of Chemical Engineering, Karpagam Academy of Higher Education, Coimbatore on 18.05.2020",
@@ -338,21 +434,16 @@
           ]
         },
         {
-          "title": "Guest Lecture",
+          "title": "Guest Lectures",
           "content": [
             "Online Guest Lecture on “Polymer 3D Printing Technologies” Google Meet App was delivered by the chief guest, Mr.Paul Pradeep, Founder and CEO at MedCuore Medical Solutions Private Limited, Chennai on 24.12.2020",
             "Online Guest Lecture on “Polymers in Biomedical Applications” Google Meet App was delivered by the chief guest, Mr.Udayakumar Anandarao, Head, R&D Operations at MedCuore Medical Solutions Private Limited, Chennai on 24.12.2020",
             "Online Guest Lecture on “Duties and Opportunities for Petrochemical Industries in Industrial Safety” Google Meet App was delivered by the chief guest, Dr. K. Pradeep, Assistant Professor in Geology Engineering, Adama University, Ethiopia on 23.12.2020",
             "Online Guest Lecture on “Microbial Fuel Cells” Google Meet App was delivered by the chief guest, Ms. Suhasini Srinivasan, Research Scholar, Department of Bioresource Engineering, McGill University, Canada on 08.12.2020",
-            "Online Guest Lecture on “Design Thinking of Active Pharmaceutical Ingredients in Pharmaceutical Industries” was delivered by Anthem Biosciences Pvt Ltd, Bangalore on 30.10.2021.",
-            "Online Guest Lecture on “Need for Design and Innovation of Alternate Fuel Sources in Current Scenario” was delivered by Mr. V. Santhosh, Assistant Professor, Department of Chemical Engineering, Erode Sengunthar Engineering College, on 30.09.2021.",
-            "Online Guest Lecture on “Start-up in Paint Industries and Career Opportunities” was delivered by Mr. Srinivasan, G.M, Founder & CEO, Sriluck Paints, Dharmapuri on 31.07.2021.",
-            "Online Guest Lecture on “An overview of Biological Waste Water Treatment” was delivered by Mr. Balaji.D, Associate Professor, Department of Chemical Engineering, SSN College of Engineering, Chennai on 24.06.2021.",
-            "Online Guest Lecture on “Open Foam – A free CFD software” delivered by Dr. Sachin. L. Borse, Professor, Department of Chemical Engineering, Imperial College of Engineering and Research, Pune on 19.06.2021.",
             "Guest Lecture on “Physics and Chemistry of Nano Composite Structures” delivered by Dr.N.Ponpandi, Professor &Head, Department of Nanoscience and Technology, Bharathiyar University, Coimbatore on August 21, 2019.",
-            "Guest Lecture on “Chemical Engineering for Industrial Sustainability”  delivered by Mr. A.Anbarasu, Jasmine Ceramic Exports Pvt Ltd Coimbatore on January 25, 2019.",
-            "Guest Lecture on “Intellectual Property Awareness- Student Initiative”  delivered by Mr. J.Karthikeyan, Intellytic Hub Technology Corporation, Coimbatore on December 05, 2018.",
-            "Guest Lecture on “Emerging trends in process automation with DCS overview”  delivered by Mrs. Sreela M.K, Executive – customer, Service Division- Chennai on July 20, 2018."
+            "Guest Lecture on “Chemical Engineering for Industrial Sustainability” delivered by Mr. A.Anbarasu, Jasmine Ceramic Exports Pvt Ltd Coimbatore on January 25, 2019.",
+            "Guest Lecture on “Intellectual Property Awareness- Student Initiative” delivered by Mr. J.Karthikeyan, Intellytic Hub Technology Corporation, Coimbatore on December 05, 2018.",
+            "Guest Lecture on “Emerging trends in process automation with DCS overview” delivered by Mrs. Sreela M.K, Executive – customer, Service Division- Chennai on July 20, 2018."
           ]
         }
       ]

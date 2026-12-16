@@ -1,0 +1,1517 @@
+{
+  "title": "Department of Computer Science and Business Systems",
+  "bannerCon": "Integrating computer science, business systems and industry-aligned learning for future-ready professionals.",
+  "applyLink": "#",
+  "bannerImg": "/images/Kahe/academics/engineering/CyberSecurity/cybersecurity-banner.webp",
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "programme",
+      "label": "Programme"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty"
+    },
+    {
+      "id": "psos",
+      "label": "PSOs"
+    },
+    {
+      "id": "peos",
+      "label": "PEOs"
+    },
+    {
+      "id": "infrastructure",
+      "label": "Infrastructure"
+    },
+    {
+      "id": "publications",
+      "label": "Publications"
+    },
+    {
+      "id": "events",
+      "label": "Events"
+    }
+  ],
+  "tabContent": [
+    {
+      "tab": "Overview",
+      "items": [
+        {
+          "type": "overview",
+          "subTitle": "Overview",
+          "contents": "The Department of Computer Science and Business Systems (CSBS) at Karpagam Academy of Higher Education (KAHE), Coimbatore, offers a unique industry-integrated B.Tech programme in collaboration with Tata Consultancy Services (TCS). Designed in accordance with the National Education Policy (NEP), the programme aims to bridge the gap between core computer science education and modern business requirements.\n\nThe CSBS programme equips students with strong technical expertise in computer science while nurturing a deep understanding of business principles and organizational processes. The curriculum addresses the evolving needs of the IT and business industries by integrating computer science fundamentals with business intelligence, data-driven decision-making, and emerging digital technologies. A distinctive feature of the programme is its industry-aligned curriculum, developed with active inputs from TCS. Faculty members handling the course are trained by TCS, ensuring effective delivery of contemporary industry practices and real-world problem-solving approaches.\n\nThe department emphasizes hands-on learning through real-life business projects, fostering innovation, analytical thinking, and successful project execution. Students gain a strong understanding of technology abstraction, enabling them to design scalable and efficient solutions. Along with technical and business competence, the programme instills ethics and life values, shaping responsible professionals ready to contribute meaningfully to society. Through this holistic approach, the CSBS department at KAHE prepares graduates to excel as versatile professionals at the intersection of technology and business in a rapidly changing global landscape.",
+          "image": "/images/Kahe/academics/engineering/CyberSecurity/overview.webp"
+        },
+        {
+          "type": "vision",
+          "subTitle": "Vision",
+          "src": "/images/Kahe/icons/academics/vision.svg",
+          "content": [
+            "To provide quality technical and managerial education to transform students into industry-ready professionals with strong computing, business, and analytical skills, innovative research capabilities, and ethical values to contribute effectively to a sustainable and digitally empowered nation."
+          ]
+        },
+        {
+          "type": "mission",
+          "subTitle": "Mission",
+          "src": "/images/Kahe/icons/academics/mission.svg",
+          "content": [
+            "Train students in the fundamentals and emerging technologies of Computer Science integrated with Business Systems, Analytics, and Management principles, and to develop industry-relevant skills, an entrepreneurial mindset, and problem-solving abilities through experiential learning and industry collaboration.",
+            "Promote creative and innovative research in interdisciplinary areas of computing and business to address real-world industrial and societal challenges.",
+            "Inculcate integrity, ethical values, leadership qualities, and social responsibility among students, enabling them to become responsible professionals and citizens."
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Programme",
+      "programmes": {
+        "title": "Programmes",
+        "content": [
+          {
+            "key": "ug",
+            "title": "Under Graduate Programme",
+            "img": "/images/Kahe/academics/engineering/CyberSecurity/studentprogrammes.webp",
+            "items": [
+              "B.Tech Computer Science and Business Systems (Strength: 61)"
+            ],
+            "type": "programme"
+          }
+        ]
+      },
+      "curriculum": {
+        "title": "Curriculum",
+        "content": [
+          {
+            "key": "btech-csbs",
+            "title": "B.Tech Computer Science and Business Systems",
+            "img": "/images/Kahe/academics/engineering/CyberSecurity/studentprogrammes.webp",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2025-2026",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/CSBS-RegulationsCurriculum-and-SyllabusBatch-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Tech-CSBS-2026-Batch-Curriculum-and-Syllabus.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "Faculty",
+      "slug": "department-of-computer-science-and-business-systems",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Computer Science and Business Systems",
+          "href": "/academics/engineering/department-of-computer-science-and-business-systems"
+        },
+        {
+          "label": "Faculty"
+        }
+      ],
+      "basic": {
+        "title": "Faculty",
+        "description": "Faculty members of the Department of Computer Science and Business Systems support industry-aligned education in computing and business systems.",
+        "src": "/images/Kahe/academics/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+      "faculty": [
+        {
+          "name": "Dr.K.Vanitha",
+          "qualification": "Ph.D",
+          "designation": "Associate Professor and Head",
+          "email": "",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.K.Vanitha.pdf",
+          "profileText": "View profile",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
+        },
+        {
+          "name": "Dr.R.Hariharan",
+          "qualification": "Ph.D",
+          "designation": "Assistant Professor",
+          "email": "",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Dr.R.Hariharan.pdf",
+          "profileText": "View profile",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "PSOs",
+      "items": [
+        {
+          "type": "para",
+          "title": "PROGRAMME SPECIFIC OUTCOMES(PSOs)",
+          "content": [
+            "Engineering Graduates will be able to",
+            "1) Apply the knowledge of mathematics, science, computer science, and business systems to develop sustainable solutions for complex engineering problems by upholding ethical values to satisfy community and business needs.",
+            "2) Utilize advanced technologies to solve real-world problems and excel in careers, research, and higher education, in alignment with changing global trends and the pursuit of innovation in business and technology"
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "PEOs",
+      "items": [
+        {
+          "type": "para",
+          "title": "PROGRAMME EDUCATIONAL OBJECTIVES(PEOs):",
+          "content": [
+            "1) To equip well in their professional career by acquiring enough knowledge in the field of Computer Science and Business Systems.",
+            "2) To equip students with strong foundations in Computer Science along with industry relevant knowledge of Business Systems, enabling them to create technology-driven solutions, enhance employability, foster innovation, and pursue careers or higher studies.",
+            "3) To exhibit communication skills, follow professional ethics and collaborate effectively on teams within global, environmental, societal context."
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Infrastructure",
+      "items": [
+        {
+          "type": "table",
+          "title": "Class Room Details",
+          "table": {
+            "content": [
+              {
+                "head": [
+                  {
+                    "id": "col1",
+                    "label": "Programme"
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Program Code"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "Year"
+                  },
+                  {
+                    "id": "col4",
+                    "label": "Section"
+                  },
+                  {
+                    "id": "col5",
+                    "label": "Strength"
+                  },
+                  {
+                    "id": "col6",
+                    "label": "Block"
+                  },
+                  {
+                    "id": "col7",
+                    "label": "Room No."
+                  }
+                ],
+                "data": [
+                  {
+                    "col1": {
+                      "text": "B.Tech. Computer Science and Business Systems"
+                    },
+                    "col2": {
+                      "text": "CSBS"
+                    },
+                    "col3": {
+                      "text": "I"
+                    },
+                    "col4": {
+                      "text": "–"
+                    },
+                    "col5": {
+                      "text": "60"
+                    },
+                    "col6": {
+                      "text": "I"
+                    },
+                    "col7": {
+                      "text": "103"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "tab": "Publications",
+      "slug": "department-of-computer-science-and-business-systems",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Computer Science and Business Systems",
+          "href": "/academics/engineering/department-of-computer-science-and-business-systems"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
+      "title": "Faculty Publications",
+      "subtitle": "Research publications by faculty members",
+      "content": [
+        {
+          "faculty_name": "Dr.K.Vanitha Publications",
+          "multiContent": [
+            {
+              "table": {
+                "content": [
+                  {
+                    "head": [
+                      {
+                        "id": "col1",
+                        "label": "S.No"
+                      },
+                      {
+                        "id": "col2",
+                        "label": "Author Name"
+                      },
+                      {
+                        "id": "col3",
+                        "label": "Title of the Paper"
+                      },
+                      {
+                        "id": "col4",
+                        "label": "Journal Name"
+                      },
+                      {
+                        "id": "col5",
+                        "label": "Year of Publication"
+                      },
+                      {
+                        "id": "col6",
+                        "label": "Volume"
+                      },
+                      {
+                        "id": "col7",
+                        "label": "Issue No"
+                      },
+                      {
+                        "id": "col8",
+                        "label": "PP"
+                      }
+                    ],
+                    "data": [
+                      {
+                        "col1": {
+                          "text": "1."
+                        },
+                        "col2": {
+                          "text": "N Thrimoorthy, R Chandramma, Soumya Unnikrishnan, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "Ornstein Uhlenbeck Cache Obliviousness Neural Congestion Control in Wireless Network for IOT Data Transmission",
+                          "links": [
+                            {
+                              "text": "Ornstein Uhlenbeck Cache Obliviousness Neural Congestion Control in Wireless Network for IOT Data Transmission",
+                              "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oyE0J0gAAAAJ&sortby=pubdate&citation_for_view=oyE0J0gAAAAJ:maZDTaKrznsC"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "INTERNATIONAL JOURNAL OF COMPUTER NETWORKS AND APPLICATIONS"
+                        },
+                        "col5": {
+                          "text": "2023"
+                        },
+                        "col6": {
+                          "text": "10"
+                        },
+                        "col7": {
+                          "text": "1"
+                        },
+                        "col8": {
+                          "text": "68-83"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "2."
+                        },
+                        "col2": {
+                          "text": "Dr. Heli Amit Shah, Sweta Kumari Barnwal, Ms. Sakshi Sharma, Arjun Singh, Dr. Monika Abrol, Vanitha K"
+                        },
+                        "col3": {
+                          "text": "A Time-Frequency Grounded ECG Feature Abstraction Systems based Advanced Design for Improvement of ANN for CA classification",
+                          "links": [
+                            {
+                              "text": "A Time-Frequency Grounded ECG Feature Abstraction Systems based Advanced Design for Improvement of ANN for CA classification",
+                              "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oyE0J0gAAAAJ&sortby=pubdate&citation_for_view=oyE0J0gAAAAJ:hMod-77fHWUC"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "INTERNATIONAL JOURNAL OF INTELLIGENT SYSTEMS AND APPLICATIONS IN ENGINEERING"
+                        },
+                        "col5": {
+                          "text": "2023"
+                        },
+                        "col6": {
+                          "text": "11"
+                        },
+                        "col7": {
+                          "text": "8"
+                        },
+                        "col8": {
+                          "text": "319–327"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "3."
+                        },
+                        "col2": {
+                          "text": "K Chokkanathan, TR Mahesh, M Mohamed Musthafa, K Vanitha, V Vivek"
+                        },
+                        "col3": {
+                          "text": "IEEE Xplore – 2023 International Conference on Network, Multimedia and Information Technology (NMITCON)",
+                          "links": [
+                            {
+                              "text": "IEEE Xplore – 2023 International Conference on Network, Multimedia and Information Technology (NMITCON)",
+                              "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oyE0J0gAAAAJ&sortby=pubdate&citation_for_view=oyE0J0gAAAAJ:RYcK_YlVTxYC"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": ""
+                        },
+                        "col5": {
+                          "text": ""
+                        },
+                        "col6": {
+                          "text": ""
+                        },
+                        "col7": {
+                          "text": ""
+                        },
+                        "col8": {
+                          "text": ""
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "4."
+                        },
+                        "col2": {
+                          "text": "TR Mahesh, T Rajan, K Vanitha, HK Shashikala"
+                        },
+                        "col3": {
+                          "text": "IEEE Xplore – 2023 International Conference on Network, Multimedia and Information Technology (NMITCON)",
+                          "links": [
+                            {
+                              "text": "IEEE Xplore – 2023 International Conference on Network, Multimedia and Information Technology (NMITCON)",
+                              "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oyE0J0gAAAAJ&sortby=pubdate&citation_for_view=oyE0J0gAAAAJ:J_g5lzvAfSwC"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "–"
+                        },
+                        "col5": {
+                          "text": "2023"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-8"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "5."
+                        },
+                        "col2": {
+                          "text": "Greeshma G. S,Dr. Bindiya, Ahuja, Harshita Samota , Dr.K. Vanitha, Alok Dubey, Sheetal Mujoo, Saneesh P. S."
+                        },
+                        "col3": {
+                          "text": "A novel Approach for Biomedical Text Classification Using Deep Learning and NLP for Disease Prediction https://ijisae.org/index.php/IJISAE/article/view/5196",
+                          "links": [
+                            {
+                              "text": "https://ijisae.org/index.php/IJISAE/article/view/5196",
+                              "href": "https://ijisae.org/index.php/IJISAE/article/view/5196"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "INTERNATIONAL JOURNAL OF INTELLIGENT SYSTEMS AND APPLICATIONS IN ENGINEERING"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "12"
+                        },
+                        "col7": {
+                          "text": "3"
+                        },
+                        "col8": {
+                          "text": "21-30"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "6."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, A Manimaran, K Chokkanathan, K Anitha, TR Mahesh, V Vinoth Kumar, GN Vivekananda"
+                        },
+                        "col3": {
+                          "text": "Attention-based feature fusion with external attention transformers for breast cancer histopathology analysis",
+                          "links": [
+                            {
+                              "text": "Attention-based feature fusion with external attention transformers for breast cancer histopathology analysis",
+                              "href": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=oyE0J0gAAAAJ&citation_for_view=oyE0J0gAAAAJ:dfsIfKJdRG4C"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "IEEE Access"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "12"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "126296 – 126312"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "7."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, Mahesh T R, S Sathea Sree, Suresh Guluwadi"
+                        },
+                        "col3": {
+                          "text": "Deep learning ensemble approach with explainable AI for lung and colon cancer classification using advanced hyperparameter tuning",
+                          "links": [
+                            {
+                              "text": "Deep learning ensemble approach with explainable AI for lung and colon cancer classification using advanced hyperparameter tuning",
+                              "href": "https://link.springer.com/article/10.1186/s12911-024-02628-7"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "BMC Medical Informatics and Decision Making"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "24"
+                        },
+                        "col7": {
+                          "text": "1"
+                        },
+                        "col8": {
+                          "text": "222"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "8."
+                        },
+                        "col2": {
+                          "text": "AMJ MD Zubair Rahman, R Mythili, K Chokkanathan, TR Mahesh, K Vanitha, Temesgen Engida Yimer"
+                        },
+                        "col3": {
+                          "text": "Enhancing image-based diagnosis of gastrointestinal tract diseases through deep learning with EfficientNet and advanced data augmentation techniques",
+                          "links": [
+                            {
+                              "text": "Enhancing image-based diagnosis of gastrointestinal tract diseases through deep learning with EfficientNet and advanced data augmentation techniques",
+                              "href": "https://link.springer.com/article/10.1186/s12880-024-01479-y"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "BMC Medical Imaging"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "24"
+                        },
+                        "col7": {
+                          "text": "1"
+                        },
+                        "col8": {
+                          "text": "306"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "9."
+                        },
+                        "col2": {
+                          "text": "TK Anjana, K Vanitha, Reshma S Ravi"
+                        },
+                        "col3": {
+                          "text": "Survey for Agriculture Crop Yield Prediction and Recommendation Based on Deep Ensemble Learning Models"
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Research in Computational Science (ICERCS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-6"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "10."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, A Balajee, TR Mahesh, V Vivek, Yogesh Kumar, Deepak Ramesh Kasai"
+                        },
+                        "col3": {
+                          "text": "An Extensible CNN Model for Lung Cancer Diagnosis Using CT Images",
+                          "links": [
+                            {
+                              "text": "An Extensible CNN Model for Lung Cancer Diagnosis Using CT Images",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10895666/"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Research in Computational Science (ICERCS)"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "11."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, TR Mahesh, A Aafiya Thahaseen, B Manivannan, K Anitha, Arastu Thakur"
+                        },
+                        "col3": {
+                          "text": "Enhancing MRI-Based Brain Tumor Classification Accuracy through EfficientNetB3 and Advanced Image Data Augmentation Techniques",
+                          "links": [
+                            {
+                              "text": "Enhancing MRI-Based Brain Tumor Classification Accuracy through EfficientNetB3 and Advanced Image Data Augmentation Techniques",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10895885"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Research in Computational Science (ICERCS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-6"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "12."
+                        },
+                        "col2": {
+                          "text": "Reshma S Ravi, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "A Survey of Cardiovascular Disease Identification and Prediction Using Machine Learning and Deep Learning Methods",
+                          "links": [
+                            {
+                              "text": "A Survey of Cardiovascular Disease Identification and Prediction Using Machine Learning and Deep Learning Methods",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10895641"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Research in Computational Science (ICERCS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "13."
+                        },
+                        "col2": {
+                          "text": "K Chokkanathan, SM Karpagavalli, G Priyanka, K Vanitha, K Anitha, P Shenbagavalli"
+                        },
+                        "col3": {
+                          "text": "2024 8th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)-IEEE Publisher",
+                          "links": [
+                            {
+                              "text": "2024 8th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)-IEEE Publisher",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10816746/"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Research in Computational Science (ICERCS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-6"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "14."
+                        },
+                        "col2": {
+                          "text": "T Dhakshnamoorthi, M Giriraj, S Gokul, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "Improving Cyberbullying Detection Accuracy with Advanced Machine Learning Models",
+                          "links": [
+                            {
+                              "text": "Improving Cyberbullying Detection Accuracy with Advanced Machine Learning Models",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10817024"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 8th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "14."
+                        },
+                        "col2": {
+                          "text": "T Dhakshnamoorthi, M Giriraj, S Gokul, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "Improving Cyberbullying Detection Accuracy with Advanced Machine Learning Models",
+                          "links": [
+                            {
+                              "text": "Improving Cyberbullying Detection Accuracy with Advanced Machine Learning Models",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10817024"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 8th International Conference on Computational System and Information Technology for Sustainable Solutions (CSITSS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "15."
+                        },
+                        "col2": {
+                          "text": "T Dhakshnamoorthi, M Giriraj, S Gokul, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "Novel Learning Approaches for Feature Representation and Classification Using Learning Approaches",
+                          "links": [
+                            {
+                              "text": "Novel Learning Approaches for Feature Representation and Classification Using Learning Approaches",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10690856"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Data Science and Network Security (ICDSNS)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-6"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "16."
+                        },
+                        "col2": {
+                          "text": "MD AL Mahedi Hassan, Md Forkan Hossain Fahim, Roshan Jha, K Vanitha, Noor Mohammed Abrar, Mahesh TR"
+                        },
+                        "col3": {
+                          "text": "Optimizing deep learning based approach for brain tumor segmentation in magnetic resonance imaging (MRI) scans",
+                          "links": [
+                            {
+                              "text": "Optimizing deep learning based approach for brain tumor segmentation in magnetic resonance imaging (MRI) scans",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10585458"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 IEEE AITU: Digital Generation-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "38-44"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "17."
+                        },
+                        "col2": {
+                          "text": "R Roopa Chandrika, K Vanitha, Aafiya Thahaseen, Vikram Neerugatti, Mahesh TR"
+                        },
+                        "col3": {
+                          "text": "Number Plate Recognition Using OpenCV",
+                          "links": [
+                            {
+                              "text": "Number Plate Recognition Using OpenCV",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10497253"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Smart Computing and Informatics (ESCI)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1-4"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "18."
+                        },
+                        "col2": {
+                          "text": "TR Mahesh, M Mohamed Musthafa, AMJ Md Zubair Rahman, J Viswanath, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "2024 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)-IEEE Publisher",
+                          "links": [
+                            {
+                              "text": "2024 IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)-IEEE Publisher",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10503147"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Smart Computing and Informatics (ESCI)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "2"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "19."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, SM Karpagavalli, A Althaf Ali, K Anitha"
+                        },
+                        "col3": {
+                          "text": "Performance Analysis of the Machine Learning Algorithms for the Early Detection of Breast Carcinoma",
+                          "links": [
+                            {
+                              "text": "Performance Analysis of the Machine Learning Algorithms for the Early Detection of Breast Carcinoma",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10503434"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2024 International Conference on Emerging Smart Computing and Informatics (ESCI)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2024"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "2"
+                        },
+                        "col8": {
+                          "text": "1-5"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "20."
+                        },
+                        "col2": {
+                          "text": "K Vanitha, M Abirami"
+                        },
+                        "col3": {
+                          "text": "Detection and Prevention of Distributed Denial of Service Attack to IoT servers using Recurrent Neural Network with Long Short Term Memory",
+                          "links": [
+                            {
+                              "text": "Detection and Prevention of Distributed Denial of Service Attack to IoT servers using Recurrent Neural Network with Long Short Term Memory",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/11171355"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2025 5th International Conference on Soft Computing for Security Applications (ICSCSA)"
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "2"
+                        },
+                        "col8": {
+                          "text": "192-196"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "21."
+                        },
+                        "col2": {
+                          "text": "K. Vanitha; Vishwa. K; Sanjay. R; Sampath. S",
+                          "links": [
+                            {
+                              "text": "K. Vanitha;",
+                              "href": "https://ieeexplore.ieee.org/author/37088419203"
+                            },
+                            {
+                              "text": "Vishwa.",
+                              "href": "https://ieeexplore.ieee.org/author/37089953822"
+                            },
+                            {
+                              "text": "K; Sanjay.",
+                              "href": "https://ieeexplore.ieee.org/author/37087982540"
+                            },
+                            {
+                              "text": "R; Sampath. S",
+                              "href": "https://ieeexplore.ieee.org/author/37089748061"
+                            }
+                          ]
+                        },
+                        "col3": {
+                          "text": "An Intelligent Crime Risk Prediction Framework using Behavioral Analysis and Advanced Machine Learning"
+                        },
+                        "col4": {
+                          "text": "2025 5th International Conference on Soft Computing for Security Applications (ICSCSA)- IEEE publisher"
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "2"
+                        },
+                        "col8": {
+                          "text": "1268-1273"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "22."
+                        },
+                        "col2": {
+                          "text": "K. Vanitha; Vishwa. K; Sanjay. R; Sampath. S",
+                          "links": [
+                            {
+                              "text": "K. Vanitha;",
+                              "href": "https://ieeexplore.ieee.org/author/37088419203"
+                            },
+                            {
+                              "text": "Vishwa.",
+                              "href": "https://ieeexplore.ieee.org/author/37089953822"
+                            },
+                            {
+                              "text": "K; Sanjay.",
+                              "href": "https://ieeexplore.ieee.org/author/37087982540"
+                            },
+                            {
+                              "text": "R; Sampath. S",
+                              "href": "https://ieeexplore.ieee.org/author/37089748061"
+                            }
+                          ]
+                        },
+                        "col3": {
+                          "text": "Optimized LSTM-based Machine Learning Framework for Real-Time Crime Hotspot Prediction",
+                          "links": [
+                            {
+                              "text": "Optimized LSTM-based Machine Learning Framework for Real-Time Crime Hotspot Prediction",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/11170753 target="
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2025 5th International Conference on Soft Computing for Security Applications (ICSCSA)-IEEE publisher"
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1289-1293"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "23."
+                        },
+                        "col2": {
+                          "text": "M Abirami, K Vanitha"
+                        },
+                        "col3": {
+                          "text": "Graph Attention Network Towards Detection and Mitigation of Distributed Denial of Service Attack to IoT Servers",
+                          "links": [
+                            {
+                              "text": "Graph Attention Network Towards Detection and Mitigation of Distributed Denial of Service Attack to IoT Servers",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/11004767"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2025 International Conference on Inventive Computation Technologies (ICICT)-IEEE Publisher"
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1916-1921"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "24."
+                        },
+                        "col2": {
+                          "text": "K. Vanitha, T. R. Mahesh, V. Vinoth Kumar & Suresh Guluwadi"
+                        },
+                        "col3": {
+                          "text": "Enhanced tuberculosis detection using Vision Transformers and explainable AI with a Grad-CAM approach on chest X-rays",
+                          "links": [
+                            {
+                              "text": "Enhanced tuberculosis detection using Vision Transformers and explainable AI with a Grad-CAM approach on chest X-rays",
+                              "href": "https://link.springer.com/article/10.1186/s12880-025-01630-3"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "BMC Medical Imaging",
+                          "links": [
+                            {
+                              "text": "BMC Medical Imaging",
+                              "href": "https://link.springer.com/journal/12880"
+                            }
+                          ]
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "25"
+                        },
+                        "col7": {
+                          "text": "96"
+                        },
+                        "col8": {
+                          "text": "96(page 1 -18)"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "25."
+                        },
+                        "col2": {
+                          "text": "T Maragatham, K Vanitha, R Sivarajan"
+                        },
+                        "col3": {
+                          "text": "Dual Space DTR-Net Learning Based Heart Disease Prediction",
+                          "links": [
+                            {
+                              "text": "Dual Space DTR-Net Learning Based Heart Disease Prediction",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/10914786"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "2025 3rd International Conference on Intelligent Data Communication Technologies and Internet of Things (IDCIoT)-IEEE publishers"
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": "–"
+                        },
+                        "col7": {
+                          "text": "–"
+                        },
+                        "col8": {
+                          "text": "1464-1471"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "faculty_name": "Dr.R.Hariharan Publications",
+          "multiContent": [
+            {
+              "table": {
+                "content": [
+                  {
+                    "head": [
+                      {
+                        "id": "col1",
+                        "label": "S.No"
+                      },
+                      {
+                        "id": "col2",
+                        "label": "Author Name"
+                      },
+                      {
+                        "id": "col3",
+                        "label": "Title of the Paper"
+                      },
+                      {
+                        "id": "col4",
+                        "label": "Journal Name"
+                      },
+                      {
+                        "id": "col5",
+                        "label": "Year of Publication"
+                      },
+                      {
+                        "id": "col6",
+                        "label": "Volume"
+                      },
+                      {
+                        "id": "col7",
+                        "label": "Issue No"
+                      },
+                      {
+                        "id": "col8",
+                        "label": "PP"
+                      }
+                    ],
+                    "data": [
+                      {
+                        "col1": {
+                          "text": "1."
+                        },
+                        "col2": {
+                          "text": "R. Hariharan D. Anto Maria Gideon",
+                          "links": [
+                            {
+                              "text": "R. Hariharan",
+                              "href": "https://ieeexplore.ieee.org/author/37089900762"
+                            },
+                            {
+                              "text": "D. Anto Maria Gideon",
+                              "href": "https://ieeexplore.ieee.org/author/822443947848048"
+                            }
+                          ]
+                        },
+                        "col3": {
+                          "text": "Multiheaded Attention based Convolution Neural Network Towards Emotion Classification using Multimodal Datase",
+                          "links": [
+                            {
+                              "text": "Multiheaded Attention based Convolution Neural Network Towards Emotion Classification using Multimodal Datase",
+                              "href": "https://ieeexplore.ieee.org/abstract/document/11041762"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)",
+                          "links": [
+                            {
+                              "text": "International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)",
+                              "href": "https://ieeexplore.ieee.org/xpl/conhome/11040159/proceeding"
+                            }
+                          ]
+                        },
+                        "col5": {
+                          "text": "2025"
+                        },
+                        "col6": {
+                          "text": ""
+                        },
+                        "col7": {
+                          "text": ""
+                        },
+                        "col8": {
+                          "text": ""
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "2."
+                        },
+                        "col2": {
+                          "text": "R Hariharan, G Komarasamy, S Daniel Madan Raja"
+                        },
+                        "col3": {
+                          "text": "Implementation of ID-based Audit Protocols to Enhance Security and Productivity.",
+                          "links": [
+                            {
+                              "text": "Implementation of ID-based Audit Protocols to Enhance Security and Productivity.",
+                              "href": "https://www.academia.edu/122053700/Implementation_of_ID_based_Audit_Protocols_to_Enhance_Security_and_Productivity"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "Computer System Science and Engineering(CSSE)"
+                        },
+                        "col5": {
+                          "text": "2023"
+                        },
+                        "col6": {
+                          "text": "46"
+                        },
+                        "col7": {
+                          "text": "1"
+                        },
+                        "col8": {
+                          "text": "873-882"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "3."
+                        },
+                        "col2": {
+                          "text": "R Hariharan, G Komarasamy, S Daniel Madan Raja"
+                        },
+                        "col3": {
+                          "text": "Public Auditing Using Identity Based Cryptosystems On Multi-Copy Data Integrity In Cloud.",
+                          "links": [
+                            {
+                              "text": "Public Auditing Using Identity Based Cryptosystems On Multi-Copy Data Integrity In Cloud.",
+                              "href": "https://ictactjournals.in/paper/IJCT_Vol_13_Iss_3_Paper_5_2748_2752.pdf"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "ICTACT Journal on Communication Technology"
+                        },
+                        "col5": {
+                          "text": "2022"
+                        },
+                        "col6": {
+                          "text": "13"
+                        },
+                        "col7": {
+                          "text": "3"
+                        },
+                        "col8": {
+                          "text": "2748-2752"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "4."
+                        },
+                        "col2": {
+                          "text": "R Hariharan, G Komarasamy, S Daniel Madan Raja"
+                        },
+                        "col3": {
+                          "text": "Enabling efficient cloud storage and privacy preservation with cloud auditing",
+                          "links": [
+                            {
+                              "text": "Enabling efficient cloud storage and privacy preservation with cloud auditing",
+                              "href": "https://www.proquest.com/openview/e4f49900a5fc0cbfc6014a0e4b9d992b/1?pq-origsite=gscholar&cbl=2031963"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "Annals of the Romanian Society for Cell Biology"
+                        },
+                        "col5": {
+                          "text": "2021"
+                        },
+                        "col6": {
+                          "text": "25"
+                        },
+                        "col7": {
+                          "text": "4"
+                        },
+                        "col8": {
+                          "text": "5730-5740"
+                        }
+                      },
+                      {
+                        "col1": {
+                          "text": "5."
+                        },
+                        "col2": {
+                          "text": "R Hariharan, M Kalpana Devi, K Umamaheswari"
+                        },
+                        "col3": {
+                          "text": "Analysis of Spectrum Handoff in Cognitive Radio Network Using Spectrum Binary Particle Swarm Optimization",
+                          "links": [
+                            {
+                              "text": "Analysis of Spectrum Handoff in Cognitive Radio Network Using Spectrum Binary Particle Swarm Optimization",
+                              "href": "researchgate.net/profile/Mkalpana-Devi/publication/384892275_Analysis_of_Spectrum_Handoff_in_Cognitive_Radio_Network_Using_Spectrum_Binary_Particle_Swarm_Optimization/links/670cc39868e0f20a61121212/Analysis-of-Spectrum-Handoff-in-Cognitive-Radio-Network-Using-Spectrum-Binary-Particle-Swarm-Optimization.pdf"
+                            }
+                          ]
+                        },
+                        "col4": {
+                          "text": "spectrum"
+                        },
+                        "col5": {
+                          "text": "2020"
+                        },
+                        "col6": {
+                          "text": "8"
+                        },
+                        "col7": {
+                          "text": "11"
+                        },
+                        "col8": {
+                          "text": "115-123"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Events",
+      "slug": "department-of-computer-science-and-business-systems",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "/academics"
+        },
+        {
+          "label": "Engineering",
+          "href": "academics/engineering/"
+        },
+        {
+          "label": "Department of Computer Science and Business Systems",
+          "href": "/academics/engineering/department-of-computer-science-and-business-systems"
+        },
+        {
+          "label": "Events"
+        }
+      ],
+      "items": [
+        {
+          "title": "Department Events",
+          "content": [
+            "Program on “Industry Connect: Exploring Career in computing and business CSBS Professionals” for the students of Department of Computer Science and Business Systems on 10.12.2026.",
+            "Capacity Development Programme on “UI/UX Design with Figma: Prototyping a Business Application” for the students of the Department of Computer Science and Business Systems on 11.12.2026.",
+            "Workshop on “Applied Innovation Programme on Agile ERP System Design” for B.Tech. CSBS students as a Quarter 1 (Q1), Level 3 activity of the Institution’s   Innovation Council (IIC) under the theme “Innovation & Design Thinking” on 25.11.2026 & 26.11.2026.",
+            "Two Days Workshop on “Prototype Development Programme on Business Process Automation MVP” for Second Year B,Tech CSBS students as a Quarter 1 (Q1) , Level 3 activity of the Institution’s Innovation Council (IIC) Under the theme “Pre-Incubation & Incubation Management “on 27.11.2026 & 28.11.2026.",
+            "Department Association Inauguration along with the inauguration of two departmental clubs on 25.11.2026.",
+            "Awareness Talk on “IP Strategy in Enterprise Digital Transformations” on 30.10.2026 for the students of First year B.Tech. Computer Science and Business Systems. The programme is proposed as a Q1-Level 1 (4 hrs) activity under the IIC theme “IPR & Technology Transfer”.",
+            "Seminar on “AI Fundamentals through 3D Visualisation and Mathematical Models” for the students of II B.Tech Computer Science and Business Systems on 03.09.2026.",
+            "One-day awareness program on “Digital Safety: Protect Yourself from Online Scams and Cyber Crime” for village people in Seerapalayam as a part of Extension Activity along with four faculty members and 44 students of II – year CSBS department to participate in this program on 10.08.2026",
+            "Program on “Career Roadmap for Future CSBS Professionals” for the students of Department of Computer Science and Business Systems on 28.07.2026.",
+            "Business Analytics and Data Visualization for the students of KAHE from 01.07.2026 to 03.07.2026."
+          ]
+        }
+      ]
+    }
+  ]
+}

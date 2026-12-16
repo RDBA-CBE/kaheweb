@@ -63,8 +63,7 @@
             "content": [
               {
                 "title1": "Professional Practice to Improve the Performances Through Ideas and Proposals",
-
-                "caption": "Professor and Head",
+                "caption": "",
                 "content": "Department of civil engineering under Faculty of Engineering in Karpagam Academy of Higher Education, Coimbatore has established a full-fledged Consultancy and testing wing since January 2018 and experts in this section provide consultancy in the area of structural design, guidance related to building construction, Planning, documentation, etc., Local planning authority Coimbatore certified five of our staff members as registered engineers in various categories like Structural Design work, Developer, Geo-Technical Engineering, Registered Engineer, and Construction Engineer. We have been conducting Geotechnical investigation, material, and water sample testing work for many of the Smart City projects proposed by Coimbatore, Tiruppur city Municipal Corporation, Nilgiris Horticulture department, and Kaur Govt. Medical College works. Our Department experts are authorized for issuing Third Party Inspection Certificate to town panchayat road works of Sulur, Vellalore, Kinathukadavu, and Madhukarai. We are also providing the above-mentioned consultancy & testing service to various private construction works like Multistorey buildings, Commercial complex, and Industrial shed.",
                 "src": "/images/Kahe/team-13.png"
               }
@@ -82,21 +81,27 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
-            "items": ["B.E Civil Engineering (Strength: 30)"],
+            "items": [
+              "B.E Civil Engineering (Strength: 30)"
+            ],
             "type": "programme"
           },
           {
             "key": "pg",
-            "title": "Post Graduate Programme",
+            "title": "Post Graduate Programmes",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
-            "items": ["M.E. Structural Engineering (Strength: 6)"],
+            "items": [
+              "M.E. Structural Engineering (Strength: 6)"
+            ],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programme",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
-            "items": ["Ph.D in Civil Engineering"],
+            "items": [
+              "Ph.D in Civil Engineering"
+            ],
             "type": "programme"
           }
         ]
@@ -133,11 +138,15 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/UG-SYLLABUS-3_merged.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-Syllabus-Civil-202605-08-2026.pdf"
               }
             ]
           },
           {
-            "key": "me",
+            "key": "me-structural",
             "title": "M.E. Structural Engineering",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
@@ -161,11 +170,15 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/PG-Syllabus-2025-2026-C.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-Syllabus-2026-2027-Revised.pdf"
               }
             ]
           },
           {
-            "key": "me",
+            "key": "me-water-resources-ft",
             "title": "M.E. Water Resources and Environmental Engineering – FT",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
@@ -185,7 +198,7 @@
             ]
           },
           {
-            "key": "me",
+            "key": "me-water-resources-pt",
             "title": "M.E. Water Resources and Environmental Engineering – PT",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
@@ -201,7 +214,7 @@
             ]
           },
           {
-            "key": "me",
+            "key": "phd-civil",
             "title": "Ph.D.Civil Engineering",
             "img": "/images/Kahe/academics/engineering/Civil-Eng/civilengineering-studentprogrammes.png",
             "type": "curriculum",
@@ -225,13 +238,16 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/PHD-Civil-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/Ph.D-Civil-2026-2027.pdf"
               }
             ]
           }
         ]
       }
     },
-
     {
       "tab": "Faculty",
       "slug": "civil-engineering",
@@ -268,7 +284,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "civil.hod@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.G.R.Vijayshankar",
@@ -279,7 +326,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "vijayshankar.gr@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.V.Johnpaul",
@@ -290,7 +368,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "johnpaul.v@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.A.Krishna Kumar Athithan",
@@ -301,7 +410,38 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "krishnakumar.athithan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.T.Balamurugesan",
@@ -312,51 +452,206 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "balamurugesan.thambirajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.Karthikkumar S",
-          "qualification": "M.E.",
+          "qualification": "M.E",
           "designation": "Assistant Professor",
           "email": "karthikkumar.sivasubramaniyam@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Karthikkumar.S.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "karthikkumar.sivasubramaniyam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.M.Vignesh",
-          "qualification": "M.E.",
+          "qualification": "M.E",
           "designation": "Assistant Professor",
           "email": "vignesh.manivannan@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Vignesh.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "vignesh.manivannan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.G.Madhan Raja",
-          "qualification": "M.E.",
+          "qualification": "M.E",
           "designation": "Assistant Professor",
           "email": "madhanraja.gnanavel@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Madhan-Raja.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "madhanraja.gnanavel@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.A.Jenifer Princy",
-          "qualification": "M.E.",
+          "qualification": "M.E",
           "designation": "Assistant Professor",
           "email": "jeniferprincy.alexander@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/Jenifer-Princy.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "jeniferprincy.alexander@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Thirumoorthi",
@@ -367,28 +662,86 @@
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "thirumoorthi.ravi@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms.B.Karolina",
           "qualification": "M.E.",
           "designation": "Assistant Professor",
           "email": "karolina.babu@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/10/R.Thirumoorthi.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "karolina.babu@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
-
     {
       "tab": "Infrastructure",
       "items": [
         {
           "type": "laboratories",
-          "title": "Laboratories",
+          "title": "Lab Facilities",
           "content": [
             "Structural Engineering Laboratory",
             "Surveying Laboratory",
@@ -419,48 +772,48 @@
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ci1-348x460.png",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 1",
+              "title": "ci1"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ci2-348x468.png",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 2",
+              "title": "ci2"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ci3-330x434.png",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 3",
+              "title": "ci3"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/ci5-415x469.png",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 4",
+              "title": "ci5"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-6-660x887.jpg",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 5",
+              "title": "1"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/2-5-530x678.jpg",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 6",
+              "title": "2"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/3-4-614x697.jpg",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 7",
+              "title": "3"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/4-1-641x896.jpg",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 8",
+              "title": "4"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/5-1-1024x609.jpg",
-              "alt": "",
-              "title": ""
+              "alt": "Civil Engineering laboratory photograph 9",
+              "title": "5"
             }
           ]
         }
@@ -486,8 +839,8 @@
           "label": "Publications"
         }
       ],
-      "title": "Best Five Papers Faculty wise:",
-      "subtitle": "Paper publications by the Faculty Members",
+      "title": "Paper publications by the Faculty Members",
+      "subtitle": "",
       "content": [
         {
           "faculty_name": "",
@@ -527,12 +880,16 @@
       ],
       "items": [
         {
-          "title": "Guest Lecture",
+          "title": "Guest Lectures",
           "content": [
+            "Guest Lecture on “Generative AI for Structural Design and Construction Planning” for the Civil Engineering Students on 02.12.2026.",
+            "Guest Lecture (MoU Activity) on “Civil Engineering 2035: How AI, Sustainable Materials & Smart Construction are Changing the Industry” on 28.08.2026.",
+            "World Environment Day on 05.06.2026 organizing a Guest Lecture and Poster Presentation on “Lifestyle on Environment” for our KAHE students.",
+            "Guest Lecture on “Digital Twin Integration with BIM” on 18.03.2026.",
             "Guest Lecture on “Advanced materials in Structural Engineering and its Applications” on 24.09.2025.",
             "M. Sumesh, Assistant Professor, Department of Civil Engineering, KAHE – Delivered Lecture Series (Invited Talk) on “Microstructure Characteristics of Cement and Concrete Composites” for PhD students in the Faculty of Engineering, University of Malaya, Malaysia from 13th Nov to 23rd Nov, 2020.",
             "Guest lecture on Estimating the quantity of RCC Structures by K.Mohandas, HoD & Professor, Department of Civil Engineering, Ashoka Institute of Engineering and Technology, Hyderabad on 30.09.2020",
-            "S.Pratheba, Assistant Professor organized the Guest Lecture on “Hydrology and Water Resources” Dr. KB. Srinivasan, Manager – Projects, Sreevatsa Real Estates Pvt Ltd, Coimbatore, Tamilnadu, India on Aug 08, 2020.",
+            ".S.Pratheba, Assistant Professor organized the Guest Lecture on “Hydrology and Water Resources” Dr. KB. Srinivasan, Manager – Projects, Sreevatsa Real Estates Pvt Ltd, Coimbatore, Tamilnadu, India on Aug 08, 2020.",
             "Solai Mathi, Assistant professor organized the Guest Lecture on “Advanced Solid Mechanics” by Mr.N.Chidambaram, Assistant Professor, Department of Civil Engineering, J.J. College of Engineering and Technology, Tiruchirappalli on Feb 01, 2020.",
             "M. Sumesh, organized a Guest Lecture on “Ground Improvement Techniques” by M. Samuel Thanaraj, Nehru Group of Institution, Coimbatore on Jan 24, 2020.",
             "P. Preethi, Assistant professor organized the Guest Lecture on “Advanced Structural Analysis” by Mr.S.Aravind, Assistant Professor, Department of Mechanical Engineering, Karpagam Academy of Higher Education, Coimbatore on Jan 20, 2020.",
@@ -554,6 +911,13 @@
         {
           "title": "Webinar / Career Guidance / Workshops / Hands on Training Organized",
           "content": [
+            "Two-Day Hands-on Training Program on “Advanced Finite Element Modelling, Analysis and Design of Pile Foundations with Soil-Structure Interaction Using MIDAS GTS NX” on December 10 and 11, 2026, at the Alfred Lab, Faculty of Engineering (FoE).",
+            "Career Guidance Program on “Career Opportunities in Government and Public Sector for Civil Engineering Graduates” on 27.11.2026.",
+            "Level 4 – Safe and Trusted AI-Grand Challenge on AI Safety in Structural Health Monitoring under Quarter 1 for the students of the Department of Civil Engineering on 30.11.2026 and 01.12.2026.",
+            "Level 2 Entrepreneurship & Startup Programme – Hands -on Workshop on Commercialising Green Building Solutions under Quarter 1 for the students of Department of Civil Engineering on 21.09.2026.",
+            "Career Guidance Program on “Career Opportunities in Civil Engineering” on 15.09.2026.",
+            "Innovative Workshop (Lecture & Hands on Training) on “Advanced Surveying with Total Station and DGPS” for Second and Pre -Final Year students on 16.07.2026.",
+            "Career Guidance Program on “Career Opportunities in Abroad” in Collaboration with SPM Study Abroad, Madurai on 25.03.2026.",
             "Career counselling on “Career Opportunities with Government Banks, Central Government & Railways for Engineers” on 26.11.2025.",
             "Career Counselling Program on “Building Your Future: Career Pathways for Aspiring Civil Engineers” for Second and Pre-Final year Students on 07.08.2025",
             "Career Counselling Program on “Building Your Future: Career Pathways for Aspiring Civil Engineers” for Second and Pre-Final year Students on 07.08.2025.",
@@ -568,9 +932,9 @@
             "P.Preethi, Assistant Professor, organised a National Level Technical Webinar on BIM concepts in construction 26th June 2020. M.Vasanth Kumar Managing Director, Thiranz Tech Solutions was invited as the resource person.",
             "Sumesh, Assistant Professor, Department of Civil Engineering, KAHE organized a Skill development program on “Creating a Floor Plan in Layout and Interior Design with SketchUP 2021” by Mr. R. Ramesh Babu, Civil Technical Head, Thiranz Tech Solutions, Malumichampatti, Coimbatore on Feb 08, 2021.",
             "S.Pratheba, Assistant Professor organized the Webinar on “Introduction to Project Management using Primavera” on Ms. Suganya Sekar, (PMP) Manager – Delivery and Services, Infinity PMC Solutions Pvt Ltd.7/380, Kamarajar salai, Kovilambakkam, Chennai – 600129, India on Jan 27, 2020.",
-            "Pratheba, Assistant Professor organized the  Career Guidance Program on “Entrepreneurship development in Civil Engineering Sectors” by Er. Sudhan Nayak Raj, Managing Director, Olive Green Construction, Coimbatore on Jan 18, 2020.",
+            "Pratheba, Assistant Professor organized the Career Guidance Program on “Entrepreneurship development in Civil Engineering Sectors” by Er. Sudhan Nayak Raj, Managing Director, Olive Green Construction, Coimbatore on Jan 18, 2020.",
             "Skill Development on “Vasthu Sasthra and Total Station” by Er.J.Shankar, Consultant Suriya Builders, Salem on July 16, 2018.",
-            "Guideline to prepare GATE exam by Gate Academy Members / GATE Academy- Coimbatore on February 08, 2017.",
+            "Guideline to prepare GATE exam by Gate Academy Members\\ GATE Academy- Coimbatore on February 08, 2017.",
             "To create awareness among the students regarding the use of software’s in Civil Engineering Field by Civil Engineering Software – AUTOCADD, C-CUBE TECHNOLOGY on July 20, 2017.",
             "Practical Demo on SPT Test by Dr.R.Venkatasubramani, Professor & Head/MCET, Pollachi on September 06, 2017.",
             "STAAD Pro (Design software) by Mr. M. Anandapadmanabhan, Civil Engineer / Manika Sundaram Associates, Coimbatore, from February 20, 2017 to February 22, 2017.",
@@ -581,28 +945,36 @@
         {
           "title": "National Conference",
           "content": [
+            "One-day National Level Conference titled “Innovation in Civil Engineering” for the academic year 2026 -2027 on 22.01.2027.",
             "One-day National Conference on “Innovation in Civil Engineering” for the academic year 2025-2026 on 11.03.2026.",
-            "Department of Civil Engineering Organized 9thNational Conference on “Recent Trends in Civil Engineering” on 5th March 2020. Dr. S. Senthil Kumar, Professor, KSR College of engineering and Technology was the Chief Guest.",
-            "Department of Civil Engineering Organized 8th National Conference on “Recent Trends in Civil Engineering” on 20thMarch 2019. Dr. G. S. Thirugnanam, Professor, Department of Civil Engineering, Builders Engineering College, Erode was the Chief Guest.",
-            "Department of Civil Engineering Organized 7th National Conference on “Recent Advancements in Civil Engineering (RACE-2k18)” on 15thMarch 2018. The Chief Guest of the conference was Dr. V. Rajkumar, Professor, Department of Civil Engineering, Government College of Engineering, Salem.",
-            "Department of Civil Engineering Organized 6th National Conference on “Research & Innovation in Civil Engineering (ncRICE-2k17)” on 17thMarch 2017. Dr. N. Kottiswaran, Principal, INFO Institute of Engineering, Coimbatore was the Chief Guest.",
-            "Department of Civil Engineering Organized 5th National Conference on “Innovations in Civil Engineering” on 12thMarch 2016. The Chief Guest of the conference was Dr. R. Thenmozhi & Mr. G.L. Sathyamoorthy. PG students and research scholars share their research ideas and present it.",
-            "Department of Civil Engineering Organized 4th National Conference on “Advanced Techniques in Civil Engineering (NCATCE-2015)” on 10thMarch 2015. Dr. G. Prince Arulraj, Professor and Dean of Civil Engineering, S.N.S. College of Technology, Coimbatore was the Chief Guest."
+            "Department of Civil Engineering Organized 9 th National Conference on “Recent Trends in Civil Engineering” on 5 th March 2020. Dr. S. Senthil Kumar, Professor, KSR College of engineering and Technology was the Chief Guest.",
+            "Department of Civil Engineering Organized 8 th National Conference on “Recent Trends in Civil Engineering” on 20 th March 2019. Dr. G. S. Thirugnanam, Professor, Department of Civil Engineering, Builders Engineering College, Erode was the Chief Guest.",
+            "Department of Civil Engineering Organized 7 th National Conference on “Recent Advancements in Civil Engineering (RACE-2k18)” on 15 th March 2018. The Chief Guest of the conference was Dr. V. Rajkumar, Professor, Department of Civil Engineering, Government College of Engineering, Salem.",
+            "Department of Civil Engineering Organized 6 th National Conference on “Research & Innovation in Civil Engineering (ncRICE-2k17)” on 17 th March 2017. Dr. N. Kottiswaran, Principal, INFO Institute of Engineering, Coimbatore was the Chief Guest.",
+            "Department of Civil Engineering Organized 5 th National Conference on “Innovations in Civil Engineering” on 12 th March 2016. The Chief Guest of the conference was Dr. R. Thenmozhi & Mr. G.L. Sathyamoorthy. PG students and research scholars share their research ideas and present it.",
+            "Department of Civil Engineering Organized 4 th National Conference on “Advanced Techniques in Civil Engineering (NCATCE-2015)” on 10 th March 2015. Dr. G. Prince Arulraj, Professor and Dean of Civil Engineering, S.N.S. College of Technology, Coimbatore was the Chief Guest."
           ]
         },
         {
           "title": "Technical Symposium",
           "content": [
-            "National level technical symposium “EGSOW’20” on 18th February 2020. Dr.P. Vinayagam, Professor, Coimbatore Institute of Technology, Coimbatore was invited as the resource person.",
-            "National level technical symposium “EGSOW’19” on 22nd February 2019. Er.S.Sivalingam, Deputy Chief Engineer, Coimbatore was invited as the resource person.",
-            "National level technical symposium “EGSOW’18” on 16th February 2018. Mr.V.Ganeshan, IFS, Chief Conservator of Forest & Field Director, Anamalai Tiger Reserve, Pollachi, Coimbatore was invited as the resource person.",
-            "National level technical symposium “EGSOW’17” on 20th February 2017. Dr. A. Sudhakar, Chief Consultant, Dimensions Coimbatore was invited as the resource person.",
-            "Conducted National level technical symposium “EGSOW’16” on 17th February 2016. Dr.G.S.Thirugnanam, Professor & Head of the Department, Civil Engineering, Institute of Road and Transport Technology was invited as the resource person"
+            "National level technical symposium “EGSOW’20” on 18 th February 2020. Dr.P. Vinayagam, Professor, Coimbatore Institute of Technology, Coimbatore was invited as the resource person.",
+            "National level technical symposium “EGSOW’19” on 22 nd February 2019. Er.S.Sivalingam, Deputy Chief Engineer, Coimbatore was invited as the resource person.",
+            "National level technical symposium “EGSOW’18” on 16 th February 2018. Mr.V.Ganeshan, IFS, Chief Conservator of Forest & Field Director, Anamalai Tiger Reserve, Pollachi, Coimbatore was invited as the resource person.",
+            "National level technical symposium “EGSOW’17” on 20 th February 2017. Dr. A. Sudhakar, Chief Consultant, Dimensions Coimbatore was invited as the resource person.",
+            "Conducted National level technical symposium “EGSOW’16” on 17 th February 2016. Dr.G.S.Thirugnanam, Professor & Head of the Department, Civil Engineering, Institute of Road and Transport Technology was invited as the resource person"
           ]
         },
         {
           "title": "Others",
           "content": [
+            "Seminar on “Trimble SketchUp and D5 Render Workflow” for the students of the Department of Civil Engineering on 02.12.2026.",
+            "Extension activity Tree Plantation at Pattanam, Coimbatore on 04.12.2026 along with faculty members and students.",
+            "To Conduct a Level 2–Pre-Incubation & Incubation Management – Practical Training on Site Testing and Proof-of-Concept Validation under Quarter 1 for the students of the Department of Civil Engineering on 16.11.2026.",
+            "Skill Development Programme on “Build Smarter Structures Through BIM” from 31.08.2026 to 04.09.2026 for KAHE students.",
+            "Alumni Meet for Batch: 2022-2026 (UG) and batch: 2024 – 2026 (PG) on 12.07.2026.",
+            "Mr.T.Balamurugesan, Assistant Professor to attend the two-day ACRL Training Programme on “Advanced Concrete Practices” on 17.04.2026 to 18.04.2026 at PSG College of Technology, Coimbatore.",
+            "Alumni Talk on “Transforming Civil Engineering Challenges into Digital Solutions” for II and III-year B.E. Civil Engineering students on 06.04.2026 in Online mode by our Alumni student Ms. D. Madhu Mithra, M.E. Structural Engineering (2023 – 2025 batch)",
             "Dr.V.Johnpaul,Assistant Professor, Department of Civil Engineering to attend the Three -day Advanced Course on “Recent Advances in Concrete Technology & Durability of Concrete Structures from 21.01.2026 to 23.01.2026 at Chennai.",
             "Three Days Skill Development Program on “Plumbing & Drafting” from 03.12.2025 to 05.12.2025",
             "Five-day Faculty Development Program on “Recent Advances and Sustainable Innovations in Civil Engineering” from 24.11.2025 to 28.11.2025.",

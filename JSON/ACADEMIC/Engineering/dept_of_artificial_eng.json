@@ -12,7 +12,6 @@
       "id": "faculty",
       "label": "Faculty"
     },
-
     {
       "id": "publications",
       "label": "Publications"
@@ -67,6 +66,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/SYLLABUS-AIDS-2025.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/SYLLABUS-AIDS-SEM-III-2026.pdf"
               }
             ]
           }
@@ -101,96 +104,319 @@
       ],
       "faculty": [
         {
-          "name": "Dr. B. Arun Kumar",
-          "qualification": "B.E., M.E., Ph.D.",
+          "name": "Dr.B.Arun Kumar",
           "designation": "Professor and Head",
-          "email": "arunkumar.balachandran@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.B.Arun-kumar.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "B.E.,M.E.,Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "arunkumar.balachandran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. B. Lanitha",
-          "qualification": "B.E., M.E., Ph.D.",
+          "name": "Dr.B.Lanitha",
           "designation": "Associate Professor",
-          "email": "lanitha.nandakumar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.B.Lanitha.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "B.E.,M.E.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "lanitha.nandakumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. R. Srikanth",
-          "qualification": "M.E.",
+          "name": "Mr.R.Srikanth",
           "designation": "Assistant Professor",
-          "email": "srikanth.rengasamy@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Mr.R.Srikanth.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "srikanth.rengasamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mr. N. Mathivanan",
-          "qualification": "M.E., (Ph.D)",
+          "name": "Mr.N.Mathivanan",
           "designation": "Assistant Professor",
-          "email": "mathivanan.nagaraj@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Mr.N.Mathivanan.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,(Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "mathivanan.nagaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. G. Priyanka",
-          "qualification": "M.E.",
+          "name": "Ms.G.Priyanka",
           "designation": "Assistant Professor",
-          "email": "priyanka.gurunathan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Mrs.G.Priyanka.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "priyanka.gurunathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. T. Sanmathi",
-          "qualification": "M.E.",
+          "name": "Ms.T.Sanmathi",
           "designation": "Assistant Professor",
-          "email": "sanmathi.thamaraikannan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Ms.T.Sanmathi.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "sanmathi.thamaraikannan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mrs. S. Pooja",
-          "qualification": "M.E.",
+          "name": "Mrs.S.Pooja",
           "designation": "Assistant Professor",
-          "email": "pooja.shanmugasundaram@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Mrs.S.Pooja_.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "pooja.shanmugasundaram@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Mrs. N. Nagalakshmi",
-          "qualification": "M.E.",
+          "name": "Mrs.N.Nagalakshmi",
           "designation": "Assistant Professor",
-          "email": "nagalakshmi.nagarajan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Mrs.N.Nagalakshmi.pdf",
           "profileText": "View profile",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "nagalakshmi.nagarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
-
     {
       "tab": "Publications",
       "slug": "department-of-artificial-intelligence-and-data-science",
@@ -215,60 +441,60 @@
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
         {
-          "faculty_name": "Dr. B. Arunkumar",
+          "faculty_name": "Dr.B.ArunKumar",
           "content": [
-            "Dr. B. Arunkumar, A cost effective – secure algorithm for work-flow scheduling in cloud computing, Springer Soft Computing, DOI: 10.1002/itl2.233, Impact Factor 0.89",
-            "Dr. B. Arunkumar, Efficient Workflow Scheduling in Cloud Computing for Security Maintenance of Sensitive Data, International Journal of Communication Systems, doi/abs/10.1002/dac.4240, Impact Factor 1.139",
-            "Dr. B. Arunkumar, A Novel Approach for Boundary Line Detection using IOT During Tennis Matches, Advancement of Electrical, Information and Communication Technologies for Life Application, Impact Factor 0.46",
-            "Dr. B. Arunkumar, A security-attribute-based access control along with user revocation for shared data in multi-owner cloud system, Information Security Journal: A Global Perspective, Taylor & Francis Group, Impact Factor 0.55",
-            "Dr. B. Arunkumar, Instance and value (IVH) algorithm and dodging dependency for scheduling multiple instances in hybrid cloud computing, IEEE Proceedings of the 2013 International Conference on Pattern Recognition, Informatics and Mobile Engineering (PRIME 2013), DOI: 10.1109/ICPRIME.2013.6496485, Impact Factor 1.416"
+            "Dr.B.Arunkumar, A cost effective – secure algorithm for work-flow scheduling in cloud computing, Springer Soft Computing, DOI: 10.1002/itl2.233, Impact Factor 0.89",
+            "Dr.B.Arunkumar, Efficient Workflow Scheduling in Cloud Computing for Security Maintenance of Sensitive Data, International Journal of Communication Systems, doi/abs/10.1002/dac.4240, Impact Factor 1.139",
+            "Dr.B.Arunkumar, A Novel Approach for Boundary Line Detection using IOT During Tennis Matches, Advancement of Electrical, Advancement of Electrical, Information and Communication Technologies for Life Application, bbrc.in/bbrc/wp-content/uploads/2020/06/, Impact Factor 0.46",
+            "Dr.B.Arunkumar, A security-attribute-based access control along with user revocation for shared data in multi-owner cloud system, Information Security Journal: A Global Perspective, Taylor & Francis Group, doi/abs/10.1002/dac.4240, Impact Factor 0.55",
+            "Dr.B.Arunkumar, Instance and value (IVH) algorithm and dodging dependency for scheduling multiple instances in hybrid cloud computing, IEEE Proceedings of the 2013 International Conference on Pattern Recognition, Informatics and Mobile Engineering, PRIME 2013, 10.1109/ICPRIME.2013.6496485, Impact Factor 1.416"
           ]
         },
         {
-          "faculty_name": "Mrs. Abinaya M",
+          "faculty_name": "Mrs.Abinaya, M",
           "content": [
-            "Abinaya M, ChatGPT: Opportunities, Features and Future Prospects, 7th International Conference on Trends in Electronics and Informatics (ICOEI 2023), Proceedings, 2023, pp. 1614–1622. DOI: 10.1109/ICOEI56765.2023.10125747",
-            "Abinaya M, Efficiency of IDRONE Technology in Finding Pest-Free Solutions for Tea Farming – Looper Caterpillar and Tea Leaf Hopper, 1st International Conference on Emerging Research in Computational Science (ICERCS 2023)",
-            "Abinaya M, AI-Automated System for Ingredient Planner using Machine Learning Algorithms, 7th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2023, pp. 511–515",
-            "Abinaya M, Opportunities of Machine Learning Techniques in the Catering Industry – A Survey, 2nd International Conference on Electronics and Renewable Systems (ICEARS 2023), pp. 1405–1409",
-            "Abinaya M, Cosmetics Suggestion System using Deep Learning, International Conference on Technological Advancements in Computational Sciences (ICTACS 2022), pp. 680–684"
+            "Abinaya, M, “ChatGPT: Opportunities, Features and Future Prospects”, 7th International Conference on Trends in Electronics and Informatics, ICOEI 2023 – Proceedings, 2023, pp. 1614–1622. DOI: 10.1109/ICOEI56765.2023.10125747",
+            "Abinaya, M, “Efficiency of IDRONE Technology in Finding Pest-Free Solutions for Tea Farming-Looper Caterpillar and Tea Leaf Hopper”, 1st International Conference on Emerging Research in Computational Science, ICERCS 2023 – Proceedings, 2023",
+            "Abinaya, M, “AI-Automated System for Ingredient Planner using Machine Learning Algorithms”, 7th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2023 – Proceedings, 2023, pp. 511–515.",
+            "Abinaya, M, “Opportunities of Machine Learning Techniques in the Catering Industry- A Survey”, Proceedings of the 2023 2nd International Conference on Electronics and Renewable Systems, ICEARS 2023, 2023, pp. 1405–1409.",
+            "Abinaya, M, “Cosmetics Suggestion System using Deep Learning”, Proceedings of International Conference on Technological Advancements in Computational Sciences, ICTACS 2022, 2022, pp. 680–684."
           ]
         },
         {
-          "faculty_name": "Mr. R. Srikanth",
+          "faculty_name": "Mr.R.Srikanth",
           "content": [
-            "R Srikanth, Leaf disease identification using ResNet, 2023 International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF), pp. 1–5",
-            "R Srikanth, Retracing-efficient IoT model for identifying the skin-related tags using automatic lumen detection, Intelligent Data Analysis, DOI: 10.3233/IDA-237442, pp. 1–20",
-            "R Srikanth, Monitoring and Analysis of Students’ Live Behaviour using Machine Learning, 7th International Conference on Intelligent Computing and Control Systems (ICICCS 2023), pp. 98–103",
-            "R Srikanth, Systematic Review on Real-Time Students Behavior Monitoring using Machine Learning, International Conference on Inventive Computation Technologies (ICICT 2023), pp. 233–237",
-            "R Srikanth, A Novel Optimized AI Based Model for Traffic Prediction in VANET, 5th International Conference on Inventive Research in Computing Applications (ICIRCA 2023), pp. 1175–1180"
+            "R Srikanth, Leaf disease identification using ResNet, 2023 International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF),1-5.",
+            "R Srikanth, Retracing-efficient IoT model for identifying the skin-related tags using automatic lumen detection, Intelligent Data Analysis, 10.3233/IDA-237442, 1-20.",
+            "R Srikanth, Monitoring and Analysis of Students’ Live Behaviour using Machine Learning, 2023 7th International Conference on Intelligent Computing and Control Systems (ICICCS), 98-103.",
+            "R Srikanth, Systematic Review on Real-Time Students Behavior Monitoring using Machine Learning, 2023 International Conference on Inventive Computation Technologies (ICICT), 233-237.",
+            "R Srikanth, A Novel Optimized AI Based Model for Traffic Prediction in VANET, 2023 5th International Conference on Inventive Research in Computing Applications (ICIRCA), 1175-1180."
           ]
         },
         {
-          "faculty_name": "Dr. Saravanan S",
+          "faculty_name": "Dr.Saravanan. S",
           "content": [
-            "Saravanan S, Karthigaivel R & Magudeeswaran V, A brain tumor image segmentation technique in image processing using ICA-LDA algorithm with ARHE model, International Journal of Ambient Intelligence and Humanized Computing, Volume 12, Issue 5, May 2021, pp. 4727–4735 (SCI Indexed, Impact Factor 6.594)",
-            "Saravanan S & Karthigaivel R, A fuzzy and spline based dynamic histogram equalization for contrast enhancement of brain images, International Journal of Imaging Systems and Technology, Vol. 31, Issue 2, September 2020, pp. 1001–1011 (SCI Indexed, Impact Factor 2.0)",
-            "Bhaskaran R & Saravanan S, Intelligent Machine Learning with Metaheuristics Based Sentiment Analysis and Classification, International Journal of Computer Systems Science and Engineering, ISSN: 0267-6192 (SCI Indexed, Impact Factor 1.486)",
-            "S. Ramkumar & A. S. Saravanan, Fabrication and characterization of nano-particle biomaterial scaffold for treating burn wounds, International Journal of Materials Research, ISSN: 0884-2914 (Impact Factor 3.021)",
-            "Sathiya Priya M & Saravanan S, IoT-based Behavioral Analysis Model for Smart Learning, International Conference on Sustainable Communication Networks and Application, IEEE Xplore (Scopus Indexed)"
+            "Saravanan, S, Karthigaivel, R & Magudeeswaran, V 2020, ‘A brain tumor image segmentation technique in image processing using ICA-LDA algorithm with ARHE model’, Published in the International Journal of Ambient Intelligence and Humanized Computing, Volume 12, Issue 5, May 2021, 4727-4735.(SCI Indexed, Impact Factor: 6.594, Scopus Indexed)",
+            "Saravanan, S & Karthigaivel, R 2021, ‘A fuzzy and spline based dynamic histogram equalization for contrast enhancement of brain images’, Published in the International Journal of Imaging Systems and Technology, Vol 31, Issue 2, September 2020, 1001-1011. (SCI , Impact Factor: 2.0, Scopus Indexed).",
+            "Bhaskaran, R & Saravanan, S 2022, `Intelligent Machine Learning with Metaheuristics Based Sentiment Analysis and Classification’, Published in the International Journal of Computer systems Science and engineering, ISSN: 0267-6192. (SCI Indexed, Impact Factor: 1.486, Scopus Indexed)",
+            "S. Ramkumar, A. S. Saravanan 2022, ‘Fabrication and characterization of nano‐particle biomaterial scafold for treating burn wounds’, Published in the International Journal of Materials Research, ISSN: 0884-2914. ( Impact Factor: 3.021 Scopus Indexed)",
+            "Sathiya Priya M & Saravanan S, ‘IOT-based Behavioral Analysis Model for Smart Learning’ Published in the International Conference on Sustainable Communication Networks and Application, IEEE Xplore Part Number: CFPDW-ART; ISBN:979-8-3503-1398-7 (Scopus Indexed)"
           ]
         },
         {
-          "faculty_name": "Dr. Lanitha B",
+          "faculty_name": "Dr.Lanitha. B",
           "content": [
-            "Lanitha B, Performance improvement of cloud security with parallel anarchies society optimization algorithm for virtual machine selection in cloud computing, Soft Computing, 2020, pp. 15081–15092 (Impact Factor 4.1)",
-            "Lanitha B, BoT-IoT based Denial of Service Detection with Deep Learning, Proceedings of the 5th International Conference on I-SMAC 2021, pp. 221–225",
-            "Lanitha B, Hybrid LSTM-PCA-Powered Renewable Energy-Based Battery Life Prediction and Management for IoT Applications, Journal of Nanomaterials, 2022",
-            "Lanitha B, IoT Enabled Sustainable Automated Greenhouse Architecture with Machine Learning Module, Journal of Nanomaterials, 2022",
-            "Lanitha B, A Hybridized Artificial Neural Network for Automated Software Test Oracle, Computer Systems Science and Engineering, 2023, pp. 1837–1850 (Impact Factor 2.9)"
+            "Lanitha. B Performance improvement of cloud security with parallel anarchies society optimization algorithm for virtual machine selection in cloud computing, Soft Computing., 2020, pp. 15081–15092. Impact factor 4.1",
+            "Lanitha. B BoT-IoT based Denial of Service Detection with Deep Learning, Proceedings of the 5th International Conference on I-SMAC 2021, pp. 221–225.",
+            "Lanitha. B, Hybrid LSTM-PCA-Powered Renewable Energy-Based Battery Life Prediction and Management for IoT Applications, Journal of Nanomaterials, 2022.",
+            "Lanitha. B, IoT Enabled Sustainable Automated Greenhouse Architecture with Machine Learning Module, Journal of Nanomaterials, 2022.",
+            "Lanitha. B, A Hybridized Artificial Neural Network for Automated Software Test Oracle Computer Systems Science and Engineering, 2023, pp. 1837–1850. Impact factor 2.9"
           ]
         },
         {
-          "faculty_name": "Mr. N. Mathivanan",
+          "faculty_name": "Mr.N. Mathivanan",
           "content": [
-            "A Data Security-based Efficient Compression and Encryption for Cloud Computing, 7th International Conference on Trends in Electronics and Informatics (ICOEI 2023), DOI: 10.1109/ICOEI56765.2023.10125686, 24 May 2023",
-            "Skin Disease Detection based on Image Processing Technique, 7th International Conference on Intelligent Computing and Control Systems (ICICCS 2023), DOI: 10.1109/ICICCS56967.2023.10142281, 08 June 2023"
+            "A Data Security-based Efficient Compression and Encryption for Cloud Computing, 2023 7th International Conference on Trends in Electronics and Informatics (ICOEI), 10.1109/ICOEI56765.2023.10125686, 24 May 2023.",
+            "Skin Disease Detection based on Image Processing Technique, 2023 7th International Conference on Intelligent Computing and Control Systems (ICICCS), 10.1109/ICICCS56967.2023.10142281, 08 June 2023."
           ]
         }
       ]
@@ -297,24 +523,46 @@
         {
           "title": "Others",
           "content": [
-            "Program on “Pathways to Government Success: Career Guidance for SSC & Banking Aspirants” for the students of the Artificial Intelligence and Data Science on 31.01.2026.",
+            "Alumni Talk on “Emerging Career Trends and Opportunities in IT Industry” on 08.12.2026 by our Alumni Mr.S. Aswath (B.Tech Artificial Intelligence and Data Science 2021–2025 batch), Founder and Managing Director, Huromata, Coimbatore.",
+            "One Day National Level TECH FEST-2K27” on 12.02.2027.",
+            "3rd National Level Conference on “Advancing Intelligence using Quantum for Boundless Innovations in Technology – NCAIQUBIT-2027” (Hybrid Mode) on 19.02.2027.",
+            "Program on “Campus to Career, the changing landscape, Skills that make you employable” for the students of the Artificial Intelligence and Data Science on 08.12.2026.",
+            "Alumni Talk on “Beyond the Classroom: Bridging the Gap Between Academics and the IT Indutry” on 02.12.2026 by our Alumni Mr.Bharath K S (B.Tech Artificial Intelligence and Data Science Batch: 2020 – 2024), Customer Onboarding Engineer, Unite Care Software Solutions, Coimbatore.",
+            "Awareness- oriented programme of 12 hours duration, categorized under Level 3 activities of Quarter 1, on the topic “Applied Innovation Programme on Interface Design for Self-Driving Navigation Systems” for the students of Karpagam Academy of Higher Education on 25.11.2026 and 26.11.2026.",
+            "An awareness-oriented Programme of 12 hours duration, categorized under Level 3 activities of Quarter 1, on the tropic “Prototype Development Programme on Smart AI Camera Prototype” for the students of Karpagam Academy of Higher Education on 23.11.2026 and 24.11.2026.",
+            "Guest Lecture on “Leadership Skills for Career Success” on 11.09.2026.",
+            "Workshop on “DevOps Automation with Jenkins-Hands-on Workshop” on 09.09.2026.",
+            "Skill training program on “AI Tools & Prompt Engineering” for the students of KAHE from 07.09.2026 to 11.09.2026.",
+            "Workshop on “Hands on No-Code Data Science and Machine Learning Using KNIME” on 02.09.2026.",
+            "Alumni Talk on “Career Guidance and Opportunities in the IT Industry” on 28.08.2026 by our Alumni (B.Tech Artificial Intelligence and Data Science Batch: 2020 – 2024) Mr.R.Hari Prasath, Senior Analyst, Objectways Technologies, Coimbatore.",
+            "24 Hours National Level Hackathon “HackSpora-2.0” from 19.09.2026 11 am to 20.09.2026 11 am.",
+            "Seminar on “AI-Powered Entrepreneurship: Turning Ideas into Innovative Startups” on 20.08.2026.",
+            "Extension activity on “Digital Literacy for Self-Help Groups and Women Empowerment” at Pollachi on 22.08.2026 along with Four faculty members and 34 students of III B.Tech AI&DS to participate in this program.",
+            "Guest Lecture on “Think Act Automate The Agentic AI Revolution” on 21.08.2026.",
+            "IC Workshop on “Empowering Innovation Through Design Thinking and Emerging Technologies” on 27.07.2026.",
+            "Programme on “Inspiring the young minds through Career Guidance” for the students of the Department of Artificial Intelligence and Data Science on 14.07.2026.",
+            "“Alumni Meet” on 12.07.2026 for 2022 – 2026 batch passed out students.",
+            "Two-day Workshop on “AI Native Ventures: Build the Next Gen Strategies” on 08.07.2026 and 09.07.2026.",
+            "Program on “From Classroom to Career: GATE Your Way Forward” for the students of the Department of Artificial Intelligence and Data Science on 06.04.2026.",
             "Ms.T.Sanmathi, Assistant Professor to participate in a one -day Immersive Program at the TCS Siruseri, Chennai on 04.02.2026.",
-            "One-day Workshop on “Java Full Stack Power-Up: From Servlets to Microservices” on 31.01.2026.",
-            "2nd National Level Conference on \"Advancing Intelligence using Quantum for Boundless Innovations in Technology NCAIQUBIT-2026\" on 13.03.2026 (Hybrid Mode).",
+            "Program on “Pathways to Government Success: Career Guidance for SSC & Banking Aspirants” for the students of the Artificial Intelligence and Data Science on 31.01.2026.",
+            "2nd National Level Conference on “Advancing Intelligence using Quantum for Boundless Innovations in Technology NCAIQUBIT-2026” on 13.3.2026 (Hybrid Mode).",
             "One day National Level TECH FEST-2K25 on 13.02.2026.",
-            "Skill training program on \"A Primer on R Programming - Hands-On Training\" from 15.12.2025 to 17.12.2025.",
-            "6 days Professional Development Program on \"Artificial Intelligence in Electrical Engineering\" for our faculty members from 24.11.2025 to 29.11.2025 in hybrid mode.",
-            "Lecture Series on \"Codeless Data Engineer\" on 01.11.2025.",
-            "Awareness Program on \"Segregation of Waste Management\" on 07.10.2025 at Arisipalayam along with four faculty members and 68 students participated in this program.",
-            "Awareness program on \"Towards a Safer Tomorrow: Youth Role in Preventing Abuse, Addiction, Road Violations and Violence Against Women\" on 10.09.2025.",
-            "24 Hours National Level Hackathon \"HackSpora-2K25\" on 12.09.2025 and 13.09.2025.",
-            "Career Counselling Program on \"From Chatbots to Autonomous Agents: The Evolution of AI Intelligence\" on 09.09.2025.",
-            "Seminar on \"The Role of Web Scraping in Business Intelligence\" on 04.09.2025.",
-            "Seminar on \"Building Scalable Application with AWS Services\" on 03.09.2025.",
-            "IIC Seminar on \"From Problems to Possibilities: The Power of Empathy in Design Thinking\" on 28.08.2025.",
-            "One day Workshop on \"Creating AI Chatbots for Real-World Business Applications\" on 14.08.2025.",
-            "One day Workshop on \"Hands-on GenAI Bot with OpenAI and LangChain\" for the students of Artificial Intelligence and Data Science on 09.08.2025.",
-            "IIC Workshop – \"Innovation in AI Essentials Bootcamp: Text, Vision & Generative Chatbots\" on 11.08.2025."
+            "One-day Workshop on “Java Full Stack Power-Up: From Servlets to Microservices” on 31.01.2026.",
+            "Workshop on “Hands-On UI/UX Design: From User Needs to Interactive Interfaces” on 07.01.2026.",
+            "Skill training program on “A Primer on R Programming-Hands-On Training” from 15.12.2025 to 17.12.2025",
+            "6 days Professional Development Program on “Artificial Intelligence in Electrical Engineering” for our faculty members from 24.11.2025 to 29.11.2025 in hybrid mode.",
+            "Lecture Series on “Codeless Data Engineer” on 01.11.2025.",
+            "“Awareness Program on segregation of waste Management” on 07.10.2025 at Arisipalayam along with Four Faculty Members and 68 students participated in this program",
+            "Awareness program on “Towards a Safer Tomorrow: Youth Role in Preventing Abuse, Addiction, Road Violations and Violence Against Women” on 10.09.2025.",
+            "24 Hours National Level Hackathon “HackSpora-2K25 on 12.09.2025 and 13.09.2025.",
+            "Career Counselling Program on “From Chatbots to Autonomous Agents: The Evolution of AI Intelligence” on 09.09.2025.",
+            "Seminar on “The Role of Web Scraping in Business Intelligence” on 04.09.2025.",
+            "Seminar on “Building Scalable Application with AWS Services” on 03.09.2025.",
+            "IIC Seminar on “From Problems to Possibilities The Power of Empathy in Design Thinking” on 28.08.2025.",
+            "One day Workshop on “Creating AI Chatbots for Real-World Business Applications” on 14.08.2025.",
+            "One day Workshop-on “Hands-on GenAI bot with Open AI and Langchain” for the students of Artificial Intelligence and Data Science on 09.08.2025.",
+            "IIC Workshop – “Innovation in AI Essentials Bootcamp: Text, Vision & Generative Chatbots” on 11.08.2025"
           ]
         }
       ]

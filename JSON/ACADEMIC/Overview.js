@@ -94,10 +94,10 @@ export const subMenu = {
           name: "Department of Management",
           link: "/academics/arts-science-and-humanities/department-of-management/",
         },
-        // {
-        //   name: "Department of Astrology",
-        //   link: "/academics/arts-science-and-humanities/department-of-astrology/",
-        // },
+        {
+          name: "Department of Astrology",
+          link: "/academics/arts-science-and-humanities/department-of-astrology/",
+        },
       ],
     },
     {
@@ -139,6 +139,10 @@ export const subMenu = {
         {
           name: "Department of Cyber Security",
           link: "/academics/engineering/department-of-cyber-security/",
+        },
+        {
+          name: "Department of Computer Science and Business Systems",
+          link: "/academics/engineering/department-of-computer-science-and-business-systems/",
         },
         {
           name: "Department of Electronics and Communication Engineering",

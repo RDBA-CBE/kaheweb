@@ -72,21 +72,28 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": ["B.Sc. Biochemistry"],
+            "items": [
+              "B.Sc. Biochemistry"
+            ],
             "type": "programme"
           },
           {
             "key": "pg",
-            "title": "Post Graduate Programmes",
+            "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": ["M.Sc. Biochemistry (Strength: 30)"],
+            "items": [
+              "M.Sc. Biochemistry (Strength: 30)"
+            ],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programmes",
             "img": "/images/Kahe/academics/arts-and-science/biochemistry/Biochemistry-studentprogrammes.png",
-            "items": ["M.Phil Biochemistry", "Ph.D. Biochemistry"],
+            "items": [
+              "M.Phil Biochemistry",
+              "Ph.D. Biochemistry"
+            ],
             "type": "programme"
           }
         ]
@@ -202,113 +209,382 @@
       "faculty": [
         {
           "name": "Dr. V. K. Gopalakrishnan",
-          "qualification": "",
           "designation": "Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         },
         {
           "name": "Dr.M.Sridhar Muthusami",
-          "qualification": "M.Sc., M.Phil., Ph.D., SET.",
           "designation": "Associate Professor",
-          "email": "sridhar.m@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in//bio-data/arts/biochemistry/DR%20M%20SRIDHAR%20MUTHUSAMI.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D., SET."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "sridhar.m@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in//bio-data/arts/biochemistry/DR%20M%20SRIDHAR%20MUTHUSAMI.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Mr. S. Rajamanikandan",
-          "qualification": "M. Sc., M. phil., Ph. D.",
           "designation": "Associate Professor",
-          "email": "",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M. Sc., M. phil., Ph. D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "Not provided"
+            }
+          ]
         },
         {
           "name": "Dr.A.Ramakrishnan",
-          "qualification": "M.Sc., Ph.D",
           "designation": "Assistant Professor",
-          "email": "ramakrishnan.a@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/bio-data/arts/biochemistry/Dr.%20A.%20Ramakrishnan.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "ramakrishnan.a@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/bio-data/arts/biochemistry/Dr.%20A.%20Ramakrishnan.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Dr.Kongkona Saikia",
-          "qualification": "M.Sc.,Ph.D.",
           "designation": "Assistant Professor",
-          "email": "kongkonasaikia.sobhasaikia@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/One-page-biodata_Kongkona.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "kongkonasaikia.sobhasaikia@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/One-page-biodata_Kongkona.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Dr.Rathi M.A",
-          "qualification": "M.Phil.,Ph.D.",
           "designation": "Assistant Professor",
-          "email": "rathi.muthaiyan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/rathi-26.7.23.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil.,Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "rathi.muthaiyan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/rathi-26.7.23.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Dr.Femil Selta D",
-          "qualification": "M.Sc., M.Phil.,",
           "designation": "Assistant Professor",
-          "email": "femilselta.danielraja@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/femil-26.7.23.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "femilselta.danielraja@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/femil-26.7.23.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Dr.K.Surekha",
-          "qualification": "M.Sc.,M.Phil.,Ph.D.,B.Ed.,",
           "designation": "Assistant Professor",
-          "email": "surekha.kannan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Surekha-K-17.07.2023.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,M.Phil.,Ph.D.,B.Ed.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "surekha.kannan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Surekha-K-17.07.2023.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Dr.M.Bharathi",
-          "qualification": "Ph.D",
           "designation": "Assistant Professor",
-          "email": "bharathi.m@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Bharathi-M-17.07.2023.pdf",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "bharathi.m@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/Bharathi-M-17.07.2023.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         },
         {
           "name": "Mrs.P. Nirmala Devi",
-          "qualification": "",
           "designation": "Assistant Professor",
-          "email": "nirmaladevi.panneerselvam@kahedu.edu.in",
-          "profile": "",
-          "profileText": "View profile",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Not provided"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "nirmaladevi.panneerselvam@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -560,9 +836,9 @@
           "content": [
             "Mohan S, Gobinath T, Salomy A, Nisha M, Kandasamy M, Essa MM, Jayachandran KS, Anusuyadevi M. Biophysical interaction of resveratrol with sirtuin pathway: Significance in Alzheimer’s disease. Front Biosci (Landmark Ed). 2018 Mar 1;23:1380-1390. doi: 10.2741/4650. PMID: 29293440.",
             "RethnaPriya E, Ravichandran S, Gobinath T, Tilvi S, Devi SP. Functional characterization of anti-cancer sphingolipids from the marine crab Dromia dehanni. Chem Phys Lipids. 2019 Jul;221:73-82. doi: 10.1016/j.chemphyslip.2019.03.010. Epub 2019 Mar 25. PMID: 30922836.",
-            "Thilagar G, Samuthirapandian R. Chitosan from crustacean shell waste and its protective role against lead toxicity in Oreochromis mossambicus. Toxicol Rep. 2020 Feb 8;7:296-303. doi: 10.1016/j.toxrep.2020.02.006. PMID: 32071883; PMCID: PMC7016161.",
+            "Thilagar G, Samuthirapandian R. Chitosan from crustacean shell waste and its protective role against lead toxicity in Oreochromis mossambicus . Toxicol Rep. 2020 Feb 8;7:296-303. doi: 10.1016/j.toxrep.2020.02.006. PMID: 32071883; PMCID: PMC7016161.",
             "Gobinath T, Kaviya K, Ravichandran S. Chitosan/Ulva lactuca polysaccharide Hydrogel containing copper (II) beneficial for Biofilm-associated wound infection: Formulation Characterizations and in vitro study. Research Journal of Pharmacy and Technology. 2020 Sep 1;13(9):4224-30.",
-            "Gobinath T, Ravichandran S. Brain pathology in Adult Rats Treated with Tetrodotoxin.  Saudi Journal of Pathology and Microbiology. 2019 Nov 4; 11; 846-848."
+            "Gobinath T, Ravichandran S. Brain pathology in Adult Rats Treated with Tetrodotoxin. Saudi Journal of Pathology and Microbiology. 2019 Nov 4; 11; 846-848."
           ]
         }
       ]
@@ -595,8 +871,7 @@
             "A webinar on the Application of Nanotechnology in Agriculture was presented by Dr. R. Subbaiya, Associate Professor, The Copperbelt University, Kitwe, Zambia on 05.01.2021.",
             "An online session on “Identifying Intellectual Property Component at the Early Stage of Innovation” was conducted by the Department of Biochemistry and Institutions Innovation Council of KAHE on 23rd December 2020. The experts Ms. Divya Sridharan and Ms. G. Shrividhya, who are currently working in the IPR search and drafting sector (independent Indian Patent Agents) were invited.",
             "A webinar was organized by the Department of Biochemistry on 20th November 2020 to commemorate World Diabetes Day (14th November 2020) with the theme “The Nurse and Diabetes”. Dr. P. Kalaiselvi, Associate Professor, Department of Medical Biochemistry, Dr. ALM PGIBMS, University of Madras delivered the lecture on the importance and activities to be followed to avoid diabetes.",
-            "A webinar was organized by the Department of Biochemistry on 6th November 2020.",
-            "Our distinguished alumni Dr. Sreenath Kunnathupara Bhaskaran, Senior Unit Manager in Poultry Forming Lab, Almarai Company, Saudi Arabia, delivered the lecture on the “Opportunities for Biochemist Abroad”.",
+            "A webinar was organized by the Department of Biochemistry on 6th November 2020. Our distinguished alumni Dr. Sreenath Kunnathupara Bhaskaran, Senior Unit Manager in Poultry Forming Lab, Almarai Company, Saudi Arabia, delivered the lecture on the “Opportunities for Biochemist Abroad”.",
             "The department of Biochemistry has organized a webinar entitled “Shedding Light on Asymptomatic Typhoid Carriers on 8th August 2020. The lecture was delivered by Dr. B. Senthilkumar, Associate Professor of Medical Microbiology, Haramaya University, Ethiopia.",
             "As part of the World Environment Day awareness creation, our department has organized a webinar entitled “Advanced Solutions in Gas Chromatography to ascertain Environmental health on 4th June 2020.",
             "A guest lecture on “Overcoming COVID-19 Hurdles in Clinical Practice and Vaccine Development”. Dr. Palanikumar Manoharan, Senior Research Scientist, PPD Global Central Lab (CRO), Highland Heights, Kentucky, USA who is currently handling vaccine development for the MODERNA Inc (a biopharmaceutical company), was invited to give a webinar on 1st June 2020.",
