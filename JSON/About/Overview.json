@@ -14,14 +14,8 @@
 
   "abtOverview": {
     "title": "Campus Information",
-    "content": "Contemporary infrastructure, modern teaching methodologies, career oriented training, excellent placements and the finest faculty have always become the Karpagam’s hallmark.",
+    "content": "Contemporary infrastructure, modern teaching methodologies, career oriented training, excellent placements and the finest faculty have always become the Karpagam’s hallmark. Besides technical expertise, Karpagam Academy of Higher Education (KAHE) has made a mark since its inception by developing communication and soft skills, ensuring enlightening knowledge, extending holistic education and creating a strong value system. Today, with strength of 8000 students and over 750 teaching & non-teaching staff, Karpagam Academy of Higher Education is setting new benchmarks in the educational sphere.",
     "src": "/images/Kahe/about/overview/Campus-Information.png",
-    "list": [
-      "Besides technical expertise, Karpagam Academy of Higher Education (KAHE) has made a mark since its inception",
-      "By developing communication and soft skills, ensuring enlightening knowledge, extending holistic education",
-      "and creating a strong value system.",
-      "Today, with strength of 8000 students and over 750 teaching & non-teaching staff, Karpagam Academy of Higher Education is setting new benchmarks in the educational sphere."
-    ],
     "btn": "Campus Tour",
     "btnLink": "/kahe/campus-life"
   },
@@ -29,59 +23,59 @@
     "title": "Merits of Karpagam",
     "caption": "Karpagam strives to offer a package of value added benefits that are tailored to nurture the educational experience of the students:",
     "content": [
-      {
-        "title": "",
-        "content": "Well experienced and trained faculty including 234 doctorates and Post Doctoral Fellows",
+         {
+        "title": "Distinguished Faculty",
+        "content": "Experienced and well-trained faculty, including 234 doctorates and postdoctoral fellows.",
         "src": "/images/Kahe/icons/about/about/distinguished-faculty.svg"
       },
       {
-        "title": "",
-        "content": "Visiting faculty from premier institutes like IIM , IISc , IIT, NIT etc..,",
+        "title": "Elite Visiting Mentors",
+        "content": "Visiting faculty from premier institutions such as IIM, IISc, IIT and NIT.",
         "src": "/images/Kahe/icons/about/about/elite-visiting-mentors.svg"
       },
       {
-        "title": "",
-        "content": "A professional placement department enduring training for overall personality development of students.",
+        "title": "Dedicated Placement Cell",
+        "content": "A professional placement department providing comprehensive training for career readiness and overall personality development.",
         "src": "/images/Kahe/icons/about/about/dedicated-placement-cell.svg"
       },
-       {
-        "title": "",
-        "content": "1182 above placement offers were made for 2021-2022 Batch",
+      {
+        "title": "Excellent Placement Record",
+        "content": "Over 1,182 placement offers were made to students of the 2021–2022 batch.",
         "src": "/images/Kahe/icons/about/about/excellent-placement-record.svg"
       },
       {
-        "title": "",
-        "content": "A vibrant Karpagam Research Centre marching towards fruition of innovations and patents.59 patents were filed and 16 patents are granted. 2 of the granted patents are being commercialized.",
+        "title": "Innovation & Research Hub",
+        "content": "A vibrant Karpagam Research Centre fostering innovation, with 59 patents filed, 16 patents granted and 2 granted patents being commercialised.",
         "src": "/images/Kahe/icons/about/about/innovation-research-hub.svg"
       },
       {
-        "title": "",
-        "content": "No.of Copyrights 18 filed 16 registered",
+        "title": "Intellectual Property",
+        "content": "Promoting intellectual property creation with 18 copyrights filed and 16 successfully registered.",
         "src": "/images/Kahe/icons/about/about/intellectual-property.svg"
       },
       {
-        "title": "",
-        "content": "Scope to work on projects funded by government & other agencies",
+        "title": "Funded Project Opportunities",
+        "content": "Opportunities to participate in research projects funded by government bodies and other agencies.",
         "src": "/images/Kahe/icons/about/about/funded-project-opportunities.svg"
       },
       {
-        "title": "",
-        "content": "Industrial MoUs and career oriented courses for enhancing employability",
+        "title": "Industry Integration",
+        "content": "Industrial MoUs and career-oriented courses designed to enhance students' employability.",
         "src": "/images/Kahe/icons/about/about/industry-integration.svg"
       },
       {
-        "title": "",
-        "content": "Exchange, Twinning programme and dual degree with global universities for International exposure",
+        "title": "Global Academic Exposure",
+        "content": "Student exchange, twinning programmes and dual-degree opportunities with global universities for international exposure.",
         "src": "/images/Kahe/icons/about/about/global-academic-exposure.svg"
       },
       {
-        "title": "",
-        "content": "Highly vibrant and encouraging academic ambience aiding an enriched education.",
+        "title": "Enriching Academic Ambience",
+        "content": "A vibrant and encouraging academic environment that supports an enriched educational experience.",
         "src": "/images/Kahe/icons/about/about/enriching-academic-ambience.svg"
       },
       {
-        "title": "",
-        "content": "State of the art laboratories and Wi-fi enabled campus with 1Gbps internet connectivity.",
+        "title": "Advanced Campus Infrastructure",
+        "content": "State-of-the-art laboratories and a Wi-Fi-enabled campus with 1 Gbps internet connectivity.",
         "src": "/images/Kahe/icons/about/about/world-class-infrastructure.svg"
       }
     ]
