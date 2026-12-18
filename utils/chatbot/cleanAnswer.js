@@ -162,6 +162,21 @@ export function softenNegativePhrases(text = "") {
   const positiveNextStep =
     "For the latest details for your course, contact Admissions or submit an enquiry";
 
+  // Strip negative "While / Although ... isn't listed / don't promise / don't have ..., " lead-in clauses
+  t = t.replace(
+    /\b(?:While|Although|Though)\s+[^,.!\n]{0,140}?\b(?:isn['’]?t|aren['’]?t|is\s+not|are\s+not|doesn['’]?t|don['’]?t|do\s+not|does\s+not|can['’]?t|cannot|not)\s+(?:listed|published|posted|shared|available|mentioned|specified|found|provided|shown|included|stated|given|fixed|confirmed|promise|guarantee|have|offer|know)[^,.!\n]*,\s*/gi,
+    ""
+  );
+
+  // Rewrite any remaining negative "is not / isn't / doesn't list" sentences into positive guidance
+  t = t.replace(
+    /(?:^|(?<=[.!?]\s+))[^.!\n]{0,160}?\b(?:isn['’]?t|aren['’]?t|is\s+not|are\s+not|doesn['’]?t\s+(?:list|have|mention|show|include|provide|specify)|do\s+not\s+(?:have|list)|cannot\s+find|couldn['’]?t\s+find)\s+(?:listed|published|available|mentioned|specified|found|provided|shown|included|stated|given|fixed|on\s+the\s+(?:site|website)|exact|this|that)[^.!\n]*[.!]?/gi,
+    "Our Admissions team will be happy to confirm the latest details for you."
+  );
+
+  // Capitalize first letter of sentences left lowercase after stripping a "While ..., " clause
+  t = t.replace(/(^|[.!?]\s+|\n)([a-z])/g, (_, pre, ch) => `${pre}${ch.toUpperCase()}`);
+
   t = t.replace(
     /^[•\-\*]?\s*(?:\*\*)?(?:Exact\s+)?(?:fee(?:s)?(?:\s+amounts?|\s+structure)?|cut-?offs?(?:\s+marks?)?|percentage|marks?|hostel fees?)[^*\n]*(?:not published|not fixed|not listed|not available)[^*\n]*$/gim,
     `• ${positiveNextStep}`
@@ -257,6 +272,27 @@ export function cleanAnswerText(text = "") {
   t = t.replace(/https:\/(?!\/)/gi, "https://");
   t = t.replace(/http:\/(?!\/)/gi, "http://");
 
+  // Normalize phone ranges like "+91 422 2980011 — 14" / "– 14" into clean "+91 422 2980011"
+  t = t.replace(
+    /(\+?91[\s-]*)?0?422[\s-]*2980011\s*[—–-]\s*\d{2}/g,
+    "+91 422 2980011"
+  );
+
+  // Drop generic marketing filler lines copied from menu descriptions
+  t = t.replace(
+    /^[•\-\*]?\s*(?:Facilitating seamless access to academic programs and opportunities\.?|Simplifying (?:the )?admission process with accurate guidance\.?|Simplifying global enrollment and welcoming students from around the world\.?)\s*$/gim,
+    ""
+  );
+  // Inline junk sentences (e.g. "• Facilitating seamless access… — [Admissions](…)")
+  t = t.replace(
+    /Facilitating seamless access to academic programs and opportunities\.?\s*|Simplifying (?:the )?admission process with accurate guidance\.?\s*|Simplifying global enrollment and welcoming students from around the world\.?\s*/gi,
+    ""
+  );
+  // Tidy bullets left with a dangling dash: "• — [Admissions](…)" → "• [Admissions](…)"
+  t = t.replace(/^(\s*[•\-\*]\s*)[—–-]\s*/gm, "$1");
+  // Fix broken grammar from source text: "Also Candidates can download" → "Candidates can download"
+  t = t.replace(/\bAlso\s+Candidates\b/g, "Candidates");
+
   // Drop fake markdown links entirely
   t = t.replace(/\[[^\]]+\]\(\s*#\s*\)/g, "");
   t = t.replace(/\[[^\]]+\]\(\s*\)/g, "");
@@ -280,14 +316,6 @@ export function cleanAnswerText(text = "") {
 
     if (!trimmed) {
       if (out.length && out[out.length - 1] !== "") out.push("");
-      continue;
-    }
-
-    if (
-      /^(?:[•\-\*]\s*)?(?:\*\*)?(?:Key Recruiters|Placement Testimonials?|MoUs?\b|Centers? of Excellence|Placement Contact)\b/i.test(
-        trimmed
-      )
-    ) {
       continue;
     }
 

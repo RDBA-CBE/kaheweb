@@ -188,10 +188,17 @@ export const INITIAL_QUICK_PROMPTS = [
   "Admissions contact",
 ];
 
-/** First screen: main visitor topics only (student / parent / anyone). */
-export const WELCOME_SUGGESTIONS = [...INITIAL_CATEGORIES].filter((label) =>
-  Boolean(matchVerifiedOption(label))
-);
+/** First screen: the most-asked visitor topics (each has a verified, accurate answer). */
+export const WELCOME_SUGGESTIONS = [
+  "How to apply",
+  "Admissions process",
+  "UG programmes",
+  "PG programmes",
+  "Scholarship information",
+  "Placement details",
+  "Hostel facilities",
+  "Admissions contact",
+].filter((label) => Boolean(matchVerifiedOption(label)));
 
 /** Normalize to a comparable chip key (uses verified label when possible). */
 export function suggestionKey(raw = "") {
@@ -263,9 +270,43 @@ function expandSameResponseExcludes(raw = "") {
   return [...out];
 }
 
+const TOPIC_EXCLUDE_RULES = [
+  [/\b(campus.*facilit|facilit.*campus|major facilit|campus life|campus overview)\b/i, ["Campus & Facilities", "Campus life"]],
+  [/\bhostel\b/i, ["Hostel facilities"]],
+  [/\b(bus|transport)\b/i, ["Bus schedule"]],
+  [/\bplacement\b/i, ["Placement & Career", "Placement details"]],
+  [/\brecruit/i, ["Recruiting companies"]],
+  [/\bscholarship\b/i, ["Scholarship information", "Fees & Scholarships"]],
+  [/\brefund\b/i, ["Fee refund policy"]],
+  [/\bhow to apply\b/i, ["How to apply"]],
+  [/\badmission.*process|admission.*procedure\b/i, ["Admissions process"]],
+  [/\badmission.*contact|contact.*admission|phone|email\b/i, ["Admissions contact"]],
+  [/\b(location|address|where is kahe)\b/i, ["College location"]],
+  [/\b(list of courses|courses offered|all courses|all program)/i, ["List of courses", "Courses & Academics"]],
+  [/\bug\s+program/i, ["UG programmes"]],
+  [/\bpg\s+program/i, ["PG programmes"]],
+  [/\bmba\b.*\beligib|\beligib.*\bmba\b/i, ["MBA eligibility"]],
+  [/\bb\.?tech\b.*\beligib|\beligib.*\bb\.?tech\b/i, ["B.Tech eligibility"]],
+  [/\bexam\b/i, ["Exam notifications"]],
+];
+
+function extractTopicExcludesFromQuery(text = "") {
+  const s = String(text || "").trim();
+  if (!s) return [];
+  const out = [];
+  for (const [re, chips] of TOPIC_EXCLUDE_RULES) {
+    if (re.test(s)) {
+      for (const chip of chips) {
+        out.push(...expandSameResponseExcludes(chip));
+      }
+    }
+  }
+  return out;
+}
+
 /**
  * Keep only verified website follow-ups / category chips that have a real answer.
- * Drops speculative Mistral chips, already-asked topics, and same-response siblings.
+ * Drops speculative chips, already-asked topics (including semantic matches from history), and same-response siblings.
  */
 export function sanitizeSuggestions(
   list = [],
@@ -275,7 +316,10 @@ export function sanitizeSuggestions(
   const cleaned = [];
   const seen = new Set();
   const excluded = new Set(
-    (exclude || []).flatMap((x) => expandSameResponseExcludes(x))
+    (exclude || []).flatMap((x) => [
+      ...expandSameResponseExcludes(x),
+      ...extractTopicExcludesFromQuery(x),
+    ])
   );
 
   const push = (raw) => {
@@ -302,6 +346,13 @@ export function sanitizeSuggestions(
   for (const raw of fallback || []) {
     push(raw);
     if (cleaned.length >= max) break;
+  }
+
+  if (cleaned.length < 2) {
+    for (const raw of INITIAL_QUICK_PROMPTS) {
+      push(raw);
+      if (cleaned.length >= Math.min(max, 3)) break;
+    }
   }
 
   return cleaned.slice(0, max);

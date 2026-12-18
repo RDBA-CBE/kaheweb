@@ -17,6 +17,7 @@ import {
   WELCOME_SUGGESTIONS,
   SUPPORT_OPTION,
   SUPPORT_PAGE_PATH,
+  isExactChatOption,
   sanitizeSuggestions,
 } from "@/utils/chatbot/suggestions";
 import { cleanAnswerText } from "@/utils/chatbot/cleanAnswer";
@@ -115,13 +116,58 @@ function splitContentByLinkType(text = "") {
   };
 }
 
+const UPPER_WORDS = new Set([
+  "ug",
+  "pg",
+  "mba",
+  "mca",
+  "bba",
+  "bca",
+  "cse",
+  "ece",
+  "eee",
+  "it",
+  "ai",
+  "ds",
+  "iqac",
+  "kahe",
+  "ncc",
+  "nss",
+  "mou",
+  "mous",
+  "r&d",
+  "phd",
+]);
+const LOWER_WORDS = new Set(["of", "and", "in", "for", "to", "the", "on", "at"]);
+
+function titleFromPagePath(url = "") {
+  const path = String(url || "")
+    .replace(/^https?:\/\/[^/]+/i, "")
+    .split(/[?#]/)[0]
+    .replace(/\/+$/, "");
+  const slug = path.split("/").filter(Boolean).pop() || "";
+  if (!slug || slug.toLowerCase() === "kahe") return "KAHE Home";
+  return slug
+    .split(/[-_]+/)
+    .filter(Boolean)
+    .map((word, idx) => {
+      const low = word.toLowerCase();
+      if (UPPER_WORDS.has(low)) return low.toUpperCase();
+      if (idx > 0 && LOWER_WORDS.has(low)) return low;
+      return low.charAt(0).toUpperCase() + low.slice(1);
+    })
+    .join(" ");
+}
+
 function linkLabel(url, label) {
   const clean = stripMarkdownStars(label || "")
     .replace(/^PDF\s*:\s*/i, "")
     .trim();
+  const isRawPathOrUrl =
+    /^https?:\/\//i.test(clean) || /^\/kahe\b/i.test(clean) || /^\/[a-z0-9/_-]+$/i.test(clean);
   if (
     clean &&
-    !/^https?:\/\//i.test(clean) &&
+    !isRawPathOrUrl &&
     clean.toLowerCase() !== "here" &&
     clean.toLowerCase() !== "link" &&
     clean.toLowerCase() !== "link below"
@@ -129,7 +175,45 @@ function linkLabel(url, label) {
     return clean;
   }
   if (isPdfUrl(url)) return pdfTitleFromUrl(url) || "Open document";
-  return clean || "Open link";
+  return titleFromPagePath(url) || "Open page";
+}
+
+const CONTACT_TOKEN_RE =
+  /([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\+91[\s-]?\d{2,4}[\s-]?\d{5,8}|\b[6-9]\d{9}\b)/g;
+
+function renderContactTokens(text, keyPrefix) {
+  const chunks = String(text || "").split(CONTACT_TOKEN_RE);
+  if (chunks.length === 1) return text;
+
+  return chunks.map((chunk, i) => {
+    if (!chunk) return null;
+    if (/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(chunk)) {
+      return (
+        <a
+          key={`${keyPrefix}-em-${i}`}
+          href={`mailto:${chunk}`}
+          className="kahe-chat__inline-link"
+          style={{ whiteSpace: "nowrap" }}
+        >
+          {chunk}
+        </a>
+      );
+    }
+    if (/^(\+91[\s-]?\d{2,4}[\s-]?\d{5,8}|[6-9]\d{9})$/.test(chunk)) {
+      const digits = chunk.replace(/[^\d+]/g, "");
+      return (
+        <a
+          key={`${keyPrefix}-ph-${i}`}
+          href={`tel:${digits}`}
+          className="kahe-chat__inline-link"
+          style={{ whiteSpace: "nowrap" }}
+        >
+          {chunk}
+        </a>
+      );
+    }
+    return <React.Fragment key={`${keyPrefix}-tx-${i}`}>{chunk}</React.Fragment>;
+  });
 }
 
 function renderInlineNodes(text = "", keyPrefix = "i", onLinkClick) {
@@ -190,10 +274,16 @@ function renderInlineNodes(text = "", keyPrefix = "i", onLinkClick) {
     }
 
     if (bold) {
-      nodes.push(<strong key={`${keyPrefix}-b-${index}`}>{part}</strong>);
+      nodes.push(
+        <strong key={`${keyPrefix}-b-${index}`}>
+          {renderContactTokens(part, `${keyPrefix}-b-${index}`)}
+        </strong>
+      );
     } else {
       nodes.push(
-        <React.Fragment key={`${keyPrefix}-t-${index}`}>{part}</React.Fragment>
+        <React.Fragment key={`${keyPrefix}-t-${index}`}>
+          {renderContactTokens(part, `${keyPrefix}-t-${index}`)}
+        </React.Fragment>
       );
     }
   });
@@ -242,6 +332,14 @@ function formatChatText(text = "", onLinkClick) {
 
   const lines = cleaned.split("\n");
   const nodes = [];
+  const seenLinkUrls = new Set();
+  const seenBulletText = new Set();
+
+  const normUrlKey = (u = "") =>
+    String(u || "")
+      .trim()
+      .replace(/\/+$/, "")
+      .toLowerCase();
 
   lines.forEach((line, lineIndex) => {
     const trimmed = line.trim();
@@ -285,20 +383,46 @@ function formatChatText(text = "", onLinkClick) {
         );
       }
 
-      // Separate trailing " — [Link](url)" onto its own styled line
+      // Separate trailing link phrases like "— see more on the [Link](url) page." onto their own styled pill row
       let bodyPart = item;
       const trailingLinks = [];
       const trailingMatch = item.match(
-        /^(.*?)\s*[—–-]\s*(§A§.+§\/A§(?:\s*\(PDF\))?)\s*$/
+        /^(.*?)\s*[—–-]\s*(?:(?:see|view|read|check|visit|explore|learn|find|more|details|full|info|steps|download|open|click|here|on|at|in|the|for|about)\b[\s,:]*)*(§A§.+§\/A§)(?:\s*(?:page|here|now|link|form|brochure|document|\(PDF\)))*[.!]?\s*$/i
       );
       if (trailingMatch && trailingMatch[1].trim()) {
-        bodyPart = trailingMatch[1].trim();
+        bodyPart = trailingMatch[1].trim().replace(/[—–\-:,]+$/, "").trim();
         const linkRegex = /§A§([^§]+)§L§([^§]+)§\/A§/g;
         let m;
         while ((m = linkRegex.exec(trailingMatch[2])) !== null) {
-          trailingLinks.push({ url: m[1], label: m[2] });
+          const urlKey = normUrlKey(m[1]);
+          if (urlKey && !seenLinkUrls.has(urlKey)) {
+            seenLinkUrls.add(urlKey);
+            trailingLinks.push({ url: m[1], label: m[2] });
+          }
         }
       }
+
+      // Also record any inline links inside bodyPart so they are not duplicated later
+      bodyPart = bodyPart.replace(
+        /§A§([^§]+)§L§([^§]+)§\/A§/g,
+        (full, url, label) => {
+          const urlKey = normUrlKey(url);
+          if (urlKey && seenLinkUrls.has(urlKey)) return label;
+          if (urlKey) seenLinkUrls.add(urlKey);
+          return full;
+        }
+      );
+
+      // Skip duplicate bullet content within the same response
+      const bodyKey = bodyPart
+        .replace(/§[A-Z/]+§/g, "")
+        .replace(/\s+/g, " ")
+        .trim()
+        .toLowerCase();
+      if (bodyKey && seenBulletText.has(bodyKey) && trailingLinks.length === 0) {
+        return;
+      }
+      if (bodyKey) seenBulletText.add(bodyKey);
 
       nodes.push(
         <div key={`li-${lineIndex}`} className="kahe-chat__li">
@@ -440,40 +564,55 @@ function MessageBubble({
         ? message.infoCards
         : []
       : [];
-  const allLinks = message.links || [];
-  let bodyText = message.content;
-  if (message.role === "assistant") {
-    bodyText = String(bodyText || "");
-    for (const link of allLinks) {
-      const url = String(link?.url || "").trim();
-      if (!url || bodyText.includes(url)) continue;
-      const bullet = formatInlineLinkBullet({
-        title: niceDocTitle({
-          title: stripMarkdownStars(link.title || ""),
+
+  // Heavy text parsing is memoized per message so typing in the input
+  // does not re-run regex formatting for every bubble on every keystroke.
+  const parts = useMemo(() => {
+    const allLinks = message.links || [];
+    let bodyText = message.content;
+    if (message.role === "assistant") {
+      bodyText = String(bodyText || "");
+      for (const link of allLinks) {
+        const url = String(link?.url || "").trim();
+        if (!url || bodyText.includes(url)) continue;
+        const bullet = formatInlineLinkBullet({
+          title: niceDocTitle({
+            title: stripMarkdownStars(link.title || ""),
+            url,
+          }),
           url,
-        }),
-        url,
-        reason: stripMarkdownStars(link.reason || ""),
-      });
-      if (bullet) bodyText = `${bodyText.trim()}\n${bullet}`;
+          reason: stripMarkdownStars(link.reason || ""),
+        });
+        if (bullet) bodyText = `${bodyText.trim()}\n${bullet}`;
+      }
+      if (infoCards.length > 0) {
+        bodyText = stripCardOverlapFromText(bodyText, infoCards);
+      }
+      return splitContentByLinkType(bodyText);
     }
-    if (infoCards.length > 0) {
-      bodyText = stripCardOverlapFromText(bodyText, infoCards);
-    }
-  }
+    return { prose: bodyText, pages: [], pdfs: [] };
+  }, [message, infoCards]);
 
-  const parts =
-    message.role === "assistant"
-      ? splitContentByLinkType(bodyText)
-      : { prose: bodyText, pages: [], pdfs: [] };
+  const proseNodes = useMemo(
+    () =>
+      message.role === "assistant" && parts.prose?.trim()
+        ? formatChatText(parts.prose, onLinkClick)
+        : null,
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [parts.prose]
+  );
 
-  const chips =
-    message.role === "assistant"
-      ? sanitizeSuggestions(message.suggestions, [], {
-          max: message.id?.startsWith("welcome") ? 14 : 6,
-          exclude: excludeSuggestions,
-        }).filter((c) => c !== SUPPORT_OPTION)
-      : [];
+  const chips = useMemo(
+    () =>
+      message.role === "assistant"
+        ? sanitizeSuggestions(message.suggestions, [], {
+            max: message.id?.startsWith("welcome") ? 14 : 6,
+            exclude: excludeSuggestions,
+          }).filter((c) => c !== SUPPORT_OPTION)
+        : [],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [message.role, message.id, message.suggestions, excludeSuggestions]
+  );
 
   return (
     <div
@@ -481,9 +620,13 @@ function MessageBubble({
       data-msg-id={message.id}
       data-msg-role={message.role}
     >
-      {parts.prose?.trim() ? (
+      {message.role === "user" ? (
         <div className="kahe-chat__text">
-          {formatChatText(parts.prose, onLinkClick)}
+          <div className="kahe-chat__p">{message.content}</div>
+        </div>
+      ) : parts.prose?.trim() ? (
+        <div className="kahe-chat__text">
+          {proseNodes}
         </div>
       ) : null}
 
@@ -604,6 +747,7 @@ function MessageBubble({
 export default function Chatbot() {
   const [open, setOpen] = useState(false);
   const [hydrated, setHydrated] = useState(false);
+  const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [showEnquiry, setShowEnquiry] = useState(false);
   const [enquirySubtitle, setEnquirySubtitle] = useState(
@@ -617,6 +761,7 @@ export default function Chatbot() {
 
   const listRef = useRef(null);
   const enquiryRef = useRef(null);
+  const inputRef = useRef(null);
   const savedScrollTopRef = useRef(0);
   const autoScrollRef = useRef(false);
   const historyPayload = useMemo(
@@ -786,6 +931,7 @@ export default function Chatbot() {
     ]);
     setShowEnquiry(false);
     setEnquiry(EMPTY_ENQUIRY);
+    setInput("");
   };
 
   const handleBackToMenu = () => {
@@ -803,6 +949,19 @@ export default function Chatbot() {
     setTimeout(() => scrollToBottom("smooth"), 60);
   };
 
+  const focusInput = () => {
+    if (!open || showEnquiry) return;
+    requestAnimationFrame(() => {
+      inputRef.current?.focus({ preventScroll: true });
+    });
+  };
+
+  useEffect(() => {
+    if (open && !showEnquiry) {
+      focusInput();
+    }
+  }, [open, showEnquiry, loading, messages.length]);
+
   const sendMessage = async (rawText) => {
     const text = String(rawText || "").trim();
     if (!text || loading) return;
@@ -816,9 +975,12 @@ export default function Chatbot() {
     };
 
     setMessages((prev) => [...prev, userMsg]);
+    setInput("");
     setShowEnquiry(false);
 
-    const cached = getCachedAnswer(text, answerCache);
+    const cached = isExactChatOption(text)
+      ? getCachedAnswer(text, answerCache)
+      : null;
     if (cached?.answer) {
       const assistantMsg = {
         id: `a-cache-${Date.now()}`,
@@ -830,21 +992,6 @@ export default function Chatbot() {
         fromCache: true,
       };
       setMessages((prev) => [...prev, assistantMsg]);
-      if (cached.showEnquiry) {
-        const hasInfo =
-          Boolean(cached.links?.length) || Boolean(cached.infoCards?.length);
-        openEnquiryForm({
-          scrollToForm: false,
-          subtitle: hasInfo
-            ? "Need more details? Submit an enquiry below"
-            : "Share your query below — our team will guide you",
-        });
-        setEnquiry((prev) => ({
-          ...prev,
-          subject: text.slice(0, 80),
-          message: text,
-        }));
-      }
       return;
     }
 
@@ -885,21 +1032,7 @@ export default function Chatbot() {
       };
 
       setMessages((prev) => [...prev, assistantMsg]);
-      if (payload.showEnquiry) {
-        const hasInfo =
-          Boolean(payload.links?.length) || Boolean(payload.infoCards?.length);
-        openEnquiryForm({
-          scrollToForm: false,
-          subtitle: hasInfo
-            ? "Need more details? Submit an enquiry below"
-            : "Share your query below — our team will guide you",
-        });
-        setEnquiry((prev) => ({
-          ...prev,
-          subject: text.slice(0, 80),
-          message: text,
-        }));
-      }
+      // Enquiry form is opt-in only (footer "Need help? Open enquiry form" button)
     } catch (error) {
       setMessages((prev) => [
         ...prev,
@@ -909,7 +1042,7 @@ export default function Chatbot() {
           content:
             "**We’re here to help**\n\n" +
             "• Please **contact Admissions** for confirmation\n" +
-            "• Or **submit the enquiry form** below — the team will get back to you\n\n" +
+            "• Or use **Need help? Open enquiry form** below — the team will get back to you\n\n" +
             "**Admissions contact**\n" +
             "• **Engineering:** 9384049306 / 9384049309\n" +
             "• **Arts & Management:** 9384049305 / 9384049307\n" +
@@ -933,16 +1066,6 @@ export default function Chatbot() {
           ],
         },
       ]);
-      openEnquiryForm({
-        scrollToForm: false,
-        subtitle:
-          "For further details, submit the enquiry form — our admissions team will respond",
-      });
-      setEnquiry((prev) => ({
-        ...prev,
-        subject: prev.subject || text.slice(0, 80),
-        message: prev.message || text,
-      }));
     } finally {
       setLoading(false);
     }
@@ -1230,6 +1353,25 @@ export default function Chatbot() {
                 </button>
               </div>
             )}
+
+            <form
+              className="kahe-chat__composer"
+              onSubmit={(e) => {
+                e.preventDefault();
+                sendMessage(input);
+                focusInput();
+              }}
+            >
+              <input
+                ref={inputRef}
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                placeholder="Ask about admissions, courses, campus..."
+              />
+              <button type="submit" disabled={loading || !input.trim()}>
+                Send
+              </button>
+            </form>
           </div>
         </div>
       )}

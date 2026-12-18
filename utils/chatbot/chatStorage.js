@@ -1,13 +1,13 @@
 import { WELCOME_SUGGESTIONS } from "./suggestions";
 
-const MSG_KEY = "kahe_chatbot_messages_v36";
-const CACHE_KEY = "kahe_chatbot_answer_cache_v36";
+const MSG_KEY = "kahe_chatbot_messages_v39";
+const CACHE_KEY = "kahe_chatbot_answer_cache_v39";
 
 export const WELCOME_MESSAGE = {
   id: "welcome",
   role: "assistant",
   content:
-    "Hi! Welcome to Karpagam Academy of Higher Education.\n\nI am the KAHE assistant. Choose a topic below — I will guide you with the right information and next steps.",
+    "Hi! Welcome to Karpagam Academy of Higher Education (KAHE).\n\nWhat kind of details are you looking for today? You can ask me anything about admissions, courses, fees, scholarships, hostel, placements, or campus life — or pick a topic below to get started!",
   suggestions: [...WELCOME_SUGGESTIONS],
 };
 

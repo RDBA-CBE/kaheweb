@@ -108,6 +108,8 @@ export function stripCardOverlapFromText(text = "", cards = []) {
   let t = String(text || "");
 
   for (const card of cards) {
+    // Never strip URLs (e.g. the website card) out of link text — that breaks "https://" links
+    if (!card?.value || /^https?:\/\//i.test(card.value) || card.type === "web") continue;
     const escaped = card.value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     t = t.replace(new RegExp(escaped, "gi"), "");
   }
@@ -117,7 +119,7 @@ export function stripCardOverlapFromText(text = "", cards = []) {
     .replace(/^([•\-\*]\s*)(?:\*\*\s*\*\*\s*)?:?\s*/gm, "$1")
     .replace(/^([•\-\*]\s*):+\s*/gm, "$1")
     // Phones stripped → avoid "Call Admissions Team: / /"
-    .replace(/:\s*(?:\/\s*)+/g, ": ")
+    .replace(/(?<!https?):\s*(?:\/\s*)+/gi, ": ")
     .replace(/\s+\/\s+(?=\/|\s|$)/g, " ")
     .replace(/\s{2,}/g, " ")
     .replace(/\s+([.,;:])/g, "$1")

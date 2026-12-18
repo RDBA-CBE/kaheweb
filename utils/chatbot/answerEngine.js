@@ -31,15 +31,69 @@ function stripHtml(v = "") {
 function detectIntent(q) {
   const query = q.toLowerCase().trim();
 
+  // Conversational turns (greetings, thanks, bye, "what can you do")
+  if (/^(hi+|hello+|hey+|hai|vanakkam|namaste|good\s+(morning|afternoon|evening))\b[\s!.?]*$/.test(query))
+    return "greeting";
+  if (/^(thanks?|thank\s+you|thx|tq|nandri|ok\s+thanks?|okay\s+thanks?)\b[\s!.?]*$|\bthank\s+you\b|\bthanks\s+a\s+lot\b|\bnandri\b/.test(query))
+    return "thanks";
+  if (/^(bye+|goodbye|see\s+you|tata|good\s*night|bye\s+bye)\b[\s!.?]*$/.test(query))
+    return "bye";
+  // Frustrated / dismissive / "I don't understand" — apologise and guide, never repeat the last answer
+  if (
+    /\b(poda|podaa|venna|venam|vendam|vendaam|waste|useless|mokka|nonsense|stupid|idiot|irritat\w*|worst|enough)\b|understand\s+pann?ala|natural language|not understand|didn'?t understand|doesn'?t understand|purila|puriyala|puriyavillai|புரியல|புரியவில்லை/.test(
+      query
+    )
+  )
+    return "feedback";
+  if (/what can you (do|help)|how can you help|who are you|what is this|how (do|can) (i )?use (this|you)|^help\s*me?$|^menu$/.test(query))
+    return "capabilities";
+
+  // Exam results / hall tickets / marksheets — not in website data; route to Examinations pages
+  if (
+    /\b(exam|semester|hall|university)\s*(results?|tickets?)\b|\bmarks?\s*sheets?\b|\bmarksheet\b|\brevaluation\b|\bre-?evaluation\b|\b(check|see|view|get|know|my)\s+(\w+\s+)?results?\b/.test(
+      query
+    )
+  )
+    return "exam_results";
+
+  // Leadership / administration (KAHE is a Deemed University — no "principal" title on the site)
+  if (
+    /\b(principals?|principle|vice[- ]?chancellor|chancellor|registrar|deans?|head of (the )?(college|institution|university)|leadership|administration|management team|who (is|runs|heads)\b.*\b(kahe|college|university|institution))\b/.test(
+      query
+    )
+  )
+    return "leadership";
+
+  // Human / counsellor requests
+  if (/talk to (a |an )?(person|human|someone|staff|counsel+or|real person)|speak (to|with) (a |an )?(person|human|someone|staff|counsel+or)|human (agent|help)|real person/.test(query))
+    return "human_help";
+
   // Support / help hub
   if (/^support\b|need help|customer support|^help$/.test(query)) return "support";
+
+  // MoUs / collaborations — must come before contact/phone fallbacks
+  if (/\b(mous?|memorandums?\s+of\s+understanding|collaborations?|partnerships?)\b/.test(query))
+    return "mous";
 
   // First-screen category chips
   if (/^for\s+students?\b/.test(query) || query === "students") return "for_students";
   if (/^for\s+parents?\b/.test(query) || query === "parents") return "for_parents";
   if (/placement\s*&\s*career|placement and career/.test(query)) return "placement";
   if (/courses?\s*&\s*academics|courses and academics/.test(query)) return "courses";
-  if (/campus\s*&\s*facilit|campus and facilit/.test(query)) return "campus_hub";
+
+  // Counselling-style "help me choose a course" questions — guide, don't dump a menu
+  if (
+    /(which|what)\s+(course|programme|program|branch|degree|stream)\b.*\b(choose|select|pick|suit|best|should i)|don'?t know (which|what).*(course|programme|program|branch)|help me (choose|decide|pick|select).*(course|programme|program|branch|degree)|confused.*(course|programme|program|branch)|(course|programme|program|branch) (selection|guidance|counsel+ing)/.test(
+      query
+    )
+  )
+    return "course_guidance";
+  if (
+    /campus\s*&\s*facilit|campus and facilit|campus\s+facilit|facilit(y|ies).*(on|in|at)\s+campus/.test(
+      query
+    )
+  )
+    return "campus_hub";
   if (/fees?\s*&\s*scholarship|fees and scholarship/.test(query)) return "fees_hub";
 
   // Specific FAQs before broad hubs (so "lateral entry admission?" ≠ admissions overview)
@@ -71,6 +125,15 @@ function detectIntent(q) {
   }
 
   // Programme apply / eligibility before generic programme hubs
+  // Campus / college location questions — always answer with the address + contact
+  if (
+    /where\s+is\s+(kahe|the\s+college|this\s+college|the\s+campus|the\s+university|karpagam)|\b(location|address|located|how\s+to\s+reach|directions)\b/.test(
+      query
+    ) &&
+    !/\b(hostel|bus|room|campus life|sports|library)\b/.test(query)
+  )
+    return "location";
+
   if (/\bmba\b/.test(query) && /eligib/.test(query)) return "mba_eligibility";
   if (
     /\bmba\b/.test(query) &&
@@ -101,19 +164,26 @@ function detectIntent(q) {
   if (/b\.?\s*tech|\bbtech\b|\bb\.e\b|engineering/.test(query)) return "btech";
   if (/b\.?arch|architecture|nata/.test(query)) return "architecture";
   if (/pharm|pharmacy/.test(query)) return "pharmacy";
+  // Application status / tracking — website has NO status-tracker data, so answer accurately
+  if (
+    /(check|track|know|view|see|status).{0,25}(my\s+)?(admission|application).{0,15}(status)?|application\s+status|admission\s+status|application\s+(number|no\.?)\s+status|status\s+of\s+(my\s+)?(application|admission)/.test(
+      query
+    )
+  )
+    return "application_status";
   if (/how to apply|apply now|application form|download application/.test(query))
     return "how_to_apply";
 
   // Specific programme lists before broad "courses / programmes" hub
   if (
-    /list\s+(pg|post\s*graduate)|^(pg|post\s*graduate)\s+programmes?$|\bpg programmes?\b|\bpost graduate programmes?\b/.test(
+    /list\s+(pg|post\s*graduate)|^(pg|post\s*graduate)\s+(programmes?|courses?)$|\bpg (programmes?|courses?)\b|\bpost ?graduate (programmes?|courses?)\b/.test(
       query
     )
   ) {
     return "pg_programmes";
   }
   if (
-    /list\s+(ug|under\s*graduate)|^(ug|under\s*graduate)\s+programmes?$|\bug programmes?\b|\bunder graduate programmes?\b/.test(
+    /list\s+(ug|under\s*graduate)|^(ug|under\s*graduate)\s+(programmes?|courses?)$|\bug (programmes?|courses?)\b|\bunder ?graduate (programmes?|courses?)\b/.test(
       query
     )
   ) {
@@ -131,6 +201,20 @@ function detectIntent(q) {
   }
 
   if (/fee\s*refund|refund policy/.test(query)) return "fee_refund";
+  // Live / real-time availability questions (rooms, seats, vacancies, hall tickets)
+  // The website publishes no live inventory, so answer honestly with Admissions + relevant page.
+  if (
+    /(availab\w*|vacanc\w*|seats?\s+left|room\s+allot\w*|allotment|hall\s*ticket)/.test(query) &&
+    /(room|hostel|seat|vacanc|admission|course|program|hall\s*ticket|2026|2027|this year|next year|now|today)/.test(query)
+  )
+    return "live_info";
+  // Affordability / cost-of-study questions — positive answer built from scholarship + refund content
+  if (
+    /afford|expensive|cheap|budget|low[- ]?cost|cost of (study|studying|education|the course|college|the programme|the program)|how much (does|will|would) (it|studying|the course|college|education|the programme)|is (studying|the college|kahe|the course) (costly|cost)/.test(
+      query
+    )
+  )
+    return "affordability";
   if (/fee|fees|tuition|hostel fee|cutoff|cut off/.test(query)) return "fees";
   if (/hostel|accommodation|boys hostel|girls hostel/.test(query))
     return "hostel";
@@ -138,7 +222,7 @@ function detectIntent(q) {
   if (/scholarship|sc\/st|post matric/.test(query)) return "scholarship";
   // Internships / placements before "course" keyword (e.g. "during the course")
   if (
-    /internship|internships|\binterns?\b|campus (?:placement|drive)|job offer|recruiter|placement|career/.test(
+    /internship|internships|\binterns?\b|campus (?:placement|drive)|\bjobs?\b|velai|recruiter|placement|career|salary|package/.test(
       query
     )
   ) {
@@ -148,7 +232,7 @@ function detectIntent(q) {
   if (/research|ph\.?d|patent|viva/.test(query)) return "research";
   if (/international|foreign|study in india|bon voyage/.test(query))
     return "international";
-  if (/\bncc\b|\bnss\b|\byrc\b|campus life|sports|health facilit/.test(query))
+  if (/\bncc\b|\bnss\b|\byrc\b|campus life|\bsports?\b|\bathletic|\bplayground|\bgym\b|health facilit/.test(query))
     return "campus";
   if (/\bexam\b|\bcia\b|\bese\b|timetable|exam notification/.test(query))
     return "exam";
@@ -656,7 +740,7 @@ function howToApplyFromWebsite() {
         const n = String(l.text || "").trim();
         if (n) phones.push(n);
       }
-      lines.push("• **Call Admissions Team**");
+      // Phone numbers are shown in the contact card below (no empty bullet)
       continue;
     }
 
@@ -1123,10 +1207,9 @@ function buildAnswer(query, facts) {
       );
       answer = hubContentAnswer("Fees & Scholarships", [
         {
-          title: "Fee refund policy",
-          url: FEE_REFUND_PDF,
-          text: megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
-            "Clear and fair fee refund procedures for students",
+          title: "Admissions",
+          url: "/kahe/admissions",
+          text: megaMenuDesc("/kahe/admissions"),
         },
         {
           title: "Scholarship",
@@ -1137,9 +1220,11 @@ function buildAnswer(query, facts) {
             "Government and KAHE scholarship support for eligible students",
         },
         {
-          title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
+          title: "Fee refund policy",
+          url: FEE_REFUND_PDF,
+          text:
+            megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
+            "Clear and fair fee refund procedures for students",
         },
       ]);
       showEnquiry = false;
@@ -1170,8 +1255,7 @@ function buildAnswer(query, facts) {
           title: "Department of Management",
           url: "/kahe/academics/arts-science-and-humanities/department-of-management",
           text:
-            overview ||
-            `Programme offered: ${intake}. Specialisations include Finance, Marketing, Human Resources, Management Information Systems and Operations Management.`,
+            "MBA programme with 120 seats and specialisations in Finance, Marketing, Human Resources, MIS and Operations Management.",
         },
         {
           title: "Admission Procedure",
@@ -1489,6 +1573,157 @@ function buildAnswer(query, facts) {
       related = [];
       break;
     }
+    case "greeting": {
+      answer =
+        "Hi, welcome to Karpagam Academy of Higher Education (KAHE)! I'm happy to help.\n\n" +
+        "I can guide you on admissions, courses, fees and scholarships, hostel and campus life, placements, and exams.\n\n" +
+        "**What would you like to know?** Pick a topic below or type your question.";
+      related = [];
+      break;
+    }
+    case "thanks": {
+      answer =
+        "You're welcome! I'm glad I could help.\n\n" +
+        "Is there anything else you'd like to know about KAHE? You can also call Admissions at +91 422 2980011 – 14 for personal guidance.";
+      related = [];
+      break;
+    }
+    case "bye": {
+      answer =
+        "Thank you for chatting with KAHE! Feel free to come back anytime.\n\n" +
+        "For anything urgent, call Admissions at +91 422 2980011 – 14 or email admissions@kahedu.edu.in.";
+      related = [];
+      break;
+    }
+    case "feedback": {
+      answer =
+        "Sorry about that, I'll try to be clearer.\n\n" +
+        "Just type a short question and I'll pick the right information for you. For example:\n\n" +
+        "• UG courses list\n" +
+        "• How to apply\n" +
+        "• Hostel facilities\n" +
+        "• Scholarship information\n" +
+        "• Placement details\n\n" +
+        "Or call our Admissions team at +91 422 2980011 – 14 or email admissions@kahedu.edu.in.";
+      showEnquiry = false;
+      related = [];
+      break;
+    }
+    case "capabilities": {
+      answer =
+        "I can help you with KAHE information. Just type your question, or try one of these topics:\n\n" +
+        "**Admissions & courses**\n\n" +
+        `• Application steps and eligibility — ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}\n` +
+        `• Undergraduate programmes — ${mdLink("UG Programmes", "/kahe/admissions/admission-details/ug-programs")}\n` +
+        `• Postgraduate programmes — ${mdLink("PG Programmes", "/kahe/admissions/admission-details/pg-programs")}\n\n` +
+        "**Campus & student life**\n\n" +
+        `• Hostel, sports, NCC/NSS and more — ${mdLink("Campus Life", "/kahe/campus-life")}\n\n` +
+        "**Careers, fees & exams**\n\n" +
+        `• Placements and recruiters — ${mdLink("Placements", "/kahe/placement")}\n` +
+        `• Scholarships — ${mdLink("Scholarship", "/kahe/scholarship")}\n` +
+        `• Exam notifications — ${mdLink("Exam Notification", "/kahe/examinations/exam-notification/")}`;
+      related = [];
+      break;
+    }
+    case "exam_results": {
+      answer =
+        "For exam notifications, schedules and forms, please visit the Examinations section below.\n\n" +
+        "**Examinations**\n\n" +
+        `• Latest exam schedules and announcements — ${mdLink("Exam Notification", "/kahe/examinations/exam-notification/")}\n` +
+        `• Exam-related forms — ${mdLink("Examination Forms", "/kahe/examinations/forms/")}\n` +
+        `• Controller of Examinations office — ${mdLink("Controller of Examinations", "/kahe/administration/controller-of-examinations")}\n\n` +
+        "**Personal results or hall tickets**\n\n" +
+        "• For your individual results, hall ticket or marksheet, please contact Admissions at +91 422 2980011 – 14 or email admissions@kahedu.edu.in";
+      related = [];
+      break;
+    }
+    case "leadership": {
+      answer =
+        "KAHE is a university, so its top academic and administrative head is the Vice-Chancellor, Prof. Dr. S. Ravi. Here is our leadership team.\n\n" +
+        "**Leadership & administration**\n\n" +
+        `• Chancellor: Dr. K. Ramasamy — ${mdLink("Chancellor", "/kahe/administration/chancellor")}\n` +
+        `• Vice-Chancellor: Prof. Dr. S. Ravi — ${mdLink("Vice-Chancellor", "/kahe/administration/vice-chancellor")}\n` +
+        `• Registrar: Prof. Dr. B. V. Pradeep — ${mdLink("Registrar", "/kahe/administration/kahe-registrar")}\n` +
+        `• Controller of Examinations: Dr. P. Palanivelu — ${mdLink("Controller of Examinations", "/kahe/administration/controller-of-examinations")}\n` +
+        `• Deans of faculties — ${mdLink("Deans", "/kahe/administration/deans")}\n` +
+        `• Board of Trustees — ${mdLink("Board of Trustees", "/kahe/administration/board-of-trustees")}\n\n` +
+        "**Need to reach the right person?**\n\n" +
+        "• Call Admissions at +91 422 2980011 – 14 or email admissions@kahedu.edu.in and we will connect you.";
+      related = [];
+      break;
+    }
+    case "human_help": {
+      answer =
+        "Of course! Our team is happy to speak with you directly.\n\n" +
+        "**Contact by department**\n\n" +
+        "• Engineering: 9384049306, 9384049309, 9150041886\n" +
+        "• Arts & Management: 9384049305, 9384049307\n" +
+        "• Architecture: 7373000137, 9384049309\n" +
+        "• Pharmacy: 8220333850\n\n" +
+        "**General enquiries**\n\n" +
+        "• Phone: +91 422 2980011 – 14\n" +
+        "• Email: admissions@kahedu.edu.in";
+      related = [];
+      break;
+    }
+    case "course_guidance": {
+      answer =
+        "Choosing a course is a big decision, and it's completely normal to feel unsure. Here's how KAHE can help you narrow it down.\n\n" +
+        "**Explore by stream**\n\n" +
+        `• Undergraduate degrees across Engineering, Arts & Science, Pharmacy and Architecture — ${mdLink("UG Programmes", "/kahe/admissions/admission-details/ug-programs")}\n` +
+        `• Postgraduate options like MBA, MCA and M.Sc — ${mdLink("PG Programmes", "/kahe/admissions/admission-details/pg-programs")}\n` +
+        `• Research-focused pathways — ${mdLink("Research Programmes", "/kahe/admissions/admission-details/research-programs")}\n\n` +
+        "**Find your fit**\n\n" +
+        `• Compare Engineering departments — ${mdLink("Faculty of Engineering", "/kahe/academics/engineering")}\n` +
+        `• Explore Arts, Science and Management — ${mdLink("Department of Management", "/kahe/academics/arts-science-and-humanities/department-of-management")}\n\n` +
+        "**Talk to a counsellor**\n\n" +
+        "• Tell us your interests and marks — our Admissions team will suggest the right course for you\n" +
+        "• Call +91 422 2980011 – 14 or email admissions@kahedu.edu.in";
+      related = [];
+      break;
+    }
+    case "mous": {
+      answer =
+        "KAHE maintains active MoUs and collaborations with academic and industry partners to support exchange, research, and project opportunities.\n\n" +
+        "**MoUs & Collaborations**\n\n" +
+        `• Explore our active partnerships and collaborations — ${mdLink("MoUs", "/kahe/campus-life/mous")}\n` +
+        "\n**Need more details?**\n\n" +
+        "• Contact Admissions at +91 422 2980011 – 14 or email admissions@kahedu.edu.in";
+      related = [];
+      break;
+    }
+    case "live_info": {
+      const isHostel = /hostel|room|accommodation/i.test(query);
+      answer =
+        (isHostel
+          ? "Our Admissions team can confirm the current hostel room availability for you.\n\n"
+          : "Our Admissions team can confirm the latest seat and availability details for you.\n\n") +
+        "**Get the latest details**\n\n" +
+        "• Call Admissions at +91 422 2980011 – 14\n" +
+        "• Email admissions@kahedu.edu.in with your course and year\n\n" +
+        "**Explore KAHE**\n\n" +
+        (isHostel
+          ? `• Hostel facilities and living spaces — ${mdLink("Hostel", "/kahe/campus-life/hostel")}\n`
+          : "") +
+        `• Admission steps — ${mdLink("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure")}\n` +
+        `• Apply online guidance — ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}`;
+      related = [];
+      break;
+    }
+    case "application_status": {
+      // Website does not publish an online status tracker — be accurate and positive.
+      answer =
+        "Our Admissions team can give you the latest update on your application — just share your name, course, and application number when you call or email.\n\n" +
+        "**Track your application**\n\n" +
+        "• Call Admissions at +91 422 2980011 – 14 for the latest status\n" +
+        "• Email admissions@kahedu.edu.in with your application details\n\n" +
+        "**Next steps**\n\n" +
+        `• Review the full process — ${mdLink("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure")}\n` +
+        `• Check the application steps — ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}\n` +
+        `• Browse admission details — ${mdLink("Admission Details", "/kahe/admissions/admission-details")}`;
+      related = [];
+      break;
+    }
     case "how_to_apply": {
       const how = howToApplyFromWebsite();
       answer = how.answer;
@@ -1514,22 +1749,38 @@ function buildAnswer(query, facts) {
       related = [];
       break;
     }
+    case "affordability": {
+      answer =
+        "Studying at KAHE is supported by several scholarship and support options, so you can plan your studies with confidence.\n\n" +
+        "**Scholarship support**\n\n" +
+        `• SC/ST students (UG & PG) are supported in getting government scholarships from the Government of India and Tamil Nadu — ${mdLink("Scholarship", "/kahe/scholarship")}\n` +
+        `• Merit-based Bon Voyage Scholarship for international exposure — ${mdLink("Bon Voyage Scholarship", "/kahe/office-of-international-affairs/bon-voyage-scholarship")}\n` +
+        "• Post matric scholarship details — [Post matric scholarship](https://kahedu.edu.in/n/wp-content/uploads/2020/01/Post-matric-scholarship.pdf) (PDF)\n" +
+        "• Higher Education Special Scholarship — [Higher Education Special Scholarship](https://kahedu.edu.in/n/wp-content/uploads/2020/01/Higher-Education-Special-Scholarship.pdf) (PDF)\n\n" +
+        "**Fees & refunds**\n\n" +
+        `• Fee refund policy — [Fee refund policy](${FEE_REFUND_PDF}) (PDF)\n\n` +
+        "**Get your exact fee details**\n\n" +
+        `• Admissions team: +91 422 2980011 – 14 or admissions@kahedu.edu.in\n` +
+        `• Full admission information — ${mdLink("Admissions", "/kahe/admissions")}`;
+      showEnquiry = false;
+      infoCards = [
+        ...engineeringAdmissionsCards(),
+        ...artsAdmissionsCards(),
+      ];
+      related = [];
+      break;
+    }
     case "fees": {
-      answer = hubContentAnswer("Fees", [
-        {
-          title: "Fee refund policy",
-          url: FEE_REFUND_PDF,
-          text:
-            megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
-            "Clear and fair fee refund procedures for students",
-        },
-        {
-          title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
-        },
-      ]);
-      showEnquiry = true;
+      answer =
+        "Fee details vary by programme and semester — our Admissions team will be happy to share the latest fee structure for your chosen course.\n\n" +
+        "**Get exact fee details**\n\n" +
+        "• Call Admissions: +91 422 2980011 – 14\n" +
+        "• Email: admissions@kahedu.edu.in\n" +
+        `• Programme & admission details — ${mdLink("Admissions", "/kahe/admissions")}\n\n` +
+        "**Useful links**\n\n" +
+        `• Scholarship support for eligible students — ${mdLink("Scholarship", "/kahe/scholarship")}\n` +
+        `• Clear and fair fee refund procedures — [Fee refund policy](${FEE_REFUND_PDF}) (PDF)`;
+      showEnquiry = false;
       infoCards = [
         ...engineeringAdmissionsCards(),
         ...artsAdmissionsCards(),
@@ -1570,9 +1821,15 @@ function buildAnswer(query, facts) {
     }
     case "bus": {
       const routes = busRoutes(8);
-      answer = "**Bus Schedule**\n\n";
-      if (routes.length) answer += routes.join("\n") + "\n\n";
-      answer += `• ${mdLink("Bus Schedule", "/kahe/bus-schedule")}`;
+      answer =
+        "KAHE provides transport facilities for both staff and students, so getting to campus is easy.\n\n" +
+        "**Bus transport**\n\n" +
+        `• Bus routes and timings — ${mdLink("Bus Schedule", "/kahe/bus-schedule")}\n`;
+      if (routes.length) answer += routes.map((r) => (r.startsWith("•") ? r : `• ${r}`)).join("\n") + "\n";
+      answer +=
+        "\n**Distance to the bus stop**\n\n" +
+        "• For the exact distance from the college entrance to the nearest bus stop, our Admissions team will be happy to help: +91 422 2980011 – 14 or admissions@kahedu.edu.in";
+      showEnquiry = false;
       related = [];
       break;
     }
@@ -1827,11 +2084,18 @@ function buildAnswer(query, facts) {
       break;
     }
     case "location": {
-      answer = `**Campus location**\n\n${facts.location || ""}`.trim();
+      const addressLine =
+        "Karpagam Academy of Higher Education, Eachanari Post, Pollachi Main Road, Coimbatore – 641 021, Tamil Nadu, India";
+      answer =
+        "KAHE is located in Coimbatore, Tamil Nadu, on Pollachi Main Road. Our Admissions team is happy to help with directions.\n\n" +
+        `**Campus address**\n\n• ${addressLine}\n\n` +
+        "**Contact**\n\n" +
+        "• Phone: +91 422 2980011 – 14\n" +
+        "• Email: admissions@kahedu.edu.in\n\n" +
+        "**Explore KAHE**\n\n" +
+        `• About KAHE and our history — ${mdLink("About Us", "/kahe/about-us")}\n` +
+        `• Campus facilities — ${mdLink("Campus Life", "/kahe/campus-life")}`;
       infoCards = cardsFromCollegeFacts(facts, { mode: "location" });
-      answer +=
-        `\n\n• ${mdLink("About Us", "/kahe/about-us")}\n` +
-        `• ${mdLink("Campus Life", "/kahe/campus-life")}`;
       related = [];
       break;
     }
@@ -1942,29 +2206,17 @@ function buildAnswer(query, facts) {
           )
         )?.content || ""
       );
-      answer = hubContentAnswer("Lateral entry", [
-        {
-          title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions") || "Admissions overview",
-        },
-        {
-          title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: applyText || megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
-        },
-        {
-          title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
-          text: megaMenuDesc("/kahe/admissions/admission-details/ug-programs"),
-        },
-        {
-          title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
-          text: megaMenuDesc("/kahe/admissions/admission-details/admission-procedure"),
-        },
-      ]);
-      showEnquiry = true;
+      answer =
+        "Great question! For lateral entry eligibility and the steps for your case, our Admissions team will guide you best.\n\n" +
+        "**Lateral entry admission**\n\n" +
+        `• Explore the B.E / B.Tech programmes — ${mdLink("UG Programmes", "/kahe/admissions/admission-details/ug-programs")}\n` +
+        `• Steps to apply — ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}\n` +
+        `• Full admission process — ${mdLink("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure")}\n\n` +
+        "**Talk to Admissions**\n\n" +
+        "• Phone: +91 422 2980011 – 14\n" +
+        "• Email: admissions@kahedu.edu.in";
+      void applyText;
+      showEnquiry = false;
       infoCards = cardsFromCollegeFacts(facts, { mode: "contact" });
       related = [];
       break;
@@ -2013,61 +2265,50 @@ function buildAnswer(query, facts) {
       break;
     }
     default: {
-      // Live JSON search + page retrieval fallback (used when AI is off / fails)
+      // Clean website-page-first fallback (used when AI is off or unavailable)
+      const ctx = retrieveContext(query, { pageLimit: 6, docLimit: 3 });
       const live = liveSearchWebsiteData(query);
-      const ctx = retrieveContext(query, { pageLimit: 6, docLimit: 4 });
-      if (live.facts?.length) {
-        answer = "";
-        const liveLinks = live.links || [];
-        for (const fact of live.facts.slice(0, 4)) {
-          const label = String(fact.label || "").trim();
-          const text = websiteSnippet(fact.text || "", 2);
-          if (!text) continue;
-          const match = liveLinks.find((l) =>
-            String(l.title || "")
-              .toLowerCase()
-              .includes(String(label || "").toLowerCase().slice(0, 12))
-          );
-          if (match?.url) {
-            answer += `${contentBullet(text, match.title || label, match.url)}\n`;
-          } else {
-            answer += `• ${text}\n`;
+      const pages = (ctx.pages || []).filter((p) => p?.link && p?.title).slice(0, 5);
+      const usefulFacts = (live.facts || [])
+        .map((f) => ({
+          label: String(f.label || "").trim(),
+          text: websiteSnippet(f.text || "", 2),
+        }))
+        .filter(
+          (f) =>
+            f.text &&
+            !/9384049305|9384049306|9384049309|8220333850|7373000137/.test(f.text)
+        )
+        .slice(0, 2);
+
+      if (pages.length) {
+        answer = "Here are the most relevant KAHE pages for your question.\n\n**Explore KAHE**\n\n";
+        for (const p of pages) {
+          const desc =
+            megaMenuDesc(p.link) ||
+            stripHtml(p.desc || "") ||
+            `Explore ${p.title} on the KAHE website`;
+          answer += `${contentBullet(desc, p.title, p.link)}\n`;
+        }
+        if (usefulFacts.length) {
+          answer += "\n**Key Highlights**\n\n";
+          for (const f of usefulFacts) {
+            answer += `• ${f.text}\n`;
           }
         }
-        // Remaining page links with MegaMenu / page desc inside content
-        for (const link of liveLinks.slice(0, 4)) {
-          if (answer.includes(link.url)) continue;
-          const desc =
-            megaMenuDesc(link.url) ||
-            stripHtml(link.reason || "") ||
-            link.title;
-          answer += `${contentBullet(desc, link.title, link.url)}\n`;
-        }
-        related = [];
-      } else if (ctx.pages?.length) {
-        answer = hubContentAnswer(
-          "Related information",
-          ctx.pages.slice(0, 6).map((p) => ({
-            title: p.title,
-            url: p.link,
-            text: megaMenuDesc(p.link) || stripHtml(p.desc || "") || p.title,
-          }))
-        );
+        answer +=
+          "\n**Need more details?**\n\n" +
+          "• Contact Admissions at +91 422 2980011 or email admissions@kahedu.edu.in";
         related = [];
       } else {
-        answer = hubContentAnswer("Admissions", [
-          {
-            title: "Admissions",
-            url: "/kahe/admissions",
-            text: megaMenuDesc("/kahe/admissions"),
-          },
-          {
-            title: "How to Apply",
-            url: "/kahe/admissions/admission-details/how-to-apply",
-            text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
-          },
-        ]);
-        showEnquiry = true;
+        answer =
+          "Our Admissions team will be happy to guide you with the exact details you need.\n\n" +
+          "**Contact Admissions**\n\n" +
+          "• Call Admissions at +91 422 2980011\n" +
+          "• Email admissions@kahedu.edu.in\n\n" +
+          "**Explore KAHE**\n\n" +
+          `${contentBullet(megaMenuDesc("/kahe/admissions") || "Admissions overview and programmes", "Admissions", "/kahe/admissions")}\n` +
+          `${contentBullet(megaMenuDesc("/kahe/admissions/admission-details/how-to-apply") || "Application steps", "How to Apply", "/kahe/admissions/admission-details/how-to-apply")}`;
         related = [];
       }
       break;
@@ -2123,6 +2364,7 @@ export function buildCollegeChatResponse(query) {
     "pg_programmes",
     "research_programmes",
     "scholarship",
+    "affordability",
     "fee_refund",
     "fees",
     "department_faculty",
@@ -2138,11 +2380,8 @@ export function buildCollegeChatResponse(query) {
     }))
   ).slice(0, 6);
 
-  const finalLinks = intentLinks.length
-    ? intentLinks
-    : hubIntents.has(built.intent)
-      ? []
-      : docLinks;
+  // Never dump unrelated random PDFs onto general/hub local answers
+  const finalLinks = intentLinks.length ? intentLinks : [];
 
   return {
     answer: built.answer,
