@@ -1,0 +1,23 @@
+"otherEnquiries": {
+  "visible": true,
+  "title": "Looking for something else?",
+  "description": "Connect with the right team for your specific enquiries.",
+  "items": [
+    {
+      "id": 1,
+      "icon": "placement",
+      "title": "Placement Enquiries",
+      "content": "For recruiter enquiries, campus hiring and student placement support, connect with our Training & Placement team.",
+      "btn": "Placement Contact Details",
+      "btnLink": "/kahe/placement/contact-details/"
+    },
+    {
+      "id": 2,
+      "icon": "contact",
+      "title": "General Enquiries",
+      "content": "For general college enquiries, campus address, phone numbers and office contact information, reach out to our team.",
+      "btn": "General Enquiries Contact",
+      "btnLink": "/kahe/contact/"
+    }
+  ]
+}
