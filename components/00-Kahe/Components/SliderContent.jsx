@@ -2,6 +2,7 @@ import React from "react";
 import ContentCard from "./ContentCard";
 import Slider from "../common-components/Slider";
 import Link from "next/link";
+import { getLinkTarget } from "@/utils/functions.utils";
 
 const SliderContent = ({ data, order }) => {
   return (
@@ -16,6 +17,7 @@ const SliderContent = ({ data, order }) => {
                   <Link
                     className="kahe-btn-primary rbt-btn hover-icon-reverse"
                     href={data?.btn?.btnUrl}
+                    target={getLinkTarget(data?.btn?.btnUrl, data?.btn?.target)}
                   >
                     <span className="icon-reverse-wrapper">
                       <span className="btn-text">{data?.btn?.btnText}</span>

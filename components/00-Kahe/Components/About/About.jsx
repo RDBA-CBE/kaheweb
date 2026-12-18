@@ -1,4 +1,4 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 
 const About = ({ data ,container}) => {
     console.log("data",data);
@@ -26,7 +26,7 @@ const About = ({ data ,container}) => {
                 {data?.subTitle && <p className="main-sub-ti mb-3" dangerouslySetInnerHTML={{__html:data?.subTitle}}></p>}
                 <p className="mb--40 mb_sm--20">{data.content}</p>
                 {data.btn && <div className="readmore-btn">
-                  <Link className="rbt-moderbt-btn" href={data.btnLink}>
+                  <Link className="rbt-moderbt-btn" href={data.btnLink} target={getLinkTarget(data.btnLink, data.target)}>
                     <span className="moderbt-btn-text">
                       {data.btn}
                     </span>

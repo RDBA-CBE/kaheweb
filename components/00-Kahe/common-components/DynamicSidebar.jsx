@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { getLinkTarget } from "@/utils/functions.utils";
 
 const DynamicSidebar = ({ menuItems }) => {
   const [openAccordions, setOpenAccordions] = useState([]);
@@ -59,14 +60,14 @@ const DynamicSidebar = ({ menuItems }) => {
                           key={child.title}
                           className="mb-1 d-flex justify-content-between"
                         >
-                          <Link href={child.link || "#"}>{child.title}</Link>
+                          <Link href={child.link || "#"} target={getLinkTarget(child.link, child.target)}>{child.title}</Link>
                         </li>
                       ))}
                     </ul>
                   )}
                 </>
               ) : (
-                <Link href={item.link || "#"}>{item.title}</Link>
+                <Link href={item.link || "#"} target={getLinkTarget(item.link, item.target)}>{item.title}</Link>
               )}
             </li>
           );

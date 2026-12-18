@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 
 const UserCard = ({ data }) => {
   console.log("item", data);
@@ -44,7 +44,7 @@ const UserCard = ({ data }) => {
 
                     {/* push CTA to bottom */}
                     {item.url && <span className="mt-auto">
-                      <a href={item.url}>
+                      <a href={item.url} target={getLinkTarget(item.url, item.target)}>
                         <p style={{ fontSize: "14px" }}>
                           View{" "}
                           <span>

@@ -2,7 +2,7 @@
 
 import { useAppContext } from "@/context/Context";
 import { useState, useEffect, useRef } from "react";
-import { Link as ScrollLink, scroller } from "react-scroll";
+import { scroller } from "react-scroll";
 
 const TabMenu = ({ sections, DontshowNav }) => {
   const [currentSection, setCurrentSection] = useState(null);
@@ -95,11 +95,10 @@ const TabMenu = ({ sections, DontshowNav }) => {
    * MANUAL SCROLL SPY (For manual scrolling detection)
    * --------------------------------------------------- */
   useEffect(() => {
-    if (!enableSpy.current) return;
-
     const sectionIds = sections?.map((sec) => sec.id) || [];
 
     const handleScroll = () => {
+      if (!enableSpy.current) return;
       const scrollPosition = window.scrollY + 150;
 
       for (const sectionId of sectionIds) {
@@ -120,9 +119,12 @@ const TabMenu = ({ sections, DontshowNav }) => {
     window.addEventListener("scroll", handleScroll);
 
     // Initial check on mount
-    setTimeout(handleScroll, 500);
+    const timer = setTimeout(handleScroll, 500);
 
-    return () => window.removeEventListener("scroll", handleScroll);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, [sections]);
 
   // Optional: Also listen for localStorage changes directly
@@ -189,25 +191,21 @@ const TabMenu = ({ sections, DontshowNav }) => {
 
         {sections?.map((sec, i) => (
           <li className={currentSection === sec.id ? "current" : ""} key={i}>
-            <ScrollLink
-              to={sec.id}
-              spy={true}
-              smooth={true}
-              duration={500}
-              offset={-150}
-              onSetActive={(id) => {
-                console.log("📌 ScrollLink onSetActive:", id);
-                setCurrentSection(id);
+            <a
+              className={currentSection === sec.id ? "active" : ""}
+              onClick={(e) => {
+                e.preventDefault();
+                handleClick(sec.id);
+                scroller.scrollTo(sec.id, {
+                  smooth: true,
+                  duration: 500,
+                  offset: -150,
+                });
               }}
-              onSetInactive={() => {
-                // Optional: Handle when section becomes inactive
-              }}
-              onClick={() => handleClick(sec.id)}
               style={{ cursor: "pointer" }}
-              activeClass="active"
             >
               {sec.label}
-            </ScrollLink>
+            </a>
           </li>
         ))}
       </ul>

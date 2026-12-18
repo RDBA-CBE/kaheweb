@@ -284,7 +284,6 @@
                   "text": "One-day Workshop on “Java Full Stack Power-Up: From Servlets to Microservices” on 31.01.2026."
                 }
               },
-
               {
                 "col1": {
                   "text": "Program on “Pathways to Government Success: Career Guidance for SSC & Banking Aspirants” for the students of the Artificial Intelligence and Data Science on 31.01.2026."
@@ -630,7 +629,6 @@
                   "text": "Alumni interaction for the ECE students on 24.12.2025 by our Alumni (2012– 2016) batch, Mr. Nithin Verghese.L, Specialist-Software Engineer, LTI Mindtree, Bangalore."
                 }
               },
-              
               {
                 "col1": {
                   "text": "KAHE Basketball Men team player to participate in the AIU South Zone Inter University Basketball (Men) Championship from 23.12.2025 to 29.12.2025 at SRM University, Chennai."
@@ -876,7 +874,6 @@
                   "text": "Celebrations on World Energy Conservation Day on 15.12.2025."
                 }
               },
-              
               {
                 "col1": {
                   "text": "Workshop on “Protecting IPR and IP Management for Start-ups” on 15th December 2025."
@@ -998,7 +995,9 @@
                 }
               },
               {
-                "col1": { "text": "“Just a Minute” competition on 05.12.2025" }
+                "col1": {
+                  "text": "“Just a Minute” competition on 05.12.2025"
+                }
               },
               {
                 "col1": {
@@ -1791,7 +1790,9 @@
                 }
               },
               {
-                "col1": { "text": "“Essay Writing” Competition on 30.06.2025." }
+                "col1": {
+                  "text": "“Essay Writing” Competition on 30.06.2025."
+                }
               },
               {
                 "col1": {
@@ -2009,7 +2010,6 @@
       },
       {
         "title1": "Academic year 2024-2025",
-
         "content": [
           {
             "head": [
@@ -3449,7 +3449,6 @@
                   "text": "Alumni guest Lecture on “How to Build a Career in the Stock Market”, 15.03.2024, Dept of Chemistry, FASCM."
                 }
               },
-
               {
                 "col1": {
                   "text": "Two Skills Development Programme on “Python Powered AI and Data Science Dive”, 14.03.2024 & 15.03.2024, Dept of Artificial Intelligence and Data Science, FoE."
@@ -4095,7 +4094,6 @@
                   "text": "KAHE Alumni Day on 23.12.2023."
                 }
               },
-
               {
                 "col1": {
                   "text": "“KAHE Alumni Day”, 23.12.2023, Alumni Relations, KAHE."
@@ -5261,7 +5259,6 @@
                   "text": "Seminar on ” Latest Innovations and Emergin"
                 }
               },
-
               {
                 "col1": {
                   "text": "Workshop on “Intellectual Property Rights from 10.07.2023 to 14.07.2023”, Department of Management, FASCM.",
@@ -5659,7 +5656,7 @@
                   "text": "National Conference on “Biotechnology for Environment and Sustainable Development”, 20.04.2023 to 21.04.2023, Department of Biotechnology, FASCM ",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/04/brouchure-ok.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -5823,7 +5820,7 @@
                   "text": "9th National Conference on “Recent Trends and Advance in the Field of Information Technology (NCIT 2023) , Department of Computer Science and Computer Applications, 31.03.2023, FASCM",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/03/9th-National-Conference.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6104,7 +6101,7 @@
                   "text": "Workshop on “Recent Innovations in Cyber Security : Ethical Hacking” , Department of Computer Science, 01.03.2023 & 02.03.2023, FASCM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/03/CS.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6245,7 +6242,7 @@
                   "text": "Department of Physics Conducts Symposium – PHYSICA’23 on 21.02.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/PHYSICA-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6281,7 +6278,7 @@
                   "text": "Department of Computer Science and Computer Application Conducts Intra Level and Inter Level Technical Symposium (INFOSIUM 2023) on 20.02.2023 and 21.02.2023.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/CS1-min.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6303,7 +6300,7 @@
                   "text": "Workshop on Entrepreneurship Skills, 17.02.2023, Department of Commerce (CA & IAF), FASCM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/cm1.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6353,7 +6350,7 @@
                   "text": "Poster Presentation Competition on Pitch your ideas and new innovations in technology, on, 16.02.2023 and 17.02.2023, Department of Computer Science, FASCM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Poster-Presentation-Competition-on-Pitch-CS.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6396,7 +6393,7 @@
                   "text": "Seminar on MyStory – Motivational Session by Successful Entrepreneur/Startup Founder, 14.02.2023, Department of Commerce (CA & IAF), FASCISM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/cm2.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6467,7 +6464,7 @@
                   "text": "National Level Technical Symposium “RISOVOX-23”, 09.02.2023, Department of Computer Science and Engineering, FoE.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/RISOVOX-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6475,7 +6472,7 @@
                   "text": "Guest Lecture on Group Theory and its Applications in Chemistry, 09.02.2023, Department of Chemistry, FASCM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Group-Theory-and-its-Applications-in-Chemistry-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6485,7 +6482,6 @@
                   "target": "__blank"
                 }
               },
-
               {
                 "col1": {
                   "text": "One Day Workshop on Demonstration of Ultrasound Equipment with Applications, 09.02.2023, Biomedical Engineering, FoE.",
@@ -6526,7 +6522,7 @@
                   "text": "Department of Biotechnology Conducts Guest Lecture on “Entrepreneurship Opportunities in Biotechnology by ELIES Biotechnology” on 03.02.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Entrepreneurship-Opportunities-in-Biotechnology-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6541,7 +6537,7 @@
                   "text": "One day guest lecture on “Nanobiotechology Innovations from lab to market strategies” on 03.02.2023 by Department of Biochemistry, FASCM.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Nanobiotechology-Innovations-from-lab-to-market-strategies-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6584,7 +6580,7 @@
                   "text": "Faculty of Pharmacy conducts seminar on “The Roadmap to innovation for Budding Graduates” on 01.02.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Seminar-on-The-Roadmap-to-Innovation-for-Budding-Graduates.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6592,7 +6588,7 @@
                   "text": "Faculty of Pharmacy conducts seminar on “Career Guidance” on 01.02.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/02/Career-Guidance-pharmacy-event-23.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6649,7 +6645,7 @@
                   "text": "Department of Computer Science is Organizing IIC Event on “An Innovation on Data Visualisation from Application Perspective” on 31.01.2023.",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/innovation-on-data-visual-CS.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6657,7 +6653,7 @@
                   "text": "Skill Development Centre and Department of Biochemistry is organising Skill Training Program on “Clinical Processing of Body Fluids for the Diagnosis of Diseases” on 31.01.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/Biochemistry-Skill-training-program.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {
@@ -6672,7 +6668,7 @@
                   "text": "The Department of Computer Science is organizing a seminar on “Latest Trends and Innovations in Digital Technology” on 30.01.2023",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/CS-Latest-Trends-and-Innovations-in-Digital-Technology.pdf",
                   "img_icon": "/images/Kahe/Innerpages/file.png",
-                  "target": "__blank"
+                  "target": "_blank"
                 }
               },
               {

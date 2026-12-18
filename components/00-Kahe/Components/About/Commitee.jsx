@@ -1,7 +1,7 @@
 "use client";
 
 import BatchIcon from "@/public/images/Kahe/icons/BatchIcon";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -33,7 +33,7 @@ const Commitee = ({ data, paddingtop = false }) => {
           >
             <Link
               href={item?.url || "#"}
-              target={item?.target && item?.target}
+              target={getLinkTarget(item?.url, item?.target)}
               className="rbt-cat-box rbt-cat-box-1 text-center d-flex w-100"
             >
               <div className="inner d-flex flex-column w-100">

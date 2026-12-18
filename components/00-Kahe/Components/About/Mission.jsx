@@ -1,5 +1,5 @@
 import StudentsIcon from '@/public/images/Kahe/icons/StudentsIcon'
-import { FirstLetterUp } from '@/utils/functions.utils'
+import { FirstLetterUp, getLinkTarget } from '@/utils/functions.utils'
 import Link from 'next/link'
 import React from 'react'
 
@@ -18,7 +18,7 @@ const Mission = ({ title, buttonText, buttonLink, missionItems }) => {
 
           {buttonLink && <div className="col-lg-6 col-md-6 col-12">
             <div className="read-more-btn text-start text-md-end">
-              <Link className="rbt-moderbt-btn" href={buttonLink || "#"}>
+              <Link className="rbt-moderbt-btn" href={buttonLink || "#"} target={getLinkTarget(buttonLink)}>
                 <span className="moderbt-btn-text">{buttonText}</span>
                 <i className="feather-arrow-right"></i>
               </Link>

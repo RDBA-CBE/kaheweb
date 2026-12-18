@@ -1,5 +1,6 @@
 import Link from "next/link";
 import React from "react";
+import { getLinkTarget } from "@/utils/functions.utils";
 
 const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1, onNavigate }) => {
   return (
@@ -14,6 +15,7 @@ const MobileMenuList = ({ items, activeKeys, toggleKey, level = 1, onNavigate })
           >
             <Link
               href={item.link || "#"}
+              target={!hasSubMenu ? getLinkTarget(item.link, item.target) : undefined}
               onClick={(e) => {
                 if (hasSubMenu) {
                   e.preventDefault();

@@ -121,23 +121,28 @@
             "items": [
               {
                 "year": "2018-2019",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/M.Sc-Mathematics.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/M.Sc-Mathematics.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2019-2020",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-MATHS-PG-SYLLABUS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-MATHS-PG-SYLLABUS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/2020-2021-PG-Maths-Final.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/2020-2021-PG-Maths-Final.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.ScMaths-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.ScMaths-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Maths-2022-2023-PG.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Maths-2022-2023-PG.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -149,31 +154,38 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/2020-2021-Mathematics-Ph.D-Final.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/2020-2021-Mathematics-Ph.D-Final.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Ph.DMaths-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Ph.DMaths-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Maths-2022-2023-Ph.D.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Maths-2022-2023-Ph.D.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/09/Ph.D-MathematicsFinal-IQAC.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/09/Ph.D-MathematicsFinal-IQAC.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.D-Maths.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.D-Maths.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Ph.D-Mathematics-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Ph.D-Mathematics-Syllabus.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Ph.D-Mathematics-1.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Ph.D-Mathematics-1.pdf",
+                "target": "_blank"
               }
             ]
           }
