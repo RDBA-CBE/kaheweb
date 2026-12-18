@@ -136,7 +136,7 @@ const TBIInnerTab = ({ tabSections, tabContent }) => {
                   <Link
                     className="kahe-btn-primary rbt-btn hover-icon-reverse btn-lg px-5 py-4"
                     href={ApplyContent?.howtoapply?.btnUrl}
-                    target="blank"
+                    target="_blank"
                   >
                     <span className="icon-reverse-wrapper">
                       <span className="btn-text">

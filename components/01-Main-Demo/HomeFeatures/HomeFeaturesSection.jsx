@@ -10,6 +10,7 @@ const features = [
     link:"https://kahedu.edu.in/n/wp-content/uploads/2020/05/Webinar-01.04.2020.pdf",
     text: "Explore upcoming webinars, dates, speakers, and session details.",
     image: "/images/Kahe/home/IMAGE-14.jpg",
+    target: "_blank",
   },
   {
     id: 2,

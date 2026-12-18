@@ -5,7 +5,6 @@
     "bannerCon": "Training minds, empowering skills, and launching successful careers",
     "applyLink": "/"
   },
-
   "tabs": [
     {
       "id": "overview",
@@ -36,7 +35,6 @@
       "label": "Photogallery"
     }
   ],
-
   "tabContent": [
     {
       "tab": "overview",
@@ -69,7 +67,9 @@
               {
                 "type": "list",
                 "ordered": false,
-                "items": ["Unity and Discipline (Ekta aur Anushasan)"]
+                "items": [
+                  "Unity and Discipline (Ekta aur Anushasan)"
+                ]
               }
             ]
           },
@@ -203,9 +203,15 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Army Wing" },
-                  { "text": "Naval Wing" },
-                  { "text": "Airwing" }
+                  {
+                    "text": "Army Wing"
+                  },
+                  {
+                    "text": "Naval Wing"
+                  },
+                  {
+                    "text": "Airwing"
+                  }
                 ],
                 "rows": [
                   [
@@ -223,10 +229,26 @@
                     "Petty Officer Sergeant Major",
                     "Warrant Officer"
                   ],
-                  ["Sergeant", "Leader Cadet", "Sergeant"],
-                  ["Corporal", "Cadet Class I", "Corporal"],
-                  ["Lance Corporal", "Cadet Class II", "Leading Flight Cadet"],
-                  ["Cadet", "Cadet", "Cadet"]
+                  [
+                    "Sergeant",
+                    "Leader Cadet",
+                    "Sergeant"
+                  ],
+                  [
+                    "Corporal",
+                    "Cadet Class I",
+                    "Corporal"
+                  ],
+                  [
+                    "Lance Corporal",
+                    "Cadet Class II",
+                    "Leading Flight Cadet"
+                  ],
+                  [
+                    "Cadet",
+                    "Cadet",
+                    "Cadet"
+                  ]
                 ]
               }
             ]
@@ -355,12 +377,22 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Type of Certificate" },
-                  { "text": "NCC Unit" }
+                  {
+                    "text": "Type of Certificate"
+                  },
+                  {
+                    "text": "NCC Unit"
+                  }
                 ],
                 "rows": [
-                  ["Certificate ‘A’", "Junior Division/Wing NCC"],
-                  ["Certificate’ B’ & ‘C’", "Senior Division/Wing NCC"]
+                  [
+                    "Certificate ‘A’",
+                    "Junior Division/Wing NCC"
+                  ],
+                  [
+                    "Certificate’ B’ & ‘C’",
+                    "Senior Division/Wing NCC"
+                  ]
                 ]
               }
             ]
@@ -392,9 +424,18 @@
               {
                 "type": "table",
                 "rows": [
-                  ["JD and JW", "Rs.6,000/- each"],
-                  ["SD and SW", "Rs. 12,000/- each"],
-                  ["Professional", "Rs.6,000/- each"]
+                  [
+                    "JD and JW",
+                    "Rs.6,000/- each"
+                  ],
+                  [
+                    "SD and SW",
+                    "Rs. 12,000/- each"
+                  ],
+                  [
+                    "Professional",
+                    "Rs.6,000/- each"
+                  ]
                 ]
               },
               {
@@ -413,12 +454,34 @@
               {
                 "type": "table",
                 "rows": [
-                  [{ "text": "Indian Army", "colSpan": 2 }],
-                  ["Indian Military Academy, Dehradun", "64"],
-                  ["Officers Training Academy, Chennai", "100"],
-                  [{ "text": "(For Short Service Commission)", "colSpan": 2 }],
-                  ["Indian Naval Academy", "6 per course"],
-                  ["Indian Air force academy", "10% in all courses"],
+                  [
+                    {
+                      "text": "Indian Army",
+                      "colSpan": 2
+                    }
+                  ],
+                  [
+                    "Indian Military Academy, Dehradun",
+                    "64"
+                  ],
+                  [
+                    "Officers Training Academy, Chennai",
+                    "100"
+                  ],
+                  [
+                    {
+                      "text": "(For Short Service Commission)",
+                      "colSpan": 2
+                    }
+                  ],
+                  [
+                    "Indian Naval Academy",
+                    "6 per course"
+                  ],
+                  [
+                    "Indian Air force academy",
+                    "10% in all courses"
+                  ],
                   [
                     {
                       "text": "Including flying training courses",
@@ -429,7 +492,6 @@
               }
             ]
           },
-
           {
             "title": "Incentives are given to cadets during recruitment in other organizations",
             "blocks": [
@@ -464,8 +526,12 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Organization / Department" },
-                  { "text": "Incentive / Preference Details" }
+                  {
+                    "text": "Organization / Department"
+                  },
+                  {
+                    "text": "Incentive / Preference Details"
+                  }
                 ],
                 "rows": [
                   [
@@ -502,8 +568,12 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Government of Puducherry NCC" },
-                  { "text": "Preference Details" }
+                  {
+                    "text": "Government of Puducherry NCC"
+                  },
+                  {
+                    "text": "Preference Details"
+                  }
                 ],
                 "rows": [
                   [
@@ -514,19 +584,30 @@
               }
             ]
           },
-
           {
             "title": "Defense Recruitment Modes",
             "blocks": [
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Type of Entry" },
-                  { "text": "The month of Commencement of Course" },
-                  { "text": "Age at Joining Time" },
-                  { "text": "Educational Qualification" },
-                  { "text": "Mode of Selection" },
-                  { "text": "How to Apply" }
+                  {
+                    "text": "Type of Entry"
+                  },
+                  {
+                    "text": "The month of Commencement of Course"
+                  },
+                  {
+                    "text": "Age at Joining Time"
+                  },
+                  {
+                    "text": "Educational Qualification"
+                  },
+                  {
+                    "text": "Mode of Selection"
+                  },
+                  {
+                    "text": "How to Apply"
+                  }
                 ],
                 "rows": [
                   [
@@ -543,7 +624,12 @@
                     "Written Examination by UPSC and SSB Interview",
                     "Apply in response to the advertisement in March/April & Oct. / Nov."
                   ],
-                  [{ "text": "Indian Military Academy", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Indian Military Academy",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "Direct Entry",
                     "Jan and Jul",
@@ -584,7 +670,12 @@
                     "Written Examination by UPSC and SSB Interview",
                     "Apply in response to the advertisement in March/April & Oct. / Nov."
                   ],
-                  [{ "text": "Indian Military Academy", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Indian Military Academy",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "Direct Entry",
                     "Jan and Jul",
@@ -625,7 +716,12 @@
                     "SSB Interview",
                     "Apply directly to the Recruiting Directorate."
                   ],
-                  [{ "text": "Officers Training Academy", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Officers Training Academy",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "Short Service Commission (Non-Technical) (Men and Women)",
                     "Apr and Oct",
@@ -660,14 +756,29 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Branch/ Type to Entry" },
-                  { "text": "Age Limit" },
-                  { "text": "Educational Qualification" },
-                  { "text": "For Application Contact / See" },
-                  { "text": "Types of Commission" }
+                  {
+                    "text": "Branch/ Type to Entry"
+                  },
+                  {
+                    "text": "Age Limit"
+                  },
+                  {
+                    "text": "Educational Qualification"
+                  },
+                  {
+                    "text": "For Application Contact / See"
+                  },
+                  {
+                    "text": "Types of Commission"
+                  }
                 ],
                 "rows": [
-                  [{ "text": "Executive", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Executive",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "Cadet Entry (NDA)",
                     "16 1/2 – 19 yrs",
@@ -682,7 +793,12 @@
                     "The formula is given in Employment News and Regional Newspapers advertising the entry",
                     "Permanent"
                   ],
-                  [{ "text": "Naval Academy", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Naval Academy",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "Graduate Special entry Naval Academy – Goa (Through CDSE)",
                     "19-22 yrs",
@@ -697,7 +813,12 @@
                     "Director General NCC, West Block IV, K Puram, New Delhi-66",
                     "Permanent"
                   ],
-                  [{ "text": "Direct Entry", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Direct Entry",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "At present, only for Naval Armament Inspection Cadet (NAIC)",
                     "19 1/2 – 25 yrs",
@@ -705,7 +826,12 @@
                     "The format is given in Employment News and Regional Newspapers advertising the entry",
                     "Permanent"
                   ],
-                  [{ "text": "Engineering", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Engineering",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "Cadet Entry (NDA)",
                     "16 1/2 – 19 yrs",
@@ -734,7 +860,12 @@
                     "Training and Placement officers of the colleges or Directorate of manpower and recruitment Naval Head Quarters, New Delhi – 1",
                     "Permanent Short Service"
                   ],
-                  [{ "text": "Engineering (Naval Architects)", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Engineering (Naval Architects)",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "10+2 (Technical) Cadet Entry Scheme (Engineering)",
                     "16 -19 yrs",
@@ -763,7 +894,12 @@
                     "The format is given in Employment News and Regional Newspapers",
                     "Permanent"
                   ],
-                  [{ "text": "Electrical", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Electrical",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "Cadet Entry (NDA)",
                     "16 1/2 – 19 yrs",
@@ -792,7 +928,12 @@
                     "Training and Placement Officers of the College of Directorate of Manpower and Recruitment, Naval Headquarters, New Delhi",
                     "Permanent/ Short Service"
                   ],
-                  [{ "text": "Education", "colSpan": 5 }],
+                  [
+                    {
+                      "text": "Education",
+                      "colSpan": 5
+                    }
+                  ],
                   [
                     "Direct Entry Scheme",
                     "21 -25yrs",
@@ -804,7 +945,6 @@
               }
             ]
           },
-
           {
             "title": "Note",
             "blocks": [
@@ -820,22 +960,38 @@
               }
             ]
           },
-
           {
             "title": "Indian Air Force as an Officer",
             "blocks": [
               {
                 "type": "table",
                 "headers": [
-                  { "text": "Type of Entry years" },
-                  { "text": "Age in" },
-                  { "text": "Educational Qualification" },
-                  { "text": "Mode/ Period" },
-                  { "text": "Training" },
-                  { "text": "Remarks" }
+                  {
+                    "text": "Type of Entry years"
+                  },
+                  {
+                    "text": "Age in"
+                  },
+                  {
+                    "text": "Educational Qualification"
+                  },
+                  {
+                    "text": "Mode/ Period"
+                  },
+                  {
+                    "text": "Training"
+                  },
+                  {
+                    "text": "Remarks"
+                  }
                 ],
                 "rows": [
-                  [{ "text": "Flying Branch (Pilot)", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Flying Branch (Pilot)",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "NDA",
                     "16 1/2 -19 yrs",
@@ -852,7 +1008,12 @@
                     "27 weeks Pre-flying 54 weeks Flying",
                     "Apply within 12 months of leaving NCC"
                   ],
-                  [{ "text": "Ground Duties (Tech)", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Ground Duties (Tech)",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "Aeronautical",
                     "20-27 yrs",
@@ -869,7 +1030,12 @@
                     "52 Weeks",
                     ""
                   ],
-                  [{ "text": "Ground Duties (Non-Tech)", "colSpan": 6 }],
+                  [
+                    {
+                      "text": "Ground Duties (Non-Tech)",
+                      "colSpan": 6
+                    }
+                  ],
                   [
                     "Administrative",
                     "20-23 yrs",
@@ -914,7 +1080,6 @@
               }
             ]
           },
-
           {
             "title": "Note",
             "blocks": [
@@ -931,7 +1096,6 @@
         ]
       }
     },
-
     {
       "tab": "vvip_messages",
       "content": {
@@ -994,7 +1158,6 @@
         ]
       }
     },
-
     {
       "tab": "kahe_ncc",
       "content": {
@@ -1020,10 +1183,22 @@
                 "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/gncc1.jpg",
                 "align": "center"
               },
-              { "type": "text", "value": "Officer in Order of Merit" },
-              { "type": "text", "value": "Lt.Dr.K.P.Sridhar – 2013 to 2015" },
-              { "type": "text", "value": "Lt.S.Saranya – 2015 -2018" },
-              { "type": "text", "value": "Lt.S.Nithya Since 2019" }
+              {
+                "type": "text",
+                "value": "Officer in Order of Merit"
+              },
+              {
+                "type": "text",
+                "value": "Lt.Dr.K.P.Sridhar – 2013 to 2015"
+              },
+              {
+                "type": "text",
+                "value": "Lt.S.Saranya – 2015 -2018"
+              },
+              {
+                "type": "text",
+                "value": "Lt.S.Nithya Since 2019"
+              }
             ]
           },
           {
@@ -1051,19 +1226,31 @@
                 "type": "text",
                 "value": "Flag Hoisting of Lt Col Sreedhar Vasudevan Officer Commanding 2 (TN) Comp Tech Company NCC"
               },
-              { "type": "text", "value": "Officer in Order of Merit" },
-              { "type": "text", "value": "Lt.Dr.K.P.Sridhar – Since 2014" }
+              {
+                "type": "text",
+                "value": "Officer in Order of Merit"
+              },
+              {
+                "type": "text",
+                "value": "Lt.Dr.K.P.Sridhar – Since 2014"
+              }
             ]
           },
           {
             "title": "Inauguration of Obstacle Course and Firing Range on 17/09/2013",
             "blocks": [
-              { "type": "text", "value": "Obstacle Course inaugurated by" },
+              {
+                "type": "text",
+                "value": "Obstacle Course inaugurated by"
+              },
               {
                 "type": "text",
                 "value": "Col Irshath A Kahn ,Group Commander ,Coimbatore NCC group Headquarters Coimbatore"
               },
-              { "type": "text", "value": "Firing Range Inaguarated by" },
+              {
+                "type": "text",
+                "value": "Firing Range Inaguarated by"
+              },
               {
                 "type": "text",
                 "value": "Col A K Singh, Commanding Officer, 5(TN) Girls BN NCC, Coimbatore"
@@ -1072,8 +1259,14 @@
                 "type": "text",
                 "value": "Lt. K.P.Sridhar, NCC Officer , KAHE"
               },
-              { "type": "text", "value": "Presided by" },
-              { "type": "text", "value": "President Dr.R.Vasanthakumar," },
+              {
+                "type": "text",
+                "value": "Presided by"
+              },
+              {
+                "type": "text",
+                "value": "President Dr.R.Vasanthakumar,"
+              },
               {
                 "type": "text",
                 "value": "Invitees: Chief Executive Officer Er.K.Murugaiah, Vice-Chancellor Dr.M.Balasubramanian, Registrar Dr. P. Lakshmanaperumalsamy, Dean, Faculty of Engineering Dr. C.R. Hema."
@@ -1108,7 +1301,6 @@
         ]
       }
     },
-
     {
       "tab": "activities",
       "content": {
@@ -1121,27 +1313,33 @@
                 "files": [
                   {
                     "label": "2021-2022 NCC Report",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/12/2021-July-to-June-2022-NCC-Report.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/12/2021-July-to-June-2022-NCC-Report.pdf",
+                    "target": "_blank"
                   },
                   {
                     "label": "2020-2021 NCC Report",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2020-2021.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2020-2021.pdf",
+                    "target": "_blank"
                   },
                   {
                     "label": "2019-2020 NCC Report",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-2020.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-2020.pdf",
+                    "target": "_blank"
                   },
                   {
                     "label": "2018-2019 NCC Report",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2018-2019.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2018-2019.pdf",
+                    "target": "_blank"
                   },
                   {
                     "label": "2017-2018 NCC Report",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2017-2018.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2017-2018.pdf",
+                    "target": "_blank"
                   },
                   {
                     "label": "FOOTPRINTS (Since 2013)",
-                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/FOOTPRINTS-Since-2013.pdf"
+                    "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/FOOTPRINTS-Since-2013.pdf",
+                    "target": "_blank"
                   }
                 ]
               }
@@ -1150,7 +1348,6 @@
         ]
       }
     },
-
     {
       "tab": "highlights",
       "content": {
@@ -1178,20 +1375,62 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "S.No" },
-                  { "text": "EVENT" },
-                  { "text": "No of Medals" }
+                  {
+                    "text": "S.No"
+                  },
+                  {
+                    "text": "EVENT"
+                  },
+                  {
+                    "text": "No of Medals"
+                  }
                 ],
                 "rows": [
-                  ["1", "Firing Competition", "1"],
-                  ["2", "Flag area Competition", "1"],
-                  ["3", "Drama Competition", "1"],
-                  ["4", "Kabbadi Sport Camp", "3"],
-                  ["5", "CATC Dance", "1"],
-                  ["6", "CATC best Cadet", "1"],
-                  ["7", "State Level Camp", "2"],
-                  ["8", "Firing State Level", "1"],
-                  ["9", "CATC cum TSC selection camp weapon training", "1"]
+                  [
+                    "1",
+                    "Firing Competition",
+                    "1"
+                  ],
+                  [
+                    "2",
+                    "Flag area Competition",
+                    "1"
+                  ],
+                  [
+                    "3",
+                    "Drama Competition",
+                    "1"
+                  ],
+                  [
+                    "4",
+                    "Kabbadi Sport Camp",
+                    "3"
+                  ],
+                  [
+                    "5",
+                    "CATC Dance",
+                    "1"
+                  ],
+                  [
+                    "6",
+                    "CATC best Cadet",
+                    "1"
+                  ],
+                  [
+                    "7",
+                    "State Level Camp",
+                    "2"
+                  ],
+                  [
+                    "8",
+                    "Firing State Level",
+                    "1"
+                  ],
+                  [
+                    "9",
+                    "CATC cum TSC selection camp weapon training",
+                    "1"
+                  ]
                 ]
               }
             ]
@@ -1202,21 +1441,67 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "S.No" },
-                  { "text": "EVENT" },
-                  { "text": "No of Medals" }
+                  {
+                    "text": "S.No"
+                  },
+                  {
+                    "text": "EVENT"
+                  },
+                  {
+                    "text": "No of Medals"
+                  }
                 ],
                 "rows": [
-                  ["1", "Contingent drill competition", "1"],
-                  ["2", "Volleyball runner", "3"],
-                  ["3", "Kho-kho", "2"],
-                  ["4", "CATC cross country", "1"],
-                  ["5", "State-level camp kho-kho", "1"],
-                  ["6", "Handball IGC", "6"],
-                  ["7", "Firing IGC", "2"],
-                  ["8", "Firing south zone", "1"],
-                  ["9", "Tobacco awareness", "1"],
-                  ["10", "CATC cum TSC Solo song", "2"]
+                  [
+                    "1",
+                    "Contingent drill competition",
+                    "1"
+                  ],
+                  [
+                    "2",
+                    "Volleyball runner",
+                    "3"
+                  ],
+                  [
+                    "3",
+                    "Kho-kho",
+                    "2"
+                  ],
+                  [
+                    "4",
+                    "CATC cross country",
+                    "1"
+                  ],
+                  [
+                    "5",
+                    "State-level camp kho-kho",
+                    "1"
+                  ],
+                  [
+                    "6",
+                    "Handball IGC",
+                    "6"
+                  ],
+                  [
+                    "7",
+                    "Firing IGC",
+                    "2"
+                  ],
+                  [
+                    "8",
+                    "Firing south zone",
+                    "1"
+                  ],
+                  [
+                    "9",
+                    "Tobacco awareness",
+                    "1"
+                  ],
+                  [
+                    "10",
+                    "CATC cum TSC Solo song",
+                    "2"
+                  ]
                 ]
               }
             ]
@@ -1227,18 +1512,29 @@
               {
                 "type": "table",
                 "headers": [
-                  { "text": "S.No" },
-                  { "text": "EVENT" },
-                  { "text": "No of Medals" }
+                  {
+                    "text": "S.No"
+                  },
+                  {
+                    "text": "EVENT"
+                  },
+                  {
+                    "text": "No of Medals"
+                  }
                 ],
-                "rows": [["1", "Firing State Medal", "2"]]
+                "rows": [
+                  [
+                    "1",
+                    "Firing State Medal",
+                    "2"
+                  ]
+                ]
               }
             ]
           }
         ]
       }
     },
-
     {
       "tab": "photogallery",
       "content": {

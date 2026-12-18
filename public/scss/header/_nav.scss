@@ -147,7 +147,7 @@
                         position: absolute;
                         top: 100%;
                     
-                        transition: 0.3s;
+                        transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
                         width: 100%;
                         padding: 0 7px;
                         border-radius: 0 0 10px 10px;
@@ -156,21 +156,18 @@
                         
 
                         &.grid-item-1{
-                            width: 500px;
+                            width: 480px;
                             margin: 0 auto;
-                            transition: grid-template-columns 0.35s ease, width 0.35s ease;
                         }
 
                         &.grid-item-2 {
-                            width: 600px;
+                            width: 620px;
                             margin: 0 auto;
-                            transition: grid-template-columns 0.35s ease, width 0.35s ease;
                         }
 
                         &.grid-item-3 {
                             width: 900px;
                             margin: 0 auto;
-                            transition: grid-template-columns 0.35s ease, width 0.35s ease;
                         }
 
                         &.grid-item-4 {
@@ -203,7 +200,7 @@
                                         color: var(--color-body);
                                         margin: 0 10px;
                                         border-radius: 4px;
-                                        transition: 0.3s;
+                                        transition: color 0.2s ease, background-color 0.2s ease;
                                         display: flex;
                                         align-items: center;
 

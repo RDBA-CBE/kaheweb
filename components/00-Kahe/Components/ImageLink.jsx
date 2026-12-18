@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import {
   FirstLetterUp,
+  getLinkTarget,
   renderWithSplitChar,
   splitChar,
   splitFirstAndRemaining,
@@ -59,7 +60,7 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
 
                 {item?.url1 && (
                   <div className="mb-4">
-                     <a href={item.url1} className="read-more-btn">
+                     <a href={item.url1} target={getLinkTarget(item.url1, item?.target1)} className="read-more-btn">
                     <span className="rbt-btn-link">
                       {item?.urlText1 || "For More Information"}
                       <i className="feather-arrow-up-right"></i>
@@ -104,7 +105,7 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
                         {linkItem?.url ? (
                           <a
                             href={linkItem.url}
-                            target="__blank"
+                            target={getLinkTarget(linkItem.url, linkItem?.target, "_blank")}
                             className="text-decoration-none"
                           >
                             {linkItem.text}
@@ -118,7 +119,7 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
                 )}
 
                 {item?.url && (
-                  <a href={item.url} className="read-more-btn" target={item?.target || "_blank"}>
+                  <a href={item.url} className="read-more-btn" target={getLinkTarget(item.url, item?.target, "_blank")}>
                     <span className="rbt-btn-link">
                       {item?.urlText || "For More Information"}
                       <i className="feather-arrow-up-right"></i>

@@ -1,4 +1,4 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import React from "react";
 
 const ContentCard = ({ data }) => {
@@ -33,7 +33,7 @@ const ContentCard = ({ data }) => {
               {(data?.title1 || data?.content1) && (
                 <div>
                   <span>{data?.title1} &nbsp; </span>
-                  <a href={data?.url1} target={data?.target}>
+                  <a href={data?.url1} target={getLinkTarget(data?.url1, data?.target)}>
                     <span
                       className="main-sub-ti mb-4"
                       dangerouslySetInnerHTML={{
@@ -46,7 +46,9 @@ const ContentCard = ({ data }) => {
               {(data?.title2 || data?.content2) && (
                 <p>
                   <span>{data?.title2} &nbsp; </span>
-                  <a href={`${data.url2}`}>{data?.content2}</a>
+                  <a href={`${data.url2}`} target={getLinkTarget(data?.url2, data?.target2)}>
+                    {data?.content2}
+                  </a>
                 </p>
               )}
 
@@ -60,9 +62,9 @@ const ContentCard = ({ data }) => {
                       className="d-flex gap-3 justify-content-between"
                       key={index}
                     >
-                      <a href={item?.url} target={item?.target}>{item?.item}</a>
+                      <a href={item?.url} target={getLinkTarget(item?.url, item?.target)}>{item?.item}</a>
                       {item?.src && (
-                        <a href={item?.url} target={item?.target}>
+                        <a href={item?.url} target={getLinkTarget(item?.url, item?.target)}>
                           <img src={item?.src} alt={item?.item} width={25} />
                         </a>
                       )}

@@ -1,4 +1,4 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import React from "react";
 
 const RowContent = ({ data }) => {
@@ -24,7 +24,7 @@ const RowContent = ({ data }) => {
                       <span className="fw-semibold"
                       dangerouslySetInnerHTML={{ __html: item.title }}
                     ></span>
-                    <span ><a href={item.url}>&nbsp;{item.content}</a></span>
+                    <span ><a href={item.url} target={getLinkTarget(item.url, item.target)}>&nbsp;{item.content}</a></span>
                     
                   </li>
                   ))

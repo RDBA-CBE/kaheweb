@@ -1,7 +1,7 @@
 "use client";
 
 import BatchIcon from "@/public/images/Kahe/icons/BatchIcon";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -61,7 +61,7 @@ const AddContentCard = ({ data }) => {
                       <Link
                         className="kahe-btn-primary rbt-btn hover-icon-reverse"
                         href={item?.btnUrl}
-                        target={item?.target && item?.target}
+                        target={getLinkTarget(item?.btnUrl, item?.target)}
                       >
                         <span className="icon-reverse-wrapper">
                           <span className="btn-text">{item?.btnText}</span>
@@ -123,6 +123,7 @@ const AddContentCard = ({ data }) => {
                             </span>
                             <a
                               href={linkItem?.url}
+                              target={getLinkTarget(linkItem?.url, linkItem?.target)}
                               className="text-decoration-none"
                             >
                               {linkItem?.text}
@@ -149,7 +150,7 @@ const AddContentCard = ({ data }) => {
                           <a
                             href={item?.url}
                             aria-label={item?.name}
-                            target={item?.target && item?.target}
+                            target={getLinkTarget(item?.url, item?.target)}
                           >
                             {item?.icon ? (
                               <i className={item?.icon}></i>

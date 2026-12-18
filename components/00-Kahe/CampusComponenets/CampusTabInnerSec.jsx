@@ -71,7 +71,7 @@ const CampusTabInnerSec = ({ tabSections, tabContent }) => {
               <h5 className="mb-3">Resources</h5>
               <div className="d-flex flex-wrap gap-2">
                 {block.files.map((file, i) => (
-                  <a key={i} href={file.url} download className="btn  btn-primary p-2" style={{fontSize:"16px"}}>
+                  <a key={i} href={file.url} target="_blank" rel="noopener noreferrer" download className="btn  btn-primary p-2" style={{fontSize:"16px"}}>
                     <i className="feather-download me-2"></i> {file.label}
                   </a>
                 ))}

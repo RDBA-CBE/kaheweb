@@ -11,6 +11,16 @@ export const truncateText = (text = "", maxLength = 100) => {
   return text.length > maxLength ? text.slice(0, maxLength) + "..." : text;
 };
 
+export const isPdfUrl = (url = "") =>
+  /\.pdf(\?|#|$)/i.test(String(url || "").trim());
+
+export const getLinkTarget = (url = "", target, fallback) => {
+  if (target === "__blank" || target === "blank") return "_blank";
+  if (target) return target;
+  if (isPdfUrl(url)) return "_blank";
+  return fallback;
+};
+
 export const FirstLetterUp = (text = "") => {
   return text || "";
 };

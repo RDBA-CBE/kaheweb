@@ -1,5 +1,5 @@
 "use client";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import Image from "next/image";
 import Link from "next/link";
 import IconCard from "../Components/IconCard";
@@ -171,7 +171,7 @@ const FacultyPage = ({ facultyContent }) => {
 
                   {hasFacultyValue(data.profile) && (
                       <div className="read-more-btn mt-auto">
-                        <Link href={data?.profile} target={data?.target}>
+                        <Link href={data?.profile} target={getLinkTarget(data?.profile, data?.target)}>
                           <span className="rbt-btn-link">
                             {data?.profileText || "View Profile"}{" "}
                             <i className="feather-arrow-up-right"></i>
@@ -277,7 +277,7 @@ const FacultyPage = ({ facultyContent }) => {
 
                   {hasFacultyValue(data.profile) && (
                       <div className="read-more-btn mt-auto">
-                        <Link href={data?.profile} target={data?.target}>
+                        <Link href={data?.profile} target={getLinkTarget(data?.profile, data?.target)}>
                           <span className="rbt-btn-link">
                             {data?.profileText || "View Profile"}{" "}
                             <i className="feather-arrow-up-right"></i>
@@ -398,7 +398,7 @@ const FacultyPage = ({ facultyContent }) => {
                         {hasFacultyValue(item.profile) &&
                           hasFacultyValue(item.profileText) && (
                           <div className="read-more-btn mt-auto">
-                            <Link href={item?.profile} target={item?.target}>
+                            <Link href={item?.profile} target={getLinkTarget(item?.profile, item?.target)}>
                               <span className="rbt-btn-link">
                                 {item?.profileText || "View Profile"}{" "}
                                 <i className="feather-arrow-up-right"></i>

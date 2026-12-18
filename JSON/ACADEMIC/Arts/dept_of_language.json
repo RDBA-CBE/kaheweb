@@ -54,7 +54,8 @@
               {
                 "title": "Curriculum and Syllabus for the Programmes",
                 "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/tamil.pdf",
-                "btnText": "B.A. (Tamil)"
+                "btnText": "B.A. (Tamil)",
+                "target": "_blank"
               },
               {
                 "title": "Research Programmes",
@@ -67,7 +68,8 @@
                 "url2": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/Ph.D-Tamil-2025-2026.pdf",
                 "btnText2": "2025-2026",
                 "url3": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Tamil-Ph.D-Syllabus-2026-2027.pdf",
-                "btnText3": "2026-2027"
+                "btnText3": "2026-2027",
+                "target": "_blank"
               }
             ],
             "type": "programme"
@@ -92,11 +94,13 @@
                 "url2": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.D-English.pdf",
                 "btnText2": "2024-2025",
                 "url3": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/Ph.D-English-Syllabus.pdf",
-                "btnText3": "2025-2026"
+                "btnText3": "2025-2026",
+                "target": "_blank"
               },
               {
                 "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PHD-ENGLISH-2026-27.pdf",
-                "btnText": "2026-2027"
+                "btnText": "2026-2027",
+                "target": "_blank"
               }
             ],
             "type": "programme"
@@ -2069,7 +2073,8 @@
             {
               "title": "Events",
               "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/tamil-events.pdf",
-              "btnText": "View"
+              "btnText": "View",
+              "target": "_blank"
             },
             {
               "title": "Events",

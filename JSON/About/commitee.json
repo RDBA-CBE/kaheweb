@@ -17,17 +17,20 @@
       {
         "src": "/images/Kahe/icons/about/committees/statutory-commitee/academic-council.svg",
         "title": "Academic Council",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Academic-Council.pdf"
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Academic-Council.pdf",
+        "target": "_blank"
       },
       {
         "src": "/images/Kahe/icons/about/committees/statutory-commitee/planning-and-monitoring-board.svg",
         "title": "Planning and Monitoring Board",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Planning-and-Monitoring-Board.pdf"
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Planning-and-Monitoring-Board.pdf",
+        "target": "_blank"
       },
       {
         "src": "/images/Kahe/icons/about/committees/statutory-commitee/finance-committee.svg",
         "title": "Finance Committee",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/03/Finance-Committee_KAHE_Feb-2025.pdf"
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/03/Finance-Committee_KAHE_Feb-2025.pdf",
+        "target": "_blank"
       }
     ]
   },
@@ -261,7 +264,8 @@
       {
         "id": 8,
         "title": "Internal Quality Assurance Cell",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/INTERNAL-QUALITH-ASSURANCE-CELL.pdf"
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/INTERNAL-QUALITH-ASSURANCE-CELL.pdf",
+        "target": "_blank"
       },
       {
         "id": 9,
@@ -319,7 +323,8 @@
       {
         "content": "As per the Central Information Commission (CIC) decision, Deemed to be University is not a Public Authority under Section 2(h) of the RTI Act, 2005.",
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/10/RTI-w.jpg",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/10/CIC-RM-C-2014-000433-MP.pdf"
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/10/CIC-RM-C-2014-000433-MP.pdf",
+        "target": "_blank"
       }
     ]
   }

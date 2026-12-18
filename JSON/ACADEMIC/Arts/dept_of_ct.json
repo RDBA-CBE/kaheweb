@@ -137,27 +137,33 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.ScCT-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.ScCT-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.Sc-CT-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.Sc-CT-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8A_BSc_CS_CT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8A_BSc_CS_CT.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/2023-2024-B.SC-CT-SYLLABUS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/2023-2024-B.SC-CT-SYLLABUS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc_.-CT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc_.-CT.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CT-2025-2026-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CT-2025-2026-Syllabus.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -169,27 +175,33 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.Sc-CS-COG-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.Sc-CS-COG-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/2021-BSc-CS-COG-SYS-COLOR-CODED.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/2021-BSc-CS-COG-SYS-COLOR-CODED.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8D_BSc_CS_CG.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8D_BSc_CS_CG.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Sc-Cog-_syllabus-2023-2024.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B.Sc-Cog-_syllabus-2023-2024.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc-CS-Cognitive-Systems.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc-CS-Cognitive-Systems.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCognitive-Systems-2025-2026-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCognitive-Systems-2025-2026-Syllabus.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -201,15 +213,18 @@
             "items": [
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc-CS-Cyber-Security.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc-CS-Cyber-Security.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCyber-Security-2025-2026-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/B.Sc-CSCyber-Security-2025-2026-Syllabus.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Cyber_Syllabus-2026-2027.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Cyber_Syllabus-2026-2027.pdf",
+                "target": "_blank"
               }
             ]
           }

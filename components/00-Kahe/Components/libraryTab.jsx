@@ -24,7 +24,9 @@ const LibraryTab = ({ tabSections, tabContent }) => {
 
   console.log("tabItems", tabItems);
 
-  const e_source = tabContent.find((item) => item.tab == "e_resource");
+  const e_source = tabContent.find(
+    (item) => item.tab === "e_resources" || item.tab === "e_resource"
+  );
   console.log("✌️e_source --->", e_source);
 
   const LlbraryContent = tabContent.find((item) => item.tab == "Library");

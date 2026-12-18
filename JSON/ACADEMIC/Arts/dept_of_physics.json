@@ -183,11 +183,13 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.Sc-Physics-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/B.Sc-Physics-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.-Sc.-Physics-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/B.-Sc.-Physics-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -199,31 +201,38 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/M.Sc-Physics-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/M.Sc-Physics-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.-Sc.-Physics-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.-Sc.-Physics-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/14B_MSc_PH.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/14B_MSc_PH.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/M.Sc-Physics-Syllabus-2023.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/M.Sc-Physics-Syllabus-2023.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/M.-Sc.-Physics.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/M.-Sc.-Physics.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/KAHE-M.Sc-Physics-2025-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/KAHE-M.Sc-Physics-2025-2026.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2028",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc_.-Physics-2026-2028-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc_.-Physics-2026-2028-Syllabus.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -235,31 +244,38 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Physics-Ph.D.-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Physics-Ph.D.-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PHYSICS-M.Phil-Ph.D-SYLLABUS-2021-Batch.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PHYSICS-M.Phil-Ph.D-SYLLABUS-2021-Batch.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/PHYSICS-M.Phil-Ph.D-SYLLABUS-2022-Batch.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/PHYSICS-M.Phil-Ph.D-SYLLABUS-2022-Batch.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/PHYSICS-Ph.D-SYLLABUS-2023-FINAL.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/PHYSICS-Ph.D-SYLLABUS-2023-FINAL.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.-D-PHYSICS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.-D-PHYSICS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/KAHE-Ph.D-Physics-2025-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/KAHE-Ph.D-Physics-2025-2026.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PHYSICS-Ph.D-SYLLABUS-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PHYSICS-Ph.D-SYLLABUS-2026.pdf",
+                "target": "_blank"
               }
             ]
           }

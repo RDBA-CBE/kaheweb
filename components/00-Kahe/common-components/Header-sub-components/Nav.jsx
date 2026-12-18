@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 import { useState, useEffect } from "react";
+import { getLinkTarget } from "@/utils/functions.utils";
 
 import MenuData from "../../../../data/kahe/MegaMenu.json";
 
@@ -215,7 +216,7 @@ const Nav = () => {
                 <Link
                   className={`${isOpen ? "open" : ""}`}
                   href={menu.link ? menu.link : "#"}
-                  target={menu.target ? menu.target : "_self"}
+                  target={getLinkTarget(menu.link, menu.target, "_self")}
                   onClick={() => {
                     logMenuClick("MAIN MENU", menu);
                     isMobile && toggleMenuItem(menu.menuType);
@@ -272,11 +273,11 @@ const Nav = () => {
                                 onMouseEnter={() => handleSubMenuHover(item)}
                               >
                                 <Link
-                                  className={`${showThreeCols ? "open" : ""} ${
-                                    activeSub === item ? "active" : ""
+                                  className={`${
+                                    activeSub === item ? "open active" : ""
                                   }`}
                                   href={item.link}
-                                  target={item.target ? item.target : "_self"}
+                                  target={getLinkTarget(item.link, item.target, "_self")}
                                   onClick={(e) => {
                                     logMenuClick("SUB MENU", item);
                                     if (isMobile && item.children) {
@@ -328,9 +329,7 @@ const Nav = () => {
                                         : ""
                                     }`}
                                     href={child.link}
-                                    target={
-                                      child.target ? child.target : "_self"
-                                    }
+                                    target={getLinkTarget(child.link, child.target, "_self")}
                                     onClick={(e) => {
                                       logMenuClick("CHILD MENU", child, true);
                                       // if (
@@ -373,11 +372,7 @@ const Nav = () => {
                                               setActiveChild(grand);
                                               closeAllMenus();
                                             }}
-                                            target={
-                                              grand.target
-                                                ? grand.target
-                                                : "_self"
-                                            }
+                                            target={getLinkTarget(grand.link, grand.target, "_self")}
                                           >
                                             {grand.title}
                                           </Link>
@@ -419,6 +414,10 @@ const Nav = () => {
                                 href={
                                   activeChild?.link || activeSub?.link || "#"
                                 }
+                                target={getLinkTarget(
+                                  activeChild?.link || activeSub?.link,
+                                  activeChild?.target || activeSub?.target
+                                )}
                               >
                                 <Image
                                   src={
