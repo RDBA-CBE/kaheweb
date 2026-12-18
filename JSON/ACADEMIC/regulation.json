@@ -1,163 +1,174 @@
 {
-
-   "bannerCon": {
+  "bannerCon": {
     "bannerImg": "/images/Kahe/academics/regulation/regulation-banner.webp",
     "title": "Regulation",
     "bannerCon": "Measuring understanding continuously, ensuring academic growth.",
     "applyLink": "/"
   },
-    "vision": {
-      "title": "Regulations",
-      "description": "The moulding of character is the top agenda of the institution. As the behaviour of the students will make or mark the reputation of the institution. Thus the students are advised to scrupulously abide by the following rules and regulations. It is mandatory for all the students to possess their identity card always which should be duly attested by the Registrar. Identity cards will be issued to the students soon after their admission. The students have to produce the ID Cards on demand by the authorities of Karpagam Academy of Higher Education.",
-      "src": "/images/Kahe/academics/regulation/regulation.webp",
-      "alt": "Vision Image"
-    },
-  
-    "attendance": {
-      "title": "Attendance",
-      "content": [
-        {
-          "title": "The attendance of the students is marked every hour.",
-          "btnText": "View",
-          "src": "/images/Kahe/icons/regulation/attendence.svg"
-        },
-        {
-          "title": "To appear for the examinations conducted by Karpagam Academy of Higher Education, a student has to earn 75% of attendance for each semester and satisfy the institution by his / her conduct and progress.",
-          "btnText": "View",
-            "src": "/images/Kahe/icons/regulation/attendence.svg"
-        },
-        {
-          "title": "If the student has secured attendance between 64% and 50%, the student shall not be permitted to appear for the current semester examinations. However the candidate is permitted to appear for his/her arrear examinations if any, and continue the programme.",
-          "btnText": "View",
-           "src": "/images/Kahe/icons/regulation/attendence.svg"
-        },
-        {
-          "title": "If the student has secured less than 50% of attendance, the student has to redo the course. However the student will be permitted to appear for arrear examinations.",
-          "btnText": "View",
-           "src": "/images/Kahe/icons/regulation/attendence.svg"
-        }
-      ]
-    },
-    "on_duty_attendance": {
-      "title": "On duty attendance",
-      "content": [
-        {
-          "title": "Students involved in Co & Extra-Curricular activities and hence missing regular classes should contact the respective authorities (Physical Director/NSS Officers/NCC Officers/ HODs/Faculty-in-charge for various activities) who will recommend the case to the Registrar for attendance within four working days. After four working days, the request will not be considered.",
-          "btnText": "View",
-           "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
-        },
-        {
-          "title": "Students must obtain written permission from the Registrar before undertaking these activities, and on the completion of the activities, they must submit a prescribed application form to the Registrar to claim the on duty attendance.",
-          "btnText": "View",
-          "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
-        }
-      ]
-    },
-  
-    "attendanceMarks": {
-      "tab": "ATTENDANCE",
-      "items": [
-        {
-          "type": "laboratories",
-          "title": "The Marks for attendance shall be awarded as given below",
-          "content": [
-            "Less than 75% – 0 Marks",
-            "75% to 80% – 2 Marks",
-            "80.1% to 85% – 3 Marks",
-            "85.1% to 90% – 4 Marks",
-            "90.1% to 100% – 5 Marks"
-          ]
-        }
-      ]
-    },
-  
-    "malpractices": {
-      "title": "Malpractices in Examinations",
-      "btnText": "View",
-      "content": [
-        {
-          "id": 1,
-          "title": "Candidate scribbling on the question paper will be sent out of the examination hall."
-        },
-        {
-          "id": 2,
-          "title": "Candidate found in possession of material in the form of printed / photostatted / cyclostyled / handwritten or in any other means i.e., written on paper, cloth, scale, furniture, hand/body etc., will be penalized."
-        },
-        {
-          "id": 3,
-          "title": "Candidate found copying from incriminating materials owned or borrowed in any form mentioned in Rule 2 or from the answer book of another candidate or abetting another candidate to copy will be penalized."
-        },
-        {
-          "id": 4,
-          "title": "Inserting previously written answer sheets brought from outside, aiding or assisting for copying from additional book pilfered already or passing on written bits for copying is liable to be penalized."
-        },
-        {
-          "id": 5,
-          "title": "Candidates refusing to accompany the Hall Superintendent to the Chief Superintendent or to the Registrar on account of his / her malpractice or exhibiting verbal resistance inside or outside the examination hall or running out of the hall with or without the answer paper or script will be penalized."
-        },
-        {
-          "id": 6,
-          "title": "Candidates should not leave the hall within 45 minutes from the time of commencement of examination, with or without question / answer paper."
-        },
-        {
-          "id": 7,
-          "title": "Candidate employing somebody to write examination will be penalized."
-        },
-        {
-          "id": 8,
-          "title": "Cell phones / pagers are not permitted in the examination halls. If any student is found possessing a mobile phone / pager in the examination hall, the device will be seized and returned only at the time of leaving Karpagam Academy of Higher Education with Transfer Certificate."
-        },
-        {
-          "id": 9,
-          "title": "Candidates will be permitted to enter the examination hall within 30 minutes."
-        }
-      ]
-    },
-  
-    "leaveRules": {
-      "title": "Other Activities",
-      "items": [
-        {
-          "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
-          "src": "/images/Kahe/academics/regulation/leave/1.webp",
-          "content": "Students should apply for leave to the respective class tutor / advisor and the HoD before availing leave."
-        },
-        {
-          "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
-         "src": "/images/Kahe/academics/regulation/leave/2.webp",
-          "content": "If leave is requested for reasons of illness for more than two days, the leave application along with a medical certificate should be submitted by the parents / local guardian on or within 3 days of the illness. A fitness certificate from the Doctor who treated the student should be submitted on the day of rejoining."
-        }
-      ]
-    },
-  
-    "feeRegulations": {
-      "items": [
-        {
-          "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/Kahe/academics/regulation/fee-regulations/1.webp",
-          "content": "Every student is liable to pay the whole fees for each semester. The fees should be paid within the indicated date."
-        },
-        {
-          "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-         "src": "/images/Kahe/academics/regulation/fee-regulations/2.webp",
-          "content": "Students who do not pay the fee on or before the last date indicated shall pay a fine as imposed by Karpagam Academy of Higher Education."
-        }
-      ]
-    },
-  
-    "certificates": {
-      "items": [
-        {
-          "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-         "src": "/images/Kahe/academics/regulation/certificates/1.webp",
-          "content": "Any student who wishes to obtain a Transfer or Conduct Certificate shall apply to the Registrar, Karpagam Academy of Higher Education."
-        },
-        {
-          "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
-          "src": "/images/Kahe/academics/regulation/certificates/2.webp",
-          "content": "Students representing Karpagam Academy of Higher Education in various activities should get bonafide certificates from the Registrar."
-        }
-      ]
-    }
+  "vision": {
+    "title": "Regulations",
+    "description": "The moulding of character is the top agenda of the institution. As the behaviour of the students will make or mark the reputation of the institution. Thus the students are advised to scrupulously abide by the following rules and regulations. It is mandatory for all the students to possess their identity card always which should be duly attested by the Registrar. Identity cards will be issued to the students soon after their admission. The students have to produce the ID Cards on demand by the authorities of Karpagam Academy of Higher Education.",
+    "src": "/images/Kahe/academics/regulation/regulation.webp",
+    "alt": "Vision Image"
+  },
+  "attendance": {
+    "title": "Attendance",
+    "content": [
+      {
+        "title": "Student Attendance shall be considered semester wise only. All the students are expected to attend classes everyday without fail. However, if there are some important and genuine reasons students can avail leave after obtaining prior permission from the respective class Tutor / Adviser and HoD / Dean / Registrar",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/attendence.svg"
+      },
+      {
+        "title": "The attendance of the students is marked every hour.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/attendence.svg"
+      },
+      {
+        "title": "To appear for the examinations conducted by Karpagam Academy of Higher Education, a student has to:\n(a) Earn 75% of attendance for each semester\n(b) Satisfy Karpagam Academy of Higher Education by his / her conduct and progress.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/attendence.svg"
+      },
+      {
+        "title": "If the student has secured attendance between 64% and 50%, the student shall not be permitted to appear for the current semester examinations. However the candidate is permitted to appear for his/her arrear examinations if any, and continue the programme.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/attendence.svg"
+      },
+      {
+        "title": "If the student has secured less than 50% of attendance, the student has to redo the course. However the student will be permitted to appear for arrear examinations.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/attendence.svg"
+      }
+    ]
+  },
+  "on_duty_attendance": {
+    "title": "On duty attendance",
+    "content": [
+      {
+        "title": "Students involved in Co & Extra-Curricular activities and hence missing regular classes should contact the respective authorities (Physical Director/NSS Officers/NCC Officers/ HODs/Faculty-in-charge for various activities) who will recommend the case to the Registrar for attendance within four working days. After four working days, the request will not be considered.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
+      },
+      {
+        "title": "Students must obtain written permission from the Registrar before undertaking these activities, and on the completion of the activities, they must submit a prescribed application form to the Registrar to claim the on duty attendance.",
+        "btnText": "View",
+        "src": "/images/Kahe/icons/regulation/onduty-attendence.svg"
+      }
+    ]
+  },
+  "attendanceMarks": {
+    "tab": "ATTENDANCE",
+    "items": [
+      {
+        "type": "laboratories",
+        "title": "The Marks for attendance shall be awarded as given below",
+        "content": [
+          "Less than 75% – 0 Marks",
+          "75% to 80% – 2 Mark",
+          "80.1% to 85% – 3 marks",
+          "85.1% to 90% – 4 marks",
+          "90.1% to 100% – 5 marks"
+        ]
+      }
+    ]
+  },
+  "malpractices": {
+    "title": "Malpractices in Examinations",
+    "btnText": "View",
+    "content": [
+      {
+        "id": 1,
+        "title": "Candidate scribbling on the question paper will be sent out of the examination hall."
+      },
+      {
+        "id": 2,
+        "title": "Candidate found in possession of material in the form of printed / Photostatted / cyclostyled / handwritten or in any other means i.e., written on paper, cloth, scale, furniture, hand/body etc., will be penalized."
+      },
+      {
+        "id": 3,
+        "title": "Candidate found copying from the incriminating materials owned or borrowed in any form mentioned in Rule 2 or from the answer book of another candidate or abetting another candidate to copy will be penalized."
+      },
+      {
+        "id": 4,
+        "title": "Inserting previously written answer sheets brought from outside, aiding or assisting for copying from additional book pilfered already or passing on written bits for copying is liable to be penalized."
+      },
+      {
+        "id": 5,
+        "title": "Candidates refusing to accompany the Hall Superintendent to the Chief Superintendent or to the Registrar on account of his / her malpractice or exhibiting verbal resistance inside or outside the examination hall or running out of the hall with or without the answer paper or script will be penalized."
+      },
+      {
+        "id": 6,
+        "title": "Candidates should not leave the hall within 45 minutes from the time of commencement of examination, with or without Question / Answer paper."
+      },
+      {
+        "id": 7,
+        "title": "Candidate employing somebody to write examination will be penalized."
+      },
+      {
+        "id": 8,
+        "title": "Cell phones/pagers are not permitted in the Exam Halls. If any student is found possessing a mobile phone/pager in the examination hall, the cell phone/pager will be seized and will be returned to the student at the time of leaving Karpagam Academy of Higher Education with TC."
+      },
+      {
+        "id": 9,
+        "title": "The Candidates will be permitted to enter the Exam Hall within 30 minutes."
+      },
+      {
+        "id": 10,
+        "title": "Note: The above are only guidelines and any other malpractice not covered under the above mentioned shall be suitably dealt with."
+      }
+    ]
+  },
+  "leaveRules": {
+    "title": "Leave",
+    "items": [
+      {
+        "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/leave/1.webp",
+        "content": "Students should apply for leave to the respective class tutor / advisor and the HoD before availing leave."
+      },
+      {
+        "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/leave/2.webp",
+        "content": "If leave is requested for reasons of illness for more than two days, the leave application along with a medical certificate should be submitted by the parents / local guardian on or within 3 days of the illness. A fitness certificate from the Doctor who treated the student should be submitted on the day of rejoining in Karpagam Academy of Higher Education."
+      },
+      {
+        "clsName": "col-lg-12 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/leave/2.webp",
+        "content": "Note: Submission of leave application with/without medical certificate does not entitle that a student can earn attendance for the days of his/her absence."
+      }
+    ]
+  },
+  "feeRegulations": {
+    "items": [
+      {
+        "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/fee-regulations/1.webp",
+        "content": "In an academic year, payment of fees is divided into two semesters. After the summer vacation, the odd semester commences from June and continues to the end of October. The Even semester commences from the middle of November to the end of March."
+      },
+      {
+        "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/fee-regulations/1.webp",
+        "content": "Every student is liable to pay the whole fees for each semester. The fees should be paid within the indicated date."
+      },
+      {
+        "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/fee-regulations/2.webp",
+        "content": "Students who do not pay the fee on or before the last date indicated shall pay a fine as imposed by Karpagam Academy of Higher Education."
+      }
+    ]
+  },
+  "certificates": {
+    "items": [
+      {
+        "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/certificates/1.webp",
+        "content": "Any student who wishes to obtain a Transfer or Conduct Certificate shall apply to the Registrar, Karpagam Academy of Higher Education."
+      },
+      {
+        "clsName": "col-lg-6 col-md-6 col-sm-6 col-12",
+        "src": "/images/Kahe/academics/regulation/certificates/2.webp",
+        "content": "Students representing Karpagam Academy of Higher Education in various activities should get bonafide certificates from the Registrar."
+      }
+    ]
   }
-  
+}
