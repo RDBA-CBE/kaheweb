@@ -57,7 +57,7 @@ export const VERIFIED_CHAT_OPTIONS = [
 export const SUPPORT_OPTION = "Support";
 
 /** Site page opened when Support is clicked. */
-export const SUPPORT_PAGE_PATH = "/kahe/admissions";
+export const SUPPORT_PAGE_PATH = "/admissions";
 
 const VERIFIED_BY_KEY = new Map(
   VERIFIED_CHAT_OPTIONS.map((label) => [normalizeOption(label), label])

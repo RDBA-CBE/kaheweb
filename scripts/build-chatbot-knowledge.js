@@ -45,7 +45,7 @@ function walkPages(dir, base = "") {
   const results = [];
   if (!fs.existsSync(dir)) return results;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith(".") || entry.name.startsWith("[")) continue;
+    if (entry.name.startsWith(".") || entry.name.startsWith("[") || entry.name === "api") continue;
     const full = path.join(dir, entry.name);
     if (entry.isDirectory()) {
       results.push(...walkPages(full, `${base}/${entry.name}`));
@@ -56,14 +56,12 @@ function walkPages(dir, base = "") {
   return results;
 }
 
-const routes = walkPages(path.join(ROOT, "app/kahe"), "/kahe");
+const routes = walkPages(path.join(ROOT, "app"), "");
 for (const r of routes) {
   const link = r.replace(/\/$/, "") || r;
   if (!seen.has(link.toLowerCase())) {
-    const title = link
-      .split("/")
-      .filter(Boolean)
-      .pop()
+    const segment = link.split("/").filter(Boolean).pop() || "Home";
+    const title = segment
       .replace(/-/g, " ")
       .replace(/\b\w/g, (c) => c.toUpperCase());
     uniquePages.push({ title, link, desc: "" });
@@ -187,88 +185,88 @@ for (const file of jsonFiles) {
 const faqHints = [
   {
     q: "admissions / how to apply / eligibility",
-    link: "/kahe/admissions",
+    link: "/admissions",
     note: "Admissions overview, UG/PG/Research programmes, how to apply",
   },
   {
     q: "fees / fee structure",
-    link: "/kahe/admissions",
+    link: "/admissions",
     note: "Contact Admissions or submit enquiry for the latest fee details",
   },
   {
     q: "courses / programmes / departments",
-    link: "/kahe/academics",
+    link: "/academics",
     note: "Engineering, Arts & Science, Architecture, Pharmacy",
   },
   {
     q: "hostel / accommodation",
-    link: "/kahe/campus-life/hostel",
+    link: "/campus-life/hostel",
     note: "Campus hostel facilities",
   },
   {
     q: "placement / recruiters / jobs",
-    link: "/kahe/placement",
+    link: "/placement",
     note: "Training & Placement cell and recruiting companies",
   },
   {
     q: "scholarship",
-    link: "/kahe/scholarship",
+    link: "/scholarship",
     note: "Scholarship information",
   },
   {
     q: "exam / results / CIA / ESE",
-    link: "/kahe/examinations",
+    link: "/examinations",
     note: "Examination notifications, CIA, ESE",
   },
   {
     q: "library",
-    link: "/kahe/academics/library",
+    link: "/academics/library",
     note: "Central library and LMS",
   },
   {
     q: "research / PhD / patents",
-    link: "/kahe/research",
+    link: "/research",
     note: "Research overview, guides, scholars, patents",
   },
   {
     q: "international / foreign admission",
-    link: "/kahe/office-of-international-affairs",
+    link: "/office-of-international-affairs",
     note: "Office of International Affairs",
   },
   {
     q: "bus / transport",
-    link: "/kahe/bus-schedule",
+    link: "/bus-schedule",
     note: "Bus schedule",
   },
   {
     q: "contact / phone / email / address",
-    link: "/kahe/admissions",
+    link: "/admissions",
     note: "Admissions contact and campus address in Coimbatore",
   },
   {
     q: "NCC / NSS / YRC / campus life",
-    link: "/kahe/campus-life",
+    link: "/campus-life",
     note: "Campus life activities and facilities",
   },
   {
     q: "vacancies / careers / jobs at KAHE",
-    link: "/kahe/current-vacancies",
+    link: "/current-vacancies",
     note: "Current vacancies",
   },
-  { q: "NIRF / ranking", link: "/kahe/nirf", note: "NIRF information" },
+  { q: "NIRF / ranking", link: "/nirf", note: "NIRF information" },
   {
     q: "gallery / photos",
-    link: "/kahe/campus-life/gallery",
+    link: "/campus-life/gallery",
     note: "Campus gallery",
   },
-  { q: "parents", link: "/kahe/parents", note: "Parents information" },
+  { q: "parents", link: "/parents", note: "Parents information" },
   {
     q: "students portal / student info",
-    link: "/kahe/students",
+    link: "/students",
     note: "Student related information",
   },
-  { q: "TBI / incubation", link: "/kahe/tbi", note: "Technology Business Incubator" },
-  { q: "RTI", link: "/kahe/rti", note: "Right to Information" },
+  { q: "TBI / incubation", link: "/tbi", note: "Technology Business Incubator" },
+  { q: "RTI", link: "/rti", note: "Right to Information" },
 ];
 
 const collegeFacts = {

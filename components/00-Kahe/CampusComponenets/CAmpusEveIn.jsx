@@ -17,7 +17,7 @@ const CampusEveIn = ({ data }) => {
       JSON.stringify(data)
     );
     sessionStorage.setItem("camGalUrl", window.location.href);
-    router.push(`/kahe/campus-gallery/${data.slug}`);
+    router.push(`/campus-gallery/${data.slug}`);
   };
 
   console.log("Campus?.convocation2024", data);

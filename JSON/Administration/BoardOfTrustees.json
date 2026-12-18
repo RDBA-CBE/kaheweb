@@ -12,42 +12,42 @@
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Board of Trustees",
-          "url": "/kahe/administration/board-of-trustees/"
+          "url": "/administration/board-of-trustees/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Chancellor",
-          "url": "/kahe/administration/chancellor/"
+          "url": "/administration/chancellor/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Vice Chancellor",
-          "url": "/kahe/administration/vice-chancellor/"
+          "url": "/administration/vice-chancellor/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Registrar",
-          "url": "/kahe/administration/kahe-registrar/"
+          "url": "/administration/kahe-registrar/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Deans",
-          "url": "/kahe/administration/deans/"
+          "url": "/administration/deans/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Controller of Examinations",
-          "url": "/kahe/administration/controller-of-examinations/"
+          "url": "/administration/controller-of-examinations/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "Finance Officer",
-          "url": "/kahe/administration/finance-officer/"
+          "url": "/administration/finance-officer/"
         },
         {
           "src": "/images/Kahe/icons/examination/overview/eaxm-notification.svg",
           "title": "IQAC",
-          "url": "/kahe/administration/iqac/"
+          "url": "/administration/iqac/"
         }
       ]
     }
@@ -66,19 +66,19 @@
         "title": "President",
         "caption": "Dr. R. Vasanthakumar",
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/President-1.jpg",
-        "url": "/kahe/administration/board-of-trustees/president/"
+        "url": "/administration/board-of-trustees/president/"
       },
       {
         "title": "Trustees",
         "caption": "Shrimathi V. Damayanthi and Shri V. Karthick",
         "src": "/images/Kahe/Innerpages/user-placeholder.png",
-        "url": "/kahe/administration/board-of-trustees/trustee/"
+        "url": "/administration/board-of-trustees/trustee/"
       },
       {
         "title": "CEO for Karpagam Educational Institutions",
         "caption": "Er. K. Murugaiah",
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Advisor.jpg",
-        "url": "/kahe/administration/board-of-trustees/ceo/"
+        "url": "/administration/board-of-trustees/ceo/"
       }
     ]
   },
@@ -202,7 +202,7 @@
         "url1": "https://kahedu.edu.in/academics/arts-science-and-humanities/",
         "title2": "Dean :",
         "content2": "Arts, Science, Commerce and Management",
-        "url2": "/kahe/academics/arts-science-and-humanities"
+        "url2": "/academics/arts-science-and-humanities"
       },
       {
         "id": 2,
@@ -211,7 +211,7 @@
         "url1": "https://kahedu.edu.in/academics/engineering/",
         "title2": "Dean :",
         "content2": "Engineering",
-        "url2": "/kahe/academics/engineering"
+        "url2": "/academics/engineering"
       },
       {
         "id": 3,
@@ -220,7 +220,7 @@
         "url1": "https://kahedu.edu.in/academics/architecture/",
         "title2": "Dean :",
         "content2": "Architecture, Designing and Planning",
-        "url2": "/kahe/academics/architecture"
+        "url2": "/academics/architecture"
       },
       {
         "id": 4,
@@ -229,7 +229,7 @@
         "url1": "https://kahedu.edu.in/academics/pharmacy/",
         "title2": "Dean :",
         "content2": "Pharmacy",
-        "url2": "/kahe/academics/pharmacy"
+        "url2": "/academics/pharmacy"
       },
       {
         "id": 5,
@@ -238,7 +238,7 @@
         "url1": "https://kahedu.edu.in/dean-linguistics/",
         "title2": "Dean :",
         "content2": "Linguistics",
-        "url2": "/kahe/dean-linguistics"
+        "url2": "/dean-linguistics"
       },
       {
         "id": 6,
@@ -247,7 +247,7 @@
         "url1": "https://kahedu.edu.in/dean-rd-and-industry-relations/",
         "title2": "Dean :",
         "content2": "R&D and Industry Relations",
-        "url2": "/kahe/dean-rd-and-industry-relations"
+        "url2": "/dean-rd-and-industry-relations"
       }
     ]
   },
