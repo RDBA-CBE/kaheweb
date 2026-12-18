@@ -1,0 +1,273 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/academics/regulation/regulation-banner.webp",
+    "title": "Academic Regulations",
+    "bannerCon": "Measuring understanding continuously, ensuring academic growth.",
+    "applyLink": "/"
+  },
+  "title": "Academic Regulations",
+  "tabs": [
+    {
+      "id": "fascm",
+      "label": "FASCM"
+    },
+    {
+      "id": "foe",
+      "label": "FOE"
+    },
+    {
+      "id": "fadp",
+      "label": "FADP"
+    },
+    {
+      "id": "fop",
+      "label": "FOP"
+    },
+    {
+      "id": "fpa",
+      "label": "FPA"
+    }
+  ],
+  "tabContent": [
+    {
+      "tab": "fascm",
+      "fascm": {
+        "title": "FASCM",
+        "content": [
+          {
+            "subtitle": "UG",
+            "id": 1,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-REGULATIONS-2025-2026-FASCM.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FASCM-UG-REGULATION-2026-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          },
+          {
+            "subtitle": "PG",
+            "id": 2,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-REGULATIONS-2025-2026-FASCM.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FASCM-PG-REGULATION-2026-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "foe",
+      "foe": {
+        "title": "FOE",
+        "content": [
+          {
+            "subtitle": "UG",
+            "id": 1,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-REGULATIONS-2025-2026-FOE.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FOE-UG-REGULATIONS-26-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          },
+          {
+            "subtitle": "PG",
+            "id": 2,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-REGULATIONS-2025-2026-FOE.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FOE-PG-REGULATIONS-26-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "fadp",
+      "fadp": {
+        "title": "FADP",
+        "content": [
+          {
+            "subtitle": "UG",
+            "id": 1,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-REGULATIONS-2025-2026-FADP.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/Arch-REGULATION-2026-27-UG.pdf",
+                "target": "_blank"
+              }
+            ]
+          },
+          {
+            "subtitle": "PG",
+            "id": 2,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-REGULATIONS-2025-2026-FADP-1.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/Arch-REGULATION-2026-27-PG.pdf",
+                "target": "_blank"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "fop",
+      "fop": {
+        "title": "FOP",
+        "content": [
+          {
+            "subtitle": "UG",
+            "id": 1,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-REGULATIONS-2025-2026-FOP.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FOP-Regulations-UG-2026-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          },
+          {
+            "subtitle": "PG",
+            "id": 2,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-REGULATIONS-2025-2026-FOP.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FOP-Regulations-PG-2026-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "fpa",
+      "fpa": {
+        "title": "FPA",
+        "content": [
+          {
+            "subtitle": "UG",
+            "id": 1,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/UG-REGULATIONS-2025-2026-FPA.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FPA-UG-REGULATIONS-26-27-1.pdf",
+                "target": "_blank"
+              }
+            ]
+          },
+          {
+            "subtitle": "PG",
+            "id": 2,
+            "list": [
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2025 – 2026",
+                "item": "2025 – 2026",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/PG-REGULATIONS-2025-2026-FPA.pdf",
+                "target": "_blank"
+              },
+              {
+                "src": "/images/Kahe/Innerpages/file.png",
+                "title": "2026 – 2027",
+                "item": "2026 – 2027",
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/FASCM-PG-REGULATION-2026-27.pdf",
+                "target": "_blank"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

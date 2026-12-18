@@ -19,7 +19,7 @@
         },
         {
           "id": 2,
-          "title": "Vision And Mission",
+          "title": "Vision & Mission",
           "link": "/vision-and-mission/",
           "desc": "To be a hub of excellence, innovation, and holistic learning.",
           "src": "/images/Kahe/menu/about.svg"
@@ -83,7 +83,7 @@
         },
         {
           "id": 4,
-          "title": "Committees",
+          "title": "Committee",
           "link": "#",
           "desc": "Driving effective teamwork and institutional efficiency.",
           "src": "/images/Kahe/menu/about.svg",
@@ -95,7 +95,7 @@
               "src": "/images/Kahe/menu/about.svg"
             },
             {
-              "title": "Non-Statutory Committees",
+              "title": "Non Statutory Committees",
               "link": "/non-statutory-committees",
               "desc": "Facilitating academic, cultural, and co-curricular excellence.",
               "src": "/images/Kahe/menu/about.svg"
@@ -133,12 +133,10 @@
               "title": "Dean",
               "link": "/academics/arts-science-and-humanities/"
             },
-
             {
-              "title": "Department of Artificial Intelligence and Data Science",
+              "title": "Department of Artificial Intelligence & Data Science",
               "link": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science/"
             },
-
             {
               "title": "Department of Computer Technology",
               "link": "/academics/arts-science-and-humanities/department-of-computer-technology/",
@@ -153,22 +151,18 @@
                 }
               ]
             },
-
             {
               "title": "Department of Computer Applications",
               "link": "/academics/arts-science-and-humanities/department-of-computer-application/"
             },
-
             {
               "title": "Department of Information Technology",
               "link": "/academics/arts-science-and-humanities/department-of-information-technology/"
             },
-
             {
               "title": "Department of Computer Science",
               "link": "/academics/arts-science-and-humanities/department-of-computer-science/"
             },
-
             {
               "title": "Department of Commerce",
               "link": "/academics/arts-science-and-humanities/department-of-commerce/",
@@ -189,11 +183,11 @@
                   "title": "Department of Business Process Services",
                   "link": "/academics/arts-science-and-humanities/department-of-commerce/"
                 },
-                 {
+                {
                   "title": "Department of International Accounting and Finance",
                   "link": "/academics/arts-science-and-humanities/department-of-commerce/"
                 },
-                 {
+                {
                   "title": "Department of Financial Analytics",
                   "link": "/academics/arts-science-and-humanities/department-of-commerce/"
                 }
@@ -203,12 +197,10 @@
               "title": "Department of Management",
               "link": "/academics/arts-science-and-humanities/department-of-management/"
             },
-
             {
               "title": "Department of Biotechnology",
               "link": "/academics/arts-science-and-humanities/department-of-biotechnology/"
             },
-
             {
               "title": "Department of Microbiology",
               "link": "/academics/arts-science-and-humanities/department-of-microbiology/"
@@ -233,7 +225,6 @@
               "title": "Department of Astrology",
               "link": "/academics/arts-science-and-humanities/department-of-astrology/"
             },
-
             {
               "title": "Department of Biochemistry",
               "link": "/academics/arts-science-and-humanities/department-of-biochemistry/"
@@ -355,8 +346,28 @@
           ]
         },
         {
+          "id": 8,
+          "title": "Library",
+          "link": "/academics/library"
+        },
+        {
+          "id": 9,
+          "title": "Regulations",
+          "link": "/academics/regulations",
+          "children": [
+            {
+              "title": "Overview",
+              "link": "/academics/regulations/regulations-overview/"
+            },
+            {
+              "title": "Academic Regulations",
+              "link": "/academics/regulations/academic-regulations/"
+            }
+          ]
+        },
+        {
           "id": 7,
-          "title": "Nep",
+          "title": "NEP",
           "link": "#",
           "children": [
             {
@@ -380,16 +391,6 @@
               ]
             }
           ]
-        },
-        {
-          "id": 8,
-          "title": "Library",
-          "link": "/academics/library"
-        },
-        {
-          "id": 9,
-          "title": "Regulations",
-          "link": "/academics/regulations"
         },
         {
           "id": 11,
@@ -506,25 +507,25 @@
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
-              "title": "How To Apply",
+              "title": "How to apply",
               "link": "/admissions/admission-details/how-to-apply",
               "desc": "Simple instructions to apply and secure your place at KAHE.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
-              "title": "UG Programs",
+              "title": "Under Graduate Programmes",
               "link": "/admissions/admission-details/ug-programs",
               "desc": "Offering a diverse range of undergraduate programs for holistic learning and career readiness.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
-              "title": "PG Programs",
+              "title": "Post Graduate Programmes",
               "link": "/admissions/admission-details/pg-programs",
               "desc": "Advanced postgraduate programs to foster expertise, research, and professional growth.",
               "src": "/images/Kahe/menu/admissions.svg"
             },
             {
-              "title": "Research Programs",
+              "title": "Research Programmes",
               "link": "/admissions/admission-details/research-programs",
               "desc": "Enabling cutting-edge research for scientific and societal impact.",
               "src": "/images/Kahe/menu/admissions.svg"
@@ -539,6 +540,13 @@
           ]
         },
         {
+          "id": 5,
+          "title": "Admissions Enquiry",
+          "link": "/admissions/admissions-enquiry/",
+          "desc": "Get guidance and assistance with the admission process.",
+          "src": "/images/Kahe/menu/admissions.svg"
+        },
+        {
           "id": 3,
           "title": "Downloads",
           "link": "/admissions/downloads",
@@ -547,7 +555,7 @@
         },
         {
           "id": 3,
-          "title": "Study In India",
+          "title": "Study in India",
           "link": "/admissions/study-in-india",
           "desc": "Join KAHE and explore world-class education in India.",
           "src": "/images/Kahe/menu/admissions.svg"
@@ -601,7 +609,7 @@
         },
         {
           "id": 6,
-          "title": "Result",
+          "title": "Results",
           "link": "https://karpagam.edu.in/Automation/studentOnline.do?param=login&Id=1",
           "desc": "Check your exam results quickly and reliably.",
           "src": "/images/Kahe/menu/examination.svg",
@@ -610,7 +618,7 @@
         {
           "id": 7,
           "title": "eSanad Notification",
-          "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/eSanad-notification.pdf",
+          "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/eSanad-notification-updated-as-on-27.7.2026.pdf",
           "desc": "Access important eSanad-related information quickly.",
           "src": "/images/Kahe/menu/examination.svg",
           "target": "_blank"
@@ -665,7 +673,7 @@
         },
         {
           "id": 2,
-          "title": "Research Programs",
+          "title": "Research Programmes",
           "link": "/admissions/admission-details/research-programs/"
         },
         {
@@ -675,7 +683,7 @@
         },
         {
           "id": 4,
-          "title": "Center Of Excellence",
+          "title": "Center of Excellence",
           "link": "/research/center-of-excellence/"
         },
         {
@@ -705,7 +713,7 @@
         },
         {
           "id": 10,
-          "title": "Research Guide Lines",
+          "title": "Research Policy and Guidelines",
           "link": "/research/research-guide-lines/"
         },
         {
@@ -715,12 +723,12 @@
         },
         {
           "id": 12,
-          "title": "List Of Phd Guides For Research Supervisors",
+          "title": "List of PhD Research Supervisors",
           "link": "/research/list-of-ph-d-guides-for-research/"
         },
         {
           "id": 13,
-          "title": "Viva Voce Examination",
+          "title": "Viva-Voce Examination",
           "link": "/research/viva-voce-examination/"
         },
         {
@@ -783,7 +791,7 @@
         },
         {
           "id": 3,
-          "title": "Collaboration and Mobility",
+          "title": "Collaboration  and Mobility",
           "link": "/office-of-international-affairs/collaboration-and-exchanges/",
           "desc": "Enabling international collaboration and student-faculty mobility programs.",
           "src": "/images/Kahe/menu/office-of-international-affairs.svg",
@@ -875,6 +883,13 @@
           "link": "/placement/contact-details/",
           "desc": "Connecting you to KAHE—quickly and efficiently.",
           "src": "/images/Kahe/menu/training-placement.svg"
+        },
+        {
+          "id": 5,
+          "title": "Achievements",
+          "link": "/achievements/",
+          "desc": "Explore student achievements and career milestones.",
+          "src": "/images/Kahe/menu/training-placement.svg"
         }
       ]
     },
@@ -896,10 +911,10 @@
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
-          "id": 2,
-          "title": "Campus Events",
-          "link": "/campus-life/campus-events/",
-          "desc": "Moments that bring the KAHE community together",
+          "id": 14,
+          "title": "News & Events",
+          "link": "/news-events-archives/",
+          "desc": "Stay updated with the latest news, events and activities at KAHE.",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
@@ -935,6 +950,13 @@
           "title": "Learning Center",
           "link": "/campus-life/learning-center/",
           "desc": "Supporting students with focused learning and skill enhancement.",
+          "src": "/images/Kahe/menu/campus-life.svg"
+        },
+        {
+          "id": 2,
+          "title": "Campus Events",
+          "link": "/campus-life/campus-events/",
+          "desc": "Moments that bring the KAHE community together",
           "src": "/images/Kahe/menu/campus-life.svg"
         },
         {
