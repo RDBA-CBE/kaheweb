@@ -6,14 +6,22 @@ export const SITE_BASE_URL = String(SITE_BASE_URL_CONST || "").replace(
   ""
 );
 
+const SITE_HOST_RE = /^(?:www\.)?(?:kaheweb\.vercel\.app|kahedu\.edu\.in|localhost)$/i;
+
 export function isSiteAppPath(pathname = "") {
-  return String(pathname).startsWith("/kahe");
+  const p = String(pathname || "");
+  return (
+    p.startsWith("/") &&
+    !p.startsWith("/api") &&
+    !/\.pdf(\?|#|$)/i.test(p) &&
+    !/\/wp-content\//i.test(p)
+  );
 }
 
 /**
  * Convert chatbot link targets to a safe absolute URL.
- * - /kahe/... pages → SITE_BASE_URL
- * - Wrong absolute /kahe links on other hosts → rewritten to SITE_BASE_URL
+ * - /... app pages → SITE_BASE_URL
+ * - Wrong absolute app links on kahedu/kaheweb → rewritten to SITE_BASE_URL
  * - PDF / wp-content / other https docs → left unchanged
  */
 export function resolveChatHref(url = "", fallbackOrigin = "") {
@@ -26,8 +34,10 @@ export function resolveChatHref(url = "", fallbackOrigin = "") {
     try {
       const u = new URL(raw);
       const isPdfOrUpload =
-        /\.pdf(\?|#|$)/i.test(u.pathname) || /\/wp-content\//i.test(u.pathname);
-      if (isSiteAppPath(u.pathname) && !isPdfOrUpload) {
+        /\.pdf(\?|#|$)/i.test(u.pathname) ||
+        /\/wp-content\//i.test(u.pathname) ||
+        /^\/(?:blog|n|policy)(\/|$)/i.test(u.pathname);
+      if (SITE_HOST_RE.test(u.hostname) && isSiteAppPath(u.pathname) && !isPdfOrUpload) {
         return `${base}${u.pathname.replace(/\/$/, "") || ""}${u.search}${u.hash}`;
       }
       return raw;
@@ -43,14 +53,18 @@ export function resolveChatHref(url = "", fallbackOrigin = "") {
   return `${base}${path}`;
 }
 
-/** Normalize absolute site page URLs down to /kahe/... paths for validation. */
+/** Normalize absolute site page URLs down to /... paths for validation. */
 export function toInternalPath(url = "") {
   const raw = String(url || "").trim();
   if (!raw) return "";
   if (/^https?:\/\//i.test(raw)) {
     try {
       const u = new URL(raw);
-      if (isSiteAppPath(u.pathname)) {
+      const isUpload =
+        /\.pdf(\?|#|$)/i.test(u.pathname) ||
+        /\/wp-content\//i.test(u.pathname) ||
+        /^\/(?:blog|n|policy)(\/|$)/i.test(u.pathname);
+      if (SITE_HOST_RE.test(u.hostname) && isSiteAppPath(u.pathname) && !isUpload) {
         return u.pathname.replace(/\/$/, "") || "/";
       }
       return raw;

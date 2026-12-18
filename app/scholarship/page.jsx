@@ -1,7 +1,7 @@
 "use client";
 
-import data from "../../../JSON/scholarship.json";
-import AboutOverview from "../../../components/00-Kahe/Components/AboutOverview";
+import data from "@/JSON/scholarship.json";
+import AboutOverview from "@/components/00-Kahe/Components/AboutOverview";
 import { Provider } from "react-redux";
 import Context from "@/context/Context";
 import Store from "@/redux/store";

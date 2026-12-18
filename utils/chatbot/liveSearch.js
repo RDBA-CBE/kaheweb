@@ -17,22 +17,22 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Admission Procedure",
-        url: "/kahe/admissions/admission-details/admission-procedure",
+        url: "/admissions/admission-details/admission-procedure",
         reason: "Arts / Management / PG admission process",
       },
       {
         title: "PG Programmes",
-        url: "/kahe/admissions/admission-details/pg-programs",
+        url: "/admissions/admission-details/pg-programs",
         reason: "MBA and other PG programmes",
       },
       {
         title: "Department of Management",
-        url: "/kahe/academics/arts-science-and-humanities/department-of-management",
+        url: "/academics/arts-science-and-humanities/department-of-management",
         reason: "MBA programme details",
       },
       {
         title: "How to Apply",
-        url: "/kahe/admissions/admission-details/how-to-apply",
+        url: "/admissions/admission-details/how-to-apply",
         reason: "Application steps",
       },
     ],
@@ -48,12 +48,12 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "PG Programmes",
-        url: "/kahe/admissions/admission-details/pg-programs",
+        url: "/admissions/admission-details/pg-programs",
         reason: "MCA and PG programmes",
       },
       {
         title: "Admission Procedure",
-        url: "/kahe/admissions/admission-details/admission-procedure",
+        url: "/admissions/admission-details/admission-procedure",
         reason: "Admission process",
       },
     ],
@@ -77,22 +77,22 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Admission Procedure",
-        url: "/kahe/admissions/admission-details/admission-procedure",
+        url: "/admissions/admission-details/admission-procedure",
         reason: "Engineering admission process & eligibility",
       },
       {
         title: "UG Programmes",
-        url: "/kahe/admissions/admission-details/ug-programs",
+        url: "/admissions/admission-details/ug-programs",
         reason: "B.E / B.Tech programme list",
       },
       {
         title: "How to Apply",
-        url: "/kahe/admissions/admission-details/how-to-apply",
+        url: "/admissions/admission-details/how-to-apply",
         reason: "Application steps",
       },
       {
         title: "Faculty of Engineering",
-        url: "/kahe/academics/engineering",
+        url: "/academics/engineering",
         reason: "Engineering departments",
       },
     ],
@@ -110,17 +110,17 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Admissions",
-        url: "/kahe/admissions",
+        url: "/admissions",
         reason: "Admissions overview",
       },
       {
         title: "How to Apply",
-        url: "/kahe/admissions/admission-details/how-to-apply",
+        url: "/admissions/admission-details/how-to-apply",
         reason: "Application guide",
       },
       {
         title: "Admission Procedure",
-        url: "/kahe/admissions/admission-details/admission-procedure",
+        url: "/admissions/admission-details/admission-procedure",
         reason: "Programme-wise procedure",
       },
     ],
@@ -132,7 +132,7 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Hostel",
-        url: "/kahe/campus-life/hostel",
+        url: "/campus-life/hostel",
         reason: "Hostel facilities",
       },
     ],
@@ -149,12 +149,12 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Training & Placement",
-        url: "/kahe/placement",
+        url: "/placement",
         reason: "Placement cell",
       },
       {
         title: "Recruiting Companies",
-        url: "/kahe/placement/recruiting-companies",
+        url: "/placement/recruiting-companies",
         reason: "Recruiters list",
       },
     ],
@@ -166,7 +166,7 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Scholarship",
-        url: "/kahe/scholarship",
+        url: "/scholarship",
         reason: "Scholarship details",
       },
     ],
@@ -181,7 +181,7 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Examinations",
-        url: "/kahe/examinations",
+        url: "/examinations",
         reason: "Exam info",
       },
     ],
@@ -199,7 +199,7 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Campus Life",
-        url: "/kahe/campus-life",
+        url: "/campus-life",
         reason: "Campus activities",
       },
     ],
@@ -211,7 +211,7 @@ const INTENT_ROUTES = [
     links: [
       {
         title: "Admissions Contact",
-        url: "/kahe/admissions",
+        url: "/admissions",
         reason: "Contact details",
       },
     ],

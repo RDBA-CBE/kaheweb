@@ -917,12 +917,12 @@ export default function Chatbot() {
           links: [
             {
               title: "Admissions",
-              url: "/kahe/admissions",
+              url: "/admissions",
               reason: "Contact Admissions",
             },
             {
               title: "How to Apply",
-              url: "/kahe/admissions/admission-details/how-to-apply",
+              url: "/admissions/admission-details/how-to-apply",
               reason: "Application steps",
             },
           ],

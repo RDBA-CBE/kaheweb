@@ -9,6 +9,11 @@ const Breadcrumb = ({ items = [], showHome = true }) => {
 console.log('✌️items --->', items);
   // const { sidebar, setSidebar } = useAppContext();
 
+  const formatHref = (href = "") => {
+    if (!href) return "/";
+    return `${base}/${href.replace(/^\/+/, "")}`.replace(/\/{2,}/g, "/");
+  };
+
   // Default Home item
   const homeItem = { label: "Home", href: "/" };
 
@@ -38,7 +43,7 @@ console.log('✌️items --->', items);
               {!isLast && item.href ? (
                 <Link
                   href={
-                    item.label !== "Home" ? `${base}/${item.href}` : item.href
+                    item.label !== "Home" ? formatHref(item.href) : item.href
                   }
                   className="fw-medium text-decoration-none text-secondary"
                 >

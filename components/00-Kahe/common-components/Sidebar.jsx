@@ -12,9 +12,10 @@ const Sidebar = ({ subMenu }) => {
   const [openSubIndex, setOpenSubIndex] = useState({});
 
   const normalize = (path = "") => path.replace(/\/+$/, "");
+  const formatLink = (link = "") => `/${link.replace(/^\/+/, "")}`;
   const currentPath = normalize(pathname);
 
-  const isActive = (link = "") => currentPath === normalize(`/kahe${link}`);
+  const isActive = (link = "") => currentPath === normalize(formatLink(link));
 
   const toggleAccordion = (index) => {
     setOpenIndex(openIndex === index ? null : index);
@@ -56,7 +57,7 @@ const Sidebar = ({ subMenu }) => {
                 className="my-0 py-0 d-flex flex-column"
                 onClick={() => {
                   if (!hasSubmenu && item.link) {
-                    window.location.href = `/kahe${item.link}`;
+                    window.location.href = formatLink(item.link);
                   } else {
                     toggleAccordion(index);
                   }
@@ -80,7 +81,7 @@ const Sidebar = ({ subMenu }) => {
                       }}
                     >
                       {/* <Link
-                        href={item.link ? `/kahe${item.link}` : "#"}
+                        href={item.link ? formatLink(item.link) : "#"}
                         
                       > */}
                       {item.category}
@@ -145,7 +146,7 @@ const Sidebar = ({ subMenu }) => {
                                 }`}
                               >
                                 <Link
-                                  href={`/kahe${sub.link}`}
+                                  href={formatLink(sub.link)}
                                   onClick={() => setSidebar(false)}
                                 >
                                   {sub.name}
@@ -169,7 +170,7 @@ const Sidebar = ({ subMenu }) => {
                                         }`}
                                       >
                                         <Link
-                                          href={`/kahe${child.link}`}
+                                          href={formatLink(child.link)}
                                           onClick={() => setSidebar(false)}
                                         >
                                           {child.name}

@@ -1,4 +1,4 @@
-export const base = "/kahe";
+export const base = "";
 
 /** Live Next.js site URL (app pages). PDF uploads stay on kahedu.edu.in. */
 export const SITE_BASE_URL = "https://kaheweb.vercel.app";

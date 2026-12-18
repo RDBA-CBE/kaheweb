@@ -103,7 +103,7 @@ const PublicationPage = ({ publicationsContent }) => {
                 >
                   <span className="faculty-ti">{item.faculty_name}</span>
                   <span className="research-acc-icon">
-                    <i class="feather-chevron-down"></i>
+                    <i className="feather-chevron-down"></i>
                   </span>
                 </button>
 
@@ -185,7 +185,7 @@ const PublicationPage = ({ publicationsContent }) => {
                 >
                   <span className="faculty-ti">{item.faculty_name}</span>
                   <span className="research-acc-icon">
-                    <i class="feather-chevron-down"></i>
+                    <i className="feather-chevron-down"></i>
                   </span>
                 </button>
 
@@ -244,7 +244,7 @@ const PublicationPage = ({ publicationsContent }) => {
                     >
                       <span className="faculty-ti">{item.title}</span>
                       <span className="research-acc-icon">
-                        <i class="feather-chevron-down"></i>
+                        <i className="feather-chevron-down"></i>
                       </span>
                     </button>
 
