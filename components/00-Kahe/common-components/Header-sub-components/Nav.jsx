@@ -272,8 +272,8 @@ const Nav = () => {
                                 onMouseEnter={() => handleSubMenuHover(item)}
                               >
                                 <Link
-                                  className={`${showThreeCols ? "open" : ""} ${
-                                    activeSub === item ? "active" : ""
+                                  className={`${
+                                    activeSub === item ? "open active" : ""
                                   }`}
                                   href={item.link}
                                   target={item.target ? item.target : "_self"}
