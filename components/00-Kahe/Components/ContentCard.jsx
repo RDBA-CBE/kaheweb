@@ -79,7 +79,7 @@ const ContentCard = ({ data }) => {
                       {item?.img_icon && (
                         <img src={item?.img_icon} alt={item?.item} />
                       )}
-                      <a href={item?.url} target={item?.target}>{item?.item}</a>
+                      <a href={item?.url} target={getLinkTarget(item?.url, item?.target)}>{item?.item}</a>
                     </li>
                   )
                 )}
