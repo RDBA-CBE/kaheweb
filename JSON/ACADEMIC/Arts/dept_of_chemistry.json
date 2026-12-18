@@ -40,7 +40,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "Department of Chemistry was established in 2008 at Karpagam Academy of Higher Education (KAHE). Our Department offers Postgraduate (M.Sc.) and Ph.D. Programmes. The main objective of the Department is to impart knowledge among the students in core areas of Chemistry. Apart from the core courses, knowledge about the latest trends in Chemistry including Green Chemistry, Medicinal Chemistry, Material Chemistry and Nanochemistry are also included in the regular curriculum. Further, our Department provides training to the Postgraduate students in the sophisticated instruments like UV-Visible, IR Spectrometer, Gas Chromatography, Computational Chemistry tools, Microwave Synthesizer, etc., to fit them to industries and to research organizations like CSIR, DAE, etc. Our Department has also tie-ups with various recognized international/national institutions, and industries for student projects, training and research activities.Department of Chemistry has talented and passionate faculty members whose research areas are Synthetic Organic Chemistry, Photochemistry, Electrochemistry, Advanced Functional Materials, Energy and Water Pollution Emendation. Our Department is equipped with Sophisticated instruments like HPLC, UV-Visible Spectrometer, FT-IR Spectrometer, Gas Chromatographic Analyzer, etc. Faculty members of our Department have been publishing research articles in various reputed journals of American Chemical Society, Royal Society of Chemistry, Wiley, Springer-Nature, and Elsevier etc.,Department of Chemistry established two Centre of Excellences namely, Advanced Battery Research Centre (ABRC) and Centre for Material Chemistry (CMC). ABRC equipped with Computer Controlled battery testers and offering test facilities as per International Standard such as IIS, EN, SAE and ICE. CMC equipped with Sophisticated equipment’s like Fluorescence Spectrophotometer, TG-DTA Thermal analyzer, DSC Thermal Analyzer, UV DRS Spectrophotometer, FT-IR Spectrometer (ATR), and Electrochemical workstation.The Department was supported by DST-TDT, Govt. of India and TNSCST, Govt. of Tamil Nadu through research grants of more than Rs. 81 lakhs.",
+          "contents": "Department of Chemistry was established in 2008 at Karpagam Academy of Higher Education (KAHE). Our Department offers Postgraduate (M.Sc.) and Ph.D. Programmes. The main objective of the Department is to impart knowledge among the students in core areas of Chemistry. Apart from the core courses, knowledge about the latest trends in Chemistry including Green Chemistry, Medicinal Chemistry, Material Chemistry and Nanochemistry are also included in the regular curriculum. Further, our Department provides training to the Postgraduate students in the sophisticated instruments like UV-Visible, IR Spectrometer, Gas Chromatography, Computational Chemistry tools, Microwave Synthesizer, etc., to fit them to industries and to research organizations like CSIR, DAE, etc. Our Department has also tie-ups with various recognized international/national institutions, and industries for student projects, training and research activities.\n\nDepartment of Chemistry has talented and passionate faculty members whose research areas are Synthetic Organic Chemistry, Photochemistry, Electrochemistry, Advanced Functional Materials, Energy and Water Pollution Emendation. Our Department is equipped with Sophisticated instruments like HPLC, UV-Visible Spectrometer, FT-IR Spectrometer, Gas Chromatographic Analyzer, etc. Faculty members of our Department have been publishing research articles in various reputed journals of American Chemical Society, Royal Society of Chemistry, Wiley, Springer-Nature, and Elsevier etc.,\n\nDepartment of Chemistry established two Centre of Excellences namely, Advanced Battery Research Centre (ABRC) and Centre for Material Chemistry (CMC). ABRC equipped with Computer Controlled battery testers and offering test facilities as per International Standard such as IIS, EN, SAE and ICE. CMC equipped with Sophisticated equipment’s like Fluorescence Spectrophotometer, TG-DTA Thermal analyzer, DSC Thermal Analyzer, UV DRS Spectrophotometer, FT-IR Spectrometer (ATR), and Electrochemical workstation.\n\nThe Department was supported by DST-TDT, Govt. of India and TNSCST, Govt. of Tamil Nadu through research grants of more than Rs. 81 lakhs.",
           "image": "/images/Kahe/academics/arts-and-science/chemistry/overview.webp"
         },
         {
@@ -111,11 +111,18 @@
           "items": {
             "content": [
               {
+                "title1": "PROGRAMME COORDINATOR",
+                "title": "Dr. A. Sangilimuthu",
+                "caption": "Programme Coordinator, Department of Chemistry",
+                "content": "Dr. A. Sangilimuthu (M.Sc., B.Ed., M.Phil., Ph.D.) is a Professor of Biotechnology and the Programme Coordinator for the Basic Science and Life Science Stream (FASCM) at the Karpagam Academy of Higher Education. In his administrative role, he directs academic planning and coordinates programs across five key departments: Biotechnology, Chemistry, Mathematics, Microbiology, and Biochemistry. With a university-level teaching career spanning over 17 years, he has played a pivotal role in advancing academic excellence, curriculum design, program administration, and faculty mentoring.\n\nAs an accomplished researcher specializing in phyto-pharmaceuticals, Dr. Sangilimuthu has secured ₹106.42 lakhs in major research and conference grants from premier funding bodies like the DST and INSA. His scholarly output includes 75 published research articles and 5 book chapters in reputable journals and publishing houses. Additionally, he has successfully organized numerous academic conferences, workshops, and training sessions throughout his career.\n\nDr. Sangilimuthu is also actively engaged in institutional quality-enhancement initiatives—including NAAC, IQAC, and research activities while offering visionary leadership in academic strategy, Research and institutional growth. His extensive expertise continues to drive high standards in teaching, research, and administration within the Life and Basic Sciences Streams.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
+              },
+              {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. A Thangamani ",
-                "caption": "Professor and Head",
-                "content": "Welcome to the Department of Chemistry, KAHE!Our Department at KAHE is highly active and enthusiastic in teaching and learning Chemistry and doing research in various fields of Chemistry. We are offering Post-Graduate (M.Sc.,) and Doctoral (Ph.D.,) Degree programs in Chemistry. Our courses and research projects create a vibrant learning environment to the students and leverage their knowledge, skills, and shape themselves to excel in their higher studies/careers.Our talented faculty members are actively involved in Chemistry research with diverse applications. Publishing research papers in reputed journals and patents clearly reveal the dedication of our Department.In short, our Department is constantly working with our vision – excelling in teaching and research, and addressing challenges facing society.",
-                "src": "/images/Kahe/team-13.png"
+                "title": "Dr. A. Thangamani",
+                "caption": "Head, Department of Chemistry",
+                "content": "Welcome to the Department of Chemistry, KAHE!\n\nOur Department at KAHE is highly active and enthusiastic in teaching and learning Chemistry and doing research in various fields of Chemistry. We are offering Post-Graduate (M.Sc.,) and Doctoral (Ph.D.,) Degree programs in Chemistry. Our courses and research projects create a vibrant learning environment to the students and leverage their knowledge, skills, and shape themselves to excel in their higher studies/careers.\n\nOur talented faculty members are actively involved in Chemistry research with diverse applications. Publishing research papers in reputed journals and patents clearly reveal the dedication of our Department.\n\nIn short, our Department is constantly working with our vision – excelling in teaching and research, and addressing challenges facing society.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/chemistry.png"
               }
             ]
           }
@@ -134,7 +141,9 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": ["B.Sc. Chemistry"]
+                "list": [
+                  "B.Sc Chemistry"
+                ]
               }
             ],
             "type": "programme"
@@ -146,7 +155,9 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": ["M.Sc. Chemistry (Strength: 60)"]
+                "list": [
+                  "M.Sc Chemistry (Strength: 60)"
+                ]
               }
             ],
             "type": "programme"
@@ -158,7 +169,9 @@
             "multiItems": [
               {
                 "title": "Programme Offered",
-                "list": ["Ph.D. Chemistry"]
+                "list": [
+                  "Ph.D. Chemistry"
+                ]
               }
             ],
             "type": "programme"
@@ -221,6 +234,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/M.Sc-Chemistry-Syllabus-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc_.-Syllabus-chem-2026-2027.pdf"
               }
             ]
           },
@@ -253,6 +270,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Ph.D-Chemistry.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Ph.D-Syllabus-Chemistry-2026-2027.pdf"
               }
             ]
           }
@@ -288,167 +309,592 @@
       "faculty": [
         {
           "name": "Dr. S. Ravi",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Registrar",
-          "email": "ravi.s@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "ravi.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-S.-Ravi-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. A. Thangamani",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
           "designation": "Associate Professor & Head",
-          "email": "thangamani.a@kahedu.edu.in, chemistry.hod@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/chemistry.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "thangamani.a@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Email",
+              "value": "chemistry.hod@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-A.-Thangamani-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. S. P. Rajendran",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
           "designation": "Professor",
-          "email": "drrajendran.sp@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drrajendran.sp@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/bio-data/arts/chemistry/Dr.%20S.P.%20Rajendran.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. D. Manoj",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Associate Professor",
-          "email": "manoj.devaraj@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "manoj.devaraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-D.-Manoj-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. Manikandan Ayyar",
-          "qualification": "M.Sc., M.Phil., M.Ed., M.Phil., Ph.D., SET",
           "designation": "Professor",
-          "email": "manikandan.ayyar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., M.Ed., M.Phil., Ph.D., SET.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "manikandan.ayyar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-Manikandan-Ayyar-One-page-biodata-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. R. Suresh",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Associate Professor",
-          "email": "suresh.ranganathan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "suresh.ranganathan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-R.-Suresh-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. K. Sundaram",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "sundaram.k@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "sundaram.k@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-K.-Sundaram-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. B. Prabha",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "prabha.b@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "prabha.b@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/bio-data/arts/chemistry/B.%20PRABHA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Mr. R. Kumar",
-          "qualification": "M.Phil., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "kumar.r@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "kumar.r@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-R.-Kumar-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. M. Gopalakrishnan",
-          "qualification": "M.Sc., B.Ed., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "gopalakrishnan.m@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., B.Ed., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "gopalakrishnan.m@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/bio-data/arts/chemistry/M.%20Gopalakrishnan.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. N. Kannapiran",
-          "qualification": "M.Phil., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "drkannapiran.n@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drkannapiran.n@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-N.-Kannapiran-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. K. Saravana Mani",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "drsaravanamani.k@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drsaravanamani.k@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-K.-Saravana-Mani-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. G. Kalaiarasi",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "kalaiarasi.giriraj@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "kalaiarasi.giriraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-G.-Kalaiarasi-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. T. Bavani",
-          "qualification": "M.Sc., Ph.D.",
           "designation": "Assistant Professor",
-          "email": "bavani.thirugnanam@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "bavani.thirugnanam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-T.-Bavani-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
           "name": "Dr. K. Radhakrishnan",
-          "qualification": "Ph.D.",
           "designation": "Assistant Professor",
-          "email": "radhakrishnan.kothalam@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "radhakrishnan.kothalam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.-K.-Radhakrishnan-One-page-biodata-format-for-KAHE-website_2024.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         }
       ]
@@ -487,7 +933,7 @@
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/TGADTA-Thermal-Analyzer-NETZCH-1024x931.jpg",
-          "alt": "TGA/DTA-Thermal Analyzer-NETZCH",
+          "alt": "TGADTA-Thermal Analyzer-NETZCH",
           "title": "TGA/DTA-Thermal Analyzer-NETZCH"
         },
         {
@@ -496,7 +942,7 @@
           "title": "DSC-Thermal Analyzer-NETZCH"
         },
         {
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Laminar-Airflow-Chamber-1-1024x597.jpg",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Fluorescence-Spectrophotometer-Horiba-1024x715.jpg",
           "alt": "Fluorescence Spectrophotometer-Horiba",
           "title": "Fluorescence Spectrophotometer-Horiba"
         },
@@ -512,7 +958,7 @@
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Multiple-Parameter-Testers-50-Ah18V-10Ah3V-10-Ah18V-1000-Ah18V-Jinfan-Power-768x1024.jpg",
-          "alt": "Multiple Parameter Testers-50 Ah/18V, 10Ah/3V, 10 Ah/18V & 1000 Ah/18V-Jinfan Power",
+          "alt": "Multiple Parameter Testers-50 Ah18V, 10Ah3V, 10 Ah18V & 1000 Ah18V-Jinfan Power",
           "title": "Multiple Parameter Testers-50 Ah/18V, 10Ah/3V, 10 Ah/18V & 1000 Ah/18V-Jinfan Power"
         },
         {
@@ -547,12 +993,12 @@
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Internal-Resistance-Hioki-1024x768.jpg",
-          "alt": "Vacuum Oven-Kemi",
+          "alt": "Internal Resistance-Hioki",
           "title": "Vacuum Oven-Kemi"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Electrochemical-Workstation-CH-Instruments-1024x768.jpg",
-          "alt": "Muffle Furnace",
+          "alt": "Electrochemical Workstation-CH Instruments",
           "title": "Muffle Furnace"
         }
       ]
@@ -632,72 +1078,72 @@
         },
         {
           "faculty_name": "Dr. K. Saravana Mani",
-          "publications": [
-            "K. Mohammed Mydeen et al., Sustainable strategies for fully biobased polybenzoxazine composites from trifunctional thymol and biocarbons, ACS Sustainable Chemistry & Engineering, 2024, 12(6), 2225–2240. (Impact Factor: 7.1)",
-            "M. Santhamoorthy et al., Functionalized mesoporous silica nanoparticles for selective Fe3+ sensing, Methods, 2024, 223, 26–34. (Impact Factor: 4.1)",
-            "S. Anshmya et al., Coumarin hydrazone scaffold as fluorescent chemosensor for Ag+ ions, Spectrochimica Acta Part A, 2023, 303, 123215. (Impact Factor: 4.3)",
-            "S. Udhayakumar et al., Coumarin hemicyanine-based receptor for hydrazine sensing, Journal of Molecular Liquids, 2023, 385, 122442. (Impact Factor: 5.3)",
-            "K. Saravana Mani et al., Pyrrolo[3,4-c]pyrroles as SARS-CoV-2 Mpro inhibitors, Journal of Biomolecular Structure and Dynamics, 2023, 41(22), 13454–13465. (Impact Factor: 2.7)"
+          "content": [
+            "K. Mohammed Mydeen, K. Balaji, A. Hariharan, K. Saravana Mani and M. Alagar, Sustainable Strategies for Fully Biobased Polybenzoxazine Composites from Trifunctional Thymol and Biocarbons: Advancements in High-Dielectric and Antibacterial Corrosion Implementations, ACS Sustainable Chemistry & Engineering, 2024, 12, 6, 2225-2240. (Impact Factor 7.1)",
+            "M. Santhamoorthy, A. Mohan, K. Saravana Mani, D. Tamiloli, G. Periyasami, S.C. Kim, M.C. Lin, K. Kumarasamy, P.J. Huang, A. Ali, Synthesis of functionalized mesoporous silica nanoparticles for colorimetric and fluorescence sensing of selective metal (Fe3+) ions in aqueous solution, Methods, 2024, 223, 26-34. (Impact Factor 4.1)",
+            "S. Anshmya, G. Narmatha, Raju Nandhakumar, R. Nandhakumar, K. Saravana Mani, A coumarin hydrazone appended rotatable phenolic scaffold as fluorescent chemosensor for Ag+ ions and its bio imaging applications, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 2023, 303, 123215. (Impact Factor 4.3)",
+            "S. Udhayakumar, R. Rajamanikandan, K. Saravana Mani, Coumarin hemicyanine-based colorimetric, smartphone color ratio, and intramolecular charge transfer fluorescent receptor for highly specific sensing of hydrazine in environmental water samples, Journal of Molecular Liquids, 2023, 385, 122442. (Impact Factor 5.3)",
+            "K. Saravana Mani, R. Rajamanikandan and B. Prabha, Discovery, synthesis and in silico approach of pyrrolo [3,4-c]pyrroles as SARS-CoV-2 mpro inhibitors, Journal of Biomolecular Structure and Dynamics, 2023, 41, 22, 13454-13465. (Impact Factor 2.7)"
           ]
         },
         {
           "faculty_name": "Dr. G. Kalaiarasi",
-          "publications": [
-            "P. Dhivakar et al., Organoruthenium(II) complexes with andrographolide hydrazide derivatives, Applied Organometallic Chemistry, 2024, e7777. (Impact Factor: 3.7)",
-            "S. Athithyan et al., Cobalt–nickel oxide nanocomposites for antioxidant and anticancer applications, Inorganic Chemistry Communications, 2024, 164, 112384. (Impact Factor: 4.4)",
-            "P. Senthilrajkapoor et al., Terpyridine-based metal complexes and apoptosis investigation, Applied Organometallic Chemistry, 2023, 37(9), e7201. (Impact Factor: 3.7)",
-            "S. Dharani et al., Catalyst-free synthesis of thiosemicarbazones via oxidative coupling, ChemistrySelect, 2023, 8(36), e202302722. (Impact Factor: 3.3)",
-            "G. Kalaiarasi et al., Palladacycles biomolecular interaction and cytotoxicity studies, Dalton Transactions, 2019, 48(33), 12496–12511. (Impact Factor: 3.5)"
+          "content": [
+            "P. Dhivakar, G. Kalaiarasi, S. Parveen, N. M. Alyami, F. S. Alkhattaf and Priya Prasad, New Organoruthenium(II) Complexes Containing Andrographolide-Appended Hydrazide Derivatives: Synthesis, Spectral Characterization, Anticancer Evaluation. Applied Organometallic Chemistry, 2024, e7777. (Impact Factor 3.7)",
+            "S. Athithyan, G. Kalaiarasi, S. Parveen, A. Manikandan, M. H. Mahmoud, H. Fouad, A. Ansari, Facile synthesis of cobalt-nickel oxide nanocomposites for trifunctional application towards antioxidant, anticancer and electrochemical performance. Inorganic Chemistry Communications, 2024, 164, 112384. (Impact Factor 4.4)",
+            "P. Senthilrajkapoor, G. Kalaiarasi, R. Indumathy, S. Dharani, V.M. Lynch and G. Sathyaraj, Cobalt (II), Nickel (II) and Palladium (II) complexes appended terpyridine-based ligand: Synthesis, spectral characterization, anticancer activity and apoptosis investigation. Applied Organometallic Chemistry, 2023, 37(9), e7201. (Impact Factor 3.7)",
+            "S. Dharani, V. Nithya, R. Indumathy and G. Kalaiarasi, Transition Metal Catalyst Free and Single-Step Synthesis of Significant Thiosemicarbazones via Oxidative Coupling Strategy. ChemistrySelect, 2023, 8(36), e202302722. (Impact factor 3.3)",
+            "G. Kalaiarasi, S. Dharani, V.M. Lynch and R. Prabhakaran, parametallation of 3-acetyl-chromen-2-one Schiff bases in tetranuclear palladacycles: focus on their biomolecular interaction and in vitrocytotoxicity. Dalton Transactions, 2019, 48(33), 12496-12511. (Impact Factor 3.5)"
           ]
         },
         {
           "faculty_name": "Dr. R. Suresh",
-          "publications": [
-            "N. Jayaprakash et al., Mn-doped Fe2O3 nanostructures for photocatalytic applications, Journal of the Indian Chemical Society, 2024, 101, 101208. (Impact Factor: 3.2)",
-            "Shanthi Balasubramanian et al., Waste toner-derived porous iron oxide pigments, Environmental Research, 2023, 216, 114695. (Impact Factor: 7.7)",
-            "R. Suresh et al., CuO/g-C3N4 nanolayer composites for catalytic degradation, Chemosphere, 2023, 315, 137711. (Impact Factor: 8.1)",
-            "R. Suresh et al., Fe2O3/NiO nanocomposites for roxarsone sensing, New Journal of Chemistry, 2023, 47, 12806–12815. (Impact Factor: 2.7)",
-            "R. Udayabhaskar et al., Graphene–CuO nanocomposites: photon and phonon properties, Carbon, 2019, 152, 766–776. (Impact Factor: 10.5)"
+          "content": [
+            "N. Jayaprakash, Santhamoorthy Madhappan, N.S. Karthikeyan, Sook-Keng Chang, R. Suresh, Structural, optical, magnetic and photocatalytic properties of Mn-doped Fe2O3 nanostructured particles. Journal of the Indian Chemical Society, 2024, 101, 101208. (Impact Factor 3.2)",
+            "Shanthi Balasubramanian, Saravanan Kanagarathinam, Ravichandran Cingaram, Venkatachalapathy Bakthavachalam, Sathiyanarayanan Kulathu Iyer, Saravanan Rajendran, Karthikeyan Natesan Sundaramurthy, Suresh Ranganathan, Waste toner-derived porous iron oxide pigments with enhanced catalytic degradation property. Environmental Research, 2023, 216, 114695. (Impact Factor 7.7)",
+            "R. Suresh, N.S. Karthikeyan, Lalitha Gnanasekaran, Saravanan Rajendran, Matias Soto-Moscoso, Facile synthesis of CuO/g-C3N4 nanolayer composites with superior catalytic reductive degradation behavior. Chemosphere, 2023, 315, 137711. (Impact Factor 8.1)",
+            "R. Suresh, Ángela Álvarez, Claudio Sandoval, Eimmy Ramírez, Paola Santander, R. V. Mangalaraja, Jorge Yáñez, Fe2O3/NiO nanocomposites: Synthesis, characterization and roxarsone sensing by Fourier transform infrared photoacoustic spectroscopy. New Journal of Chemistry, 2023, 47, 12806-12815. (Impact Factor 2.7)",
+            "R. Udayabhaskar, R. Suresh, R.V. Mangalaraja, Jorge Yanez, B. Karthikeyan, David Contreras, Unraveling the synergistic influences of graphene and CuO on the structural, photon and phonon properties of graphene:CuO nanocomposites. Carbon, 2019, 152, 766-776. (Impact Factor 10.5)"
           ]
         },
         {
           "faculty_name": "Dr. D. Manoj",
-          "publications": [
-            "D. Manoj et al., Ionic liquid functionalized graphene for biosensing, Biosensors and Bioelectronics, 2018, 103, 104–112. (Impact Factor: 10.7)",
-            "Q. Wang et al., Fe(II)-MOF-74 nanoarrays for water oxidation, Chemical Communications, 2019, 55, 11307–11310. (Impact Factor: 4.3)",
-            "H. Yuan et al., VS2@VC@N-doped carbon Pd nanostructures for sensing, ACS Applied Materials & Interfaces, 2020, 12, 15507–15516. (Impact Factor: 8.3)",
-            "M. Benjamin et al., Bioinspired cobalt-salophen complex for glucose sensing, Biosensors and Bioelectronics, 2017, 91, 380–387. (Impact Factor: 10.7)",
-            "Q. Wang et al., MOF-derived copper nitride/phosphide electrocatalysts, ChemElectroChem, 2020, 7, 289. (Impact Factor: 3.5)"
+          "content": [
+            "Devaraj Manoj, K Theyagarajan, Duraisamy Saravanakumar, Sellappan Senthilkumar, Kathavarayan Thenmozhi Aldehyde functionalized ionic liquid on electrochemically reduced graphene oxide as a versatile platform for covalent immobilization of biomolecules and biosensing. Biosensors and Bioelectronics 2018, 103, 104-112. (Impact Factor 10.7)",
+            "Qijun Wang†, Feifei Wei†, Devaraj Manoj†, Zheye Zhang, Junwu Xiao, Xuezhu Zhao, Fei Xiao, Hairen Wang, Shuai Wang, In situ growth of Fe (ii)-MOF-74 nanoarrays on nickel foam as an efficient electrocatalytic electrode for water oxidation: a mechanistic study on valence engineering. Chemical Communications, 2019,55, 11307-11310. (Impact Factor 4.3)",
+            "Hao Yuan, Jianquan Zhao, Qijun Wang, Devaraj Manoj, Anshun Zhao, Kai Chi, Jinghua Ren, Wenshan He, Yan Zhang, Yimin Sun, Fei Xiao, Shuai Wang, Hierarchical core–shell structure of 2D VS2@VC@ N-doped carbon sheets decorated by ultrafine Pd nanoparticles: assembled in a 3D rosette-like array on carbon fiber microelectrode for electrochemical sensing, ACS Applied Materials and Interfaces Molecules, 2020, 12, 15507–15516. (Impact Factor 8.3)",
+            "Michael Benjamin†, Devaraj Manoj†, Kathavarayan Thenmozhi, Pundlik Rambhau Bhagat, Duraisamy Saravanakumar, Sellappan Senthilkumar, A bioinspired ionic liquid tagged cobalt-salophen complex for nonenzymatic detection of glucose, Biosensors and Bioelectronics 2017, 91, 380-387. (Impact Factor 10.7)",
+            "Qijun Wang, Zheye Zhang, Xuezhu Zhao, Junwu Xiao, Devaraj Manoj, Feifei Wei, Fei Xiao, Hairen Wang, Shuai Wang, MOF-Derived Copper Nitride/Phosphide Heterostructure Coated by Multi-Doped Carbon as Electrocatalyst for Efficient Water Splitting and Neutral-pH Hydrogen Evolution Reaction, ChemElectroChem 2020, 7, 289 (Impact factor 3.5)"
           ]
         },
         {
           "faculty_name": "Dr. Manikandan Ayyar",
-          "publications": [
-            "S. Saranya et al., Ni–Mn bimetallic selenide electrode for supercapacitors, Sustainable Energy Technologies and Assessments, 2023, 59, 103376. (Impact Factor: 7.1)",
-            "M. A. Almessiere et al., Hard/soft ferrite nanocomposites microwave properties, Materials Today Nano, 2022, 18, 100186. (Impact Factor: 8.2)",
-            "F. Hussain et al., Microalgae-based wastewater treatment review, Renewable & Sustainable Energy Reviews, 2021, 137, 110603. (Impact Factor: 16.3)",
-            "P. A. Vinosha et al., ZnFe2O4 nanocrystals photo-Fenton properties, Environmental Pollution, 2021, 272, 115983. (Impact Factor: 7.6)",
-            "Y. Slimani et al., Ni–Cu–Zn ferrite nanospinel synthesis, Ultrasonics Sonochemistry, 2019, 59, 104757. (Impact Factor: 8.7)"
+          "content": [
+            "S. Saranya, S. Dhanapandian, S. Suthakaran, S. Nagarajan, N. Krishnakuma, S. Dinesh, A. Muthukrishnaraj and Manikandan Ayyar, Nickel-Manganese bimetallic Selenide as an electrode for supercapacitor applications. Sustainable Energy Technologies and Assessments, 2023, 59, 103376. (Impact Factor – 7.1)",
+            "M.A. Almessiere, N.A. Algarou, Y. Slimani, A. Sadaqat, A. Baykal, Manikandan Ayyar, S.V. Trukhanov, A.V. Trukhanov, I. Ercan, Investigation of exchange coupling and microwave properties of hard/soft (SrNi0.02Zr0.01Fe11.96O19)/(CoFe2O4)x nanocomposites. Materials Today Nano, 2022, 18, 100186. (Impact Factor – 8.2)",
+            "F. Hussain, S. Z. Shah, H. Ahmad, S. A. Abubshait, H. A. Abubshait, A. Laref, Manikandan Ayyar, H. S. Kusuma, M. Iqbal, Microalgae an ecofriendly and sustainable wastewater treatment option: Biomass application in biofuel and bio-fertilizer production. A review. Renewable and Sustainable Energy Reviews, 2021, 137, 110603. (Impact Factor – 16.3)",
+            "P. A. Vinosha, Manikandan Ayyar, R. Ragu, A. Dinesh, P. Paulraj, Y. Slimani, M.A. Almessiere, A. Baykal, J. Madhavan, B. Xavier, G. Francisco Nirmala, Exploring the influence of varying pH on structural, electro-optical, magnetic and photo-Fenton properties of mesoporous ZnFe2O4 nanocrystals. Environmental Pollution, 2021, 272, 115983. (Impact Factor – 7.6)",
+            "Y. Slimani, M. A. Almessiere, A. D. Korkmaz, S. Guner, H. Güngüneş, M.Sertkol, Manikandan Ayyar, A. Yildiz, S. Akhtar, Sagar E. Shirsath, A. Baykal, Ni0.4Cu0.2Zn0.4TbxFe2-xO4 nanospinel ferrites: Ultrasonic synthesis and physical properties, Ultrasonics Sonochemistry, 2019, 59, 104757. (Impact Factor – 8.7)"
           ]
         },
         {
           "faculty_name": "Dr. T. Bavani",
-          "publications": [
-            "T. Bavani et al., NiMoO4/Bi2O2CO3 photocatalytic memory effect, Optical Materials, 2024, 156, 115992. (Impact Factor: 3.8)",
-            "M. Settu et al., S-doped FeWO4 hybrid for electro-oxidation, Materials Science & Engineering B, 2024, 309, 117677. (Impact Factor: 3.9)",
-            "T. Bavani et al., WS2/BiOI S-scheme heterojunction photocatalyst, ChemPhotoChem, 2023, 7(8), e202300024. (Impact Factor: 3.0)",
-            "T. Bavani et al., BiOBr heterostructure for visible-light photocatalysis, Chemosphere, 2022, 297, 133993. (Impact Factor: 8.1)",
-            "K. Thiagarajan et al., NiMoO4/g-C3N4 nanofiber supercapacitors, Nanomaterials, 2020, 10(2), 392. (Impact Factor: 4.4)"
+          "content": [
+            "T. Bavani, P. Mani, M. Settu, R. R. Gontu, L. Elumalai, Exploring the post-illumination behavior of 1D/2D-NiMoO4/Bi2O2CO3 heterostructure photocatalyst: Insights into the photocatalytic ‘memory effect’, Optical Materials, 2024, 156, 115992. (Impact Factor 3.8)",
+            "M. Settu, G. Gnanamoorthy, S. Muthamizh, T. Bavani, M. R. Karim, Functional designed S-doped FeWO4 hybrid for efficient mebendazole electro-oxidation and photodegradation of Methylene Blue, Materials Science and Engineering: B, 2024, 309, 117677. (Impact Factor 3.9)",
+            "T. Bavani, M. Preeyanghaa, B. Neppolian, J. Madhavan, D. Balaji, A hybrid S‐Scheme WS2/BiOI heterojunction photocatalyst for wastewater treatment, ChemPhotoChem, 2023, 7(8), e202300024. (Impact Factor 3.0)",
+            "T. Bavani, A. Selvi, J. Madhavan, M. Selvaraj, V. Vinesh, B. Neppolian, S. Vijayanand, S. Murugesan, One-pot synthesis of bismuth yttrium tungstate nanosheet decorated 3D-BiOBr nanoflower heterostructure with enhanced visible light photocatalytic activity, Chemosphere, 2022, 297, 133993. (Impact Factor 8.1)",
+            "K. Thiagarajan, T. Bavani, P. Arunachalam, S. J. Lee, J. Theerthagiri, J. Madhavan, B. G. Pollet, M. Y. Choi, Nanofiber NiMoO4/g-C3N4 composite electrode materials for redox supercapacitor applications, Nanomaterials, 2020, 10(2), 392. (Impact Factor 4.4)"
           ]
         },
         {
           "faculty_name": "Dr. K. Radhakrishnan",
-          "publications": [
-            "K. Radhakrishnan & P. S. Kumar, ssDNA structural switching biosensor for Pb2+ detection, Chemosphere, 2022, 287, 132163. (Impact Factor: 8.1)",
-            "K. Radhakrishnan et al., Review on pyrolysis of waste plastics to fuels, Fuel, 2023, 337, 126890. (Impact Factor: 6.7)",
-            "A. Ravikumar et al., MoS2 nanosheets for arsenic detection, Applied Surface Science, 2018, 449, 31–38. (Impact Factor: 6.3)",
-            "K. Radhakrishnan et al., Carbon dots@g-C3N4 fluorescence sensor, Journal of Photochemistry & Photobiology A, 2020, 389, 112204. (Impact Factor: 4.1)",
-            "K. Radhakrishnan et al., Nitrogen-doped carbon dots for copper detection, Luminescence, 2024, 39(8), e4849. (Impact Factor: 3.2)"
+          "content": [
+            "K. Radhakrishnan, & P.S. Kumar, P. S., Target-receptive structural switching of ssDNA as selective and sensitive biosensor for subsequent detection of toxic Pb2+ and organophosphorus pesticide. Chemosphere, 2022, 287, 132163. (Impact Factor 8.1)",
+            "K. Radhakrishnan, P. Senthil Kumar, G. Rangasamy, L. Praveen Perumal, S. Sanaulla, S. Nilavendhan, K. Saranya, A critical review on pyrolysis method as sustainable conversion of waste plastics into fuels. Fuel, 2023, 337, 126890. (Impact Factor 6.7)",
+            "A. Ravikumar, P. Panneerselvam, K. Radhakrishnan, A.A.B .Christus, A. A. B., & S. Sivanesan. MoS2 nanosheets as an effective fluorescent quencher for successive detection of arsenic ions in aqueous system. Applied Surface Science, 2018, 449, 31–38. (Impact Factor 6.3)",
+            "K. Radhakrishnan, S. Sivanesan, & P. Panneerselvam, Turn-On fluorescence sensor based detection of heavy metal ion using carbon dots@graphitic-carbon nitride nanocomposite probe. Journal of Photochemistry and Photobiology A: Chemistry, 2020, 389, 112204.(Impact Factor 4.1)",
+            "K. Radhakrishnan, R. Suriyaprakash, S. Balamurugan, J.V.Kumar, M.F. Albeshr, R. Mythili, P. Srinivasan, Fluorometric detection of copper and imidacloprid using nitrogen‐doped graphitic carbon dots: A promising method for environmental monitoring. Luminescence, 2024, 39(8), e4849. (Impact Factor 3.2)"
           ]
         }
       ]
@@ -727,35 +1173,38 @@
           "title": "National Conference",
           "content": [
             "National Conference on Recent Trends in Green and Medicinal Chemistry on March 11, 2015.",
-            "National Conference on Advances in Environmental, Synthetic and Medicinal Chemistry on April 05, 2016 and April 06, 2016.",
-            "National Conference on Drug Discovery from Medicinal and Aromatic Plants (DDMAP-2017) on February 02, 2017 and February 03, 2017.",
-            "National Conference on Emerging Trends in Material, Medicinal and Environmental Chemistry on March 08, 2018 and March 09, 2018.",
-            "National Conference on Exploring the New Dimensions and Discoveries in the Field of Chemistry on March 07, 2019 and March 08, 2019.",
-            "National Conference on Recent Trends in Medicinal, Materials, Environmental and Battery Research in Chemistry on March 12 and March 13, 2020."
+            "National conference on “Advances in Environmental, Synthetic and Medicinal Chemistry” on April 05, 2016 and April 06, 2016.",
+            "National Conference on “Drug discovery from Medicinal and Aromatic Plants” (DDMAP-2017) on February 02, 2017 and February 03, 2017.",
+            "National Conference on “Emerging trends in Material, Medicinal and Environmental Chemistry” on March 08, 2018 and March 09, 2018.",
+            "National Conference “Exploring the New Dimensions and Discoveries in the field of Chemistry” on March 07, 2019 and March 08, 2019.",
+            "National Conference on “Recent Trends in Medicinal, Materials, Environmental and Battery Research in Chemistry”, March 12 & 13, 2020"
           ]
         },
         {
           "title": "National Seminar",
           "content": [
-            "National Seminar on Materials – Synthesis and Characterization on April 19 and April 20, 2021."
+            "National Seminar on “Materials- Synthesis and Characterization”, 19th & 20th April 2021."
           ]
         },
         {
           "title": "Workshop",
           "content": [
-            "6th Workshop on Interpretation of Spectral Data and Identification of Phytoconstituents on January 29 and January 30, 2015.",
-            "7th Workshop Programme on Interpretation of Spectral Data and Identification of Phytoconstituents on March 10 and March 11, 2016.",
-            "Workshop on How to Reduce the Expenditure Drastically in Chemistry Practicals on September 19, 2016.",
-            "8th National Workshop Programme on Interpretation of Spectral Data and Identification of Phytoconstituents on September 01 and September 02, 2017.",
-            "Workshop Programme on Radiochemistry with resource persons from Indian Association of Nuclear Chemists and Allied Scientists (IANCAS) – Indira Gandhi Centre for Atomic Research (IGCAR), Kalpakkam on November 17 and November 18, 2017.",
-            "9th National Workshop Programme on Interpretation of Spectral Data and Identification of Phytoconstituents on September 26 and September 27, 2018.",
-            "Workshop Programme on Cheminformatics and Its Application in Research and Drug Industry on October 15 and October 16, 2018.",
-            "10th National Workshop Programme on Interpretation of Spectral Data and Identification of Phytoconstituents on October 11 and October 12, 2019."
+            "6 th Workshop on “Interpretation of Spectral data and Identification of Phytoconstituents” on January 29, 2015 and January 30, 2015.",
+            "7 th Workshop Programme entitled “Interpretation of Spectral data and Identification of Phytoconstituents” on March 10, 2016 and March 11, 2016.",
+            "Workshop on “How to reduce the Expenditure Drastically in Chemistry Practicals” on September 19, 2016.",
+            "8th National Workshop Programme on “Interpreatation of Spectral data and Identification of Phytoconstituents ” on September 01, 2017 and September 02, 2017",
+            "Workshop Programme on “Radiochemistry” in which the resource persons are from Indian Association of Nuclear Chemists and Allied Scientists (IANCAS) – Indira Gandhi Centre for Atomic Research (IGCAR), Kalpakkam on November 17, 2017 and November 18, 2017",
+            "9th National Workshop o entitled “Interpretation of Special Data and Identification of Phytoconstituents” on September 26, 2018 and September 27, 2018.",
+            "Workshop Programme entitled “Cheminformatics and its Application in Research and Drug Industry” on October 15, 2018 and October 16, 2018.",
+            "10th National Workshop on entitled “Interpretation of Spectral Data and Identification of Phytoconstituents” on October 11, 2019 and October 12, 2019."
           ]
         },
         {
-          "title": "Hands on Training / Activities / Guest Lecture",
+          "title": "Hands on Training / Activities/ Guest Lecture",
           "content": [
+            "Skill Development Programme on “Beyond the Beaker: Skills for a Successful Chemistry Career” for the M.Sc. Chemistry students on 20.11.2026.",
+            "Guest Lecture on “Overview of Quantum Chemistry” for the M.Sc., Chemistry Students on 30.09.2026 (FN & AN Sessions) as a part of the activity covering under M.Sc. Curriculum.",
+            "Guest Lecture on “Heat Capacities of Solids” for the M.Sc. Chemistry students on 02.09.2026 (FN & AN Sessions).",
             "Alumni Guest Lecture on “Education : Strategy and Success’’ by our Alumni Mr.Sreejith S Nair (M.Sc., Chemistry 2007 – 2009 Batch), Founder and Chairman of KBS Academy, Palakkad, Kerala on 07.08.2025.",
             "Hands on training programme on “Innovations in Battery Technology” for the M.Sc., Chemistry students from 30.07.2025 to 22.08.2025.",
             "Hands on Training Programme on “Spectroscopic and Chromatographic Techniques”, 09th February, 2016.",
@@ -791,17 +1240,23 @@
           ]
         },
         {
-          "title": "Faculty Development Programme",
+          "title": "Faculty Development Program",
           "content": [
-            "Five-Day Faculty Development Programme on Advanced Functional Materials and Energy Systems for Faculty Members and Ph.D. Research Scholars from December 08 to December 12, 2025."
+            "Five-Days Faculty Development Program on “Advanced Functional Materials and Energy Systems” for Faculty Members and Ph.D Research Scholars from 08.12.2025 to 12.12.2025"
           ]
         },
         {
           "title": "Seminar",
           "content": [
-            "Seminar on “Recent Trends in Nanoscience and Technology” for M.SC., Chemistry students and Ph.D. Research Scholars on 30.01.2026",
-            "Seminar on “Exploration of Entrepreneurship in Chemical Sciences” for M.SC., Chemistry students on 23.01.2026.",
-            "Seminar on “Research Methodology in Chemistry “ for M.SC.,Chemistry students  on 22.01.2026. "
+            "Seminar on “Recent Trends in Nanoscience and Technology” for M.SC., Chemistry students and Ph.D. Research Scholars on 30.01.2026",
+            "Seminar on “Exploration of Entrepreneurship in Chemical Sciences” for M.SC., Chemistry students on 23.01.2026.",
+            "Seminar on “Research Methodology in Chemistry “ for M.SC.,Chemistry students on 22.01.2026."
+          ]
+        },
+        {
+          "title": "Extension Activity",
+          "content": [
+            "Extension Activity on “Awareness about the importance of testing of drinking water for its quality” at Malumichampatti on 28.03.2026."
           ]
         }
       ]
@@ -830,87 +1285,108 @@
       "images": [
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/1693536862176-1024x769.jpg",
-          "alt": "1693536862176"
+          "alt": "1693536862176",
+          "title": "1693536862176"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Background-photo-1024x768.jpg",
-          "alt": "Background photo"
+          "alt": "Background photo",
+          "title": "Background photo"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/DSC07515-1024x683.jpg",
-          "alt": "DSC07515"
+          "alt": "DSC07515",
+          "title": "DSC07515"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/GMC10122025_100901-1024x768.jpg",
-          "alt": "GMC10122025_100901"
+          "alt": "GMC10122025_100901",
+          "title": "GMC10122025_100901"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20230721-WA0028-1-1024x769.jpg",
-          "alt": "IMG-20230721-WA0028 (1)"
+          "alt": "IMG-20230721-WA0028 (1)",
+          "title": "IMG-20230721-WA0028 (1)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20231018-WA0038-1024x769.jpg",
-          "alt": "IMG-20231018-WA0038"
+          "alt": "IMG-20231018-WA0038",
+          "title": "IMG-20231018-WA0038"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20250128-WA0031-1024x461.jpg",
-          "alt": "IMG-20250128-WA0031"
+          "alt": "IMG-20250128-WA0031",
+          "title": "IMG-20250128-WA0031"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20250304-WA0053-1024x682.jpg",
-          "alt": "IMG-20250304-WA0053"
+          "alt": "IMG-20250304-WA0053",
+          "title": "IMG-20250304-WA0053"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20250304-WA0057-1024x682.jpg",
-          "alt": "IMG-20250304-WA0057"
+          "alt": "IMG-20250304-WA0057",
+          "title": "IMG-20250304-WA0057"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/IMG-20251210-WA0091-1024x768.jpg",
-          "alt": "IMG-20251210-WA0091"
+          "alt": "IMG-20251210-WA0091",
+          "title": "IMG-20251210-WA0091"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2024-09-20-at-10.18.18-PM-3-1024x771.jpeg",
-          "alt": "WhatsApp Image 2024-09-20 at 10.18.18 PM (3)"
+          "alt": "WhatsApp Image 2024-09-20 at 10.18.18 PM (3)",
+          "title": "WhatsApp Image 2024-09-20 at 10.18.18 PM (3)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.14-PM-576x1024.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.14 PM"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.14 PM",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.14 PM"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.16-PM-2-1024x768.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.16 PM (2)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.16 PM (2)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.16 PM (2)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.17-PM-1-1024x768.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.17 PM (1)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.17 PM (1)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.17 PM (1)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.18-PM-1024x768.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.18 PM"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.18 PM",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.18 PM"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.21-PM-1-1024x814.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.21 PM (1)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.21 PM (1)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.21 PM (1)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.21-PM-2-966x1024.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.21 PM (2)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.21 PM (2)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.21 PM (2)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.22-PM-1-1024x653.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.22 PM (1)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.22 PM (1)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.22 PM (1)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.19.23-PM-2-1024x775.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.19.23 PM (2)"
+          "alt": "WhatsApp Image 2025-12-10 at 5.19.23 PM (2)",
+          "title": "WhatsApp Image 2025-12-10 at 5.19.23 PM (2)"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.41.43-PM-1024x458.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.41.43 PM"
+          "alt": "WhatsApp Image 2025-12-10 at 5.41.43 PM",
+          "title": "WhatsApp Image 2025-12-10 at 5.41.43 PM"
         },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-5.41.58-PM-1024x458.jpeg",
-          "alt": "WhatsApp Image 2025-12-10 at 5.41.58 PM"
+          "alt": "WhatsApp Image 2025-12-10 at 5.41.58 PM",
+          "title": "WhatsApp Image 2025-12-10 at 5.41.58 PM"
         }
       ]
     }

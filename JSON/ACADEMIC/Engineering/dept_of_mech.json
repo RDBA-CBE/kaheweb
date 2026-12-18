@@ -36,7 +36,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Mechanical Engineering draws its strength from a team of dedicated faculty members with both academic and industrial experience. The department is well equipped with laboratories. The software packages available in the Department include AutoCAD, Solid works, CATIA, Edge-CAM and ANSYS.Among the various activities of the department, the Karpagam Academy of Higher Education Society of Automotive Engineers (SAE) stands out with its many guest lectures by eminent personalities from academic and industries. Our students have won second prize for “BEST BUILD QUALITY AWARD’ in BAJA SAE 2012 national level competition. In addition to that our students have also participated in SUPRA (F1 car modeling and fabrication competition and EFFICYLE (Hybrid Three Wheeler) competition. Apart from the national level participation, students also participate in International level competition like FORMULA UNIMAP 2013- Malaysia. Frequent industrial visits to renowned industries are one of the key activities of the department. The department has a separate library with a collection of various Reference Books, E-Journals, and Student Project Reports. Mechanical Sciences Association (MSA) is actively conducting various conferences, workshops, symposiums etc. The department maintains a close liaison with a number of Universities and Industries in and out of the country through faculty research and collaborative projects.",
+          "contents": "The Department of Mechanical Engineering draws its strength from a team of dedicated faculty members with both academic and industrial experience. The department is well equipped with laboratories. The software packages available in the Department include AutoCAD, Solid works, CATIA, Edge-CAM and ANSYS. Among the various activities of the department, the Karpagam Academy of Higher Education Society of Automotive Engineers (SAE) stands out with its many guest lectures by eminent personalities from academic and industries. Our students have won second prize for “BEST BUILD QUALITY AWARD’ in BAJA SAE 2012 national level competition. In addition to that our students have also participated in SUPRA (F1 car modeling and fabrication competition and EFFICYLE (Hybrid Three Wheeler) competition. Apart from the national level participation, students also participate in International level competition like FORMULA UNIMAP 2013- Malaysia. Frequent industrial visits to renowned industries are one of the key activities of the department. The department has a separate library with a collection of various Reference Books, E-Journals, and Student Project Reports. Mechanical Sciences Association (MSA) is actively conducting various conferences, workshops, symposiums etc. The department maintains a close liaison with a number of Universities and Industries in and out of the country through faculty research and collaborative projects.",
           "image": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-overview.png"
         },
         {
@@ -69,21 +69,27 @@
             "key": "ug",
             "title": "Under Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": ["B.E. Mechanical Engineering (Strength: 120)"],
+            "items": [
+              "B.E. Mechanical Engineering (Strength: 120)"
+            ],
             "type": "programme"
           },
           {
             "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": ["M.E. CAD / CAM Robotics (Strength: 6)"],
+            "items": [
+              "M.E. CAD / CAM Robotics (Strength: 6)"
+            ],
             "type": "programme"
           },
           {
             "key": "res",
             "title": "Research Programme",
             "img": "/images/Kahe/academics/engineering/Mechanical-Eng/mechanicalengineering-studentprogrammes.png",
-            "items": ["Ph.D. in Mechanical Engineering"],
+            "items": [
+              "Ph.D. in Mechanical Engineering"
+            ],
             "type": "programme"
           }
         ]
@@ -120,6 +126,10 @@
               {
                 "year": "2025 and Onwards",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/BE-Mechanical-Engineering-2025-curriculum-syllabus-20.08.2025.pdf"
+              },
+              {
+                "year": "2026 and Onwards",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/BE-Curriculum-Syllabus-I-and-II-semester-Mechanical-2026-10.08.2026.pdf"
               }
             ]
           },
@@ -164,6 +174,10 @@
               {
                 "year": "2025 and Onwards",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/ME-CAD-CAM-Robotics-2025-2026-24.07.25.pdf"
+              },
+              {
+                "year": "2026 and Onwards",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/FT-CAD-CAM-Curriculum-Syllabus-2026-Final-22-06-2026-1.pdf"
               }
             ]
           },
@@ -196,6 +210,10 @@
               {
                 "year": "2025 and Onwards",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/PhD_Mech-2025-24.07.25.pdf"
+              },
+              {
+                "year": "2026 and Onwards",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PhD-Mech-Final-2026-06.08.2026.pdf"
               }
             ]
           }
@@ -228,7 +246,6 @@
         "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
-
       "faculty": [
         {
           "name": "Dr.S.Marimuthu",
@@ -239,7 +256,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "mech.hod@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.Debabrata Barik",
@@ -250,7 +298,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "debabrata.barik@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.S.Manivannan",
@@ -261,7 +340,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "manivannan.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.R.Karuppasamy",
@@ -272,7 +382,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "karuppasamy.r@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.S.Aravind",
@@ -283,7 +424,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "aravind.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.P.Ragupathi",
@@ -294,7 +466,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "ragupathi.p@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.K.SathishKumar",
@@ -305,7 +508,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Tech., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sathishkumar.k@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.P.M.Gopal",
@@ -316,7 +550,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "gopal.pm@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.V.Kavimani",
@@ -327,7 +592,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kavimani.s@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.A.Daniel Das",
@@ -338,7 +634,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "danieldas.a@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Dr.C.Thiyagu",
@@ -349,7 +676,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "thiyagu.chenniappan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Suresh Balaji",
@@ -360,7 +718,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E. (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "rsureshbalajiaerolec@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.N.Sathiesh Kumar",
@@ -371,7 +760,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.(Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sathieshkumar.n@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.V.Santhosh",
@@ -382,7 +802,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E.(Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "santhosh.velmurugan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.M.Ramkumar",
@@ -393,7 +844,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "ramkumar.manimuthu@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.R.Venkat Raman",
@@ -404,7 +886,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "venkatraman.ravisankar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.B.Narenthiran",
@@ -415,7 +928,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "narenthiran.b@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.P.K.Miniappan",
@@ -426,7 +970,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "miniappan.pk@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.N.Kalidas",
@@ -437,7 +1012,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "kalidas.natarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Mr.B.Akilan",
@@ -448,7 +1054,38 @@
           "profileText": "Click Here",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.E., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "akilan.b@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -459,18 +1096,18 @@
           "type": "laboratories",
           "title": "Research laboratories",
           "content": [
-            "Research Laboratories",
+            "Research laboratories",
             "Research Centre for Tribology",
             "Research Centre for Alternative Fuels, Engines and Emissions",
-            "Non-Ferrous Composite Research Laboratory",
+            "Non-ferrous Composite Research Laboratory",
             "Machining Research Laboratory",
-            "Centre for Production Facility and Service",
+            "Centre for production facility and Service",
             "Material Science Research Laboratories"
           ]
         },
         {
           "type": "equipment",
-          "title": "Research laboratories",
+          "title": "Students’ laboratories",
           "content": [
             "Engineering Practice Lab",
             "Fluid Mechanics and Machinery Lab",
@@ -479,8 +1116,8 @@
             "Machining Practices Lab",
             "Metrology and Measurements Lab",
             "Kinematics and Dynamics Lab",
-            "Thermal Engineering Lab – I",
-            "Thermal Engineering Lab – II",
+            "Thermal Engineering Lab- I",
+            "Thermal Engineering Lab- II",
             "CAM Lab",
             "Robotics and Automation Lab",
             "Two & Three-Wheeler Lab",
@@ -488,12 +1125,12 @@
             "Auto Scanning & Vehicle Testing Lab",
             "Automobile Vehicle Maintenance & Reconditioning Lab",
             "Automotive Engines & Components Lab",
-            "Aerodynamics Lab",
+            "Aerodynamics lab",
             "Aircraft Structures Lab",
             "Propulsion Lab",
             "Airframe Repair and Maintenance and Aero Engine Repair Lab",
             "Aircraft Systems Lab",
-            "Wind Tunnel Apparatus with Accessories"
+            "Wind tunnel apparatus with accessorise"
           ]
         },
         {
@@ -519,98 +1156,68 @@
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/23-756x426.png",
-              "alt": "",
-              "title": ""
+              "alt": "Karpagam Architecture's Mechanical Engineering Department",
+              "title": "23"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/13-622x345.png",
-              "alt": "",
-              "title": ""
+              "alt": "Karpagam Architecture's Mechanical Department",
+              "title": "13"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Thermal-Engineering-II-Lab-275x172.png",
-              "alt": "",
-              "title": ""
+              "alt": "Thermal Engineering Lab-I at Mechanical Engineering Department",
+              "title": "Thermal-Engineering-II-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Thermal-Engineering-I-Lab-274x154.png",
-              "alt": "",
-              "title": ""
+              "alt": "Thermal Engineering Lab-I at Mechanical Engineering Department",
+              "title": "Thermal-Engineering-I-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Robotics-Automation-Lab-274x135.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Robotics Automation Lab",
+              "title": "Robotics-Automation-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Non-ferrous-Composite-Research-Lab-277x175.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Non Ferrous Composite Research Lab",
+              "title": "Non-ferrous-Composite-Research-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Metrology-Measurements-Lab-274x147.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Metrology Measurements Lab",
+              "title": "Metrology-Measurements-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Machining-Research-Lab-277x177.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Machining Research Lab",
+              "title": "Machining-Research-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Fluid-Mechanics-Machinery-Lab-274x161.png",
-              "alt": "",
-              "title": ""
+              "alt": "Karpagam Mechanical Engineering Department",
+              "title": "Fluid-Mechanics-Machinery-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Kinematics-Dynamics-Lab-274x171.png",
-              "alt": "",
-              "title": ""
+              "alt": "Karpagam Mechanical Engineering Kinematics-Dynamics-Lab",
+              "title": "Kinematics-Dynamics-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Engineering-Practices-Lab-275x166.png",
-              "alt": "",
-              "title": ""
+              "alt": "KAHE's Mechanical Engineering Department",
+              "title": "Engineering-Practices-Lab"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/CAM-LAB-274x153.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Department CAM-LAB",
+              "title": "CAM-LAB"
             },
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/CAD-LAB-273x157.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-6-163x149.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-7-157x150.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-8-162x156.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-10-162x156.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events11-162x156.png",
-              "alt": "",
-              "title": ""
-            },
-            {
-              "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-12-163x156.png",
-              "alt": "",
-              "title": ""
+              "alt": "Mechanical Engineering Department-KAHE, Best Mechanical College",
+              "title": "CAD-LAB"
             }
           ]
         }
@@ -640,83 +1247,83 @@
       "subtitle": "Paper publications by the Faculty Members",
       "content": [
         {
-          "faculty_name": "Dr. A. Daniel Das",
+          "faculty_name": "Dr.A.Daniel Das",
           "content": [
-            "Venkatesh, R., A. Daniel Das, R. Muthu Kamatchi, Gopal Kaliyaperumal, M. Ajin, and Rajasekaran Shanmugam. (2024). Synthesis and Functional Behavior of Sisal Fiber-Incorporated Epoxy Hybrid Nanocomposite Enriched by Nano-SiC. Journal of The Institution of Engineers (India): Series D, 1–5.",
-            "Das, A. Daniel, R. Suresh Balaji, S. Marimuthu, and S. Manivannan. (2024). Investigating Ethanol-Diesel Mixtures for Improved Compression Ignition (CI) Engine Performance: An Experimental Approach. SAE Technical Paper No. 2023-01-5138.",
-            "Das, A. Daniel, S. Manivannan, R. Venkatesh, and S. Gowtham. (2023). Effect of Tensile Strength on Friction Welding of Tube-to-Tube Plate Processed Samples. Journal of Materials Engineering and Performance, 1–16.",
-            "Das, A. Daniel, and Gizachew Assefa Kerga. (2022). Effect of Cavitation with Vibration on the Powerhouse Structure of Bulb Turbines Installed in Hydropower Stations. Advances in Materials Science & Engineering.",
-            "Das, A. D., K. Sathish Kumar, and R. Prasanna. (2021). Investigating the effect of wire cut EDM of titanium alloy 6242 using TOPSIS. Advances in Materials and Processing Technologies, 8(3), 2824–2836."
+            "Venkatesh, R., A. Daniel Das, R. Muthu Kamatchi, Gopal Kaliyaperumal, M. Ajin, and Rajasekaran Shanmugam. “Synthesis and Functional Behavior of Sisal Fiber-Incorporated Epoxy Hybrid Nanocomposite Enriched by Nano-SiC.” Journal of The Institution of Engineers (India): Series D (2024): 1-5.",
+            "Das, A. Daniel, R. Suresh Balaji, S. Marimuthu, and S. Manivannan. Investigating Ethanol-Diesel Mixtures for Improved Compression Ignition (CI) Engine Performance: An Experimental Approach. No. 2023-01-5138. SAE Technical Paper, 2024.",
+            "Das, A. Daniel, S. Manivannan, R. Venkatesh, and S. Gowtham. “Effect of Tensile Strength on Friction Welding of Tube-to-Tube Plate Processed Samples: A Mechanical and Metallurgical Approach.” Journal of Materials Engineering and Performance (2023): 1-16.",
+            "Das A, Daniel, and Gizachew Assefa Kerga. “Effect of Cavitation with Vibration on the Powerhouse Structure of Bulb Turbines Installed in Hydropower Stations.” Advances in Materials Science & Engineering 2022 (2022).",
+            "Das, A. D., K. Sathish Kumar, and R. Prasanna. “Investigating the effect of wire cut EDM of titanium alloy 6242 using TOPSIS.” Advances in Materials and Processing Technologies 8, no. 3 (2021): 2824-2836."
           ]
         },
         {
           "faculty_name": "Dr. D. Barik",
           "content": [
-            "Barik, D., et al. (2024). Exploration of the dual fuel combustion mode on a DI diesel engine powered with hydrogen and diesel-diethyl ether blend. International Journal of Hydrogen Energy, 52, 827–840.",
-            "Jayapradha, P., & Barik, D. (2024). Experimental investigation on natural convection effects on cylindrical LiFePO4 battery module. Energy Storage, 6, 1–14.",
-            "Arun, M., Barik, D., et al. (2024). Parabolic trough solar collector technology using TiO2 nanofluids with dimpled tubes. Case Studies in Thermal Engineering, 61, 104840.",
-            "Arun, M., Barik, D., & Chandran, S. S. R. (2024). Material recovery framework from waste for clean environment. Chemical Engineering Journal Advances, 18, 100589.",
-            "Arun, M., & Barik, D. (2024). Heat transfer and thermal performance of parabolic solar collector with ribbed surface. International Journal of Energy for a Clean Environment, 25(5), 1–17."
+            "D. Barik, et al. 2024, Exploration of the dual fuel combustion mode on a direct injection diesel engine powered with hydrogen as gaseous fuel in port injection and diesel-diethyl ether blend as liquid fuel. International Journal of Hydrogen Energy, 52; 827-840",
+            "Jayapradha P., D. Barik, 2024, Experimental investigation on the effects of natural convection on cylindrical LiFePO4 battery module for energy storage application. Energy Storage, 6; 1-14.",
+            "M. Arun, D. Barik, et al. 2024, Parabolic trough solar collector technology using TiO2 nanofluids with dimpled tubes. Case Studies in Thermal Engineering, 61; 104840",
+            "M. Arun, D. Barik, SSR Chandran, 2024, Exploration of material recovery framework from waste–A revolutionary move towards clean environment. Chemical Engineering Journal Advances, 18; 100589.",
+            "M. Arun, D. Barik, 2024, Experimental Analysis of Heat Transfer and Thermal Performance of Parabolic Type Solar Collector with Ribbed Surface Texture for Clean Energy Extraction. International Journal of Energy for a Clean Environment, 25 (5); 1-17."
           ]
         },
         {
           "faculty_name": "Dr. P. M. Gopal",
           "content": [
-            "Gopal, P. M., Kavimani, V., & Arun Kumar, K. (2024). Electrochemical machining of Mg/FeCoCrNiMn composite. Materials and Manufacturing Processes, 1–12.",
-            "Gopal, P. M., Kavimani, V., Sudhagar, S., Sonar, T., & Venkatesh, S. (2024). Optimization of wire-cut EDM using Taguchi–COPRAS approach. IJIDeM, 1–12.",
-            "Gopal, P. M., Prakash, K. S., et al. (2023). E-waste CRT glass reinforced magnesium composite. Journal of Materials Research and Technology, 27, 2939–2952.",
-            "Aliasker, K. T., Gopal, P. M., et al. (2023). Self-lubricating MoS2 reinforced magnesium composites. Colloids and Surfaces A, 677, 132362.",
-            "Gopal, P. M., Suyambulingam, I., et al. (2023). Biomass-based microcrystalline cellulose from Millettia pinnata leaf. Biomass Conversion and Biorefinery, 1–11."
+            "Gopal, P. M., Kavimani, V., & Arun Kumar, K. (2024). Experimental examination on electrochemical machining of Mg/FeCoCrNiMn composite. Materials and Manufacturing Processes, 1-12.",
+            "Gopal, P. M., Kavimani, V., Sudhagar, S., Sonar, T., & Venkatesh, S. (2024). Optimization of wire-cut EDM parameters using Taguchi and entropy coupled COPRAS approach for machining of CRT glass powder reinforced magnesium surface composite developed using friction stir processing. International Journal on Interactive Design and Manufacturing (IJIDeM), 1-12.",
+            "Gopal, P. M., Prakash, K. S., Makki, E., Kavimani, V., Giri, J., & Sathish, T. (2023). E-waste CRT panel glass reinforced magnesium composite processed through powder metallurgy: fabrication and mechanical performance evaluation. Journal of Materials Research and Technology, 27, 2939-2952.",
+            "Aliasker, K. T., Gopal, P. M., Naveen, S., Madhu, S., & Yuvaraj, K. P. (2023). Exploring the effects of self-lubricating MoS2 in magnesium metal matrix composite: Investigation on wear, corrosion, and mechanical properties. Colloids and Surfaces A: Physicochemical and Engineering Aspects, 677, 132362.",
+            "Gopal, P. M., Suyambulingam, I., Divakaran, D., Kavimani, V., Sanjay, M. R., & Siengchin, S. (2023). Exfoliation and physicochemical characterization of novel biomass-based microcrystalline cellulose derived from Millettia pinnata leaf. Biomass Conversion and Biorefinery, 1-11"
           ]
         },
         {
           "faculty_name": "Dr. P. Ragupathi",
           "content": [
-            "Ragupathi, P., Barik, D., & Praveenkumar, S. (2024). Thermoelectric effect analysis for direct thermal-to-electric conversion. Results in Engineering, 23, 102752.",
-            "Ragupathi, P., & Barik, D. (2024). Minimizing surface temperature of heat sink for sustainability. Evolutionary Manufacturing Practices, 409–418.",
-            "Ragupathi, P., & Barik, D. (2023). Heat-to-power generation efficiency of TEGs using waste heat. International Journal of Energy Research, 3693308.",
-            "Ragupathi, P., Barik, D., Aravind, S., & Vignesh, G. (2021). Performance optimization of thermoelectric generators. IOP Conference Series: MSE, 1059(1), 012053.",
-            "Ragupathi, P., Barik, D., Vignesh, G., & Aravind, S. (2020). Electricity generation from exhaust waste heat. Journal of Applied Science and Engineering, 23(1), 55–60."
+            "Ragupathi, P., Barik, D. and Praveenkumar, S., 2024. Experimental analysis on the thermoelectric effect of various solid-state devices used for direct conversion of thermal energy into electrical energy. Results in Engineering, 23, p.102752.",
+            "Ragupathi, P. and Barik, D., 2024. Minimizing the Surface Temperature of Heat Sink in Electronic Components for Sustainability. Evolutionary Manufacturing, Design and Operational Practices for Resource and Environmental Sustainability, pp.409-418.",
+            "Ragupathi, P. and Barik, D., 2023. Investigation on the Heat‐to‐Power Generation Efficiency of Thermoelectric Generators (TEGs) by Harvesting Waste Heat from a Combustion Engine for Energy Storage. International Journal of Energy Research, 2023(1), p.3693308.",
+            "Ragupathi, P., Barik, D., Aravind, S. and Vignesh, G., 2021, February. Performance optimization of thermoelectric generators using Taguchi method. In IOP Conference Series: Materials Science and Engineering (Vol. 1059, No. 1, p. 012053). IOP Publishing.",
+            "Ragupathi, P., Barik, D., Vignesh, G. and Aravind, S., 2020. Electricity generation from exhaust waste heat of internal combustion engine using Al2O3 thermoelectric generators. Journal of Applied Science and Engineering, 23(1), pp.55-60."
           ]
         },
         {
           "faculty_name": "Dr. R. Karuppasamy",
           "content": [
-            "Karuppasamy, R., & Barik, D. (2021). Production methods of aluminium foam: A review. Materials Today: Proceedings, 37, 1584–1587.",
-            "Karuppasamy, R., & Daniel, D. A. (2019). Mechanical properties of squeeze casted Al MMC. Journal of Advanced Research in Dynamic & Control Systems, 11(12), 1086–1092.",
-            "Karuppasamy, R., Barik, D., Sivaram, N. M., & Dennison, M. S. (2020). Aluminium foam via stir casting and infiltration. IJME Innovation, 11(1), 34–50.",
-            "Das, A. D., & Karuppasamy, R. (2021). Optimization on hardness of FSW samples using Taguchi method. Materials Today: Proceedings, 37, 596–599.",
-            "Ganapathy, T., et al. (2023). Graphene reinforced biomass-based hybrid epoxy composites. Biomass Conversion and Biorefinery, 1–38."
+            "Karuppasamy, R. and Barik, D., 2021. Production methods of aluminium foam: A brief review. Materials Today: Proceedings, 37, pp.1584-1587.",
+            "Karuppasamy, R. and Daniel, D.A., 2019. Investigations on mechanical properties of squeeze casted Al MMC reinforced with TIC and BN. J Adv Res Dyn Control Syst, 11(12), pp.1086-1092.",
+            "Karuppasamy, R., Barik, D., Sivaram, N.M. and Dennison, M.S., 2020. Investigation on the effect of aluminium foam made of A413 aluminium alloy through stir casting and infiltration techniques. International Journal of Materials Engineering Innovation, 11(1), pp.34-50.",
+            "Das, A.D. and Karuppasamy, R., 2021. Optimization on hardness values of FSW samples for Al 7–Series & AA 6–Series samples using Taguchi method. Materials Today: Proceedings, 37, pp.596-599.",
+            "Ganapathy, T., Ramasamy, K., Suyambulingam, I. and Siengchin, S., 2023. Synergetic effect of graphene particles on novel biomass–based Ficus benghalensis aerial root/flax fiber–reinforced hybrid epoxy composites for structural application. Biomass Conversion and Biorefinery, pp.1-38."
           ]
         },
         {
           "faculty_name": "Dr. S. Aravind",
           "content": [
-            "Samraj, A., Barik, D., et al. (2023). Effect of diethyl ether on diesel engine fueled with waste cooking oil. Processes, 11(9), 2613.",
-            "Aravind, S., & Barik, D. (2023). Taguchi optimization on biooil extraction from Spirogyra algae. International Journal of Energy Research, 6213851.",
-            "Aravind, S., Barik, D., & Ashok, N. (2022). Optimization of algae oil yield using RSM and ANN. International Journal of Photoenergy, 3690635.",
-            "Aravind, S., Barik, D., Ragupathi, P., & Vignesh, G. (2021). Algae oil extraction using Soxhlet method. Materials Today: Proceedings, 43, 308–313.",
-            "Aravind, S., & Daniel Das, A. (2021). Examination of GTAW samples of aluminium alloy using RSM. Materials Today: Proceedings, 37, 614–620."
+            "Samraj, Aravind, Debabrata Barik, Metta Laxmi Deepak Bhatlu, Sachindra Kumar Rout, Badreddine Ayadi, Walid Aich, Ahmed Kadhim Hussein, and Lioua Kolsi. “Effect of diethyl ether on the performance and emission characteristics of a diesel engine fueled with a light fraction of waste cooking oil.” Processes 11, no. 9 (2023): 2613.",
+            "Aravind, S., and Debabrata Barik. “Taguchi Optimization on the Biooil Extraction from Fresh Water Algae (Spirogyra) Using Soxhlet Apparatus.” International Journal of Energy Research 2023, no. 1 (2023): 6213851.",
+            "Aravind, S., Debabrata Barik, and Nagaraj Ashok. “Optimization of oil yield from the macro algae Spirogyra by solvent extraction process using RSM and ANN.” International Journal of Photoenergy 2022, no. 1 (2022): 3690635.",
+            "Aravind, S., Debabrata Barik, P. Ragupathi, and G. Vignesh. “Investigation on algae oil extraction from algae Spirogyra by Soxhlet extraction method.” Materials Today: Proceedings 43 (2021): 308-313.",
+            "Aravind, S., and A. Daniel Das. “An examination on GTAW samples of 7-series aluminium alloy using response surface methodology.” Materials Today: Proceedings 37 (2021): 614-620."
           ]
         },
         {
           "faculty_name": "Dr. S. Manivannan",
           "content": [
-            "Manivannan, S. Smart assessment of environment-assisted cracking of grade 92 material. Materials Research Express.",
-            "Manivannan, S. Stress corrosion cracking of AZ91 alloy. Journal of Materials Engineering and Performance.",
-            "Manivannan, S. Crystal growth behavior of rare earth oxide doped zirconia nanopowders. Journal of Materials Research and Technology.",
-            "Manivannan, S. Synthesis and erosion behaviour of AlCoCrMoNi high entropy alloy coating. Materials Research Express.",
-            "Manivannan, S. Thermal kinetics and phase stability of samaria doped zirconia nanopowders. Ceramics International."
+            "S. Manivannan, Smart assessment of environment assisted cracking of grade 92 material using different test solutions, Materials Research Express, DOI: 10.1088/2053-1591/ab691d",
+            "S.Manivannan, Stress Corrosion Cracking of AZ91 + xCe Alloy Using Proof Ring Test in ASTM D1384 and NaCl-K2CrO4 Solutions, Journal of Materials Engineering and Performance, DOI: 10.1007/s11665-019-04054-7",
+            "S. Manivannan, Crystal growth behavior and phase stability of rare earth oxides (4 mol.% GdO1.5-4 mol.% SmO1.5) doped zirconia nanopowders journal of materials research and technology, https://doi.org/10.1016/j.jmrt.2019.09.058",
+            "S. Manivannan, Synthesis, characterisation and erosion behaviour of AlCoCrMoNi high entropy alloy coating, Materials Research Express, DOI: 10.1088/2053-1591/ab4477",
+            "S.Manivannan, Thermal kinetics and phase stability of 8 mol% samaria doped zirconia nanopowders prepared via reverse coprecipitation ceramics international, https://doi.org/10.1016/j.ceramint.2017.03.123."
           ]
         },
         {
           "faculty_name": "Dr. V. Kavimani",
           "content": [
-            "Kavimani, V., Paramasivam, B., & Raju, S. (2024). Mechanical and thermal performance of polymer composites using CRITIC-TODIM. Measurement, 228, 114251.",
-            "Kavimani, V., et al. (2024). Multi-response optimization on AWJM using CRITIC-COPRAS. IJAMT, 131(9), 4965–4980.",
-            "Kavimani, V., et al. (2023). Corrosion behaviour of Mg-8Li-graphene composite. Surface Topography, 11(3), 035017.",
-            "Kavimani, V., et al. (2023). Biomass-based cellulose from Pandanus tectorius leaves. Biomass Conversion and Biorefinery, 1–12.",
-            "Kavimani, V., et al. (2022). Mechanical and flame retardancy behaviour of graphene-filled epoxy composites. Polymer Bulletin, 79(8), 6289–6307."
+            "Kavimani.V., Paramasivam, B., & Raju, S. (2024). Measurement of mechanical and thermal performance of cigarette filter fibres/eggshell particles reinforced polymer composite using integrated CRITIC-TODIM approach. Measurement, 228, 114251.",
+            "Kavimani. V., Pudhupalayam Muthukutti, G., Keerthiveettil Ramakrishnan, S., Venkatesan, S., & Zhou, W. (2024). An integrated CRITIC-COPRAS approach for multi-response optimization on AWJM of hybrid filler–reinforced polymer composite and its surface integrity. The International Journal of Advanced Manufacturing Technology, 131(9), 4965-4980.",
+            "Kavimani, V., Vignesh, P., Kumar, N., & Kumaran, S. (2023). Electrochemical corrosion behaviour of rolled dual phase Mg-8Li-graphene composite. Surface Topography: Metrology and Properties, 11(3), 035017.",
+            "Kavimani, V., Divakaran, D., Sriariyanun, M., Suganya Priyadharshini, G., Gopal, P. M., Suyambulingam, I., … & Siengchin, S. (2023). Facile exfoliation and physicochemical characterization of biomass-based cellulose derived from Pandanus tectorius leaves for sustainable environment. Biomass Conversion and Biorefinery, 1-12.",
+            "Kavimani, V., Gopal, P. M., Sumesh, K. R., & Elanchezhian, R. (2022). Improvement on mechanical and flame retardancy behaviour of bio-exfoliated graphene-filled epoxy/glass fibre composites using compression moulding approach. Polymer Bulletin, 79(8), 6289-6307."
           ]
         }
       ]
@@ -745,13 +1352,27 @@
         {
           "title": "Others",
           "content": [
-            "Alumni Interaction on “From Design to Manufacturing: AI in Mechanical Engineering” on 24.02.2026 by our Alumni Mr.Sunilraj K (2011-2015 batch) Mechanical Engineering.",
+            "Five-Day Online Faculty Development Programme (FDP) on “AI and Machine Learning Applications in Mechanical Engineering: From Intelligent Design and Smart Manufacturing” from 24.12.2026 to 31.12.2026.",
+            "Skill Training Program on “SolidWorks Essentials: Unlocking 3D Design Potential for Students” for the students of KAHE from 09.12.2026 to 12.12.2026.",
+            "One-day IIC Programme on “Awareness Talk on Patenting Mechanical Designs & Novel Mechanisms” for our students on 07.12.2026.",
+            "Skill Training Programme on “Applied Innovation Programme on Additive Manufacturing Prototype Design” for the II-year Mechanical Engineering students at the IDEA Lab Faculty of Engineering (FoE), KAHE from 30.11.2026 to 04.12.2026.",
+            "National Conference on “Advances in Materials, Manufacturing and Thermal Science (NCAMMT’27)” on 8th January 2027 (Friday) through hybrid mode (offline and online).",
+            "Extension Activity on “Road Safety Awareness Programme” for the public and students on 03.09.2026 at L&T Bypass Signal, near our campus.",
+            "Alumni Interaction Programme on “Engineering to Leadership; Building a Successful Career in Manufacturing” for the Second-Year B.E Mechanical Engineering students on 14.08.2026 (AN) by our Alumni (Batch: 2009 – 2012 Batch) Mr.G. Regunathan, General Manager, Propel Group of Industries, Coimbatore.",
+            "Five-Day Hands-on Training Programme on “Digital Manufacturing: CNC Wood Carving and Laser Engraving” for the third year Mechanical Engineering students at the IDEA Lab, Faculty of Engineering (FoE), KAHE from 07.09.2026 to 11.09.2026.",
+            "Alumni Meet for the batch: 2022-2026 (UG-Mechanical A, B & AquaSub) and batch: 2024-2026 (PG) on 12.07.2026 AN.",
+            "Skill Training Programme on “Rapid Prototyping and Product Development” for the third year Mechanical Engineering students at the IDEA Lab, Faculty of Engineering (FoE), KAHE from 06.07.2026 to 08.07.2026.",
+            "Skill Training Programme on “SolidWorks Essentials: Unlocking 3D Design Potential for students” for the third year B.E Mechanical Engineering students from 16.06.2026 to 20.06.2026.",
+            "Guest Lecture on “24BEME442/Thermal Engineering -I ndustrial Boiler Manufacturing Process and Advancements” on 23.03.2026.",
+            "Alumni Interaction on “From Design to Manufacturing: AI in Mechanical Engineering” on 24.02.2026 by our Alumni Mr.Sunilraj K (2011-2015 batch) Mechanical Engineering.",
             "Alumni Meet for the Mechanical Engineering batch of 2008 – 2011 on 15.02.2026 at our college premises.",
             "Alumni Interaction on “What It Takes to Thrive in a Non-Core Role” by our Alumni, Mr.V. Arun Pradeep (2017 – 2021 Batch, Mechanical Engineering) for the third year Mechanical Engineering students on 09.02.2026.",
             "Career counselling on “Career Opportunities in Government Sectors” 08.01.2026",
             "National Level Technical Fest “MECTROTZ-2026” on 06.02.2026",
             "National Conference on “Advances in Materials, Manufacturing and Thermal Science (NCAMMT’26)” on 30.01.2026.",
             "One Week Faculty Development Programme on “Advanced Composite Manufacturing and Characterization Technologies” for the faculty members of Mechanical Engineering, in collaboration with the Center for Material Science, KAHE from 05.01.2026 to 10.01.2026",
+            "Skill development training program on “Fundamentals of Computer-Aided Engineering Using ANSYS” for III-year B.E. Mechanical Engineering students of KAHE from 06.01.2026 to 09.01.2026.",
+            "Alumni interaction session for the III Year B.E. Mechanical Engineering students on “Design Optimization for Mechanical Systems” on 23.12.2025 (AN) by our Alumni (2009– 2012) batch, Mr.Vignesh A., Assistant Manager, Eppinger Tooling Asia Pvt.Ltd., Coimbatore.",
             "One-Week STTP on “Infusing AI/ML and its Applications into the Non-Circuit Engineering Branch Curriculum” at National Institute of Technology (NIT) Warangal from 1st to 6th December 2025.",
             "To conduct a Road Safety Awareness Programme under our Department Extension Activity for the Public and Students of our Institution on 15.10.2025 at L & T Bypass signal, near to our campus. A sum of ₹2,000/- has been sanctioned for the same.",
             "Faculty Development Programme on “Curriculum Implementation and Evaluation” from 18.08.2025 to 22.08.2025, through Online.",
@@ -759,90 +1380,96 @@
           ]
         },
         {
-          "title": "Guest Lectures",
+          "title": "Guest lecturers",
           "content": [
+            "Guest lecture on “Design Thinking” for third year BE-Mechanical Engineering students (2023 Batch) on 13.03.2026.",
+            "Guest lecture on “Professional Development on Soft Skills” for third year BE-Mechanical Engineering students (2023 Batch) on 12.03.2026.",
             "Guest lecture on “Industrial exposure to the students and to enhance their skills and career prospects in their respective disciplines” for the B.E. Mechanical Engineering, B.E. Civil Engineering B.E. Electrical and Electronics Engineering students on 08.01.2026.",
             "Guest lecture on “Cost analysis of Agile and Rapid Product Development Design of machine elements” for the III Year B.E Mechanical Engineering students (2023 Batch) on 11.08.2025.",
-            "Guest lecture on “Industrial Applications of Additive Manufacturing” for III Year B.E Mechanical Engineering students on 21.08.2025.",
-            "Guest lecture on “Production Planning and Inventory Control” for the III Year B.E Mechanical Engineering students (2023 Batch) on 12.08.2025.",
-            "Research Opportunities on Welding Consumables organized by Dr. K. Thirunavukkarasu, Dr. V. Kavimani, Mr. A. Daniel Das, and Mr. C. Nithiyapathi on 26.06.2020.",
-            "NBA – Outcome Based Education organized by Dr. K. Thirunavukkarasu, Dr. V. Kavimani, Mr. A. Daniel Das, and Mr. C. Nithiyapathi on 23.07.2020.",
-            "Additive Manufacturing organized by Dr. P. M. Gopal, Dr. V. Kavimani, and Mr. A. Daniel Das on 03.10.2020.",
-            "Materials for Energy Applications organized by Dr. V. Kavimani, Dr. P. M. Gopal, and Mr. A. Daniel Das on 10.10.2020.",
-            "Carbon Nano-Materials and its research potential organized by Dr. S. Manivannan and Mr. A. Daniel Das on 13.10.2020.",
-            "Recent trends in Unconventional Machining Process organized by Dr. K. Thirunavukkarasu, Dr. V. Kavimani, Mr. A. Daniel Das, and Mr. C. Nithiyapathi on 28.10.2020.",
-            "Material Design and Surface Engineering for Bioimplants organized by Dr. S. Manivannan and Mr. A. Daniel Das on 12.12.2020 (FN).",
-            "A Good Career for Your Future organized by Dr. R. Karuppasamy and Mr. A. Daniel Das on 12.12.2020 (AN).",
-            "How to develop your interpersonal skills organized by Dr. R. Karuppasamy and Mr. A. Daniel Das on 13.12.2020.",
-            "Startups organized by Mr. S. Aravind and Mr. A. Daniel Das on 14.12.2020.",
-            "Opportunities for Competitive Exams organized by Mr. P. Paranthaman, Dr. P. M. Gopal, and Dr. V. Kavimani on 16.12.2020.",
-            "Introduction to emerging technologies and scope for Mechanical Engineers in Industries organized by Dr. S. Karuppasamy on 20.12.2020.",
-            "Guest lecture on Jigs and Fixtures on January 17, 2018 by Mr. S. Senniappan, B.E., M/S BINDIA Tools, Coimbatore.",
-            "Guest lecture on Design of Press Tools on January 17, 2018 by Er. S. Senniappan, M/S BINDIA Tools, Coimbatore.",
-            "Guest lecture on PLC System for Mechanical Industries on January 29, 2018 by Axis Global Automation, Chennai.",
-            "Mechanical Engineering Association (MEA) Inauguration and lecture on “Trends and Opportunities in Mechanical Engineering” by Dr. V. S. Sreebalaji on July 26, 2016.",
-            "Motivational lecture by Dr. B. Selvaraj, Professor, Government Arts College, Coimbatore on January 06, 2016.",
-            "Guest lecture on Additive Manufacturing and Reverse Engineering by Mr. Sreedhar Kumar, Senior Manager – TIFAC PSG College of Technology, Coimbatore on March 23, 2016.",
-            "Guest lecture on Product Development in Automobile Industry by Mr. Alfred Vinod Antony on March 28, 2016.",
-            "Guest lecture on Employability and Entrepreneurship by Mr. Mani, CEO, Messer Cutting Systems India Private Limited, Coimbatore on December 15, 2016.",
-            "Guest lecture on Safety in Engineering Industries and Opportunities in Industrial Safety by Mr. Krishna Kumar on January 06, 2017.",
-            "Guest lecture on Automotive Architecture by Mr. Saravanan Chellamuthu, Continental Automotive Components India Pvt. Ltd., Bangalore on March 06, 2017.",
-            "Guest lecture on Interview Techniques for Employability for final year students by Mr. S. Sakthivel, Manager – HRD, Indo Shell Cast Pvt. Ltd., Coimbatore on July 27, 2017.",
-            "Guest lecture on Career Guidance by Mr. Rakshit Kannan, HR Manager, VKC Foot Care India Pvt. Ltd., Coimbatore on August 09, 2017.",
-            "Guest lecture on Entrepreneurship and Startups for Engineers by Mr. M. Sathya Narayanan, Managing Director, Coimbatore on August 09, 2017.",
-            "Guest lecture on Abroad Opportunities for Mechanical and Aerospace Engineers by Mr. T. Mahendran, Plant Head, Al-Arab Contracting Company, Saudi Arabia on August 09, 2017.",
-            "Guest lecture on Healthy Living and Habits by Dr. L. Naveen Prabhu on August 10, 2017.",
-            "Guest lecture on People Behavior and Communication by Mr. Asish Mehta, Managing Director, Mehta Industries, Coimbatore on August 10, 2017.",
-            "Guest lecture on Non Destructive Testing by Mr. Velandi, CEO, Blue Ray Technologies, Coimbatore on August 25, 2017."
+            "guest lecture on “Industrial Applications of Additive Manufacturing” on 21.08.2025 for III-year B.E Mechanical Engineering students.",
+            "Guest lecture on “Production Planning and Inventory Control” for the III Year B.E Mechanical Engineering students (2023 Batch) on 12.08.2025",
+            "Research Opportunities on Welding Consumables Organized by Dr. K.Thirunavukkarasu Dr.Kavimani Mr. A. Daniel Das Mr. C. Nithiyapathi on 26.06.2020",
+            "NBA – an Outcome Based Education Organized by Dr. K.Thirunavukkarasu Dr.Kavimani Mr. A. Daniel Das Mr. C. Nithiyapathi on 23.07.2020",
+            "Additive Manufacturing Organized by Dr. P. M. Gopal, Dr. V. Kavimani, Mr. A. Daniel Das on 03.10.2020",
+            "Materials for Energy Applications Organized by Dr. V. Kavimani, Dr. P. M. Gopal, Mr. A. Daniel Das on 10.10.2020",
+            "Carbon Nano-Materials and its research potential Organized by Dr. S. Manivannan, Mr. A. Daniel Das on 13.10.2020",
+            "Recent trends in Unconventional Machining Process Organized by Dr. K.Thirunavukkarasu Dr.Kavimani Mr. A. Daniel Das Mr. C. Nithiyapathi on 28.10.2020",
+            "Material Design and Surface Engineering for Bioimplants Organized by Dr. S. Manivannan, Mr. A. Daniel Das on 12.12.2020 (FN)",
+            "A Good Career for your future Organized by Dr. R. Karuppasamy, Mr. A. Daniel Das on 12.12.2020 (AN)",
+            "How to develop your interpersonal skills future Organized by Dr. R. Karuppasamy, Mr. A. Daniel Das on 13.12.2020.",
+            "Startups Organized by Mr. S. Aravind, Mr. A. Daniel Das on 14.12.2020.",
+            "Opportunities for Competitive Exams Organized by Mr. P. Paranthaman, Dr. P.M. Gopal, Dr. V. Kavimani on 16.12.2020",
+            "Introduction to emerging technologies and scope for Mechanical Engineers in Industries Organized by Dr. S. Karuppasamy on 20.12.2020",
+            "A guest lecture was arranged on Jigs and Fixtures on January 17, 2018. Expert member Mr.S.Senniappan, B.E., M/S BINDIA tools Coimbatore addressed the students on various types of Jigs and Fixtures and its application in automation industries.",
+            "A guest lecture was organized on Design of Press tools on January 17, 2018. Expert member from industry Er.S.Senniappan, M/S BINDIA tools Coimbatore addressed the students on various designs of press tool and its industrial applications.",
+            "A guest lecture was arranged on PLC System for Mechanical Industries on January 29, 2018. External expert member from Axis Global, Automation, Chennai addressed the students on the application of electronic and PLC in mechanical industries to make it more advanced and quality production with less error.",
+            "Mechanical Engineering Association (MEA) for the academic year 2016-17 was inaugurated on July 26, 2016 by Dr.V.S.Sreebalaji, Professor and Head, Dr.N.G.P.Institute of Technology, Coimbatore. Subsequently, Dr.V.S.Sreebalaji delivered theinaugural address on ‘Trends and Opportunities in Mechanical Engineering’ covering the aspects of employability and higher education in Mechanical Engineering.",
+            "A motivational lecture was delivered by Dr.B.Selvaraj, Professor of Government Arts College, Coimbatore on January 06, 2016.",
+            "Sreedhar Kumar, Senior Manager – TIFAC PSG College of Technology, Coimbatore addressed the students of Mechanical Engineering on the topic Additive Manufacturing and Reverse Engineering on March 23, 2016.",
+            "Alfred Vinod Antony delivered a lecture on ‘Product development in Automobile Industry’ on March 28, 2016.",
+            "Mani, CEO, Messer Cutting Systems India Private Limited of Technology, Coimbatore addressed the students on the topic ‘Employability and Entrepreneurship’ on December 15, 2016.",
+            "Krishna Kumar, Governing Council Member, American Society of Safety Engineers – Indian Chapter and Member, National Safety Council, India, addressed the students of Mechanical Engineering on the topic ‘Safety in Engineering Industries and Opportunities in Industrial Safety’ on January 06, 2017.",
+            "Saravanan Chellamuthu, Technical Architect ECU Design, Continental Automotive Components India Pvt. Ltd, Bangalore, addressed the students on the theme of Automotive Architecture on March 06, 2017.",
+            "A guest lecture was arranged on Interview Techniques for Employability for final year students on July 27, 2017. Mr.S.Sakthivel Manager – HRD, Indo shell cast private limited, Coimbatore addressed the students about their successful future employability.",
+            "A guest lecture arranged on Career Guidance on August 09, 2017. Expert member Mr.RakshitKannan, HR Manager, VKC Foot care India Pvt ltd Coimbatore addressed the students on the guidelines to build good career.",
+            "A guest lecture was arranged on “Entrepreneurship and Startups” for Engineers on August 09, 2017. External expert member Mr.M.Sathya Narayanan, Managing Director, Coimbatore addressed the students on various young Entrepreneurs and their success stories.",
+            "A guest lecture was organized on Abroad Opportunities for Mechanical and Aerospace Engineers on August 09, 2017. Mr.T.Mahendran, Plant Head, Al-Arab Contracting Company, Saudi Arabia, addressed the students on Job Opportunities for Mechanical and Aerospace Engineering students.",
+            "A guest lecture was arranged on Healthy Living and Habits on August 10, 2017. Professor Dr.L.NaveenPrabhu, Dialectologist Consultant, Health Officer, Karpagam Faculty of Medical Sciences and Research, Coimbatore addressed the students for a healthy life.",
+            "A guest lecture on People Behavior and Communication was organized on August 10, 2017. Mr.Asish Mehta, Managing Director, Mehta Industries, Coimbatore, addressed the students on communication skill and behavior of different persons and their personalities.",
+            "A guest lecture was arranged on August 25, 2017. Mr.Velandi, CEO, Blue Ray Technologies, Coimbatore, addressed the students about the use of Non Destructive Testing."
           ]
         },
         {
           "title": "Symposium",
           "content": [
-            "A symposium MECTROTZ’20 was organized on February 17 and February 18, 2020. The student symposium comprised events including technical paper presentation, project presentation, puzzle solving, racing, and cultural activities.",
-            "A symposium MECTROTZ’19 was organized on February 23 and February 24, 2019. The student symposium comprised events including technical paper presentation, project presentation, puzzle solving, racing, and cultural activities.",
-            "A symposium MECTROTZ’18 was organized on March 06 and March 07, 2018. The student symposium comprised events including technical paper presentation, project presentation, puzzle solving, racing, and cultural activities.",
-            "A symposium MECTROTZ’17 was organized on February 15 and February 16, 2017. The student symposium comprised events including technical paper presentation, project presentation, puzzle solving, racing, and cultural activities.",
-            "A symposium MECTROTZ’16 was organized on March 01 and March 02, 2016. The student symposium comprised events including technical paper presentation, project presentation, puzzle solving, racing, and cultural activities."
+            "National Level Technical Symposium on “(MECTROTZ-2027)” on 05.02.2027.",
+            "A symposium MECTROTZ’20 was organized on February 17, 2020 and February 18, 2020. The student’s symposium comprised of events including technical paper presentation, project presentation, puzzle solving, racing and cultural events were conducted.",
+            "A symposium MECTROTZ’19 was organized on February 23, 2019 and February 24, 2019. The student’s symposium comprised of events including technical paper presentation, project presentation, puzzle solving, racing and cultural events were conducted.",
+            "A symposium MECTROTZ’18 was organized on March 06, 2018 and March 07, 2018. The student’s symposium comprised of events including technical paper presentation, project presentation, puzzle solving, racing and cultural events were conducted.",
+            "A symposium MECTROTZ’17 was organized on February 15, 2017 and February 16, 2017. The student’s symposium comprised of events including technical paper presentation, project presentation, puzzle solving, racing and cultural events were conducted.",
+            "A symposium MECTROTZ’16 was organized on March 01, 2016 and March 02, 2016. The student’s symposium comprised of events including technical paper presentation, project presentation, puzzle solving, racing and cultural events were conducted."
           ]
         },
         {
           "title": "Seminars",
           "content": [
-            "One-day seminar on “Digital Product Development Using SOLIDWORKS: Assembly and Simulation” on 21.01.2026.",
-            "Seminar on “First steps into 3D modeling with SolidWorks: For beginners” was conducted on August 01, 2025.",
-            "Seminar on “Industry 4.0: Revolutionizing Manufacturing through Automation and Additive Technologies” was conducted on August 05, 2025.",
-            "A one-day seminar on “Circular Economy for Productivity and Sustainability” in connection with National Productivity Day was organized on February 09, 2019.",
-            "A one-day seminar on “Advanced Composites for Naval Applications – Challenges and Opportunities” was organized on February 14, 2019.",
-            "A one-day seminar on “Recent trends in analysis of lightweight materials using finite element simulation as an integrated tool in car body development” was organized on September 27, 2019.",
-            "A one-day seminar on “Industrial Measurements and Metrology” was organized on January 03, 2018. An expert from CADD Leader Training Institute, Coimbatore addressed the students.",
-            "A one-day seminar on “Pneumatic Systems and Its Applications” was organized on January 04, 2018. Mr. T. Suresh, FANUC India Private Limited, was the keynote speaker.",
-            "A one-day seminar on “Recent Trends in Recycling of Bio Waste Management” was organized on January 05, 2018.",
-            "A one-day seminar on “Dronity 1.0 – Drone Technologies and Future of Drones” was organized on December 20, 2017. Mr. Rahul, CEO, Indian Institute of Drones (IID), and Mr. Vinoth Kumar, Director – South Zone, IID addressed the students.",
-            "A one-day seminar on “Motivational and Exposure Talk on Current Status of Business and Start-up Organizations” was organized on December 21, 2017. Ms. Sudha Mani, Area Director at Toastmasters International UK & Ireland and CEO & Founder of Avinash Business Consultants Ltd., addressed the students.",
-            "A one-day seminar with hands-on training in “Tool and Die Design” was conducted on September 29, 2016."
+            "Two-day seminar on “Industry-Relevant CAD/CAE Software Tools for Mechanical Engineering” from 16.07.2026 to 17.07.2026 for III-year BE Mechanical Engineering students.",
+            "One-day seminar on “Design Thinking to Advanced Applications: Exploring Courses, Software, and AI Tools” on 18.06.2026.",
+            "One-day seminar on “Digital Product Development Using SOLIDWORKS: Assembly and Simulation” on 21.01.2026.",
+            "Seminar on “First steps into 3D modeling with SolidWorks: For beginners” on 01.08.2025.",
+            "Seminar on “Industry 4.0: Revolutionizing Manufacturing through Automation and Additive Technologies” on 05.08.2025.",
+            "A one day seminar on “Circular Economy for Productivity and Sustainability” in connection with National Productivity Day was organized on February 09, 2019",
+            "A one day seminar on seminar on “Advanced Composites for Naval Applications – Challenges and Opportunities” was organized on February 14, 2019",
+            "A one day seminar on Seminar on recent trends in analysis of lightweight materials using the finite element simulation as integrated tool in car body development was organized on September 27, 2019",
+            "A one day seminar on Industrial Measurements and Metrology was organized on January 03, 2018. Expert member from CADD Leader Training Institute, Coimbatore addressed the students.",
+            "A one day seminar on Pneumatic systems and its applications was organized on January 04, 2018. Mr.T.Suresh, FANUC India Private Limited was the key note speaker for the programme and he addressed the Pneumatic systems and its applications to the students.",
+            "A one day seminar on Recent Trends on Recycling of Bio Waste Management was organized on January 05, 2018",
+            "A one day seminar on Dronity 1.0 Drone Technologies and Future of Drone was organized on December 20, 2017. Mr. Rahul, CEO, Indian Institute of Drones (IID) and Mr.Vinoth Kumar, Director – South Zone, IID addressed the students on the future prospects of the use of Drone and its need to the society and country safety system.",
+            "A one day seminar on Motivational and Exposure talk on ‘Current status of business and start- up organizations’ was organized on December 21, 2017. Ms.Sudha Mani, Area Director at Toastmasters International UK & Ireland and ‘CEO & Founder at Avinash Business Consultants Ltd’. Coimbatore addressed the students on business and start- up methods.",
+            "A one day Seminar with hands-on training in Tool and Die Design was conducted on September 29, 2016."
           ]
         },
         {
           "title": "Workshops",
           "content": [
-            "A two-day workshop on “Industrial Simulation with ANSYS” was conducted for third-year B.E. Mechanical Engineering students from August 06 to August 07, 2025.",
-            "A one-day workshop on “Composite Manufacturing Processes, Analyses, Modeling and Simulation” was organized on January 04, 2019.",
-            "A three-day workshop on “Revised Assessment and Accreditation Framework of NAAC” was organized from January 17 to January 19, 2019.",
-            "A one-day workshop on “Artificial Intelligence Powered Chatbot” was organized on January 28, 2019.",
-            "A two-day workshop on “Startup in Welding Technology” was organized from October 03 to October 04, 2019.",
-            "A one-day workshop on “Programmable Logic Control (PLC) Programming” was organized on January 30, 2018. Technical experts from Axis Global Automation, Chennai, addressed the students.",
-            "A five-day workshop on “Smart Manufacturing” was organized from March 12 to March 16, 2018.",
-            "A two-day workshop on “Advances in Welding Technology” was organized from December 06 to December 07, 2018.",
-            "A two-day workshop on “Material Testing and Characterization” was organized from December 14 to December 15, 2018.",
-            "A one-day workshop in association with the Indian Welding Society was conducted on March 10, 2017. Experts Dr. N. Murugan, Patron IWS Coimbatore Chapter; Dr. V. Balusamy, Vice Chairman IWS Coimbatore; and Mr. I. Gnanavallal, Secretary IWS India, addressed recent trends in welding technologies.",
-            "A one-day workshop in association with the Society of Automotive Engineers was organized on March 11, 2017 on “Emerging Technologies in the Automotive Sector”. Experts Mr. S. Shanmugam, Vice Chairman, SAE India Southern Section, and Mr. K. Arunkumar, Senior Territory Manager, Mahindra & Mahindra, addressed the students.",
-            "A Non-Destructive Testing (NDT) training workshop was conducted on August 29, 2017. Mr. V. Balakrishnan from CUBES NDT Service, Coimbatore, served as the chief speaker.",
-            "A one-day workshop on “Computer Numerical Control (CNC) Programming” was conducted on August 30, 2017.",
-            "A one-day workshop on “Automotive Architecture” was organized on September 16, 2017. Experts from Continental Automotive Components Pvt. Ltd. addressed the students on automotive design and architecture.",
-            "A one-day workshop on “Non-Destructive Testing” was conducted by experts from Metal Lab on January 03, 2016.",
-            "A one-day workshop on “NX CAD/CAM” was conducted on February 24, 2016 for Mechanical Engineering students.",
-            "A one-day workshop on “Geometric Dimensioning and Tolerancing” was conducted on October 03, 2016."
+            "Workshop on “Product Design and Development for Mechanical Engineering Professionals” for the students of III-year B.E Mechanical Engineering on 10.12.2026.",
+            "Two-day Workshop-on “Industrial Simulation with ANSYS” for third year BE – Mechanical Engineering students from 06.08.2025 to 07.08.2025",
+            "A one day workshop organized on January 04, 2019 on “Composite Manufacturing Processes, Analyses, Modeling and Simulation”",
+            "A three days workshop organized from January 17, 2019 to January 19, 2019 on “Revised Assessment and Accreditation Framework of NAAC”",
+            "A one day workshop organized on January 28, 2019 on “Artificial Intelligence powered Chatbot”",
+            "A two day workshop organized from October 03, 2019 to October 04, 2019 on startup in welding technology",
+            "A one day workshop organized on Programmable and Logic Control (PLC) Programming on January 30, 2018. Technical experts from Axis Global Automation, Chennai on PLC and its application.",
+            "A five day workshop organized from March 12, 2018 to March 16, 2018 on Smart Manufacturing",
+            "A two day workshop organized workshop from December 06, 2018 to December 07, 2018 “Advances in Welding Technology”",
+            "A two day workshop organized from14.12.2018 to 15.12.2018 on “Material Testing and Characterization”",
+            "A one day workshop was conducted in association with Indian Welding Society on March 10, 2017. The expert members Dr.N.Murugan, Patron IWS Coimbatore Chapter, Dr.V.Balusamy, Vice Chairman IWS Coimbatore and Mr.I.Gnanavallal, Secretary IWS India addressed the recent trends in Welding Technologies.",
+            "A One Day Workshop in association with Society of Automotive Engineers organized on March 11, 2017 on Emerging Technologies in Automotive Sector. The expert members Mr. S. Shanmugam, Vice Chairman, SAE India Southern Section and Mr.K.Arunkumar Senior Territory Manager Mahindra & Mahindra, Mumbai addressed the students on various advanced technologies available in the field of automotive sector.",
+            "A Non Destructive Testing (NDT) Training workshop was conducted on August 29, 2017. Mr.V.Balakrishnan CUBES NDT service Coimbatore was invited as Chief Speaker. He shared very valuable methods of destructive testing.",
+            "A one day workshop was conducted on August 30, 2017 on Computer Numerical Control (CNC) Programming.",
+            "A one day workshop on Automotive Architecture was organized on September 16, 2017. Key note speakers Mr.C.Saravanan, Technical Architect, Continental Automotive Components Pvt Ltd, Mr.P.Dhanapal, Senior Technical Specialist, Continental Automotive Components Pvt. Ltd, Mr.K.Ravishankar, Manager-Product Development Cycle, Continental Automotive Components and Mr.A.Sanjeev, ProjectManager, Continental Automotive Components Pvt Ltd, addressed the students on various automotive design and methods adopted for design of architecture.",
+            "A one day workshop on ‘Non-Destructive Testing’ was conducted by the experts from Metal Lab on January 03, 2016.",
+            "A one day workshop on ‘NX CAD/CAM’ was conducted on February 24, 2016 to the students of Mechanical Engineering.",
+            "A One day workshop on ‘Geometric Dimensioning and Tolerancing’ was conducted on October 03, 2016."
           ]
         }
       ],
@@ -850,31 +1477,31 @@
         "images": [
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-6-163x149.png",
-            "alt": "top mca colleges in tamilnadu"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-7-157x150.png",
-            "alt": "m sc computer science colleges in tamilnadu"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-8-162x156.png",
-            "alt": "top 10 m sc chemistry colleges in tamilnadu"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-9-162x156.png",
-            "alt": "best msc biochemistry colleges in tamilnadu"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-10-162x156.png",
-            "alt": "msc biochemistry colleges in coimbatore"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events11-162x156.png",
-            "alt": "best mba colleges in coimbatore under tancet"
+            "alt": "Mechanical Engineering event"
           },
           {
             "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/mech-events-12-163x156.png",
-            "alt": "Top Pharmacy Colleges in Coimbatore"
+            "alt": "Mechanical Engineering event"
           }
         ]
       }

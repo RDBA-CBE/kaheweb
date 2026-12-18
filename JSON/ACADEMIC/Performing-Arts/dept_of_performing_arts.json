@@ -4,7 +4,6 @@
   "applyLink": "#",
   "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
   "tabs": [
-   
     {
       "id": "programme",
       "label": "Programme"
@@ -13,8 +12,6 @@
       "id": "faculty",
       "label": "Faculty"
     },
-    
-   
     {
       "id": "events",
       "label": "Events"
@@ -24,7 +21,7 @@
     {
       "tab": "Faculty",
       "slug": "faculty-of-performing-arts",
-        "breadcrumbItems": [
+      "breadcrumbItems": [
         {
           "label": "Academics",
           "href": "academics"
@@ -47,62 +44,300 @@
         "src": "/images/Kahe/general/g-overview.webp",
         "buttonText": "View All Faculty"
       },
-    
       "faculty": [
         {
-          "name": "Dr. V. Janaka Maya Devi",
-          "qualification": "Ph.D. in Music, M.A.",
+          "name": "Dr.V.Janaka Maya Devi",
+          "qualification": "Ph.D. in Music,M.A.",
           "designation": "Dean",
           "email": "janakamayadevi.v@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/janaka-Dean.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D. in Music,M.A."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "janakamayadevi.v@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. K. Sruthy",
-          "qualification": "Ph.D. in Music, M.A., NET (JRF)",
-          "designation": "Assistant Professor",
-          "email": "sruthy.chandran@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/sruthy-1.pdf",
+          "name": "Dr. Sandhya Sankar",
+          "qualification": "Ph. D. Bharatanatyam, M. A.",
+          "designation": "Professor",
+          "email": "msandhya.sankar@kahedu.edu.in",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/Sandya-Sankar-Jayaram.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph. D. Bharatanatyam, M. A."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "msandhya.sankar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Dr. Praseeda Bal",
-          "qualification": "Ph.D. in Music, M.A.",
+          "name": "Dr.Praseeda Bal",
+          "qualification": "Ph.D. in Music,M.A.",
           "designation": "Assistant Professor",
           "email": "praseeda.bal@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/praseeda.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D. in Music,M.A."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "praseeda.bal@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
-          "name": "Ms. Sajitha Suku B",
-          "qualification": "M.A. Music, NET, Sangeet Visharad",
+          "name": "Ms. Sajitha Suku.B",
+          "qualification": "M.A.Music, NET, Sangeet Visharad",
           "designation": "Assistant Professor",
           "email": "sajitha.sukumaran@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/sajitha-1.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A.Music, NET, Sangeet Visharad"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sajitha.sukumaran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         },
         {
           "name": "Ms. C. Mira Priyadharshini",
-          "qualification": "M.A. Music",
+          "qualification": "M.A.Music",
           "designation": "Assistant Professor",
           "email": "mirapriyadharshini.c@kahedu.edu.in",
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/mira-1.pdf",
           "profileText": "View profile",
           "src": "/images/team/team-11.png",
           "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A.Music"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "mirapriyadharshini.c@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Dr. Indumathi J",
+          "qualification": "Ph. D. Bharatanatyam, M. Phil.",
+          "designation": "Assistant Professor",
+          "email": "indumathi.shamkumar@kahedu.edu.in",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/Indumathi.pdf",
+          "profileText": "View profile",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph. D. Bharatanatyam, M. Phil."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "indumathi.shamkumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Mrs. Sruthilaya R",
+          "qualification": "M. Phil. Music, M. A. Music",
+          "designation": "Assistant Professor",
+          "email": "sruthilaya.ramachandran@kahedu.edu.in",
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/10/R.Sruthilaya_AsstProf_onepage_biodata_website.pdf",
+          "profileText": "View profile",
+          "src": "/images/team/team-11.png",
+          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "target": "_blank",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M. Phil. Music, M. A. Music"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": ""
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": ""
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "sruthilaya.ramachandran@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
         }
       ]
     },
@@ -131,6 +366,10 @@
               {
                 "title": "M.A. Music",
                 "desc": ""
+              },
+              {
+                "title": "M.A. Bharatanatyam",
+                "desc": ""
               }
             ],
             "type": "programme"
@@ -142,6 +381,10 @@
             "multiItems": [
               {
                 "title": "Ph.D. in Music",
+                "desc": ""
+              },
+              {
+                "title": "Ph.D. in Bharatanatyam",
                 "desc": ""
               }
             ],
@@ -187,6 +430,30 @@
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Ph.DRegulations-Syllabus-27.11.25.pdf"
               }
             ]
+          },
+          {
+            "key": "ma-bharatanatyam",
+            "title": "M.A. Bharatanatyam",
+            "img": "",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/M.A-BHARATANATYAM-FINAL-SYLLABUS.pdf"
+              }
+            ]
+          },
+          {
+            "key": "phd-bharatanatyam",
+            "title": "Ph.D. in Bharatanatyam",
+            "img": "",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/Ph.D_Regulations_2026_30.10.2026-PDF.pdf"
+              }
+            ]
           }
         ]
       }
@@ -194,7 +461,7 @@
     {
       "tab": "Events",
       "slug": "faculty-of-performing-arts",
-        "breadcrumbItems": [
+      "breadcrumbItems": [
         {
           "label": "Academics",
           "href": "academics"
@@ -208,13 +475,21 @@
           "href": "/academics/dean-performing-arts/faculty-of-performing-arts/"
         },
         {
-          "label": "Faculty"
+          "label": "Events"
         }
       ],
       "items": [
         {
           "title": "",
           "content": [
+            "Navaratri festivals and Saraswathi Pooja celebrations with 2000+ students from our Institution (Engineering, Arts, Science, Commerce & Management and Pharmacy) at Sekkizhar Hall on 15.10.2026.",
+            "Krishna Janmashtami Pooja on 03.09.2026.",
+            "Guest Lecture on “Carnatic Vocal Techniques: From Concert to Studio” on 09.09.2026 in Hybrid Mode.",
+            "Celebrate “Varalakshmi Pooja Sangeetha Utsav – 2026” on 21.08.2026.",
+            "National level “Swathi Tirunal Maharaja” songs will be organized in Online Mode for college students on August 3rd to 6th, 2026.",
+            "Workshop on District level “Tirupugazh” songs teach to selective schools for two days on the last week of July – offline mode",
+            "Competition on “District Level Tevaram Competition” on 14.08.2026.",
+            "Celebrate Aadi Velli Sangeetha Utsav-2026 in the Department of Music (17.07.2026, 24.07.2026, 31.07.2026, 07.08.2026, 14.08.2026).",
             "One day National Level Conference on “Vocology” on 11.12.2025.",
             "To Organize a Five-day State level Workshop on Tevaram from 07.10.2025 to 11.10.2025 for School students (Government & Private) & College Students.",
             "Inauguration Program on 29.08.2025 at 10 am in the MBA Hall.",

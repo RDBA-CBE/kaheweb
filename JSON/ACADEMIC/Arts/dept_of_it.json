@@ -16,7 +16,6 @@
       "id": "faculty",
       "label": "Faculty"
     },
-
     {
       "id": "students",
       "label": "Students"
@@ -45,7 +44,7 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Information Technology stands as a vibrant hub of innovation, academic excellence, and industry-aligned learning. With a strong commitment to shaping future-ready IT professionals, the department blends cutting-edge curriculum, hands-on lab experience, and real-world problem-solving to prepare students for emerging technologies and global opportunities.Our faculty team comprises highly qualified academicians, industry experts, and research mentors dedicated to nurturing every learner’s potential. We encourage curiosity, creativity, and continuous learning — the values that define the IT profession.",
+          "contents": "The Department of Information Technology stands as a vibrant hub of innovation, academic excellence, and industry-aligned learning. With a strong commitment to shaping future-ready IT professionals, the department blends cutting-edge curriculum, hands-on lab experience, and real-world problem-solving to prepare students for emerging technologies and global opportunities.\n\nOur faculty team comprises highly qualified academicians, industry experts, and research mentors dedicated to nurturing every learner’s potential. We encourage curiosity, creativity, and continuous learning — the values that define the IT profession.",
           "image": "/images/Kahe/academics/arts-and-science/information-technology/overview.webp"
         },
         {
@@ -77,37 +76,37 @@
               {
                 "icon": "rs-icon-book",
                 "value": "2025 - 2026",
-                "label": "Established"
+                "label": "Establishment"
               },
               {
                 "icon": "rs-icon-book",
                 "value": "758",
-                "label": "Student Strength"
+                "label": "Student Strength (2025-2026)"
               },
               {
                 "icon": "rs-icon-fund",
                 "value": "52",
-                "label": "Higher Studies"
+                "label": "Higher Studies (Last 5 Years)"
               },
               {
                 "icon": "rs-icon-lab",
                 "value": "72",
-                "text": "Total Number of NPTEL Courses Completed"
-              },
-              {
-                "icon": "rs-icon-complete",
-                "value": "45",
-                "text": "Patents"
+                "text": "Total Number of NPTEL Courses Completed (Last 5 Years)"
               },
               {
                 "icon": "rs-icon-complete",
                 "value": "5",
-                "text": "Publications"
+                "text": "Patents (2025-2026)"
+              },
+              {
+                "icon": "rs-icon-complete",
+                "value": "45",
+                "text": "Publications (2025-2026)"
               },
               {
                 "icon": "rs-icon-complete",
                 "value": "441",
-                "text": "Internship - National"
+                "text": "Internship -National (Last 5 Years)"
               }
             ]
           }
@@ -117,11 +116,18 @@
           "items": {
             "content": [
               {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari",
+                "caption": "Professor & Programme Coordinator – Computer Science Stream",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science.\n\nWith over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development.\n\nA distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars.\n\nHer research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg"
+              },
+              {
                 "title1": "Head of the Department (HOD)",
                 "title": "Dr. P Tamil Selvan",
                 "caption": "Associate Professor & Head",
-                "content": "The Department of Information Technology has always been driven by a clear purpose — to create a learning environment where knowledge meets innovation, and students grow into confident, competent, and industry-ready professionals. In today’s fast-evolving digital era, it is essential not only to understand technology but to adapt, innovate, and lead with it.Our department strives to bridge the gap between classroom learning and real-world applications by integrating modern tools, hands-on labs, industry collaborations, value-added training, and research-driven teaching practices. We encourage our students to think critically, explore emerging technologies such as Artificial Intelligence, Cyber Security, Cloud Computing, Data Analytics, and develop solutions that contribute to society.With a team of dedicated faculty members, advanced laboratory facilities, and a student-centric learning ecosystem, we ensure that every learner is guided, mentored, and motivated throughout their academic journey. We take pride in nurturing holistic growth — academically, professionally, and personallyI warmly welcome you to the Department of Information Technology and invite you to explore the opportunities, resources, and vibrant learning culture we offer. Together, let us build a future driven by innovation, integrity, and excellence.",
-                "src": "/images/Kahe/team-13.png"
+                "content": "The Department of Information Technology has always been driven by a clear purpose — to create a learning environment where knowledge meets innovation, and students grow into confident, competent, and industry-ready professionals. In today’s fast-evolving digital era, it is essential not only to understand technology but to adapt, innovate, and lead with it.\n\nOur department strives to bridge the gap between classroom learning and real-world applications by integrating modern tools, hands-on labs, industry collaborations, value-added training, and research-driven teaching practices. We encourage our students to think critically, explore emerging technologies such as Artificial Intelligence, Cyber Security, Cloud Computing, Data Analytics, and develop solutions that contribute to society.\n\nWith a team of dedicated faculty members, advanced laboratory facilities, and a student-centric learning ecosystem, we ensure that every learner is guided, mentored, and motivated throughout their academic journey. We take pride in nurturing holistic growth — academically, professionally, and personally.\n\nI warmly welcome you to the Department of Information Technology and invite you to explore the opportunities, resources, and vibrant learning culture we offer. Together, let us build a future driven by innovation, integrity, and excellence.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/it-hod-300x300.png"
               }
             ]
           }
@@ -174,11 +180,27 @@
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.Sc_.-IT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/B.Sc_.-IT-Syllabus-2024-2025_6.11.2026.pdf"
               },
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Final-Syllabus-IT.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Sc-IT-Syllabus-final.pdf"
+              }
+            ]
+          },
+          {
+            "key": "bsc-cs-ai-ml",
+            "title": "B.Sc. CS (AI&ML)",
+            "img": "/images/Kahe/academics/arts-and-science/information-technology/studentprogrammes.webp",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Sc-CS-AI-ML-Syllabus-Final.pdf"
               }
             ]
           }
@@ -190,7 +212,7 @@
       "slug": "department-of-information-technology",
       "basic": {
         "title": "Faculty",
-        "description": "The Department of Information Technology is powered by a team of dedicated, experienced, and research-oriented faculty members who bring academic excellence, industry exposure, and innovation into the classroom. Our faculty combine strong subject expertise with a passion for teaching, ensuring that students receive the best blend of theory, practical knowledge, and emerging technology insights.We focus on outcome-based education, personalized mentoring, and continuous professional development to elevate the learning experience for every student.",
+        "description": "The Department of Information Technology is powered by a team of dedicated, experienced, and research-oriented faculty members who bring academic excellence, industry exposure, and innovation into the classroom. Our faculty combine strong subject expertise with a passion for teaching, ensuring that students receive the best blend of theory, practical knowledge, and emerging technology insights.\n\nWe focus on outcome-based education, personalized mentoring, and continuous professional development to elevate the learning experience for every student.",
         "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
@@ -213,246 +235,694 @@
       ],
       "faculty": [
         {
-          "name": "Dr P TAMILSELVAN",
-          "designation": "HOD & Associate Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Phil. – Karpagam Academy of Higher Education, Coimbatore"
+          "name": "Dr P.TAMIL SELVAN",
+          "designation": "Associate Professor & Head",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr_P.TAMIL_SELVAN_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA.; M.Phil.; Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "17 years 10 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "13 YEARS"
+            },
+            {
+              "label": "Specialization",
+              "value": "DATA MINING AND WAREHOUSING; DATA STRUCTURE AND ALGORITHMS; COMPUTER NETWORKS"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 57; Scopus: 21; Peer Reviewed: 36"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "10; Under Guidance: 6"
+            },
+            {
+              "label": "Email",
+              "value": "tamilselvancs@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9894081826"
+            }
           ],
-          "specialization": ["Data Mining"],
-          "email": ["tamilselvancs@kahedu.edu.in", "it.hod@kahedu.edu.in"],
-          "src": "",
           "target": "_blank"
         },
         {
-          "name": "Dr K VEERASAMY",
-          "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
-            "M.E – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Sc. – RVS Arts and Science College, Sulur, Coimbatore"
-          ],
-          "specialization": ["Data Mining", "Image Processing"],
-          "email": ["veerasamyca@kahedu.edu.in"],
-          "src": "",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr E. J. THOMSON FREDRICK",
+          "name": "Dr.E.J.THOMSON FREDRIK",
           "designation": "Professor",
-          "qualification": [
-            "Ph.D. – Bharathiyar University, Coimbatore",
-            "M.Phil. – Alagappa University, Karaikudi"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr.E.J.THOMSON-FREDRIK-200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.; MCA.; M.Phil.; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "23.1 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "12 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Artificial Intelligence; Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 70; Scopus: 31; Peer Reviewed: 10"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "13; Under Guidance: 7"
+            },
+            {
+              "label": "Email",
+              "value": "thomson.ej@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9486917312"
+            }
           ],
-          "specialization": ["AI and Data Mining"],
-          "email": ["thomson.ej@kahedu.edu.in"],
-          "src": "",
           "target": "_blank"
         },
         {
-          "name": "Dr N THANGARASU",
+          "name": "Dr. K. VEERASAMY",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Bharathiyar University, Coimbatore",
-            "MCA – Hindustan Institute of Science and Technology, Chennai"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr._K._VEERASAMY_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.; ME.; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "20 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "7 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "DATA MINING"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 12; Scopus: 7; Peer Reviewed: 5"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "NIL; Under Guidance: 2"
+            },
+            {
+              "label": "Email",
+              "value": "veerasamyca@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9976967315"
+            }
           ],
-          "specialization": ["Data Mining"],
-          "email": ["drthangarasu.n@kahedu.edu.in"],
-          "src": ""
+          "target": "_blank"
+        },
+        {
+          "name": "Dr.N.Thangarasu",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr.N.Thangarasu_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA.; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "15"
+            },
+            {
+              "label": "Research Experience",
+              "value": "7"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security; Artificial Intelligence and Machine Learning"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 80; Scopus: 77; Peer Reviewed: 5"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "3; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "drthangarasu.n@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8144412872, 9655710213"
+            }
+          ]
         },
         {
           "name": "Dr K RANJITH SINGH",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Periyar University, Salem",
-            "M.Phil – Periyar University, Salem"
-          ],
-          "specialization": ["Cryptography and Network Security", "MANET"],
-          "email": ["ranjithsingh.koppaiyan@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr_K_RANJITH_SINGH_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.; M.Phil.; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "22 Yrs."
+            },
+            {
+              "label": "Research Experience",
+              "value": "16 Yrs."
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security; MANET; Cryptography"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 77; Scopus: 70; Peer Reviewed: 5"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "4; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "ranjithsingh.koppaiyan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9994262490"
+            }
+          ]
         },
         {
-          "name": "Mrs. S SUMATHI",
+          "name": "Mrs.S.SUMATHI",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education",
-            "M.Phil. – Karpagam University, Coimbatore",
-            "MCA – IGNOU University"
-          ],
-          "specialization": ["Cryptography and Network Security"],
-          "email": ["sumathi.srinivasan@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Mrs.S.SUMATHI_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA; M.Phil; (Ph.D)."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "13 years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "4"
+            },
+            {
+              "label": "Specialization",
+              "value": "Wireless Network; Network Security"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 5; Scopus: 2; Peer Reviewed: 3"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "sumathi.srinivasan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9965731654"
+            }
+          ]
         },
         {
-          "name": "Mr. D SATHISH",
+          "name": "Mr.D.SATHISH",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Bharathiyar University",
-            "M.Phil. – Bharathiyar University, Coimbatore",
-            "MCA – Anna University"
-          ],
-          "specialization": ["Cryptography and Network Security"],
-          "email": ["sathish.duraisamy@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/sathis_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA; .M.Phil; .(Ph,D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "13 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "4Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Advanced computer networks"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 7; Scopus: 5; Peer Reviewed: 2"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "Sathish.duraisamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9486208454"
+            }
+          ]
         },
         {
-          "name": "Mr. A RAMKUMAR",
+          "name": "RAMKUMAR A",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Kalasalingam Academy of Research and Education",
-            "M.Phil – Anna University"
-          ],
-          "specialization": ["Medical Image Processing", "Machine Learning"],
-          "email": ["ramkumar.ashokkumar@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/RAMKUMAR_A_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A; UGC-NET; (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "12 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "5 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Machine Learning; Medical Image Processing"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 1 Book Published, 6 Journals Published; Scopus: 3; Peer Reviewed: 3"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "-Nil –; Under Guidance: -Nil –"
+            },
+            {
+              "label": "Email",
+              "value": "ramkumar.ashokkumar@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9003022427"
+            }
+          ]
         },
         {
-          "name": "Mrs. S KEERTHI PRIYA",
+          "name": "Ms. S. Keerthi Priya",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
-            "MCA – Bharathiyar University"
-          ],
-          "specialization": ["Network Security"],
-          "email": ["keerthipriya.sakthivel@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Ms._S._Keerthi_Priya_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA.; (Ph.D)."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Yrs."
+            },
+            {
+              "label": "Research Experience",
+              "value": "2 Yrs"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security; Cryptography"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 1; Scopus: NIL; Peer Reviewed: 1"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "NIL; Under Guidance: NIL"
+            },
+            {
+              "label": "Email",
+              "value": "keerthipriya.sakthivel@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "6379806615"
+            }
+          ]
         },
         {
-          "name": "Mrs. D JEYASREE",
+          "name": "Ms. D.JEYASREE",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Bharathiyar University, Coimbatore",
-            "M.Phil. – Bharathiyar University, Coimbatore",
-            "MCA – Anna University"
-          ],
-          "specialization": ["Cryptography and Network Security"],
-          "email": [],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Ms._D.JEYASREE_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA.; M.Phil.; (Ph.D)."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "4 Yrs."
+            },
+            {
+              "label": "Research Experience",
+              "value": "3 Yrs"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data mining; Machine learning; Artifical intelligence"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 5; Scopus: 1; Peer Reviewed: 4"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "Jeyasree.dhamotharasamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9159470700"
+            }
+          ]
         },
         {
-          "name": "Ms. G NIVASHINI",
+          "name": "Dr P RUTRAVIGNESHWARAN",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Bharathiyar University, Coimbatore",
-            "M.Sc. – Bharathiyar University, Coimbatore"
-          ],
-          "specialization": ["Data Mining", "Machine Learning"],
-          "email": ["nivashini.ganesan@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr_P_RUTRAVIGNESHWARAN_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.; B.Ed.; M.Phil.; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "12 Yrs. 1 Month 20 days"
+            },
+            {
+              "label": "Research Experience",
+              "value": "6"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security; MANET; Cryptography; IoT"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 12; Scopus: 07; Peer Reviewed: 16"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "2; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "rutravigneshwaran.palanichamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9994946373"
+            }
+          ]
         },
         {
-          "name": "Mrs. K ILLAKIYA",
+          "name": "Ms. C. Preethika",
           "designation": "Assistant Professor",
-          "qualification": [
-            "M.Phil – Bharathiar University, Coimbatore",
-            "M.Sc. – Bharathidasan University, Trichy"
-          ],
-          "specialization": ["Network Security"],
-          "email": ["illakiya.kuppusamy@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/pretiga_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.; (CS); Pursuing Ph.D. (Computer science, July 2025 batch)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "2 years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Ongoing Ph.D. research in IoT, Cryptography."
+            },
+            {
+              "label": "Specialization",
+              "value": "Cryptography; Cyber Security; C Programming"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 1; Scopus: 1; Peer Reviewed: 1"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "Preethikachandramohan7@gmail.com",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9360469470"
+            }
+          ]
         },
         {
-          "name": "Dr RUTHRAVIGNESHWARAN",
+          "name": "Dr.K.Saranyadevi",
           "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Phil. – Bharathiar University, Coimbatore"
-          ],
-          "specialization": ["IOT", "Cryptography and Network Security"],
-          "email": ["rutravigneshwaran.palanichamy@kahedu.edu.in"],
-          "src": ""
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr.K.Saranyadevi_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc. [CT}; M. Phil; Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "6 Yrs."
+            },
+            {
+              "label": "Research Experience",
+              "value": "2"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining; Machine Learning"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 8; Scopus: 4; Peer Reviewed: 4"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "Saranyadevik.kandhasamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8015029458"
+            }
+          ]
         },
         {
-          "name": "Ms C PREETHIKA",
+          "name": "Dr.K.P.Mangani",
           "designation": "Assistant Professor",
-          "qualification": [
-            "(Ph.D.) – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Dr.K.P.Mangani_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A.M.Phil.P.hD"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "8 years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "4 years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining; Machine Learning; Deep Learning; IOT"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 12; Scopus: 3; Peer Reviewed: 7"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "mangani.kpandian@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8838682318"
+            }
           ],
-          "specialization": ["Cryptography and Network Security"],
-          "email": ["preethika.chandramohan@kahedu.edu.in"],
-          "src": ""
+          "target": "_blank"
         },
         {
-          "name": "Mrs P JAYAPRIYA",
+          "name": "Mr. P.MANIMUTHU",
           "designation": "Assistant Professor",
-          "qualification": [
-            "(Ph.D.) – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Mr._P.MANIMUTHU_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc(IT).; NET.; SET.; CCFE.; (Ph.D)."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Years, 11 Years Industry"
+            },
+            {
+              "label": "Research Experience",
+              "value": "1.5"
+            },
+            {
+              "label": "Specialization",
+              "value": "Artificial Intelligence; Computer Network; Operating System; Cryptography; Network Security; Java; Healthcare IT"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 1; Scopus: 1"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": ""
+            },
+            {
+              "label": "Email",
+              "value": "Manimuthu.paulsamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9994410290"
+            }
           ],
-          "specialization": ["Cryptography and Network Security"],
-          "email": ["jayapriya.perumal@kahedu.edu.in"],
-          "src": ""
-        },
-        {
-          "name": "Dr SARANYADEVI",
-          "designation": "Assistant Professor",
-          "qualification": [
-            "Ph.D. – Karpagam Academy of Higher Education, Coimbatore",
-            "M.Sc. – Karpagam Academy of Higher Education, Coimbatore"
-          ],
-          "specialization": ["Data Mining"],
-          "email": ["saranyadevi.kandhasamy@kahedu.edu.in"],
-          "src": ""
-        },
-        {
-          "name": "Dr A MYTHILI",
-          "designation": "Associate Professor",
-          "qualification": [
-            "Ph.D. – Bharathiar University, Coimbatore",
-            "M.Phil – KG College of Arts and Science, Coimbatore"
-          ],
-          "specialization": ["Network Security"],
-          "email": ["mythili.arumugam@kahedu.edu.in"],
-          "src": ""
+          "target": "_blank"
         }
       ]
     },
-
     {
       "tab": "Infrastructure",
       "items": [
         {
           "type": "table",
           "title": "Facilities / Infrastructure List",
-
           "table": {
             "content": [
               {
                 "head": [
-                  { "id": "col1", "label": "S.NO" },
-                  { "id": "col2", "label": "Block Name" },
-                  { "id": "col3", "label": "Lab Name" },
-                  { "id": "col4", "label": "Description" },
-                  { "id": "col5", "label": "Qty" }
+                  {
+                    "id": "col1",
+                    "label": "S.NO"
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Block Name"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "Lab Name"
+                  },
+                  {
+                    "id": "col4",
+                    "label": "Description"
+                  },
+                  {
+                    "id": "col5",
+                    "label": "Quantity"
+                  }
                 ],
                 "data": [
                   {
-                    "col1": { "text": "1" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S1" },
+                    "col1": {
+                      "text": "1"
+                    },
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S1"
+                    },
                     "col4": {
                       "text": "DELL OPTIPLEX 7020 Intel Core i7-12700 @ 2.10GHz DDR5 32 GB RAM, M.2 NVME 512 HDD"
                     },
-                    "col5": { "text": "60" }
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "2" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab -3" },
+                    "col1": {
+                      "text": "2"
+                    },
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab -3"
+                    },
                     "col4": {
                       "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (HP PRODESK G7 400)"
                     },
-                    "col5": { "text": "70" }
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "3" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab -5" },
+                    "col1": {
+                      "text": "3"
+                    },
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab -5"
+                    },
                     "col4": {
                       "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (DELL OPTIPLEX 5000)"
                     },
-                    "col5": { "text": "70" }
+                    "col5": {
+                      "text": "70"
+                    }
                   }
                 ]
               }
@@ -475,18 +945,16 @@
               "title": "Computers ",
               "count": "6"
             }
-           
           ]
         },
         {
           "type": "library",
           "title": "Department Library",
-
           "content": [
             "In Department Library 110 reference books are available for faculty and student reference."
           ]
         },
-       {
+        {
           "type": "laboratories",
           "title": "Patents",
           "content": [
@@ -495,13 +963,12 @@
         }
       ]
     },
-
     {
       "tab": "patents",
       "title": "Highlights & Strengths",
       "items": {
         "qualityPolicyTitle": "Program Highlights",
-        "qualityPolicyText": "The following patents were awarded to the faculty members of the department",
+        "qualityPolicyText": "",
         "list": [
           "Industry-Aligned Curriculum: Structured around current trends such as AI, Cloud Computing, Data Science, Cyber Security, and Full-Stack Development.",
           "State-of-the-Art Laboratories: Equipped with advanced tools, software, and high-performance systems to support practical learning.",
@@ -579,10 +1046,10 @@
     },
     {
       "tab": "placements",
-      "slug": "department-of-computer-science",
+      "slug": "department-of-information-technology",
       "basic": {
         "title": "Placement",
-        "description": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Temporibus architecto magnam, eius, labore vel enim eveniet officiis veritatis reiciendis expedita ab odit nobis, itaque aspernatur suscipit odio inventore consectetur autem",
+        "description": "B. Sc IT 2022 BATCH – 96 Offers / 289 Students B. Sc IT 2023 BATCH – 19 Offers ( Upto Date)/ 249 Students",
         "src": "/images/Kahe/general/g-overview.webp",
         "buttonText": "View All Faculty"
       },
@@ -596,8 +1063,8 @@
           "href": "academics/arts-science-and-humanities/"
         },
         {
-          "label": "Department of Computer Science",
-          "href": "/academics/arts-science-and-humanities/department-of-computer-science"
+          "label": "Department of Information Technology",
+          "href": "/academics/arts-science-and-humanities/department-of-information-technology"
         },
         {
           "label": "Placements"
@@ -607,8 +1074,7 @@
         {
           "title1": "OVERALL PLACEMENT DATA",
           "desc": [
-            "B. Sc IT 2022 BATCH – 96 Offers / 289 Students <br/> B. Sc IT 2023 BATCH – 19 Offers ( Upto Date)/ 249 Students"
-
+            "B. Sc IT 2022 BATCH – 96 Offers / 289 Students B. Sc IT 2023 BATCH – 19 Offers ( Upto Date)/ 249 Students"
           ]
         },
         {
@@ -619,7 +1085,7 @@
               "head": [
                 {
                   "id": "col1",
-                  "label": "Company"
+                  "label": "Company Name"
                 },
                 {
                   "id": "col2",
@@ -628,44 +1094,84 @@
               ],
               "data": [
                 {
-                  "col1": { "text": "Accenture" },
-                  "col2": { "text": "27" }
+                  "col1": {
+                    "text": "Accenture"
+                  },
+                  "col2": {
+                    "text": "27"
+                  }
                 },
                 {
-                  "col1": { "text": "EY" },
-                  "col2": { "text": "13" }
+                  "col1": {
+                    "text": "EY"
+                  },
+                  "col2": {
+                    "text": "13"
+                  }
                 },
                 {
-                  "col1": { "text": "LTI" },
-                  "col2": { "text": "6" }
+                  "col1": {
+                    "text": "LTI"
+                  },
+                  "col2": {
+                    "text": "6"
+                  }
                 },
                 {
-                  "col1": { "text": "CTS" },
-                  "col2": { "text": "3" }
+                  "col1": {
+                    "text": "CTS"
+                  },
+                  "col2": {
+                    "text": "03"
+                  }
                 },
                 {
-                  "col1": { "text": "TCS" },
-                  "col2": { "text": "46" }
+                  "col1": {
+                    "text": "TCS"
+                  },
+                  "col2": {
+                    "text": "46"
+                  }
                 },
                 {
-                  "col1": { "text": "ENVISION" },
-                  "col2": { "text": "11" }
+                  "col1": {
+                    "text": "ENVISION"
+                  },
+                  "col2": {
+                    "text": "11"
+                  }
                 },
                 {
-                  "col1": { "text": "KGISL" },
-                  "col2": { "text": "11" }
+                  "col1": {
+                    "text": "KGISL"
+                  },
+                  "col2": {
+                    "text": "11"
+                  }
                 },
                 {
-                  "col1": { "text": "INFOSYS" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "INFOSYS"
+                  },
+                  "col2": {
+                    "text": "01"
+                  }
                 },
                 {
-                  "col1": { "text": "ANON" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "ANON"
+                  },
+                  "col2": {
+                    "text": "1"
+                  }
                 },
                 {
-                  "col1": { "text": "ACIDUS" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "ACIDUS"
+                  },
+                  "col2": {
+                    "text": "1"
+                  }
                 }
               ]
             }
@@ -683,10 +1189,14 @@
               ],
               "data": [
                 {
-                  "col1": { "text": "UiTM Cawangan Terengganu, Malaysia" }
+                  "col1": {
+                    "text": "UiTM Cawangan Terengganu, Malaysia"
+                  }
                 },
                 {
-                  "col1": { "text": "National Chaung Cheng University, Taiwan" }
+                  "col1": {
+                    "text": "National Chaung Cheng University, Taiwan"
+                  }
                 }
               ]
             }
@@ -720,84 +1230,84 @@
         {
           "faculty_name": "Dr P TAMIL SELVAN",
           "content": [
-            "P. Tamil Selvan, Noora C.T. (2024). Facial Expression Analysis for Academic Engagement Monitoring with Kriging Geometry and Region Proposal Network Deep Transfer Learning. Journal of Theoretical and Applied Information Technology, 102(20).",
-            "P. Tamil Selvan, Shajeni Justin (2024). Connected Health: IoT and AI-driven CNNs for Lung Cancer Early Detection. SSRG International Journal of Electronics and Communication Engineering, 11(12).",
-            "P. Tamil Selvan, Shajeni Justin (2025). A Systematic Comparative Study on the Use of Machine Learning Techniques to Predict Lung Cancer and its Metastasis to the Liver: LCLM-Predictor Model. International Journal of Computational and Experimental Science and Engineering, 11(1).",
-            "P. Tamil Selvan, C. Vivek (2025). Student Academic Performance Prediction Using Probit-Generative Restricted Deep Boltzmann Machine. Journal of Theoretical and Applied Information Technology, 103(7).",
-            "P. Tamil Selvan, Noora C.T. (2025). Leveraging CNN to Analyse Facial Expressions for Academic Engagement Monitoring with Insights from the Multi-Source Academic Affective Engagement Dataset. Journal of Harbin Institute of Technology, 32(2)."
+            "P.Tamil Selvan, Noora C.T,” Facial Expression Analysis For Academic Engagement Monitoring With Kriging Geometry And Region Proposal Network Deep Transfer Learning” Journal of Theoretical and Applied Information Technology, Vol.102, No. 20,October 2024.",
+            "P.Tamil Selvan, Shajeni Justin,” Connected Health: IoT and AI-driven CNNs for Lung Cancer Early Detection”, SSRG International Journal of Electronics and Communication Engineering, Volume 11 Issue 12, December 2024.",
+            "P.Tamil Selvan, Shajeni Justin,” A Systematic Comparative Study on the use of Machine Learning Techniques to Predict Lung Cancer and its Metastasis to the Liver: LCLM-Predictor Model”, International Journal of Computational and Experimental Science and Engineering, Vol. 11-No.1,December -2025.",
+            "Dr.P.Tamil Selvan , C.Vivek”, Student Academic Performance Prediction Using Probit-Generative Restricted Deep Boltzmann Machine”, Journal of Theoretical and Applied Information Technology, Vol.103. No.7,April 2025",
+            "P.Tamil Selvan, Noora C.T,” Leveraging CNN to Analyse Facial Expressions for Academic Engagement Monitoring with Insights from the Multi⁃Source Academic Affective Engagement Dataset”, Journal of Harbin Institute of Technology, Volume 32, Number 2,April 2025."
           ]
         },
         {
           "faculty_name": "Dr K VEERASAMY",
           "content": [
-            "K. Veerasamy, E. J. Thomson Fredrik. Intelligent Farming Based on Uncertainty Expert System with Butterfly Optimization Algorithm for Crop Recommendation. Journal of Internet Services and Information Security, 13(4), 158–169.",
-            "K. Veerasamy, E. J. Thomson Fredrik. Intelligence System to Identify Weeds in Crops Using Image Processing and Deep Learning Techniques. Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications, 14(4), 45–49.",
-            "S. Prathosh, K. Veerasamy (2025). Optimizing Crop Yield – An IoT and ML-based Soil Testing and Crop Recommendation System.",
-            "K. S. Manoj Ram et al. (2024). Addressing Scalability and Latency Issues in Blockchain-Based IoT Applications.",
-            "K. Veerasamy et al. (2022). IoT Based Supply Chain Coordination and Control Through Machine Learning. International Conference on Emerging Technologies in Computer Engineering."
+            "K. Veerasamy, E J. Thomson Fredrik., Intelligent Farming based on Uncertainty Expert System with Butterfly Optimization Algorithm for Crop Recommendation, Journal of Internet Services and Information Security 13 (4), 158-169.",
+            "K. Veerasamy, E J. Thomson Fredrik., Intelligence System towards Identify Weeds in Crops and Vegetables Plantation Using Image Processing and Deep Learning Techniques, Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications (JoWUA), 14(4), 45-49.",
+            "S Prathosh, K Veerasamy., Optimizing Crop Yield-An IoT and ML-based Soil Testing and Crop Recommendation System, 789-795, 2025.",
+            "KS Manoj Ram, K Veerasamy, Chinnem Rama Mohan, N Krishna Kumar, PB Edwin Prabhakar, Aysola Sai Chander Addressing Scalability and Latency Issues in Blockchain-Based IoT Applications, Vol 7, 1460-1465,2024.",
+            "K Veerasamy, Shouvik Sanyal, Mohammad Salameh Almahirah, Monika Saxena, Mahesh Manohar Bhanushali, An investigative analysis for IoT based supply chain coordination and control through machine learning, International Conference on Emerging Technologies in Computer Engineering, 149-159, 2022."
           ]
         },
         {
           "faculty_name": "Dr K RANJITH SINGH",
           "content": [
-            "Ranjith Singh, K., Jacqueline, C. (2024). Enriched Deep Neural Network Improved by Chaotic Harris Hawk Optimizer for Prediction of Behavioural Traits. Journal of Internet Services and Information Security, 14(4), 511–523.",
-            "Ranjith Singh, K., Jacqueline, C. (2024). A Novel Meta-Model Based Enhanced Learner for Prediction of Behavior Traits. Journal of Theoretical and Applied Information Technology, 102(19), 7016–7026.",
-            "Ranjith Singh, K., Vasuki, R. (2024). Iris Biometric Template Identification Using a Parallel Fused Encoder. Multimedia Tools and Applications.",
-            "Ranjith Singh, K., Soumya Koshy (2025). Cutting-Edge Deep Learning Strategies for Ovarian Disease Detection. Communications on Applied Nonlinear Analysis, 32(1s), 611–621.",
-            "Ranjith Singh, K., Maruthu Pandi J. (2022). Sentiment Analysis of Public Tweets on COVID-19 Vaccination. NeuroQuantology, 20(10), 1578–1589."
+            "Dr K RANJITH SINGH, JACQUELINE C “Enriched Deep Neural Network Improved by Chaotic Harris Hawk Optimizer for Prediction of Behavioural Traits of Individuals” Journal of Internet Services and Information Security, 2024, 14(4), pp. 511–523",
+            "Dr K RANJITH SINGH, JACQUELINE C “A Novel Meta-Model Based Enhanced Learner for Prediction of Behavior Traits of Individuals” Journal of Theoretical and Applied Information Technology, 2024, 102(19), pp. 7016–7026",
+            "Dr K RANJITH SINGH AND R VASUKI “Iris biometric template identification and recognition scheme using a novel parallel fused encoder” Multimedia Tools and Applications, 2024, 11(10),",
+            "Dr K RANJITH SINGH AND SOUMYA KOSHY “Cutting-Edge Deep Learning Strategies for Precise Ovarian Disease Detection: A Comprehensive Review” Communications on Applied Nonlinear Analysis, Vol 32 No. 1s (2025), pp – 611-621.",
+            "Dr K.RANJITH SINGH and MARUTHU PANDI J, “Sentiment Analysis Of Public Tweets On Covid-19 accination”, NeuroQuantology, ISSN: 1303-5150, page:1578-1589, Volume 20, Issue 10, August – 2022, DOI: 10.14704/nq.2022.20.10.NQ55123"
           ]
         },
         {
           "faculty_name": "Dr N THANGARASU",
           "content": [
-            "Optimizing Feature Extraction for Tampering Image Detection Using Deep Learning. Indonesian Journal of Electrical Engineering and Computer Science, 35(3), 1853–1864 (2024).",
-            "Optimization of CPBIS Methods for Image Segmentation in Dynamic Databases. International Journal of Electrical and Computer Engineering, 14(3), 2803–2813 (2024).",
-            "Utilizing Machine Learning for Traffic Identification Systems. International Journal of Information Management Data Insights, 4, 100218 (2024).",
-            "Blinder Oaxaca and Wilk Neutrosophic Fuzzy Set-based IoT Sensor Communication for Remote Healthcare Analysis. IEEE Access (2022).",
-            "Improved Elliptic Curve Cryptography for Sensor-Cloud Computing. Springer Cluster Computing (2019)."
+            "Optimizing feature extraction for tampering image detection using deep learning approaches, Indonesian Journal of Electrical Engineering and Computer Science, Vol. 35, No. 3, September 2024, pp. 1853~1864, ISSN: 2502-4752, DOI: 10.11591/ijeecs.v35.i3.pp1853-1864. (Scopus Indexed Journal)",
+            "Optimization of CPBIS methods applied on enhanced fibrin microbeads approach for image segmentation in dynamic databases, International Journal of Electrical and Computer Engineering (IJECE) Vol. 14, No. 3, June 2024, pp. 2803~2813 ISSN: 2088-8708, DOI: 10.11591/ijece.v14i3.pp2803-2813. (Scopus Indexed Journal)",
+            "Utilizing a machine learning algorithm to choose a significant traffic identification system, International Journal of Information Management Data Insights 4 (2024) 100218, (IJIMDI) publisher: Elsevier Ltd https://doi.org/10.1016/j.jjimei.2024.100218 . (Scopus Indexed Journal)",
+            "Blinder Oaxaca and Wilk Neutrosophic Fuzzy Set-based IoT Sensor Communication for Remote Healthcare Analysis, in IEEE Access, 2022, DOI: 10.1109/ACCESS.2022.3207751 (SCI Indexed). https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9895239",
+            "Improved elliptical curve cryptography and Abelian group theory to resolve linear system problem in sensor-cloud cluster computing. ISSN 1386-7857: 1573-7543 November -2019, volume-22, issues-6 Springer (SCI Indexed). https://link.springer.com/article/10."
           ]
         },
         {
           "faculty_name": "Dr E J THOMSON FREDRIK",
           "content": [
-            "Babitha Thamby, E. J. Thomson Fredrik (2025). Improved Diagnosis of Hepatocellular Carcinoma Using Optimized Meta Classifier. Bulletin of Electrical Engineering and Informatics, 14(4).",
-            "Jeena Jose, E. J. Thomson Fredrik (2025). GRU-CapsNet Framework for Chronic Kidney Disease Detection. International Journal of Intelligent Engineering and Systems, 18(6).",
-            "Joby Jacob, E. J. Thomson Fredrik (2025). Predictive Analytics for Customer Churn in Banking. International Journal of Applied Mathematics, 38(4S).",
-            "Rajalekshmy K. D., E. J. Thomson Fredrik (2025). GAN-Based Classification for Early Detection of Cerebral Palsy. Journal of Information Systems Engineering and Management.",
-            "Askar Ali K. T., E. J. Thomson Fredrik (2024). Spinal Tuberculosis Detection Using Enhanced CSA. International Journal of Intelligent Systems and Applications in Engineering."
+            "Babitha Thamby, E.J.Thomson Fredrik, “Improved non-invasive diagnosis of hepatocellular carcinoma by optimized meta classifier with hybridized features”, Bulletin of Electrical Engineering and Informatics, Vol.14, No.4, pp. 2975–2986,2025. (Scopus Indexed)",
+            "Jeena Jose, E. J. Thomson Fredrik, “An Advanced GRU-CapsNet Framework for Accurate Chronic Kidney Disease Detection and Prediction”, International Journal of Intelligent Engineering and Systems, Vol.18, No.6, pp. 828-844, 2025. (Scopus Indexed)",
+            "Joby Jacob, E. J. Thomson Fredrik, “Predictive Analytics for Customer Churn in Banking: A Machine Learning Approach to Retention”, International Journal of Applied Mathematics, Vol.38, No. 4S, pp. 85-102, 2025. (Scopus Indexed)",
+            "Rajalekshmy K D, E.J.Thomson Fredrik, “Occlusion-Robust Pose Sequence Aware GAN based Classification using CNN for Early Detection of Cerebral Palsy in Infants”, Journal of Information Systems Engineering and Management, Vol.10, No.35,2025 (Scopus Indexed)",
+            "Askar Ali K T, E.J.Thomson Fredrik, “Segmenting and Identifying Spinal Tuberculosis Disease using An Enhanced CSA and Rider Optimization Technique”, International Journal of Intelligent Systems and Applications in Engineering, Vol.12, Issue 16,2024. (Scopus Indexed)"
           ]
         },
         {
           "faculty_name": "Dr P RUTHRAVIGNESHWARAN",
           "content": [
-            "Optimizing Gradient Boosting Machine for Alzheimer’s Disease Prediction Using CSO-GBM. Indian Journal of Science and Technology, 18(22), 2025.",
-            "Seal Optimization Driven Random Forest Framework for Alzheimer’s Classification. Journal of Theoretical and Applied Information Technology, 103(9), 2025.",
-            "Trust-Based SVR Security Mechanism in IoBT. International Journal of System Assurance Engineering and Management, 2022.",
-            "Security Model to Mitigate Black Hole Attacks in IoBT. International Journal of Computer Networks and Applications, 10(1), 2023.",
-            "Trust-Based Security Mechanisms for IoT – A Review. Journal of Physics: Conference Series, 1850, 2021."
+            "P. Rutravigneshwaran, “Optimizing Gradient Boosting Machine for Alzheimer’s Disease Prediction Using Cormorant Swarm Intelligence (CSO-GBM)”, Indian Journal of Science and Technology 18(22): 1728-1739. https://doi.org/10.17485/IJST/v18i22.863 (2025) (Indexed in Scopus)",
+            "P. Rutravigneshwaran, “Seal Optimization Driven Random Forest Framework for Enhanced Alzheimer’s Disease Classification”, Journal of Theoretical and Applied Information Technology”,(2025), Vol.103.,No.9. (Indexed in Scopus)",
+            "P. Rutravigneshwaran, “Trust Based Support Vector Regressive Security Mechanism to Identify Malicious Node in the Internet of Battlefield Things (IOBT)”, International Journal of System Assurance Engineering and Management (IJSA),(https://doi.org/10.1007/s13198-022-01719-w)Vol.13,No.3,pp.1-13,2022. (Indexed in Scopus, Web of Science and SCIE, Impact Factor:2.2).",
+            "P. Rutravigneshwaran “Security Model to Mitigate Black Hole Attack on Internet of Battlefield Things (IoBT) Using Trust and K-Means Clustering Algorithm”, International Journal of Computer Networks and Applications (IJCNA), ISSN:2395- 0455, Volume 10, Issue 1, pp.95-106, 2023 (Indexed in Scopus).",
+            "P. Rutravigneshwaran “Trust-Based Security Mechanisms for Resource-Constrained Internet of Things (IoT)-A Review”, Journal of Physics: Conference Series, ISSN: 1742-6588, Volume.1850, Issue.012042, pp.1-20, 2021. (Indexed in Scopus)."
           ]
         },
         {
           "faculty_name": "Mr A RAMKUMAR",
           "content": [
-            "Ghode, S. et al., Ramkumar, A. (2024). Healthcare Analytics Using IoT and AI. Nanotechnology Perceptions, 20(S15), 67–76.",
-            "Ramkumar, A., Arun, V. (2025). Detection of Plant Leaf Diseases Using RNN and Transfer Learning. Karpagam Journal of Computer Science, 20(4)."
+            "Ghode, S., Suneel, S., Algubelly, Y. R., Ruth Isabels, K., Ramkumar A., & Ghode, S. (2024). A Holistic Approach to Healthcare Analytics Using IoT and AI Technologies. Nanotechnology Perceptions, 20 (S15), 67–76",
+            "Ramkumar, A., & Arun, V. (2025). Detection of Plant Leaf Diseases through RNN and Transfer Learning Techniques. Karpagam Journal of Computer Science, 20(4)."
           ]
         },
         {
-          "faculty_name": "Mrs S SUMATHI",
+          "faculty_name": "Mrs S.SUMATHI",
           "content": [
-            "Deep Spiking Neural Based Dolphin Echolocative Optimization for VANET Load Balancing. IEEE, August 2025.",
-            "Krill Herd Optimized Quadratic Boost Classification for VANET Load Balancing. International Journal of Electrical and Electronics Engineering, 12(5), 2025.",
-            "Rainfall Drop Resource Optimized Load Balancing in VANET. African Journal of Biological Sciences, 6(14), 2024."
+            "S.Sumathi, P.Tamilselvan – Deep Spiking Neural based Dolphin Echolocative Node Optimized Bayesian Regression For Resource-Efficient and Load-Balanced Data Transmission in VANET – IEEE, Aug 2025, pg:1017-1024. ISBN:979-8-3315-1250-7 (Scopus Indexed)",
+            "S.Sumathi, P.Tamilselvan – Stochastic Lagrangian Krill Herd Optimized Quadratic Associative Boost Classification for Load Balancing in VANET , International Journal of Electrical and Electronics Engineering, Volume-12, Issue-5. May 2025, ISSN: 2348-8379 Pg:32-44. (Scopus Indexed)",
+            "S.Sumathi, P.Tamilselvan – Multi-objective Rainfall Drop Resource Optimized Censor Regressive Load Balancing For Data Communication In Vanet – African Journal of Biological Sciences. Volume-6, Issue-14. Aug 2024. ISSN: 2663-2187, – Pg:7114-7142 (Scopus Indexed)"
           ]
         },
         {
           "faculty_name": "Dr K SARANYADEVI",
           "content": [
-            "Chronic Disease Risk Prediction Using Squirrel Search Algorithm and Hybrid KNN. NeuroQuantology, 20(8), 2022.",
-            "Hybrid SVM-KNN Classification Algorithm. Data Acquisition and Processing, 38(2), 2023.",
-            "Early Renal Risk Prediction Using Improved SSA and ANNGO. Computer Integrated Manufacturing Systems, 29(9), 2023."
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “Chronic Disease risk prediction using squirrel search algorithm and hybrid KNN” Journal of Neuroquantoogy: An Interdisciplinary Journal of Neuroscience and Quantum Physics(SCOPUS),ISSN:1303-5150,Vol:20,No:8,July 2022.",
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “Classification Hybrid Algorithm Based on SVM and KNN with Modification “Data Acquisition and processing (SCOPUS) ISSN: 1004-9037, Vol: 38, No: 02, Feb 2023.",
+            "Dr K SARANYADEVI , Dr P RATHIGA Published a paper “A machine Learning Approach For Early Renal Risk Prediction Using Improved SSA and ANNGO” Computer Integrated Manufacturing System(CIMS:SCOPUS)ISSN:1006- 5911,Vol;29,No:09,September2023."
           ]
         }
       ]
@@ -836,7 +1346,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Students-listening-to-the-talk-on-Transforming-Innovative-Ideas-into-IT-Startups-on-24-06-2025-1024x387.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Students listening to the talk on Transforming Innovative Ideas into IT Startups on 24-06-2025"
                   }
                 ]
               }
@@ -851,7 +1361,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Resource-Person-Dr.Karthik-Rengarajan-addresses-to-Students-related-to-Transform-Innovative-Ideas-into-IT-Startups-on-24-06-2025-1024x377.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Resource Person Dr.Karthik Rengarajan addresses to Students related to Transform Innovative Ideas into IT Startups on 24-06-2025"
                   }
                 ]
               }
@@ -866,7 +1376,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Resource-Person-Dr.M.Balamurugan-addresses-to-Students-related-to-Recent-Innovations-in-Data-Science-and-Data-Analytics-on-28th-July-2025-1024x356.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Resource Person Dr.M.Balamurugan addresses to Students related to Recent Innovations in Data Science and Data Analytics on 28th July 2025."
                   }
                 ]
               }
@@ -881,7 +1391,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/B.Sc-IT-Students-presenting-their-innovative-ideas-in-Poster-Presentation-Competition-on-29th-July-2025-1024x472.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "B.Sc IT Students presenting their innovative ideas in Poster Presentation Competition on 29th July, 2025."
                   }
                 ]
               }
@@ -896,7 +1406,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.R.Gunasundari-Programme-Coordinator-of-CS-Stream-evaluating-the-presentation-performance-of-B.Sc-IT-Students-on-30th-July-2025-1024x422.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Dr.R.Gunasundari, Programme Coordinator of CS Stream evaluating the presentation performance of B.Sc IT Students on 30th July, 2025."
                   }
                 ]
               }
@@ -911,7 +1421,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.K.Ranjith-Singh-Associate-Professor-of-IT-Department-evaluating-the-presentation-performance-of-B.Sc-IT-Students-on-31st-July-2025-1024x456.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Dr.K.Ranjith Singh, Associate Professor of IT Department evaluating the presentation performance of B.Sc IT Students on 31st July, 2025."
                   }
                 ]
               }
@@ -926,7 +1436,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.E.J.Thomson-Fredrik-Professor-Department-of-Information-Technology-delivering-Vote-of-Thanks-in-Skill-Development-Programme-on-July-09th2025-1024x525.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Dr.E.J.Thomson Fredrik, Professor, Department of Information Technology delivering Vote of Thanks in Skill Development Programme on July 09th,2025"
                   }
                 ]
               }
@@ -941,7 +1451,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Students-listening-to-the-talk-on-Transforming-Innovative-Ideas-into-IT-Startups-on-24-06-2025-1024x387.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Students listening to the talk on Transforming Innovative Ideas into IT Startups on 24-06-2025"
                   }
                 ]
               }
@@ -956,7 +1466,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/The-Resource-Person-Dr.P.Johnson-Durairaj-giving-hands-on-training-to-students-on-developing-Cloud-Applications-using-Amazon-AWS-on-July-09th2025-1024x530.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "The Resource Person Dr.P.Johnson Durairaj giving hands on training to students on developing Cloud Applications using Amazon AWS on July 09th,2025"
                   }
                 ]
               }
@@ -971,7 +1481,7 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-S.-Ravi-Vice-Chancellor-of-Karpagam-Academy-of-Higher-Education-delivering-the-inaugural-address-at-the-Department-of-IT-Association-Function-on-August-23-2025-1024x473.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Dr. S. Ravi, Vice Chancellor of Karpagam Academy of Higher Education delivering the inaugural address at the Department of IT Association Function on August 23, 2025."
                   }
                 ]
               }
@@ -979,14 +1489,14 @@
             {
               "title": "",
               "content": [
-                "Dr. V.Ragavi, Dean FASCM of Karpagam Academy of Higher Education delivering the Presidential  address at the Department of IT Association Function on August 23, 2025"
+                "Dr. V.Ragavi, Dean FASCM of Karpagam Academy of Higher Education delivering the Presidential address at the Department of IT Association Function on August 23, 2025"
               ],
               "images": {
                 "images": [
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-V.-Ragavi-Dean-FASCM-delivering-the-Presidential-address-at-the-Department-of-IT-Association-Function-on-August-23-2025-1024x488.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Dr. V. Ragavi, Dean, FASCM, delivering the Presidential address at the Department of IT Association Function on August 23, 2025."
                   }
                 ]
               }
@@ -1001,53 +1511,57 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Mrs.-Vijaylakshmi-Sankaranarayanan-Manager-at-Accenture-Solutions-Pvt.-Ltd.-presenting-the-keynote-address-at-the-Department-of-IT-Association-Function-on-August-23-2025-1024x473.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Mrs. Vijaylakshmi Sankaranarayanan, Manager at Accenture Solutions Pvt. Ltd., presenting the keynote address at the Department of IT Association Function on August 23, 2025."
                   }
                 ]
               }
             },
             {
               "title": "",
-              "content": ["Alumini Talk"],
+              "content": [
+                "Alumini Talk"
+              ],
               "images": {
                 "images": [
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Alumini-Talk-1-1024x473.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Alumini Talk-1"
                   },
                   {
                     "id": 2,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Alumini-Talk-4-1024x769.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Alumini Talk-4"
                   },
                   {
                     "id": 3,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Alumini-Talk-3-1024x461.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Alumini Talk-3"
                   },
                   {
                     "id": 4,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Alumini-Talk-2-1024x542.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Alumini Talk-2"
                   },
                   {
                     "id": 5,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Alumini-Talk-5-1024x768.jpg",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "Alumini Talk-5"
                   }
                 ]
               }
             },
             {
               "title": "",
-              "content": ["One day trip"],
+              "content": [
+                "One Day Trip"
+              ],
               "images": {
                 "images": [
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/One-Day-Trip-1024x545.png",
-                    "alt": "Karpagam Academy of Higher Education | best b com accounting and finance colleges in coimbatore"
+                    "alt": "One Day Trip"
                   }
                 ]
               }
@@ -1057,12 +1571,34 @@
         {
           "title": "Others",
           "content": [
+            "Community Engagement Activity on Tree Plantation on 20.11.2026 at Kolarampathi Lake, Vedapatti, Coimbatore along with 69 students of I B.Sc. IT – B and two faculty members.",
+            "Three Days Level 4 Grand Challenge on “Explainable and Responsible AI for Business, Finance and IT Applications” under Quarter 1 for the I B.Sc. IT, II B.Sc. IT, III B.Sc. IT and I B.Sc CS (AI & ML) students of Karpagam Academy of Higher Education from 23.11.2026 to 25.11.2026.",
+            "Alumni Talk on 18.11.2026 for the III B.Sc. IT (A & B Sections) students on “The Art of Managing People, Projects and Digital Solutions” by our Alumni Mr. Gowtham R, is working as an Assistant Manager at TekStripes, USA.",
+            "Career Counselling Programme on “Emerging Technologies and Career Opportunities” on 05.11.2026.",
+            "Two- Days Skill Development Programme on “Building Smart Applications Using Generative AI and Machine Learning” for the III B.Sc Information Technology students from 26.10.2026 to 27.10.2026.",
+            "One-Day, Level 2 Seminar on “Practical Training on Business Idea Validation and Proof-of-Concept for Digital Innovations” under Quarter 1 for the III B.Sc IT Students of Karpagam Academy of Higher Education on 23.10.2026",
+            "One-Day, Level 2 Workshop on “Turning Business and Technology Problems into Startup Ideas” under Quarter 1 for the III B.Sc IT students of Karpagam Academy of Higher Education  on 15.10.2026.",
+            "Extension Programme on Technology and Higher Education Awareness Programme for Govt.Higher Secondary School Children at Othakkalmandapam on 27.08.2026 along with 60 students from II-year B. Sc.IT-A and 2 faculty members.",
+            "Alumni Talk on “Life in the IT Industry: Opportunities, Challenges and Growth” on 28.08.2026 by our Alumni (B.Sc. IT, 2021-2024 Batch) Ms.Sri Lakshmi Prabha G S  software Associate at Capgemini, Coimbatore.",
+            "One-day workshop on “Emerging Innovations in Computer Networks” on 31.08.2026 for II B. Sc IT Students.",
+            "Career Counselling Programme on “Career Success through TNPSC & Banking Exams” on 03.09.2026.",
+            "Application Contest for the students of our Institutions on 12.09.2026.",
+            "Poster Presentation Competition on 19.08.2026 and 20.08.2026 for the I B.Sc. IT and I B.Sc. CS (AI & ML) students.",
+            "Association inauguration for the Department of Information Technology on 17.08.2026.",
+            "Alumni Talk on” Impact of AI in IT Industry” for the first-year students of B.Sc. IT “A” and ‘B” & B.Sc. CS (AI&ML) on 22.07.2026 by our distinguished alumnus, Mr.S. Logesh Kumar who is working as an Automation Test Engineer in Artizent, Coimbatore.",
+            "Two Days IIC Workshop on “Latest Innovations in Mobile Computing” from 02.07.2026 to 03.07.2026 for the III B.Sc. Information Technology Students.",
+            "Extension Programme on Cyber Security Awareness for School Students, Women and Senior Citizens at Malumichampatti Village on 30.06.2026 along with 50 students and 2 faculty members.",
+            "Seminar on “Latest Innovations in Cloud Computing” for III B.Sc Information Technology Students on 18.06.2026.",
+            "Alumni Talk on “Modern IAM Technology: Securing Digital Identity” for III B.Sc. IT ‘C’ & ‘D’ Section on 22.06.2026 by our Alumni (2022 – 2025 passed out) Mr. R. Sivaganesh is working as a Security Analyst at EY GDS, Trivandrum.",
+            "Career Counselling Programme on “Career Roadmap to Government Jobs” on 11.06.2026.",
+            "Career counselling Programme on “Pathway to Success: Career Empowerment Program” on 30.03.2026.",
+            "Extension Programme on Digital Literacy for Rural Communities at Malumichampatti Village on 20.03.2026 along with 50 students and 2 faculty members.",
             "State level Technical Symposium “STRINGZ 2K26” on 27.02.2026.",
             "One-day IIC Workshop on “Modern Innovations in the Jakarta EE Software Platform” on 24.02.2026.",
             "Workshop on “Latest Innovations in Microsoft Power BI” on 17.02.2026.",
-            "Alumni Talk on “Building Industry-Ready Professionals: Skills, Strategies, and Opportunities” on 16.02.2026 by our Alumni Mr. S. Varun Vikash is working as a Regional Operations Lead in TBI Tata Consultancy Services Sholinganallur, Chennai.",
+            "Alumni Talk on “Building Industry-Ready Professionals: Skills, Strategies, and Opportunities” on 16.02.2026 by our Alumni Mr. S. Varun Vikash is working as a Regional Operations Lead in TBI Tata Consultancy Services Sholinganallur, Chennai.",
             "Career Counselling Programme on “Career Opportunities in Fire and Resource Service” on 24.12.2025",
-            "Alumni Talk on “Roadmap to IT success: Placement, Learning and Corporate Life” by our Alumni student Ms. NITYASREE KRISHNASAMY, Business Analyst, Amadeus Software Labs, Bengaluru on 22.12.2025."
+            "Alumni Talk on “Roadmap to IT success: Placement, Learning and Corporate Life” by our Alumni student Ms. NITYASREE KRISHNASAMY, Business Analyst, Amadeus Software Labs, Bengaluru on 22.12.2025."
           ]
         }
       ]

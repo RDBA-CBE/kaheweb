@@ -16,12 +16,10 @@
       "id": "faculty",
       "label": "Faculty"
     },
-
     {
       "id": "publications",
       "label": "Publications"
     },
-
     {
       "id": "events",
       "label": "Events"
@@ -68,7 +66,7 @@
               },
               {
                 "icon": "rs-icon-book",
-                "value": " 988",
+                "value": "988",
                 "label": "Student Strength (Ay 2025-2026)"
               },
               {
@@ -83,12 +81,12 @@
               },
               {
                 "icon": "rs-icon-complete",
-                "value": "129",
+                "value": "5",
                 "text": "Patents"
               },
               {
                 "icon": "rs-icon-complete",
-                "value": "5",
+                "value": "129",
                 "text": "Publications"
               },
               {
@@ -104,10 +102,17 @@
           "items": {
             "content": [
               {
+                "title1": "PROGRAMME COORDINATOR",
+                "title": "Dr. R. Gunasundari",
+                "caption": "Professor & Programme Coordinator – Computer Science Stream",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science.\n\nWith over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development.\n\nA distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars.\n\nHer research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development.\nDr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg"
+              },
+              {
                 "title1": "Head of the Department (HOD)",
-                "title": "Dr. G. ANITHA",
-                "caption": "Professor and Head",
-                "content": "Karpagam Academy of Higher Educations Department of Artificial Intelligence, Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.In modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.We train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
+                "title": "Dr. G . Anitha",
+                "caption": "Associate Professor & Head",
+                "content": "Karpagam Academy of Higher Educations Department of Artificial Intelligence, Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.\n\nIn modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.\n\nWe train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
                 "src": "/images/Kahe/team-13.png"
               }
             ]
@@ -162,6 +167,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/AIDS-SYLLABUS-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/AIDS-Curriculum-Syllabus.pdf"
               }
             ]
           }
@@ -173,7 +182,7 @@
       "slug": "department-of-ai-and-ds",
       "basic": {
         "title": "Faculty",
-        "description": "Our faculty members are the major cause for our sustained capacity to impart vivacious and value-based education for the student community. This platform paves a pathway to our faculty members to progress their knowledge and to carry the observed concepts to the classrooms and laboratories, thus, serving the students in the department.",
+        "description": "View Faculties of the Department of Artificial Intelligence and Data Science",
         "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
@@ -196,213 +205,844 @@
       ],
       "faculty": [
         {
-          "name": "Dr. G. Anitha",
-          "qualification": "MCA., M.Phil., Ph.D.",
+          "name": "Dr. G. ANITHA",
           "designation": "Associate Professor & Head",
-          "email": "anitha.g@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/anitha_200x250.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "19 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "12 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 45; Peer Reviewed – 12"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "03; Under Guidance: 6"
+            },
+            {
+              "label": "Email",
+              "value": "anitha.g@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/G.-ANITHA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. S. Senthilpriya",
-          "qualification": "MCA., M.Phil. (Ph.D)",
+          "name": "Mrs. S. S. SENTHIL PRIYA",
           "designation": "Assistant Professor",
-          "email": "senthilpriya.ssampathkumar@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d1_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.C.A., M.Phil., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "7 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; Peer Reviewed – 05"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "senthilpriya.ssampathkumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-S.-SENTHILPRIYA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. R. Chennappan",
-          "qualification": "MCA., M.Sc. (Physics)., M.Phil., SET",
-          "designation": "Associate Professor",
-          "email": "chennappan.rajendran@kahedu.edu.in",
+          "name": "Dr. R. CHENNAPPAN",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d2_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Sc. (Phy)., M.Phil., SET., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "14 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "10 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Software Engineering, Software Project Management, Data Mining, Machine Learning"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 12; Peer Reviewed – 04"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "chennappan.rajendran@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/R.-CHENNAPPAN.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. A. Hema Ambiha",
-          "qualification": "MCA., M.Phil. (Ph.D)",
+          "name": "Dr. A. HEMA AMBIHA",
           "designation": "Assistant Professor",
-          "email": "hemaambiha.aravindakshan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/A.-HEMA-AMBIHA.pdf",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/HEMA_AMBIHA_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "16 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "6 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Cloud Computing"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 12; Peer Reviewed – 4"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "hemaambiha.aravindakshan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/Dr.-Hema-Ambiha.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. P. Sathiyapriya",
-          "qualification": "MCA., M.Phil. (Ph.D)",
+          "name": "Mrs. P. SATHIYAPRIYA",
           "designation": "Assistant Professor",
-          "email": "sathiyapriya.palanisamy@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d3_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "9 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "9 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 01; Peer Reviewed – 04"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: Nil"
+            },
+            {
+              "label": "Email",
+              "value": "sathiyapriya.palanisamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/P.-SATHIYAPRIYA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mr. H. Ramprasanth",
-          "qualification": "MCA., M.Phil. (Ph.D)",
+          "name": "Mr. H. RAMPRASANTH",
           "designation": "Assistant Professor",
-          "email": "ramprasanth.haldorai@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/RAMPRASANTH_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "08 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "03 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 07; Peer Reviewed – 05"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "ramprasanth.haldorai@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/H.-RAMPRASANTH.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. A. Vinitha",
-          "qualification": "MCA.",
+          "name": "Mrs. A. VINITHA",
           "designation": "Assistant Professor",
-          "email": "vinitha.ashokan@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/VINITHA_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": ""
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 4; Peer Reviewed – 2"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "vinitha.ashokan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/A.-VINITHA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mr. G. Samprakash",
-          "qualification": "MCA., (Ph.D)",
+          "name": "Mr. G. SAMPRAKASH",
           "designation": "Assistant Professor",
-          "email": "samprakash.gnanaprakasam@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/SAMPRAKASH_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A.,(Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "5 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "2 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "IoT"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus – 1; Peer Reviewed – 2"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "-; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "samprakash.gnanaprakasam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/G.-SAMPRAKASH.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. Nithya",
-          "qualification": "M.Sc., M.Phil., B.Ed.",
+          "name": "Mrs. N. NITHYA",
           "designation": "Assistant Professor",
-          "email": "nithya.nagarajan@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/NITHYA_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., B.Ed., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "9 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Computer Networks"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 05; Peer Reviewed – 5"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 0"
+            },
+            {
+              "label": "Email",
+              "value": "nithya.nagarajan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/N.-NITHYA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. V. Kowsalya",
-          "qualification": "MCA., (Ph.D)",
+          "name": "Ms. V. KOWSALYA",
           "designation": "Assistant Professor",
-          "email": "kowsalya.velmani@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/KOWSALYA_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "1 Year"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 03; Peer Reviewed – 02"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "kowsalya.velmani@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/V.KOWSALYA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. R. Sowmiya",
-          "qualification": "MCA.",
+          "name": "Ms. R. SOWMIYA",
           "designation": "Assistant Professor",
-          "email": "sowmiya.raghavan@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/SOWMIYA_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "08Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; Peer Reviewed – 0"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 0"
+            },
+            {
+              "label": "Email",
+              "value": "sowmiya.raghavan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/R.SOWMIYA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. P. E. Anusree",
-          "qualification": "MCA., NET",
+          "name": "Ms. P. E. ANUSREE",
           "designation": "Assistant Professor",
-          "email": "anusree.gangadharan@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/08/Anu-Sree-One-page-Bio-data.pdf",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/ANUSREE_200x250.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., NET"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "4 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": ""
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 2; Peer Reviewed – 3"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 0"
+            },
+            {
+              "label": "Email",
+              "value": "anusreepe.gangadharan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/04/one-pg-biodata-website-ANUSREE.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. Uma Maheshwari",
-          "qualification": "MCA., M.Phil.",
+          "name": "Mrs. N. UMA MAHESHWARI",
           "designation": "Assistant Professor",
-          "email": "umamaheswari.narayanan@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d4_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "19 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Computer Networks"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 6; Peer Reviewed – 2"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 0"
+            },
+            {
+              "label": "Email",
+              "value": "umamaheswarin.narayanan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/N.-UMA-MAHESWARI.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. R. K. Keerthana",
-          "qualification": "MCA.",
+          "name": "Ms. R. K. KEERTHANA",
           "designation": "Assistant Professor",
-          "email": "keerthana.raju@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d5_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "2 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 01; Peer Reviewed – –"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 0"
+            },
+            {
+              "label": "Email",
+              "value": "keerthana.raju@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/R.K.-KEERTHANA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. V. Vadivu",
-          "qualification": "M.Sc. (IT)., M.Phil., Ph.D.",
+          "name": "Dr. V. VADIVU",
           "designation": "Assistant Professor",
-          "email": "vadivu.vijayan@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d6_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc. (IT)., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "17 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Big Data Analytics"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 06; Peer Reviewed – 04"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "0; Under Guidance: 04"
+            },
+            {
+              "label": "Email",
+              "value": "vadivu.vijayan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/V.-VADIVU.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. N. Shanmugalakshmi",
-          "qualification": "MCA.",
+          "name": "Ms. N. SHANMUGALAKSHMI",
           "designation": "Assistant Professor",
-          "email": "shanmugalakshmi.neelamegam@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Shanmugalakshmi_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 03; Peer Reviewed – –"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "shanmugalakshmi.neelamegam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/N.-SHANMUGALAKSHMI.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. Krithika",
-          "qualification": "MCA.",
+          "name": "Mrs. N. KRITHIKA",
           "designation": "Assistant Professor",
-          "email": "krithika.nataraj@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Krithika_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "08 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Science"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; Peer Reviewed – 02"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "krithika.nataraj@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/N.-KRITHIIKA.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. S. Senthil Kumar",
-          "qualification": "MCA., M.Phil., Ph.D.",
+          "name": "Dr. P. VIJAYAKUMAR",
           "designation": "Assistant Professor",
-          "email": "senthilkumar.seethapathy@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-SENTHIL-KUMAR.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr. P. Vijayakumar",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
-          "designation": "Assistant Professor",
-          "email": "vijayakumar.perumal@kahedu.edu.in",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Vijayakumar_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "16 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; Peer Reviewed – 03"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "vijayakumar.perumal@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/P.-VIJAYAKUMAR.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
+        },
+        {
+          "name": "Mr. A. GOBINATH",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gobinath_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., (Ph.D.,)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "2 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Science"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: -; WoS – 2; Peer Reviewed – 4"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "gobinath.annadurai@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "",
+          "profileText": "",
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
+        },
+        {
+          "name": "Dr BRINDHA N V",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/BRINDHA_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil., NET, Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "17 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 06; WoS – 01; Peer Reviewed – 06; SCI – 01"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "brindha.velusamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "",
+          "profileText": "",
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
+        },
+        {
+          "name": "Mr. S. GOPALAKRISHNAN",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/GOPALAKRISHNAN_cropped.jpg",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil., MBA., (Ph.D.,)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "18 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; WoS – -; Peer Reviewed – 06; SCI – 01"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "gopalakrishnan.subramanian@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "",
+          "profileText": "",
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         }
       ]
     },
@@ -430,82 +1070,82 @@
       "subtitle": "Paper Publications by the Faculty Members",
       "content": [
         {
-          "faculty_name": "Dr. G. Anitha",
+          "faculty_name": "Dr. G . Anitha",
           "content": [
-            "Yalini, S., & Anitha, G. (2025). Machine learning framework for accurate mental stress detection in university students using random forest classification. Proceedings of the International Conference on Emerging Trends in Engineering & Applications (ICETEA 2025), IEEE. https://doi.org/10.1109/ICETEA64585.2025.11099999",
-            "Keerthana, S., & Anitha, G. (2025). A study on cardiovascular disease detection in diabetic patients. Proceedings of the Eleventh International Conference on Biosignals, Images, and Instrumentation (ICBSII 2025), IEEE. https://doi.org/10.1109/ICBSII65145.2025.11013590",
-            "Sabeena, K. R., & Anitha, G. (2025). Sales prediction using machine learning algorithms. Taylor & Francis. https://doi.org/10.1201/9781003606659",
-            "Rutravigneshwaran, P., Anitha, G., & Prathapchandran, K. (2024). Trust-based support vector regressive (TSVR) security mechanism to identify malicious nodes in the Internet of Battlefield Things (IoBT). International Journal of System Assurance Engineering and Management, 15(1), 287–299. https://doi.org/10.1007/s13198-022-01719-w",
+            "Yalini, S., & Anitha, G. (2025). Machine learning framework for accurate mental stress detection in university students using random forest classification. In Proceedings of the International Conference on Emerging Trends in Engineering & Applications (ICETEA 2025) (pp. 1–6). IEEE. https://doi.org/10.1109/ICETEA64585.2025.11099999",
+            "Keerthana, S., & Anitha, G. (2025). A study on cardiovascular disease detection in diabetic patients. In Proceedings of the Eleventh International Conference on Biosignals, Images, and Instrumentation (ICBSII 2025) (pp. 41?). IEEE.https://doi.org/10.1109/ICBSII65145.2025.11013590",
+            "Sabeena, K. R., & Anitha, G. (2025). Sales prediction using machine learning algorithms. In Applications (pp. 73). Taylor & Francis.https://doi.org/10.1201/9781003606659",
+            "Rutravigneshwaran, P., Anitha, G., & Prathapchandran, K. (2024). Trust-based support vector regressive (TSVR) security mechanism to identify malicious nodes in the Internet of Battlefield Things (IoBT). International Journal of System Assurance Engineering and Management, 15(1), 287–299. https://doi.org/10.1007/s13198-022-01719-w",
             "Gnanaselvi, J., & Anitha, G. (2020). A survey on deep learning techniques. Strad Research, 7(8), 400–405."
           ]
         },
         {
           "faculty_name": "Mrs. S. Senthilpriya",
           "content": [
-            "Balaji, N., & Senthil Priya, S. S. (2025). Clickbait prediction through feature extraction and feature selection by examining attributes, social influence, content, and engagement. Journal of Neonatal Surgery, 14(24S), 273–284. https://www.jneonatalsurg.com/index.php/jns/article/view/5925"
+            "Balaji, N., & Senthil Priya, S. S. (2025, May 15). Clickbait prediction through feature extraction and feature selection by examining attributes, social influence, content, and engagement. Journal of Neonatal Surgery, 14(24S), 273-284. https://www.jneonatalsurg.com/index.php/jns/article/view/5925"
           ]
         },
         {
           "faculty_name": "Dr. R. Chennappan",
           "content": [
-            "Althaf Ali, A., Gunavathie, M. A., Srinivasan, V., Aruna, M., Chennappan, R., & Matheena, M. (2025). Securing electronic health records using blockchain-enabled federated learning for IoT-based smart healthcare. Clinical eHealth. https://doi.org/10.1016/j.ceh.2025.04.002",
-            "Chennappan, R., & Mathumathi, E. (2025). Elevating software defect prediction performance through an optimized GA-DT and PSO-ACO hybrid approach. Journal of Harbin Institute of Technology (New Series), 32(3), 66–74.",
-            "Sowmiya, N., & Chennappan, R. (2025). A new algorithm for deducing user search intensities from feedback sessions. CRC Press.",
-            "Chennappan, R., Vinitha, A., Vinitha, S., & Gunasundari, R. (2025). Automated disaster monitoring through social media posts using whale optimization and ANN. IGI Global. https://doi.org/10.4018/979-8-3693-5231-1.ch011",
-            "Chennappan, R., Nandhakumar, S., & Palarimath, S. (2024). O-RAN in private network for digital health applications using Twofish encryption in the Internet of Things. Springer Nature Singapore.",
-            "Chennappan, R., & Vidyaathulasiraman. (2023). An automated software failure prediction technique using hybrid machine learning algorithms. Journal of Engineering Research, 11(1), 100002. https://doi.org/10.1016/j.jer.2023.100002"
+            "Althaf Ali, A., Gunavathie, M. A., Srinivasan, V., Aruna, M., Chennappan, R., & Matheena, M. (2025). Securing electronic health records using blockchain-enabled federated learning for IoT-based smart healthcare. Clinical eHealth.https://doi.org/10.1016/j.ceh.2025.04.002",
+            "Chennappan, R., & Mathumathi, E. (2025). Elevating software defect prediction performance through an optimized GA-DT and PSO-ACO hybrid approach. Journal of Harbin Institute of Technology (New Series), 32(3), 66-74.",
+            "Sowmiya, N., & Chennappan, R. (2025). A new algorithm for deducing user search intensities from feedback sessions. In Applications of Mathematics in Science and Technology (1st ed.). CRC Press.",
+            "Chennappan, R., Vinitha, A., Vinitha, S., & Gunasundari, R. (2025). Automated disaster monitoring through social media posts using whale optimization and ANN. In Advances in Computational Intelligence and Robotics: Innovations in Optimization and Machine Learning (pp. 277-300). IGI Global. https://doi.org/10.4018/979-8-3693-5231-1.ch011.",
+            "Chennappan, R., Nandhakumar, S., & Palarimath, S. (2024). O-RAN in private network for digital health applications using Twofish encryption in the Internet of Things. In Smart healthcare and machine learning (pp. 149–164). Springer Nature Singapore.",
+            "Chennappan, R., & Vidyaathulasiraman. (2023). An automated software failure prediction technique using hybrid machine learning algorithms. Journal of Engineering Research, 11(1), 100002.https://doi.org/10.1016/j.jer.2023.100002"
           ]
         },
         {
           "faculty_name": "Mrs. A. Hema Ambiha",
           "content": [
-            "Muthupandi, T., & Hema, A. A. (2025). Bioinformatics of athletes to record cardiovascular issues using KNN algorithm. CRC Press.",
-            "Hema Ambiha, A. (2024). Blockchain-driven encryption and dual authentication for secure healthcare data transmission in the cloud. Journal of Computational Analysis and Applications, 33(8), 4906–4917.",
-            "Hema Ambiha, A., & Athira, A. (2024). Smart agriculture rice leaf disease detection using deep learning model. ICERCS 2024. https://doi.org/10.1109/ICERCS63125.2024.10895956",
-            "Ambiha, A. H., & Subithra, V. (2024). Predicting sham claims in vehicle insurance using machine learning techniques. ICSSAS 2024, IEEE.",
-            "Ambiha, A. H., & Pragaladan, R. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption.",
-            "Ambiha, A. H., et al. (2024). A novel development of medical technology and AI for intelligent healthcare. Springer Nature Singapore.",
-            "Aravindakshan, H. A., & Rengasamy, P. (2024). Enhancing healthcare data security in cloud environments. ITMO Journal.",
-            "Karthikeyan, M. P., et al. (2023). Hybrid optimization techniques for data privacy preserving in the metaverse ecosystem. IGI Global.",
-            "Hema Ambiha, A., et al. (2024). Deep residual network for lung cancer detection on CT images. IEEE InC4 2024."
+            "Muthupandi, T., & Hema, A. A. (2025). Bioinformatics of athletes to record the cardiovascular issues through using KNN algorithm. In Applications of Mathematics in Science and Technology (pp. 359-362). CRC Press.",
+            "A. Hema Ambiha, R. P. (2024). Blockchain-driven encryption and dual authentication for secure healthcare data transmission in the cloud. Journal of Computational Analysis and Applications, 33(8), 4906-4917.",
+            "Hema Ambiha. A and Athira. A, “Smart Agriculture Rice Leaf Disease Detection using Deep Learning Model,” 2024 International Conference on Emerging Research in Computational Science (ICERCS), Coimbatore, India, 2024, pp. 1-7, doi: 10.1109/ICERCS63125.2024.10895956.",
+            "Ambiha, A. H., & Subithra, V. (2024, October). Predicting Sham Claims in Vehicle Insurance using Machine Learning Techniques. In 2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS) (pp. 673-681). IEEE.",
+            "Ambiha, A. H., & Pragaladan, R. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption. Journal Scientific and Technical Of Information Technologies, Mechanics and Optics, 155(3), 456.",
+            "Ambiha, A. H., S, S. K., & Kokilamani, M. (2024). A Novel Development of Medical Technology and AI for Intelligent Healthcare. In Smart Healthcare and Machine Learning (pp. 249-267). Singapore: Springer Nature Singapore.",
+            "Aravindakshan, H. A., & Rengasamy, P. (2024). Enhancing healthcare data security in cloud environments with dual authentication and optimal key-tuned encryption. Научно-технический вестник информационных технологий, механики и оптики, 24(3), 456-463.",
+            "Karthikeyan, M. P., Krishnaveni, K., Revathi, T., & Ambiha, A. H. (2023). Hybrid Optimization Techniques for Data Privacy Preserving in the Metaverse Ecosystem. In Handbook of Research on AI-Based Technologies and Applications in the Era of the Metaverse (pp. 395-408). IGI Global.",
+            "Hema Ambiha, A. Thiyagarajan, M., Rajamohanan, R., & Appu, M. (2024, March). Deep Residual Network for Effective Lung Cancer Detection on Computed Tomography Images. In 2024 IEEE International Conference on Contemporary Computing and Communications (InC4) (Vol. 1, pp. 1-6). IEEE."
           ]
         },
         {
           "faculty_name": "Mrs. P. Sathiyapriya",
           "content": [
-            "Vulture Optimization Algorithm Based Hierarchical Routing Strategy (VOA-HRS) for Vehicular Ad Hoc Networks, December 2023.",
-            "Sepsis prediction using machine learning and deep learning algorithms. ICMRI 2023."
+            "Vulture Optimization Algorithm Based Hierarchical Routing Strategy (Voa-Hrs) For Vehicular Ad Hoc Networks December-2023.",
+            "Sepsis Prediction Using Machine Learning and Deep Learning Algorithms, 1 st International Conference on Multidisciplinary Research and Innovation – ICMRI, April -2023."
           ]
         },
         {
-          "faculty_name": "Books",
+          "faculty_name": "Books:",
           "content": [
-            "Smart Sensor Networks and Internet of Things (IoT). SKRGC Publication, August 2025.",
-            "An Introduction to ML, DL and Natural Language Processing. Leilani Katie Publication and Press, August 2025."
+            "Smart Sensor Networks and Internet of Things (IoT) The International Journals, – SKRGC Publication August 2025.",
+            "An Introduction to ML, DL and Natural Language Processing, Leilani Katie Publication and Press August 2025."
           ]
         },
         {
           "faculty_name": "Mrs. A. Vinitha",
           "content": [
-            "Divani, N., & Vinitha, A. (2025). Machine learning-based detection of malicious URLs in Twitter. ICMLAS 2025, IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968493"
+            "Divani, N., & Vinitha, A. (2025). Machine learning-based detection of malicious URLs in Twitter. In Proceedings of the 2025 International Conference on Machine Learning and Autonomous Systems (ICMLAS). IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968493."
           ]
         },
         {
           "faculty_name": "Ms. R. Sowmiya",
           "content": [
-            "Jayarathna, S., Sowmiya, R., et al. (2025). 3D CT liver lesion extraction and classification using 3D-CNN with GLRLM. ICoACT 2025. https://doi.org/10.1109/ICoACT63339.2025.11004788"
+            "S. Jayarathna, R. Sowmiya, G. Nallasivan, G. Sahaana, S. Ashok and R. Saravanakumar, “3D CT Liver Images Lesion Extraction and Classification for Using 3D-CNN with GLRLM,” 2025 International Conference on Advanced Computing Technologies (ICoACT), Sivalasi, India, 2025, pp. 1-5, doi: 10.1109/ICoACT63339.2025.11004788."
           ]
         },
         {
           "faculty_name": "Ms. P. E. Anusree",
           "content": [
-            "K. V., & Anusree, P. E. (2025). Stock market analysis and forecasting using deep learning. ICMLAS 2025, IEEE. https://doi.org/10.1109/ICMLAS64557.2025.10968208"
+            "K. V and P. E. Anusree, “Stock Market Analysis and Forecasting Using Deep Learning,” 2025 International Conference on Machine Learning and Autonomous Systems (ICMLAS), Prawet, Thailand, 2025, pp. 87-95, doi: 10.1109/ICMLAS64557.2025.10968208."
           ]
         },
         {
-          "faculty_name": "Dr. S. Senthil Kumar",
+          "faculty_name": "Dr. S. SenthilKumar",
           "content": [
-            "Senthil Kumar, S., et al. (2025). Integrating brain-inspired computation with big-data analytics for advanced diagnostics in neuroradiology. Neuroscience Informatics, 5(2), 100202. https://doi.org/10.1016/j.neuri.2025.100202"
+            "Senthil Kumar, J. Ramprasath, V. Kalpana, Manikandan Rajagopal, Maheswaran S, Rupesh Gupta, Integrating brain-inspired computation with big-data analytics for advanced diagnostics in neuroradiology, Neuroscience Informatics, Volume 5, Issue 2, 2025, 100202, ISSN 2772-5286, https://doi.org/10.1016/j.neuri.2025.100202. (https://www.sciencedirect.com/science/article/pii/S2772528625000172)."
           ]
         }
       ]
@@ -537,11 +1177,13 @@
             {
               "title": "Conference",
               "content": [
-                "Association Inauguration “AI TechIgnite” on 21.08.2025.",
-                "Two Days Hands-on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
-                "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
-                "Extension Program on “Digital Scam Awareness Program” on 31.07.2025 with 2 faculty members and 65 students at Seerapalayam, Coimbatore.",
-                "Skill Development Programme on “Unlocking the Power of Blockchain Technologies in AI” on 14.07.2025."
+                "Awareness-Oriented Programme of three hours duration, categorized under Level 1 activities of Quarter 1 on “Patent Protection for AI Models and Datasets” for the faculty members and III BSc. Computer Science (AI&DS) students of KAHE on 02.11.2026.",
+                "One Day Career Guidance Program on “AI to Industry: From Classroom to Career” for the II Year and III-Year B.Sc.CS (AI & DS) students on 13.11.2026.",
+                "Association inauguration “AI TechIgnite” on 21.08.2025.",
+                "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
+                "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by our alumni Mr.Vinoth Kumar G, 2023 Passed out MCA, Junior Software Engineer in Caliber Interconnects Pvt.Ltd, Coimbatore.",
+                "Extension program on Digital Scam Awareness Program on 31.07.2025 along with 2 faculty members and 65 students at Seerapalayam, Coimbatore.",
+                "Skill development programme on “Unlocking the Power of Blockchain Technologies in AI” on 14-07-2025."
               ],
               "images": {
                 "images": [
@@ -588,21 +1230,31 @@
         {
           "title": "Others",
           "content": [
+            "Two Days Hands-on-Training, categorized under Level 3 activities of Quarter 1, on the topic “Prototype Development Programme on Edge -AI Analytics Prototype” for the faculty members and II B.Sc.CS (AI&DS) students of Karpagam Academy of Higher Education on 26.11.2026 & 27.11.2026.",
+            "Two Days workshop, categorized under Level 3 activities of Quarter 1 on “Applied Innovation Programme on Predictive Analytics Dashboard Design” for the faculty members and III B.Sc. Computer Science (AI&DS) students of KAHE on 03.11.2026 and 04.11.2026.",
+            "12th National Conference on “Recent Trends and Advances in the Field of Information Technology (NCIT 2026)” on 30.09.2026.",
+            "Club Inauguration on “AI SPARK” on 07.09.2026",
+            "One-day Career Guidance Program on “TNPSC, Banking, SSC, RRB” for the I Year and II-year B.Sc. CS (AI&DS) students on 31.08.2026.",
+            "Association Inauguration on “TECHIGNITE-2K26” for the Department of Artificial Intelligence and Data Science on 12.08.2026.",
+            "One Day Workshop on “AI Unplugged: A Next-Gen’s Gateway to the Future of Work” for III UG Students of Faculty of Arts, Science, Commerce and Management on 16.07.2026, in the Department of Artificial Intelligence and Data Science.",
+            "Career Counselling Program on “The Raise of AI Agents: Collaborating for Excellence in SSC, TNPSC, Banking, RRB” for the III Year B.Sc. Computer Science (AI&DS) students on 18.06.2026.",
+            "One Day Workshop on “AI for Fundraising & Investor Pitch Preparation” for II B.Sc. CS (AI&DS) students on 19.06.2026.",
+            "One Day Seminar on “Latest Innovation in Generative AI and Data-Centric Learning for Real-World Applications” for II B.Sc CS (AI&DS) Students on 17.06.2026.",
             "Hackathon on AI and Cyber Security on 04.03.2026.",
             "Two Days AI – Powered Solution Expo-2K26 on 26.02.2026 & 27.02.2026",
             "One day program on “Orientation Programme on TNPSC, Banking, SSC, RRB” for the UG students on 27.02.2026.",
-            "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students on 22.12.2025 and 23.12.2025.",
-            "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 via hybrid mode for Computer Science stream faculty members.",
-            "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI & DS) students on 19.12.2025.",
-            "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI & DS) students on 18.12.2025.",
-            "Skill Development Programme on “Future Forward – AI Tools Driving the Next Wave of Innovation” for II B.Sc. CS (AI & DS) students on 17.12.2025.",
-            "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
+            "Two Days Hands on Training on “Latest Innovations in Advanced AI Technologies” for II B.Sc CS (AI & DS) Students  on 22.12.2025 and 23.12.2025.",
+            "Faculty Development Program on “Sustainable Cities & Communities with the emerging trends of Artificial Intelligence & Machine Learning” from 17.12.2025 to 21.12.2025 Via hybrid mode for our computer science stream faculty members",
+            "One-day Seminar on “Recent Innovations in AI powered by Realtime Applications Development” for II B.Sc. CS (AI&DS) students on 19.12.2025.",
+            "One-day Seminar on “Recent Trends and Technologies in Realtime Projects” for III B.Sc. CS (AI&DS) students on 18.12.2025.",
+            "To conduct a Skill Development Programme on “Future Forward-AI Tools Driving the Next Wave of Innovation” for II B.Sc., CS (AI&DS) students on 17.12.2025.",
+            "Two Days Workshop on “Latest Innovations in AI Tools and Technology powered by OpenCV control” for III B.Sc. CS (AI & DS) students on 16.12.2025 and 17.12.2025.",
             "One-day Orientation Program on “Awareness on Government Examinations” for the I UG students on 11.12.2025.",
-            "Association Inauguration “AI TechIgnite” on 21.08.2025.",
-            "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
-            "Extension Program on Digital Scam Awareness on 31.07.2025.",
-            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by alumni Mr. Vinoth Kumar G (MCA 2023), Junior Software Engineer, Caliber Interconnects Pvt. Ltd., Coimbatore.",
-            "Extension Program on Digital Scam Awareness on 31.07.2025 conducted at Seerapalayam with 2 faculty members and 65 students."
+            "Association inauguration “AI TechIgnite” on 21.08.2025.",
+            "Two Days Hands on Training on “Latest Innovations in Emerging Tools & Technologies powered by AI” on 07.08.2025 and 08.08.2025.",
+            "Extension program on Digital Scam Awareness Program on 31.07.2025",
+            "Alumni Talk on “Full Stack Deployment with Micro Services” on 01.08.2025 by our alumni Mr.Vinoth Kumar G, 2023 Passed out MCA, Junior Software Engineer in Caliber Interconnects Pvt.Ltd, Coimbatore.",
+            "Extension program on Digital Scam Awareness Program on 31.07.2025 along with 2 faculty members and 65 students at Seerapalayam"
           ]
         }
       ]

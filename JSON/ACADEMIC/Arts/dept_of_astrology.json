@@ -1,0 +1,268 @@
+{
+  "title": "Department of Astrology",
+  "bannerCon": "Exploring traditional wisdom, analytical study, and celestial knowledge.",
+  "applyLink": "#",
+  "bannerImg": "/images/Kahe/innerbanner.avif",
+  "tabs": [
+    {
+      "id": "overview",
+      "label": "Overview"
+    },
+    {
+      "id": "programme",
+      "label": "Programme"
+    },
+    {
+      "id": "faculty",
+      "label": "Faculty"
+    },
+    {
+      "id": "publications",
+      "label": "Publications"
+    }
+  ],
+  "tabContent": [
+    {
+      "tab": "Overview",
+      "items": [
+        {
+          "type": "overview",
+          "subTitle": "Overview",
+          "contents": "The Department of Astrology was established in the academic year 2009 – 2010. The department offers Ph.D. Programme in Astrology"
+        }
+      ]
+    },
+    {
+      "tab": "Programme",
+      "programmes": {
+        "title": "Programmes",
+        "content": [
+          {
+            "key": "postgraduate",
+            "title": "Post Graduate Programme",
+            "img": "/images/Kahe/Innerpages/students.png",
+            "type": "programme",
+            "multiItems": [
+              {
+                "title": "Post Graduate Programme",
+                "desc": "M.Sc. Applied Astrology"
+              },
+              {
+                "title": "Research Programmes",
+                "desc": "M.Phil in Astrology"
+              },
+              {
+                "desc": "Ph.D. in Astrology"
+              }
+            ]
+          }
+        ]
+      },
+      "curriculum": {
+        "title": "Curriculum",
+        "content": [
+          {
+            "key": "msc-applied-astrology",
+            "title": "M.Sc. Applied Astrology",
+            "img": "/images/Kahe/Innerpages/students.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2018-2019",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/1.2018-ASTRO-PG-SYLLABUS.pdf"
+              },
+              {
+                "year": "2019-2020",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-ASRO-PG-SYLLABUS.pdf"
+              },
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/2020-2021-Syllabus-M.Sc_.-Applied-Astrology.pdf"
+              }
+            ]
+          },
+          {
+            "key": "phd",
+            "title": "Ph.D.",
+            "img": "/images/Kahe/Innerpages/students.png",
+            "type": "curriculum",
+            "items": [
+              {
+                "year": "2020-2021",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/04/2020-2021-M.Phil_.-Ph.D.-Syllabus.pdf"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tab": "Faculty",
+      "slug": "department-of-astrology",
+      "basic": {
+        "title": "Faculty",
+        "description": "Meet the faculty of the Department of Astrology.",
+        "src": "/images/Kahe/general/faculty.webp",
+        "buttonText": "View All Faculty"
+      },
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Astrology",
+          "href": "/academics/arts-science-and-humanities/department-of-astrology"
+        },
+        {
+          "label": "Faculty"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr.K.P.Vidhyadaran",
+          "designation": "Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.A., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drkpvidhyadaranprofastro@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Dr.L.Elumalai",
+          "designation": "Assistant Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drelumalaiastro@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        },
+        {
+          "name": "Dr.S.Palanisamy",
+          "designation": "Assistant Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "drspalanisamyastro@kahedu.edu.in",
+              "type": "email"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tab": "Publications",
+      "slug": "department-of-astrology",
+      "title": "Publications",
+      "subtitle": "Publications",
+      "breadcrumbItems": [
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
+        {
+          "label": "Arts, Science, Commerce and Management",
+          "href": "academics/arts-science-and-humanities/"
+        },
+        {
+          "label": "Department of Astrology",
+          "href": "/academics/arts-science-and-humanities/department-of-astrology"
+        },
+        {
+          "label": "Publications"
+        }
+      ],
+      "content": [
+        {
+          "faculty_name": "Publications",
+          "content": [
+            "Publication details will be added."
+          ]
+        }
+      ]
+    }
+  ]
+}

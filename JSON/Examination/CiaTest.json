@@ -1,3 +1,4 @@
+
 {
   "bannerCon": {
     "bannerImg": "/images/Kahe/examination/CIA/cia-banner.webp",
@@ -8,6 +9,162 @@
   "timeTable": {
     "title": "Time Table",
     "content": [
+      {
+        "subtitle": "CIA I-II UG Time Table",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/12/CIA-I-II-UG-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II-III UG Time Table",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/12/CIA-II_-III-UG-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I-IV UG Time Table",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/12/CIA-I_IV-UG-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I-II PG Time Table",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/12/CIA-I_-II-PG-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II TIME TABLE II UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/CIA-II_II-UG-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I TIME TABLE I UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/I-UG-CIA-I-Time-table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II Time Table for III UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/CIA-II-_III-UG-Time-table-3.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II TIME TABLE III UG FN",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/III-UG-CIA-II-Timetable-FN.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II TIME TABLE III UG AN",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/III-UG-CIA-II-Timetable-AN.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I TIME TABLE II PG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/II-PG-Timetable.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I TIME TABLE IV UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/IV-UG-Timetable.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I TIME TABLE II UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/II-UG-Timetable.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA-I Time Table, III UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/CIA-I-III-UG-TIME-TABLE-COMMERCE-MANAGEMENT-LIFE-SCIENCE.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
       {
         "subtitle": "CIA-II Time Table I UG, II UG, II PG",
         "id": 1,
@@ -56,9 +213,8 @@
           }
         ]
       },
-
       {
-        "subtitle": "CIA-I Time table I UG, II UG, II PG",
+        "subtitle": "CIA-I Time Table I UG, II UG, II PG",
         "id": 1,
         "list": [
           {
@@ -82,7 +238,7 @@
         ]
       },
       {
-        "subtitle": "CIA III Time Table",
+        "subtitle": "CIA-III-Time-Table",
         "id": 1,
         "list": [
           {
@@ -94,7 +250,7 @@
         ]
       },
       {
-        "subtitle": "CIA II Time Table",
+        "subtitle": "CIA-II-Time-Table",
         "id": 1,
         "list": [
           {
@@ -106,7 +262,7 @@
         ]
       },
       {
-        "subtitle": "CIA I Time Table",
+        "subtitle": "CIA-I-Time-Table",
         "id": 1,
         "list": [
           {
@@ -122,6 +278,42 @@
   "circular": {
     "title": "Circular",
     "content": [
+      {
+        "subtitle": "CIA-I Examination Schedule for I UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/12/I-UG-CIA-I-Time-Table.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA II Examination Schedule for III UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Circular.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "CIA I Examination Schedule for III UG",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/CIRCULAR1.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
       {
         "subtitle": "Time Table Circular",
         "id": 1,
@@ -164,7 +356,19 @@
     "title": "Instructions",
     "content": [
       {
-        "subtitle": "Instruction for Student",
+        "subtitle": "Instructions for Students",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Download",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Instruction-of-Students.pdf",
+            "target": "__blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "Instructions for Students",
         "id": 1,
         "list": [
           {
@@ -176,7 +380,7 @@
         ]
       },
       {
-        "subtitle": "Instruction for Invigilators",
+        "subtitle": "Instruction of Invigilators",
         "id": 1,
         "list": [
           {

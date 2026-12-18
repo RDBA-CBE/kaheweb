@@ -20,7 +20,6 @@
       "id": "infrastructure",
       "label": "Infrastructure"
     },
-
     {
       "id": "publications",
       "label": "Publications"
@@ -34,7 +33,6 @@
       "label": "Events"
     }
   ],
-
   "tabContent": [
     {
       "tab": "Overview",
@@ -42,10 +40,9 @@
         {
           "type": "overview",
           "subTitle": "Overview",
-          "contents": "The Department of Mathematics, established in 2009, serves as a strong academic backbone for the institution by delivering rigorous training in mathematical sciences and statistics. The Department offers full-time postgraduate and research programmes, including M.Sc. In Mathematics and Ph.D. in Mathematics, with a focus on developing both theoretical understanding and practical problem-solving skills. The Department actively supports interdisciplinary learning by providing foundational and allied courses to various departments. Through a structured curriculum, continuous assessment and research-oriented learning, students are trained to think logically, analyze complex problems and apply mathematical principles to real-world challenges.The Department has built a strong academic reputation through consistent student performance, successful alumni and active research contributions. Research activities are carried out in specialized areas such as Fuzzy Mathematics, Differential Equations, Queueing Theory, Fluid Dynamics and Fuzzy Topology, leading to publications in reputed journals. With a commitment to academic integrity, innovation and excellence, the Department of Mathematics continues to evolve as a centre for learning, research and professional development.",
+          "contents": "The Department of Mathematics, established in 2009, serves as a strong academic backbone for the institution by delivering rigorous training in mathematical sciences and statistics. The Department offers full-time postgraduate and research programmes, including M.Sc. in Mathematics and Ph.D. in Mathematics, with a focus on developing both theoretical understanding and practical problem-solving skills. The Department actively supports interdisciplinary learning by providing foundational and allied courses to various departments. Through a structured curriculum, continuous assessment and research-oriented learning, students are trained to think logically, analyze complex problems and apply mathematical principles to real-world challenges. The Department has built a strong academic reputation through consistent student performance, successful alumni and active research contributions. Research activities are carried out in specialized areas such as Fuzzy Mathematics, Differential Equations, Queueing Theory, Fluid Dynamics and Fuzzy Topology, leading to publications in reputed journals. With a commitment to academic integrity, innovation and excellence, the Department of Mathematics continues to evolve as a centre for learning, research and professional development.",
           "image": "/images/Kahe/academics/arts-and-science/mathematics/overview.webp"
         },
-
         {
           "type": "vision",
           "subTitle": "Vision",
@@ -65,41 +62,50 @@
             "To encourage collaborative research with other disciplines."
           ]
         },
-
         {
           "type": "hod",
           "items": {
             "content": [
               {
+                "title1": "Programme Coordinator",
+                "title": "Dr. A. Sangilimuthu",
+                "caption": "Programme Coordinator, Department of Mathematics",
+                "content": "Dr. A. Sangilimuthu (M.Sc., B.Ed., M.Phil., Ph.D.) is a Professor of Biotechnology and the Programme Coordinator for the Basic Science and Life Science Stream (FASCM) at the Karpagam Academy of Higher Education. In his administrative role, he directs academic planning and coordinates programs across five key departments: Biotechnology, Chemistry, Mathematics, Microbiology, and Biochemistry. With a university-level teaching career spanning over 17 years, he has played a pivotal role in advancing academic excellence, curriculum design, program administration, and faculty mentoring. As an accomplished researcher specializing in phyto-pharmaceuticals, Dr. Sangilimuthu has secured ₹106.42 lakhs in major research and conference grants from premier funding bodies like the DST and INSA. His scholarly output includes 75 published research articles and 5 book chapters in reputable journals and publishing houses. Additionally, he has successfully organized numerous academic conferences, workshops, and training sessions throughout his career. Dr. Sangilimuthu is also actively engaged in institutional quality-enhancement initiatives—including NAAC, IQAC, and research activities while offering visionary leadership in academic strategy, Research and institutional growth. His extensive expertise continues to drive high standards in teaching, research, and administration within the Life and Basic Sciences Streams.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/biotech-hod.png"
+              },
+              {
                 "title1": "Head of the Department (HOD)",
                 "title": "",
                 "caption": "Professor and Head",
                 "content": "Welcome to the Department of Mathematics. It gives me great pleasure to address students, parents and visitors to our department. Mathematics is the language of science, technology and innovation, and our department strives to nurture a deep appreciation for its beauty, logic and real-world applications. Our focus is not only on delivering strong theoretical foundations but also on developing critical thinking, analytical abilities and independent learning skills among our students. We encourage a culture of curiosity, creativity and ethical academic practice, enabling learners to grow into confident individuals who can contribute meaningfully to society. The Department provides a supportive academic environment where students are guided by committed faculty members who mentor them in both academics and research. Through seminars, workshops, guest lectures and research-oriented activities, we strive to expose our students to recent developments and practical applications in mathematical sciences. I warmly invite you to become a part of our academic journey and explore the opportunities that our department offers for personal growth, intellectual development and professional success.",
-                "src": "/images/Kahe/team-13.png"
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/HOD-math.png"
               }
             ]
           }
         }
       ]
     },
-
     {
       "tab": "Programme",
       "programmes": {
         "title": "Programmes",
         "content": [
           {
-            "key": "ug",
+            "key": "pg",
             "title": "Post Graduate Programme",
             "img": "/images/Kahe/academics/arts-and-science/mathematics/studentprogrammes.webp",
-            "items": ["M.Sc. Mathematics"],
+            "items": [
+              "M.Sc. Mathematics"
+            ],
             "type": "programme"
           },
           {
-            "key": "pg",
+            "key": "res",
             "title": "Research Programme",
             "img": "/images/Kahe/academics/arts-and-science/mathematics/studentprogrammes.webp",
-            "items": ["Ph.D. in Mathematics"],
+            "items": [
+              "Ph.D. in Mathematics"
+            ],
             "type": "programme"
           }
         ]
@@ -108,7 +114,7 @@
         "title": "Curriculum",
         "content": [
           {
-            "key": "bsc",
+            "key": "msc",
             "title": "M.Sc. Mathematics",
             "img": "/images/Kahe/academics/arts-and-science/mathematics/studentprogrammes.webp",
             "type": "curriculum",
@@ -136,7 +142,7 @@
             ]
           },
           {
-            "key": "msc",
+            "key": "phd",
             "title": "Ph.D. Mathematics",
             "img": "/images/Kahe/academics/arts-and-science/mathematics/studentprogrammes.webp",
             "type": "curriculum",
@@ -164,228 +170,747 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Ph.D-Mathematics-Syllabus.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/Ph.D-Mathematics-1.pdf"
               }
             ]
           }
         ]
       }
     },
-
     {
       "tab": "Faculty",
       "slug": "department-of-mathematics",
       "basic": {
         "title": "Faculty",
         "description": " The faculty of the Department of Mathematics comprises experienced academicians dedicated to excellence in teaching, research, and mentoring. They emphasize strong analytical foundations, logical reasoning, and applied mathematical skills, preparing students to succeed in academics, research, and interdisciplinary fields.",
-       "src": "/images/Kahe/academics/faculty.webp",
+        "src": "/images/Kahe/academics/faculty.webp",
         "buttonText": "View All Faculty"
       },
-
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Arts, Science, Commerce and Management",
           "href": "academics/arts-science-and-humanities/"
         },
-
         {
           "label": "Department of Mathematics",
           "href": "/academics/arts-science-and-humanities/department-of-mathematics"
         },
-        { "label": "Faculty" }
+        {
+          "label": "Faculty"
+        }
       ],
-
       "faculty": [
         {
-          "name": "Dr.M.M.Shanmugapriya",
-          "qualification": "M.Sc., M.Phil, PGDCA., Ph.D.",
+          "name": "Dr. M.M.SHANMUGAPRIYA",
           "designation": "Professor",
-          "email": "shanmugapriya.mm@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil, PGDCA., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "shanmugapriya.mm@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.M.M.Shanmugapriya-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Mr.U.R.Ramakrishnan",
-          "qualification": "M.Sc., M.Phil., (Ph.D.)",
+          "name": "Mr. U.R.RAMAKRISHNAN",
           "designation": "Assistant Professor",
-          "email": "ramakrishnan.ur@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., (Ph.D.)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "ramakrishnan.ur@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Mr.-U.-R.-Ramakrishnan-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr.J.Jansi",
-          "qualification": "M. Sc, M.Phil., Ph. D.",
+          "name": "Dr. J.JANSI",
           "designation": "Assistant Professor",
-          "email": "jansi.j@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M. Sc, M.Phil., Ph. D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "jansi.j@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-J.-Jansi.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr.R.Manjuram",
-          "qualification": "M.Sc., B.Ed., M.Phil., PhD.",
+          "name": "Dr. R.MANJURAM",
           "designation": "Assistant Professor",
-          "email": "manjuram.ramalingam@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., B.Ed., M.Phil., PhD."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "manjuram.ramalingam@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-R.-Manjuram.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Ms. A. Henna Shenofer",
-          "qualification": "M.Sc.,(Ph.D).,",
+          "name": "Ms. A. HENNA SHENOFER",
           "designation": "Assistant Professor",
-          "email": "hennashenofera.ahmedhussain@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,(Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "hennashenofera.ahmedhussain@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Mrs.A.Henna-Shenofer-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. M. Abinaya",
-          "qualification": "M.Sc. Ph.D.,",
+          "name": "Dr. M. ABINAYA",
           "designation": "Assistant Professor",
-          "email": "abinaya.mylsamy@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc. Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "abinaya.mylsamy@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-M.-Abinaya.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. S. Gowtham",
-          "qualification": "M.Sc., Ph.D",
+          "name": "Dr. S. GOWTHAM",
           "designation": "Assistant Professor",
-          "email": "gowtham.senthilkumar@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "gowtham.senthilkumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-S.-Gowtham-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Mrs. M. Malarvizhi",
-          "qualification": "M.Sc., M.Phil.,",
+          "name": "Mrs. M. MALARVIZHI",
           "designation": "Assistant Professor",
-          "email": "malarvizhi.manimaran@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "malarvizhi.manimaran@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Mrs.M.Malarvizhi-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Ms. S. Tamilselvi",
-          "qualification": "M.Sc. B.Ed., M. Phil",
+          "name": "Ms. S. TAMILSELVI",
           "designation": "Assistant Professor",
-          "email": "tamilselvi.subramani@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc. B.Ed., M. Phil"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "tamilselvi.subramani@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/S.Tamilselvi.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Ms. L. Lincy",
-          "qualification": "M.Sc.,M.Phil.,",
+          "name": "Dr. J. EBENESAR ANNA BAGYAM",
           "designation": "Assistant Professor",
-          "email": "lincy.lizoria@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "ebenesarannabagyam.jaysingh@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/Dr.J.-Ebenesar-Anna-Bagyam.pdf",
+          "profileText": "Click Here",
+          "target": "_blank"
+        },
+        {
+          "name": "Ms. L. LINCY",
+          "designation": "Assistant Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,M.Phil.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "lincy.lizoria@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Ms.-L.-Lincy-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. T. Satheesh",
-          "qualification": "M. Sc., Ph. D.",
+          "name": "Dr. T. SATHEESH",
           "designation": "Assistant Professor",
-          "email": "satheesh.thangavel@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M. Sc., Ph. D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "satheesh.thangavel@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.T.Satheesh.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. N. Aravinth",
-          "qualification": "M.Sc., M. Phil., Ph.D.",
+          "name": "Dr. N. ARAVINTH",
           "designation": "Assistant Professor",
-          "email": "aravinth.narayanan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M. Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "aravinth.narayanan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/Dr.N.-Aravinth.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Ms. M. Rahini",
-          "qualification": "M.Sc., PGDDA, (Ph.D)",
+          "name": "Ms. M. RAHINI",
           "designation": "Assistant Professor",
-          "email": "rahini.manivannan@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., PGDDA, (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "rahini.manivannan@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Ms.-M.-Rahini-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. S. Joyce Sharline",
-          "qualification": "M.Phil., Ph.D.,",
+          "name": "Dr. S. JOYCE SHARLINE",
           "designation": "Assistant Professor",
-          "email": "joycesharline.savarimuthu@kahedu.edu.in",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Phil., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "joycesharline.savarimuthu@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-S.-Joyce-Sharline-1.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
           "target": "_blank"
         },
         {
-          "name": "Dr. Nandhini V",
-          "qualification": "M.Sc, M.Phil, Ph.D,",
+          "name": "Dr. V.PANNEERSELVAM",
           "designation": "Assistant Professor",
-          "email": "nandhini.venkatachalam@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/06/Dr.-Nandhini.-V.pdf",
-          "profileText": "Click Here",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr.T.Mythili",
-          "qualification": "M.Sc., Ph.D.",
-          "designation": "Assistant Professor",
-          "email": "mythili.thirumurthy@kahedu.edu.in",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-T.-Mythili.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr.V.Panneerselvam",
-          "qualification": "M.Sc., Ph.D.,",
-          "designation": "Assistant Professor",
-          "email": "panneerselvam.vellingiri@kahedu.edu.in",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., Ph.D.,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "panneerselvam.vellingiri@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Dr.-V.-Panneerselvam.pdf",
           "profileText": "Click Here",
+          "target": "_blank"
+        },
+        {
+          "name": "Dr. P. SOZHAESWARI",
+          "designation": "Assistant Professor",
           "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "sozhaeswari.periyasamy@kahedu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/Dr.-P.-Sozhaeswari.pdf",
+          "profileText": "Click Here",
+          "target": "_blank"
+        },
+        {
+          "name": "Dr. V. T. ELAYABHARATH",
+          "designation": "Assistant Professor",
+          "src": "/images/team/team-11.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Not provided"
+            },
+            {
+              "label": "Specialization",
+              "value": "Not provided"
+            },
+            {
+              "label": "Publication",
+              "value": "Not provided"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Not provided"
+            },
+            {
+              "label": "Email",
+              "value": "elayabharath.vthangavelu@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/06/Dr.-V.-T.-Elayabharath.pdf",
+          "profileText": "Click Here",
           "target": "_blank"
         }
       ]
     },
-
     {
       "tab": "Infrastructure",
       "items": [
@@ -403,37 +928,41 @@
             }
           ]
         },
-
         {
           "type": "library",
           "title": "Department Library",
           "desc": "The library has around 200 books and also Journals of national and international level on different areas.",
-          "content": ["Department library - 191 Books"]
+          "content": [
+            "Department library - 191 Books"
+          ]
         }
       ]
     },
-
     {
       "tab": "Publications",
       "slug": "department-of-mathematics",
       "title": "Best Five Papers Faculty wise:",
       "subtitle": "Paper Publications by the Faculty Members",
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Arts, Science, Commerce and Management",
           "href": "academics/arts-science-and-humanities/"
         },
-
         {
           "label": "Department of Mathematics",
           "href": "/academics/arts-science-and-humanities/department-of-mathematics"
         },
-        { "label": "Gallery" }
+        {
+          "label": "Publications"
+        }
       ],
       "content": [
         {
-          "faculty_name": "Dr.M.M.Shanmugapriya",
+          "faculty_name": "Dr.M.M.SHANMUGAPRIYA",
           "content": [
             "Mohanapriya G., Aarthi D., Muthukumar S., Shanmugapriya M M., and Santhosh Kumar S., (2025). Neutrosophic Morphological Segmented Gaussian Regressive Deep Convolutional Network for MRI Images Brain Tumor Classification. Sensing and Imaging, 16 & 1-23.",
             "Jayalakshmi N., and Shanmugapriya M. M., (2024). Some New Types of Generalized Fuzzy Real Numbers. Journal of Intelligent & Fuzzy Systems, 46 & 2179-2192.",
@@ -571,23 +1100,26 @@
         }
       ]
     },
-
     {
       "tab": "gallery",
       "slug": "department-of-mathematics",
       "title": "Gallery",
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Arts, Science, Commerce and Management",
           "href": "academics/arts-science-and-humanities/"
         },
-
         {
           "label": "Department of Mathematics",
           "href": "/academics/arts-science-and-humanities/department-of-mathematics"
         },
-        { "label": "Gallery" }
+        {
+          "label": "Gallery"
+        }
       ],
       "multiImages": [
         {
@@ -620,7 +1152,7 @@
           ]
         },
         {
-          "title": "Alumni Meet 2022",
+          "title": "National Mathematics Day",
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/mathday-2-1024x769.jpg",
@@ -676,23 +1208,25 @@
       "tab": "Events",
       "slug": "department-of-mathematics",
       "breadcrumbItems": [
-        { "label": "Academics", "href": "academics" },
+        {
+          "label": "Academics",
+          "href": "academics"
+        },
         {
           "label": "Arts, Science, Commerce and Management",
           "href": "academics/arts-science-and-humanities/"
         },
-
         {
           "label": "Department of Mathematics",
           "href": "/academics/arts-science-and-humanities/department-of-mathematics"
         },
-        { "label": "Events" }
+        {
+          "label": "Events"
+        }
       ],
-
       "items": [
         {
           "title": "Events (2025-2026)",
-
           "multiContent": [
             {
               "title": "Workshop",
@@ -702,12 +1236,14 @@
                   {
                     "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-1-1.jpg",
-                    "alt": "Conference Image 1"
+                    "alt": "Conference Image 1",
+                    "desc": "Dean Dr. V. Ragavi felicitated the workshop. (11-07-2025)"
                   },
                   {
                     "id": 2,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/event-1a.jpg",
-                    "alt": "Conference Image 2"
+                    "alt": "Conference Image 2",
+                    "desc": "Session Handled by Dr. S. Joyce Sharline, Department of Mathematics, KAHE (11-07-2025)"
                   }
                 ]
               }
@@ -715,7 +1251,7 @@
             {
               "title": "Faculty Development Programme",
               "contentList": [
-                "Faculty Development Programme on “Mathematical Statistics, Probability and Simulation Techniques” was handled by Dr. G. Uma, Head & Associate Professor, Department of Statistics, PSG College of Arts & Science, Coimbatore on November 27, 2025, Dr.K.Ramakrishnan, Professor of Mathematics, Department of Science and Humanities, Karpagam College of Engineering, Coimbatore on November 28, 2025, Dr. M. Vijila, Assistant Professor, Department of Statistics, Loyola College, Chennai on November 29, 2025."
+                "Faculty Development Programme on “Mathematical Statistics, Probability and Simulation Techniques” was handled by Dr. G. Uma, Head & Associate Professor, Department of Statistics, PSG College of Arts & Science, Coimbatore on November 27, 2025, Dr.K.Ramakrishnan, Professor of Mathematics, Department of Science and Humanities, Karpagam College of Engineering, Coimbatore on November 28, 2025, Dr. M. Vijila, Assistant Professor,Department of Statistics, Loyola College, Chennai on November 29, 2025."
               ],
               "images": {
                 "images": [
@@ -745,54 +1281,47 @@
                   }
                 ]
               }
-              
             },
             {
-              
               "contentList": [
                 "Faculty Orientation Programme on “Building Your Research Identity: Creating and Managing Author Profiles in Scopus, Web of Science and Google Scholar” was handled by Dr. A. Thangamani, Associate Professor and Head, Department of Chemistry, FASCM at Karpagam Academy of Higher Education, Coimbatore on October 29, 2025."
               ],
               "images": {
                 "images": [
-                  
                   {
-                    "id": 5,
+                    "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-2.jpg",
                     "alt": "Conference Image 1",
                     "desc": "Interactive session with Dr. A. Thangamani during the Faculty Orientation Programme (29-10-2025)"
                   },
                   {
-                    "id": 6,
+                    "id": 2,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-2a.jpg",
                     "alt": "Conference Image 2",
                     "desc": "Presentation on Creating and Managing Author Profiles by Dr. A. Thangamani (29-10-2025)"
                   }
                 ]
               }
-              
             },
             {
-              
               "contentList": [
                 "Faculty Orientation Programme on “Transforming the Mathematics Classroom: Active Learning for All Levels of Learners” was handled by Dr. R. Thiyagarajan, Department of Management, Head and Programme Coordinator at Karpagam Academy of Higher Education, Coimbatore on September 9, 2025."
               ],
               "images": {
                 "images": [
                   {
-                    "id": 7,
+                    "id": 1,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-3.jpg",
                     "alt": "Conference Image 1",
                     "desc": "Interactive session with Dr. R. Thiyagarajan during the Faculty Orientation Programme (09-09-2025)"
                   },
                   {
-                    "id": 8,
+                    "id": 2,
                     "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/fdp-3b.jpg",
-                    "alt": "Conference Image 2",
-                    "desc": "Presentation on Active Learning strategies in Mathematics by Dr. R. Thiyagarajan (09-09-2025)"
+                    "alt": "Conference Image 2"
                   }
                 ]
               }
-              
             },
             {
               "title": "Seminar",
@@ -856,33 +1385,32 @@
                 "A Webinar on “Strategy to Succeed in CSIR-NET, SET and GATE Exam in Mathematics”, was delivered by the Resource Person Dr. P. Prabakaran, Assistant Professor, Department of Mathematics, Bannari Amman Institute of Technology, Sathyamangalam, Erode on January 09, 2021.",
                 "A Webinar on “Machine learning on Statistical tools”, was delivered by the Resource Person Dr M. Vijila, Assistant Professor, Department of Mathematics, Karunya Institute of Technology, Coimbatore on January 08, 2021.",
                 "A Webinar on “Mathematical Applications of Management Decisions”, was delivered by the Resource Person Dr. Varalakshmi Alapati, Associate Professor, Department of Commerce, Manipal Academy of Higher Education, Manipal on December 26, 2020.",
-                "Endowment Guest Lecture for National Mathematics Day 2020: “Robust Numerical Schemes for Differential Equations Exhibiting Boundary Layers” delivered by Dr. Natesan Srinivasan, Professor, IIT Guwahati on December 22, 2020.",
-                "A Webinar on “Distance Magic Graphs”, was delivered by the Resource Person Dr. N. Kamatchi, Associate Professor, Kamaraj College of Engineering & Technology, Virudhunagar on August 08, 2020.",
-                "A Webinar on “Career Advancement in Data Analytics” was delivered by Raguraman Srinivasan, Managing Director and Founder ,EDAIN FRONT Solutions ,Bangalore on June 29,2020.",
-                "Skill based special lecture on “Career Guidance and Soft Skills ” was delivered by Ms. J.Mehanaz Fathima, SRF (NRSE-ISRO), Outreach Facility, Hyderabad on February 08, 2020.",
-                "A Guest Lecture on “Time Delay Systems” was delivered by Dr. R.Rakkiyappan, Assistant Professor, Department of Mathematics, Bharathiar University, Coimbatore on January 07, 2020.",
-                "The Endowment Guest Lecture on “Genesis of Numerical Linear Algebra”, was delivered by Dr. E.Natarajan, Associate Professor , Department of Mathematics, Indian Institute of Space Science and Technology, Kerala on January 06, 2020.",
-                "A Guest Lecture on “Graphs Arising from Distance” was delivered by Dr. KM. Kathiresan, Associate Professor , Department of Mathematics, Ayya Nadar Janaki Ammal College,Sivakasi on September 13, 2019.",
-                "Inauguration of Mathematics Association Activities 2019-2020 with special lecture on “Mathematical application in Industries” by Dr.Guru Selvaraj, G M-HR & IR, Flow link Systems(P) Ltd, Coimbatore on August 22, 2019.",
-                "A Guest Lecture on “Topological Spaces” was delivered by Dr. K.Balachandaran, Professor (UGC- BSR), Department of Mathematics, Bharathiar University, on March 07, 2019.",
-                "A Guest Lecture on “Numerical Methods and its Applications” was delivered by Dr. V.Sundarapandian, Professor, R&D Center, Vel Tech University, Chennai on January 03, 2019.",
-                "A Guest Lecture on “Mathematical Modeling” was delivered by Dr. N.Anbazhagan, Professor and Head, Department of Mathematics, Alagappa University, Karaikudi on August 16, 2018.",
-                "A Guest Lecture on “Algebra and Analysis” was delivered by Dr. N.Kamatchi, Associate Professor, Kamaraj College of Engineering and Technology, Virudhunagar on August 06, 2018.",
-                "Skill based special lecture on “Soft Skills and Hard Skills opportunities in banking” was delivered by Mr. P.Arun Gopalan, Assistant Manager, South Indian Bank, Coimbatore on July 28, 2018.",
-                "A Guest Lecture on “Fuzzy Topology” was delivered by Dr. G.Thangaraj, Professor and Head, Department of Mathematics, Thiruvalluvar University, Vellore on January 29, 2018.",
-                "A Guest Lecture on “Applications of Mathematics in Industry” was delivered by S.Raguraman, Sr.Director , CTS, Bangalore on August 05, 2017.",
-                "A Guest Lecture on “Mathematical Modelling” was delivered by Dr. K.Bhuvaneswari, Associate Professor and Head, Department of Mathematics, Mother Teresa Women’s University, Kodaikkanal on February 20, 2017.",
-                "A Guest Lecture on “Algebra and its Applications in real life” was delivered by Dr. R.Uthayakumar, Professor, Department of Mathematics, The Gandhigram Rural Institute, Gandhigram on September 29, 2016.",
-                "A Guest Lecture on “Graph Theory and its Applications in Real Life” was delivered by Dr.N.Murugesan, Assistant Professor, Department of Mathematics, Govt. Arts College, Coimbatore on August 24, 2016.",
-                "A Guest Lecture on “Fundamentals of Fluid Dynamics” was delivered by Dr.P.T. Hemamalini, Professor and Head, Department of Science and Humanities, Karpagam Academy of Higher Education, Coimbatore on January 29, 2016.",
-                "Special lecture for Ramanujan Day-2015: “Contribution of Srinivasa Ramanujan to Infinite Series and Continued fraction in Mathematics” delivered by Dr.A.Angurag, Associate Professor, P.S.G. College of Arts and Science, Coimbatore on December 22, 2015.",
-                "A Guest Lecture on “Applications of Differential Equations” was delivered by Dr.S.Marshal Anthoni, Associate Professor, Department of Mathematics, Anna University Regional Center, Coimbatore on October 08, 2015.",
-                "A Guest Lecture on “Fractal Analysis” was delivered by Dr. R.Uthayakumar, Professor, Department of Mathematics, The Gandhigram Rural Institute, Gandhigram on August 12, 2015."
+                "The Department of Mathematics was organized the Endowment Guest Lecture for National Mathematics Day 2020 in the topic “Robust Numerical Schemes for Differential Equations Exhibiting Boundary Layers” was delivered by the Resource Person Dr. Natesan Srinivasan, Professor, Department of Mathematics, Indian Institute of Technology, Guwahati on December 22, 2020.",
+                "A Webinar on “Distance Magic Graphs”, was delivered by the Resource Person Dr. N. Kamatchi, Associate Professor, Department of Science and Humanities, Kamaraj College of Engineering & Technology, Virudhunagar on August 08, 2020.",
+                "A Webinar on “Career Advancement in Data Analytics” was delivered by the Resource Person Raguraman Srinivasan, Managing Director and Founder ,EDAIN FRONT Solutions ,Bangalore on June 29,2020.",
+                "Skill based special lecture on “Career Guidance and Soft Skills ” was delivered by the Resource Person Ms. J.Mehanaz Fathima, SRF (NRSE-ISRO), Outreach Facility, Hyderabad on February 08, 2020.",
+                "A Guest Lecture on “Time Delay Systems” was delivered by the Resource Person Dr. R.Rakkiyappan, Assistant Professor, Department of Mathematics, Bharathiar University, Coimbatore on January 07, 2020.",
+                "The Endowment Guest Lecture on “Genesis of Numerical Linear Algebra”, was delivered by the Resource Person Dr. E.Natarajan, Associate Professor , Department of Mathematics, Indian Institute of Space Science and Technology, Kerala on January 06, 2020.",
+                "A Guest Lecture on “Graphs Arising from Distance” was delivered by the Resource Person Dr. KM. Kathiresan, Associate Professor , Department of Mathematics, Ayya Nadar Janaki Ammal College,Sivakasi on September 13, 2019.",
+                "The Department of Mathematics has Inaugurated Mathematics Association Activities for the academic year 2019-2020 on August 22, 2019 and it has delivered a special lecture on “Mathematical application in Industries” by Dr.Guru Selvaraj, G M-HR & IR, Flow link Systems(P) Ltd, Coimbatore.",
+                "A Guest Lecture on “Topological Spaces” was delivered by the Resource Person Dr. K.Balachandaran, Professor (UGC- BSR), Department of Mathematics, Bharathiar University, on March 07, 2019.",
+                "A Guest Lecture on “Numerical Methods and its Applications” was delivered by the Resource Person Dr. V.Sundarapandian, Professor, R&D Center, Vel Tech University, Chennai on January 03, 2019.",
+                "A Guest Lecture on “Mathematical Modeling” was delivered by the Resource Person Dr. N.Anbazhagan, Professor and Head, Department of Mathematics, Alagappa University, Karaikudi on August 16, 2018.",
+                "A Guest Lecture on “Algebra and Analysis” was delivered by the Resource Person Dr. N.Kamatchi, Associate Professor, Department of Science and Humanities, Kamaraj College of Engineering and Technology, Virudhunagar on August 06, 2018.",
+                "Skill based special lecture on “Soft Skills and Hard Skills opportunities in banking” was delivered by the Resource Person Mr. P.Arun Gopalan, Assistant Manager, South Indian Bank, Coimbatore on July 28, 2018.",
+                "A Guest Lecture on “Fuzzy Topology” was delivered by the Resource Person Dr. G.Thangaraj, Professor and Head, Department of Mathematics, Thiruvalluvar University, Vellore on January 29, 2018.",
+                "A Guest Lecture on “Applications of Mathematics in Industry” was delivered by the Resource Person S.Raguraman, Sr.Director , CTS, Bangalore on August 05, 2017.",
+                "A Guest Lecture on “Mathematical Modelling” was delivered by the Resource Person Dr. K.Bhuvaneswari, Associate Professor and Head, Department of Mathematics, Mother Teresa Women’s University, Kodaikkanal on February 20, 2017.",
+                "A Guest Lecture on “Algebra and its Applications in real life” was delivered by the Resource Person Dr. R.Uthayakumar, Professor, Department of Mathematics, The Gandhigram Rural Institute, Gandhigram on September 29, 2016.",
+                "A Guest Lecture on “Graph Theory and its Applications in Real Life” was delivered by the Resource Person Dr.N.Murugesan, Assistant Professor, Department of Mathematics, Govt. Arts College, Coimbatore on August 24, 2016.",
+                "A Guest Lecture on “Fundamentals of Fluid Dynamics” was delivered by the Resource Person Dr.P.T. Hemamalini, Professor and Head, Department of Science and Humanities, Karpagam Academy of Higher Education, Coimbatore on January 29, 2016.",
+                "The Department of Mathematics was organized special lecture for Ramanujan Day-2015 in the topic “Contribution of Srinivasa Ramanujan to Infinite Series and Continued fraction in Mathematics” was delivered by the Resource Person Dr.A.Angurag, Associate Professor, Department of Mathematics, P.S.G. College of Arts and Science, Coimbatore on December 22, 2015.",
+                "A Guest Lecture on “Applications of Differential Equations” was delivered by the Resource Person Dr.S.Marshal Anthoni, Associate Professor, Department of Mathematics, Anna University Regional Center, Coimbatore on October 08, 2015.",
+                "A Guest Lecture on “Fractal Analysis” was delivered by the Resource Person Dr. R.Uthayakumar, Professor, Department of Mathematics, The Gandhigram Rural Institute, Gandhigram on August 12, 2015."
               ]
             }
           ]
         },
-
         {
           "title": "WORKSHOP",
           "multiContent": [
@@ -907,7 +1435,7 @@
             {
               "contentList": [
                 "Seminar on “Statistical Techniques for Data-Driven Decision Making” on 05.02.2026, exclusively for the BBA students.",
-                " Seminar on “Mathematics behind AI” on 17.09.2025, exclusively for the Postgraduate students of Computer Applications",
+                "Seminar on “Mathematics behind AI” on 17.09.2025, exclusively for the Postgraduate students of Computer Applications",
                 "One day Seminar on “Interdependence of Multidisciplinary Research for Innovative Solutions” was conducted by Dr. M. Sridhar Muthusami, Department of Biochemistry, Head, Centre for Cancer Research, FASCM, KAHE, Coimbatore on February 14, 2024.",
                 "A Seminar on “Innovative uses of Machine Learning” was conducted by Dr.S.Santhosh Kumar, our alumni (Batch 2011-2016), Assistant Professor, Department of Mathematics (Aided), Sri Ramakrishna Mission Vidyalaya College of Arts and Science, Coimbatore-641 020, on 27th July 2023.",
                 "A Seminar on “Career Opportunities in Indian Postal Service” was conducted by RUBITHA S, B.Sc., Gramin Dak Sevak, Negamam Sub Post Office, Negamam., on 20th July 2023.",
@@ -939,7 +1467,8 @@
           "multiContent": [
             {
               "contentList": [
-                "Faculty Orientation Programme on “Transforming the Mathematics Classroom:  Active Learning for All Levels of Learners” on 30.08.2025.",
+                "Faculty Development Programme (FDP) on “Bridging Math & Tech: Computational and Visualization Tools” on 29.04.2026,30.04.2026 and 04.05.2026.",
+                "Faculty Orientation Programme on “Transforming the Mathematics Classroom: Active Learning for All Levels of Learners” on 30.08.2025.",
                 "The Department of Mathematics (FASCM), conducted a Department Faculty Induction Programme, on 10th June 2023.",
                 "Department of Mathematics (FASCM), conducted a Department Faculty Development on “Enhanced and efficient teaching, learning and research methods for Mathematics Teachers” from 12.12.2022 to 20.12.2022."
               ]
@@ -951,6 +1480,12 @@
           "multiContent": [
             {
               "contentList": [
+                "“Math Rangoli & Art” for the first year UG students of FASCM, KAHE on 07.09.2026.",
+                "One Day Skill Training Program on “Hands-on Training Programme on Optimization Techniques Using Excel Solver” for II B.Sc., Computer Science stream students (5 students per class) of KAHE on 28.08.2026 at Thiruvalluvar Hall.",
+                "Two Days Skill Training Program on “Numerical Methods and Scientific Computing using Python” for I B.Sc. AI&ML & I B.Sc.,CS (Cognitive Systems) students of KAHE on August 20 & 21, 2026 at A-Block lab.",
+                "Alumni Interaction on “From Campus to Career: Preparing for the Modern IT Industry” on 01.07.2026 by our Alumni 2024 Passed-out batch, Mr.N.Surya, Analyst at Zifo Technologies Private Limited, Chennai.",
+                "Five-Day Short Term Training Program on “Group Theory and Real Analysis for CSIR NET & SLET Aspirants” from 25.05.2026 to 29.05.2026.",
+                "Slogan Writing Competition on “Rise for Equality” on 27.03.2026.",
                 "Skill Training Program on “Beyond Degrees: Building a Future-Ready Minds” for II B.Sc., Computer Science stream students on 07.01.2026 at Bharathi Hall.",
                 "Vedic Mathematics Through the Centre for Indian Knowledge Systems on 06.01.2026.",
                 "Celebrations of Srinivasa Ramanujan’s Birthday (National Mathematics Day) on “Exploring the Elegance and Significance of Mathematics” on 22.12.2025 and organize Mathematics Week from 15.12.2025 to 18.12.2025.",

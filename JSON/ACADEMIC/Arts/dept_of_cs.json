@@ -78,7 +78,7 @@
               },
               {
                 "icon": "rs-icon-lab",
-                "value": "20",
+                "value": "20+",
                 "text": "Patents"
               },
               {
@@ -106,7 +106,6 @@
                 "value": "1",
                 "text": "NET Qualified"
               },
-
               {
                 "icon": "rs-icon-ongoing",
                 "value": "32",
@@ -139,11 +138,18 @@
           "items": {
             "content": [
               {
+                "title1": "Programme Coordinator",
+                "title": "Dr. R. Gunasundari",
+                "caption": "Professor & Programme Coordinator – Computer Science Stream",
+                "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science.\n\nWith over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development.\n\nA distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars.\n\nHer research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development. Dr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg"
+              },
+              {
                 "title1": "Head of the Department (HOD)",
                 "title": "Dr.S.Mythili",
                 "caption": "Professor and Head",
-                "content": "Computer Science Department is supported by a dedicated team of expert faculty and equipped with state-of-the-art labs and Well-structured classrooms that create an engaging learning environment. We offer a well-structured curriculum that blends theory with practical skills, supported by real-time problem-solving, industry-based projects, and extensive internship opportunities.With strong placement training, international exposure, and start-up support through KIIC, we are committed to preparing our students to excel in leading industries and to innovate with confidence.We continuously adopt innovative ICT-enabled teaching methods to ensure that students stay updated with the latest technological developments. This approach not only enhances their academic understanding but also builds their ability to adapt to the fast-evolving digital world.Our department strongly believes in holistic development. Along with academic excellence, we encourage students to participate in technical events, research activities, and professional clubs that help them build leadership qualities, communication skills, and a spirit of teamwork. We aim to produce graduates who are not only skilled professionals but also responsible contributors to society.",
-                "src": "/images/Kahe/team-13.png"
+                "content": "Computer Science Department is supported by a dedicated team of expert faculty and equipped with state-of-the-art labs and Well-structured classrooms that create an engaging learning environment. We offer a well-structured curriculum that blends theory with practical skills, supported by real-time problem-solving, industry-based projects, and extensive internship opportunities.\n\nWith strong placement training, international exposure, and start-up support through KIIC, we are committed to preparing our students to excel in leading industries and to innovate with confidence.\n\nWe continuously adopt innovative ICT-enabled teaching methods to ensure that students stay updated with the latest technological developments. This approach not only enhances their academic understanding but also builds their ability to adapt to the fast-evolving digital world.\n\nOur department strongly believes in holistic development. Along with academic excellence, we encourage students to participate in technical events, research activities, and professional clubs that help them build leadership qualities, communication skills, and a spirit of teamwork. We aim to produce graduates who are not only skilled professionals but also responsible contributors to society.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/cs-hod.png"
               }
             ]
           }
@@ -226,6 +232,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/Final-B.Sc-CS-SYLLABUS-2025-2028.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/B.Sc_.-CS-Syllabus-1.pdf"
               }
             ]
           },
@@ -258,6 +268,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/FINAL-M.Sc-CS-2025-2027.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/M.Sc-CS-Syllabus-1.pdf"
               }
             ]
           },
@@ -290,6 +304,10 @@
               {
                 "year": "2025-2026",
                 "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/09/FINAL-Ph.D-CS-2025-2026.pdf"
+              },
+              {
+                "year": "2026-2027",
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Ph.D-CS-Syllabus-1.pdf"
               }
             ]
           }
@@ -304,212 +322,376 @@
           "title": "Department Infrastructure",
           "content": [
             {
-              "title": "Class room",
+              "title": "Total number of class rooms",
               "count": "20"
             }
           ]
         },
         {
           "type": "table",
-          "title": "Facilities / Infrastructure List",
-
+          "title": "COMPUTER SCIENCE- LAB DETAILS",
           "table": {
             "content": [
               {
                 "head": [
-                  { "id": "col1", "label": "S. No." },
-                  { "id": "col2", "label": "Block Name" },
-                  { "id": "col3", "label": "Lab Name" },
-                  { "id": "col4", "label": "Description" },
-                  { "id": "col5", "label": "Qty" }
+                  {
+                    "id": "col1",
+                    "label": "S. No."
+                  },
+                  {
+                    "id": "col2",
+                    "label": "Block Name"
+                  },
+                  {
+                    "id": "col3",
+                    "label": "Lab Name"
+                  },
+                  {
+                    "id": "col4",
+                    "label": "Description"
+                  },
+                  {
+                    "id": "col5",
+                    "label": "Qty"
+                  }
                 ],
                 "data": [
                   {
-                    "col1": { "text": "1" },
-                    "col2": { "text": "A" },
-                    "col3": { "text": "A Lab-I" },
-                    "col4": {
-                      "text": "Dell Optiplex 3000 Tower, 12th Gen Intel core I3-12100, 8 GB DDR4, 256 GB NVMe SSD HDD Dell 20” Monitor, Dell LBD & Mouse"
+                    "col1": {
+                      "text": "1"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "A"
+                    },
+                    "col3": {
+                      "text": "A Lab-I"
+                    },
+                    "col4": {
+                      "text": "Dell Optiplex 3000 Tower, 12th Gen Intel core I3-12100, 8 GB DDR4, 256 GB NVMe SSD HDD Dell 20″ Monitor, Dell LBD & Mouse"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "2" },
-                    "col2": { "text": "E" },
-                    "col3": { "text": "E Lab-I" },
-                    "col4": {
-                      "text": "DELL OPTIPLEX 3090, INTEL CORE I3 10105 @3.70GHZ, DDR4 8GB RAM, NVME SAMSUNG 256GB SSD HARDDISK"
+                    "col1": {
+                      "text": "2"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "E"
+                    },
+                    "col3": {
+                      "text": "E Lab-I"
+                    },
+                    "col4": {
+                      "text": "DELL OPTIPLEX 3090,INTEL CORE I3 10105 @3.70GHZ, DDR4 8GB RAM, NVME SAMSUNG 256GB SSD HARDDISK"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "3" },
-                    "col2": { "text": "E" },
-                    "col3": { "text": "E Lab-II" },
+                    "col1": {
+                      "text": "3"
+                    },
+                    "col2": {
+                      "text": "E"
+                    },
+                    "col3": {
+                      "text": "E Lab-II"
+                    },
                     "col4": {
                       "text": "Dell Optiplex 7050,Intel Core I7 @3.60Ghz 7th Gen,16GB RAM,250GB SSD HDD"
                     },
-                    "col5": { "text": "60" }
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "4" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-I" },
+                    "col1": {
+                      "text": "4"
+                    },
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-I"
+                    },
                     "col4": {
                       "text": "DELL OPTIPLEX 7020 Intel Core i7-12700 @ 2.10GHz DDR5 32 GB RAM,M.2 NVME 512 HDD"
                     },
-                    "col5": { "text": "60" }
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "5" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-II" },
+                    "col1": {
+                      "text": "5"
+                    },
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-II"
+                    },
                     "col4": {
                       "text": "HP PRO TOWER 400 G9 Intel Core i7-12700 @ 2.10GHz 32 GB RAM, M.2 NVME 512 HDD"
                     },
-                    "col5": { "text": "50" }
+                    "col5": {
+                      "text": "50"
+                    }
                   },
                   {
-                    "col1": { "text": "5" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-II" },
+                    "col1": {
+                      "text": "5"
+                    },
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-II"
+                    },
                     "col4": {
                       "text": "HP PRODESK 400 G7 Intel Core i7-10700 CPU @ 2.90GHz DDR4 16 GB RAM, M.2 NVME 512"
                     },
-                    "col5": { "text": "10" }
+                    "col5": {
+                      "text": "10"
+                    }
                   },
                   {
-                    "col1": { "text": "6" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-III" },
-                    "col4": {
-                      "text": "HP PRODESK 400 G7 Intel Core i7-10700 CPU @ 2.90GHz DDR4 16 GB RAM, M.2 NVME 512 HDD"
+                    "col1": {
+                      "text": "6"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-III"
+                    },
+                    "col4": {
+                      "text": "HP PRODESK 400 G7 Intel Core i7-10700 CPU @ 2.90GHz DDR4 16 GB RAM, M.2 NVME 512 HDD,"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "7" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-IV" },
-                    "col4": {
-                      "text": "HP PRODESK 400 G7 Intel Core i7-10700 CPU @ 2.90GHz DDR4 16 GB RAM, M.2 NVME 512 HDD"
+                    "col1": {
+                      "text": "7"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-IV"
+                    },
+                    "col4": {
+                      "text": "HP PRODESK 400 G7 Intel Core i7-10700 CPU @ 2.90GHz DDR4 16 GB RAM, M.2 NVME 512 HDD,"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "8" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-V" },
-                    "col4": {
-                      "text": "DELL OPTIPLEX 3000 Intel Core i3-12100 @ 3.30 GHz DDR4 8 GB RAM, M.2 NVME 256 HDD"
+                    "col1": {
+                      "text": "8"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-V"
+                    },
+                    "col4": {
+                      "text": "DELL OPTIPLEX 3000 Intel Core i3-12100 @ 3.30 GHz DDR4 8 GB RAM, M.2 NVME 256 HDD,"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "9" },
-                    "col2": { "text": "S" },
-                    "col3": { "text": "S Lab-VI" },
-                    "col4": {
-                      "text": "DELL OPTIPLEX 3080 Intel Core i3-10100 @ 3.60GHz DDR4 8 GB RAM, M.2 NVME 256 HDD"
+                    "col1": {
+                      "text": "9"
                     },
-                    "col5": { "text": "30" }
+                    "col2": {
+                      "text": "S"
+                    },
+                    "col3": {
+                      "text": "S Lab-VI"
+                    },
+                    "col4": {
+                      "text": "DELL OPTIPLEX 3080 Intel Core i3-10100 @ 3.60GHz DDR4 8 GB RAM, M.2 NVME 256 HDD,"
+                    },
+                    "col5": {
+                      "text": "30"
+                    }
                   },
                   {
-                    "col1": { "text": "10" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-I" },
-                    "col4": {
-                      "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (DELL OPTIPLEX 5000)"
+                    "col1": {
+                      "text": "10"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-I"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR 4 RAM, 500 GB SSD HDD, (DELL OPTIPLEX 5000)"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "11" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-II" },
-                    "col4": {
-                      "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (HP PRODESK G7 400)"
+                    "col1": {
+                      "text": "11"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-II"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR 4 RAM, 500 GB SSD HDD, (HP PRODESK G7 400)"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "12" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-III" },
-                    "col4": {
-                      "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (HP PRODESK G7 400)"
+                    "col1": {
+                      "text": "12"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-III"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.90 GHZ, 16 GB DDR 4 RAM, 500 GB SSD HDD, (HP PRODESK G7 400)"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "13" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-IV" },
-                    "col4": {
-                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR4 RAM, 256 GB SSD HDD, DELL 19” TFT (DELL 3080)"
+                    "col1": {
+                      "text": "13"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-IV"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR 4 RAM, 256 GB SSD HDD, DELL 19” TFT (DELL 3080)"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "14" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-V" },
-                    "col4": {
-                      "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR4 RAM, 500 GB SSD HDD (DELL OPTIPLEX 5000)"
+                    "col1": {
+                      "text": "14"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-V"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 7 2.10 GHZ, 16 GB DDR 4 RAM, 500 GB SSD HDD, (DELL OPTIPLEX 5000)"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "15" },
-                    "col2": { "text": "N" },
-                    "col3": { "text": "N Lab-VI" },
-                    "col4": {
-                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR4 RAM, 256 GB SSD HDD (DELL 3080)"
+                    "col1": {
+                      "text": "15"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "N"
+                    },
+                    "col3": {
+                      "text": "N Lab-VI"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 3 3.60 GHZ, 8 GB DDR 4 RAM, 256 GB SSD HDD, (DELL 3080)"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   },
                   {
-                    "col1": { "text": "16" },
-                    "col2": { "text": "V" },
-                    "col3": { "text": "V Lab-I" },
-                    "col4": {
-                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR4 RAM, 256 GB SSD HDD (DELL 3080)"
+                    "col1": {
+                      "text": "16"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "V"
+                    },
+                    "col3": {
+                      "text": "V Lab-I"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 3 3.60 GHZ, 8 GB DDR 4 RAM, 256 GB SSD HDD, (DELL 3080)"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "17" },
-                    "col2": { "text": "V" },
-                    "col3": { "text": "V Lab-II" },
-                    "col4": {
-                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR4 RAM, 256 GB SSD HDD (DELL 3080)"
+                    "col1": {
+                      "text": "17"
                     },
-                    "col5": { "text": "70" }
+                    "col2": {
+                      "text": "V"
+                    },
+                    "col3": {
+                      "text": "V Lab-II"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 3 3.60 GHZ, 8 GB DDR 4 RAM, 256 GB SSD HDD, (DELL 3080)"
+                    },
+                    "col5": {
+                      "text": "70"
+                    }
                   },
                   {
-                    "col1": { "text": "18" },
-                    "col2": { "text": "V" },
-                    "col3": { "text": "V Lab-III" },
-                    "col4": {
-                      "text": "INTEL CORE I3 3.60 GHZ, 8 GB DDR4 RAM, 256 GB SSD HDD (DELL 3080)"
+                    "col1": {
+                      "text": "18"
                     },
-                    "col5": { "text": "60" }
+                    "col2": {
+                      "text": "V"
+                    },
+                    "col3": {
+                      "text": "V Lab-III"
+                    },
+                    "col4": {
+                      "text": "INTEL CORE I 3 3.60 GHZ, 8 GB DDR 4 RAM, 256 GB SSD HDD, (DELL 3080)"
+                    },
+                    "col5": {
+                      "text": "60"
+                    }
                   }
                 ]
               }
             ]
           }
         },
-
         {
           "type": "laboratories",
-          "title": "Facilities laboratories List",
-
+          "title": "Students’ laboratories",
           "content": [
             "2003 Server: IBM X 3400 Server 7975i1S – 1",
-            "Computers: 376",
-            "Printers: 6",
-            "LCD Projectors: 6"
+            "Computer’s : 376",
+            "Printer: 6",
+            "LCD Projector : 6"
           ]
         },
         {
@@ -519,8 +701,7 @@
         },
         {
           "type": "library",
-          "title": "Department Library",
-
+          "title": "Library – Dept. Library and General library",
           "content": [
             "In Department Library 321 reference books are available for faculty and student reference."
           ]
@@ -539,13 +720,12 @@
             },
             {
               "label": "Department of Computer Science",
-              "href": "/academics/arts-science-and-humanities/department-of-microbiology"
+              "href": "/academics/arts-science-and-humanities/department-of-computer-science"
             },
             {
               "label": "Gallery"
             }
           ],
-
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/03/old-lab-faculty-civil-150x150.jpg",
@@ -576,7 +756,6 @@
         }
       ]
     },
-
     {
       "tab": "placements",
       "slug": "department-of-computer-science",
@@ -625,56 +804,108 @@
               ],
               "data": [
                 {
-                  "col1": { "text": "TCS" },
-                  "col2": { "text": "36" }
+                  "col1": {
+                    "text": "TCS"
+                  },
+                  "col2": {
+                    "text": "36"
+                  }
                 },
                 {
-                  "col1": { "text": "ACCENTURE" },
-                  "col2": { "text": "21" }
+                  "col1": {
+                    "text": "ACCENTURE"
+                  },
+                  "col2": {
+                    "text": "21"
+                  }
                 },
                 {
-                  "col1": { "text": "KGIS" },
-                  "col2": { "text": "18" }
+                  "col1": {
+                    "text": "KGIS"
+                  },
+                  "col2": {
+                    "text": "18"
+                  }
                 },
                 {
-                  "col1": { "text": "COGNIZENT" },
-                  "col2": { "text": "10" }
+                  "col1": {
+                    "text": "COGNIZENT"
+                  },
+                  "col2": {
+                    "text": "10"
+                  }
                 },
                 {
-                  "col1": { "text": "EY GLOBAL" },
-                  "col2": { "text": "9" }
+                  "col1": {
+                    "text": "EY GLOBAL"
+                  },
+                  "col2": {
+                    "text": "9"
+                  }
                 },
                 {
-                  "col1": { "text": "ENVISION S/W" },
-                  "col2": { "text": "6" }
+                  "col1": {
+                    "text": "ENVISION S/W"
+                  },
+                  "col2": {
+                    "text": "6"
+                  }
                 },
                 {
-                  "col1": { "text": "WIPRO" },
-                  "col2": { "text": "6" }
+                  "col1": {
+                    "text": "WIPRO"
+                  },
+                  "col2": {
+                    "text": "6"
+                  }
                 },
                 {
-                  "col1": { "text": "LTI MINDTREE" },
-                  "col2": { "text": "4" }
+                  "col1": {
+                    "text": "LTI MINDTREE"
+                  },
+                  "col2": {
+                    "text": "4"
+                  }
                 },
                 {
-                  "col1": { "text": "AR TECH" },
-                  "col2": { "text": "2" }
+                  "col1": {
+                    "text": "AR TECH"
+                  },
+                  "col2": {
+                    "text": "2"
+                  }
                 },
                 {
-                  "col1": { "text": "NEXT SYNC" },
-                  "col2": { "text": "2" }
+                  "col1": {
+                    "text": "NEXT SYNC"
+                  },
+                  "col2": {
+                    "text": "2"
+                  }
                 },
                 {
-                  "col1": { "text": "DELOITTE" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "DELOITTE"
+                  },
+                  "col2": {
+                    "text": "1"
+                  }
                 },
                 {
-                  "col1": { "text": "GEP" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "GEP"
+                  },
+                  "col2": {
+                    "text": "1"
+                  }
                 },
                 {
-                  "col1": { "text": "HEXAWARE" },
-                  "col2": { "text": "1" }
+                  "col1": {
+                    "text": "HEXAWARE"
+                  },
+                  "col2": {
+                    "text": "1"
+                  }
                 }
               ]
             }
@@ -692,13 +923,19 @@
               ],
               "data": [
                 {
-                  "col1": { "text": "UiTM Cawangan Terengganu, Malaysia" }
+                  "col1": {
+                    "text": "UiTM Cawangan Terengganu, Malaysia"
+                  }
                 },
                 {
-                  "col1": { "text": "National Chaung Cheng University, Taiwan" }
+                  "col1": {
+                    "text": "National Chaung Cheng University, Taiwan"
+                  }
                 },
                 {
-                  "col1": { "text": "Kriya & Reeths, Coimbatore" }
+                  "col1": {
+                    "text": "Kriya & Reeths, Coimbatore"
+                  }
                 },
                 {
                   "col1": {
@@ -706,13 +943,19 @@
                   }
                 },
                 {
-                  "col1": { "text": "GEP Solutions, Coimbatore" }
+                  "col1": {
+                    "text": "GEP Solutions, Coimbatore"
+                  }
                 },
                 {
-                  "col1": { "text": "BrandMock, Coimbatore" }
+                  "col1": {
+                    "text": "BrandMock, Coimbatore"
+                  }
                 },
                 {
-                  "col1": { "text": "EdVedha, Coimbatore" }
+                  "col1": {
+                    "text": "EdVedha, Coimbatore"
+                  }
                 }
               ]
             }
@@ -748,224 +991,664 @@
       ],
       "faculty": [
         {
-          "name": "Dr Mythili S",
-          "qualification": "MCA, M.Phil., Ph.D., SET, NET",
-          "designation": "Professor & Head",
-          "email": "",
+          "name": "Dr.S Mythili",
+          "designation": "Professor and Head",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs1_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA, M.Phil, Ph.D, SET, NET"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "25 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "11 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Software Engineering"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 39; Scopus: 24; Peer Reviewed: 15"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "2; Under Guidance: 7"
+            },
+            {
+              "label": "Email",
+              "value": "mythili.shanmughasundaram@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9791765133"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/01-Dr.S.Mythili.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr Veni S",
-          "qualification": "M.Sc., M.Phil., Ph.D., SET",
+          "name": "Dr S Veni",
           "designation": "Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs2_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc, M.Phil, Ph.D, SET"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "23 years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "21 years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Networking"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 106; Scopus: 67; Peer Reviewed: 39"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "23; Under Guidance: 8"
+            },
+            {
+              "label": "Email",
+              "value": "venics@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9790457788"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/02-Dr.-S.-Veni.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mr Yuvaraj K",
-          "qualification": "MCA, M.Phil., (Ph.D.)",
+          "name": "Dr.K.Yuvaraj",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs18_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA.,M.Phil.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "11Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "12Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining , Artificial Intelligence (AI) & Machine Learning (ML)"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 23; Scopus: 14; Peer Reviewed: 9"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "NIL; Under Guidance: 3"
+            },
+            {
+              "label": "Email",
+              "value": "yuvaraj.k@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9688659631"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/03-Mr.-K.-Yuvaraj.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr Kathirvel K",
-          "qualification": "M.Sc., M.Phil., Ph.D.",
+          "name": "Dr.K.Kathirvel",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/s4_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "16.5"
+            },
+            {
+              "label": "Research Experience",
+              "value": "15"
+            },
+            {
+              "label": "Specialization",
+              "value": "Networking"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 20; Scopus: 9; Peer Reviewed: 11"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "kathirvel.kandasamy@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8508005332"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/04-Dr.-K.-Kathrivel.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr Vasanthakumar S",
-          "qualification": "MCA, M.Phil., Ph.D.",
+          "name": "Dr.S.Vasanthakumar",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs5_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "13 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 15; Scopus: 07; Peer Reviewed: 08"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: Yes (4 Scholars)"
+            },
+            {
+              "label": "Email",
+              "value": "vasanthakumar.saminathan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8883310631"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/05-Dr.-S.-Vasanthakumar.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms Vinitha A",
-          "qualification": "MCA, MBA",
+          "name": "N.Arunkumar (U2392)",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/06-Ms.-A.-Vinitha.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Mr Arunkumar N",
-          "qualification": "M.Sc., M.Phil.",
-          "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs6_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., (PhD)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "12 Years 6 Month"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Natural Language Processing"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 5; Scopus: 2; Peer Reviewed: 1"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: Nil"
+            },
+            {
+              "label": "Email",
+              "value": "arunkumar.nagarajan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9940902623"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/07-Mr.-N.-Arunkumar.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms R Nandhini",
-          "qualification": "MCA",
+          "name": "Ms. R. Nandhini",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Nandhini_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA, (PhD)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "3 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "1 Year"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 3; Scopus: 3; Peer Reviewed: –"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "Nandhini.raghumurugan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "6385598013"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/08-Ms.-R.-Nandhini.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs T Prabhavathi",
-          "qualification": "M.Sc., M.Phil.",
+          "name": "PRABAVATHI T",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs8_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc ., Mphil"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "08 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "01 year"
+            },
+            {
+              "label": "Specialization",
+              "value": "Computer Science"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: Nil; Scopus: Nil; Peer Reviewed: Nil"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: Nil"
+            },
+            {
+              "label": "Email",
+              "value": "Prabavathit.thangaraj@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9952118341"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/09-Mrs.-T.-Prabhavathi.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs P Ranjani",
-          "qualification": "MCA",
+          "name": "Dr.A.Krishnaveni",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/10-Mrs.-P.-Ranjani.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr A Krishnaveni",
-          "qualification": "M.Sc., M.Phil., Ph.D",
-          "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs9_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc.,M.Sc(Psy).,M.Phil.,PGDBI.,BLISc.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "8 Years 3 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "8 Years 3 Months"
+            },
+            {
+              "label": "Specialization",
+              "value": "Bio Inspired Computing"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 40; Scopus: 26; Peer Reviewed: 14"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "krishnaveni.arumugam@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8220984330"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/11-Dr.-A.-Krishnaveni.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs K Renuga",
-          "qualification": "MCA, M.Phil.",
+          "name": "Mrs. K. RENUGA",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs10_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil.,(Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "13Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "Nil"
+            },
+            {
+              "label": "Specialization",
+              "value": "Cyber Security"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 06; Scopus: Nil; Peer Reviewed: 04"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: Nil"
+            },
+            {
+              "label": "Email",
+              "value": "Renuga.kalimuthu@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9095895223"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/12-Mrs.-K.-Renuga.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr M M Karthikeyan",
-          "qualification": "Ph.D",
+          "name": "Dr.M.M.Karthikeyan",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs11_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc., M.Phil., Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "5 Years 8 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "11 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Advanced Networking, Cloud Computing"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 21; Scopus: 5; Peer Reviewed: 16"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: 4"
+            },
+            {
+              "label": "Email",
+              "value": "karthikeyan.manoharan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9042773432"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/13-Dr.-M.M.-karthikeyan.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs S Julie Violet Joyslin",
-          "qualification": "M.Sc., M.Phil",
+          "name": "Divyabharathi S",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/14-Mrs.-S.-Julie-Violet-Joyslin.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Mrs S Divyabharathi",
-          "qualification": "M.Sc., M.Phil, (Ph.D)",
-          "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/divyabharathi_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.Sc (CS),M.Phil.,Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "6 years 8 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "4 years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Networking"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 10; Scopus: 8; Peer Reviewed: –"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "divyabharathi.selvaraj@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "8807836764"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/15-Mrs.-S.-Divyabharathi.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr M Sivaraman",
-          "qualification": "MCA, Ph.D",
+          "name": "Dr.M.Sivaraman",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs17_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., Ph.D."
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "1 Year 3 Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "4 Years 3 Months"
+            },
+            {
+              "label": "Specialization",
+              "value": "Artificial Intelligence, Internet of Things"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 23; Scopus: 22; Peer Reviewed: 01"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: 04"
+            },
+            {
+              "label": "Email",
+              "value": "sivaraman.muthukoodalingam@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9025772423"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/16-Dr.-M.-Sivaraman.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr Banumathi A C",
-          "qualification": "MCA, M.Phil, Ph.D",
+          "name": "Mr. N. KARTHICK",
           "designation": "Assistant Professor",
-          "email": "",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/17-Dr.-A.C.-Banumathi.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Dr J Kanimozhi",
-          "qualification": "MCA, M.Phil, Ph.D",
-          "designation": "Assistant Professor",
-          "email": "",
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/18-Dr.-J.-Kanimozhi.pdf",
-          "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
-        },
-        {
-          "name": "Mr N Karthick",
-          "qualification": "MCA, M.Phil, (Ph.D)",
-          "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs16_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil., M.Sc (Maths), M.Sc (Yoga), (Ph.D).,"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "13 Years 5 Months 21 Days"
+            },
+            {
+              "label": "Research Experience",
+              "value": "03 Years"
+            },
+            {
+              "label": "Specialization",
+              "value": "Network Security and Cryptography"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 05; Scopus: 02; Peer Reviewed: 03"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "Karthick.nagarajan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "9659974063"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/19-Mr.-N.-Karthick.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr M Devaki",
-          "qualification": "MCA, M.Phil, Ph.D",
+          "name": "Dr.M.Devaki",
           "designation": "Assistant Professor",
-          "email": "",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/cs15_200x250.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "M.C.A., M.Phil.,Ph.D"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "10Years 8Months"
+            },
+            {
+              "label": "Research Experience",
+              "value": "5Years 3 Months"
+            },
+            {
+              "label": "Specialization",
+              "value": "Networking"
+            },
+            {
+              "label": "Publication",
+              "value": "Total: 32; Scopus: 8; Peer Reviewed: 14"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "Nil; Under Guidance: Nil"
+            },
+            {
+              "label": "Email",
+              "value": "devaki.murugesan@kahedu.edu.in",
+              "type": "email"
+            },
+            {
+              "label": "Mobile Number",
+              "value": "98436 65345"
+            }
+          ],
           "profile": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/20-Dr.M.Devaki.pdf",
           "profileText": "Click Here",
-          "src": "/images/team/team-11.png",
-          "iconSrc": "/images/Kahe/Innerpages/education.png",
-          "target": "_blank"
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
         }
       ]
     },
@@ -974,7 +1657,6 @@
       "title": "Department Highlight",
       "items": {
         "qualityPolicyTitle": "Department Highlight",
-
         "list": [
           "A team of accomplished and dedicated faculty with extensive expertise in computer science.",
           "State-of-the-art computer labs featuring the latest technologies, licensed software, and high-speed internet to support an engaging learning environment.",
@@ -1016,7 +1698,6 @@
             "type": "vision",
             "subTitle": "MOU’S SIGNED",
             "src": "/images/Kahe/icons/academics/computer-science/student-achievement/1.svg",
-
             "content": [
               "Institutional Member in National Cyber Safety and Security Standards and National Cyber Security Research and Development Centre.",
               "MoU with BCBUZZ Technologies Private Limited to provide training on blockchain and cyber security.",
@@ -1029,7 +1710,6 @@
             "type": "vision",
             "subTitle": "VAC Courses Conducted",
             "src": "/images/Kahe/icons/academics/computer-science/student-achievement/2.svg",
-
             "content": [
               "Conducted Business Data Analytics with 55 beneficiaries",
               "Conducted Generative Artificial Intelligence and Prompt Engineering with 57 beneficiaries.",
@@ -1043,7 +1723,9 @@
             "type": "vision",
             "subTitle": "CENTER OF EXCELLENCE",
             "src": "/images/Kahe/icons/academics/computer-science/student-achievement/3.svg",
-            "content": ["Cyber Defence Resource Centre (CDRC) KAHE"]
+            "content": [
+              "Cyber Defence Resource Centre (CDRC) KAHE"
+            ]
           }
         }
       ]
@@ -1070,7 +1752,6 @@
       ],
       "title": "Paper Publications by the Faculty Members",
       "subtitle": "",
-
       "content": [
         {
           "faculty_name": "JOURNAL & CONFERENCE PUBLICATIONS",
@@ -1089,38 +1770,38 @@
                 "Dr.S.Veni, “Improving Deep Learning for Seizure Detection Using GAN With Cramer Distance and a Temporal Spatial-Frequency Loss Function”, International Journal on Recent and Innovation Trends in Computing and Communication, ISSN: 2361-8169, July 2023.",
                 "Mr.K.Yuvaraj “Optimized Horizontal and Vertical Dimension Selection using Hybrid Sampling and Quadratic Discriminant Analysis for Predicting Software Faults” International Journal of Engineering Trends and Technology (IJETT), Volume 73 Issue 6, P.No: 318-335, June 2025, ISSN: 2231–5381.",
                 "Mr.K.Yuvaraj “Feature Weight Based Fuzzy C-Means Clustering with Optimal Initialization for Software Fault Prediction” International Journal of Engineering Trends and Technology (IJETT), Volume 73 Issue 7, P.No: 280-292, July 2025, ISSN: 2231–5381.",
-                "Mr.K.Yuvaraj “Enhancing Student Credential Security: Integrating Hierarchical Merkle Trees with Multi-Factor Authentication in Blockchain” 2025 11th International Conference on Communication and Signal Processing (ICCSP), P.No.7-12, 29 July 2025, ISSN: 2836-1873.",
-                "Mr.K.Yuvaraj “Yolo Based Real-Time Object Detection for Vehicles” 2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA), 11 August 2025, ISBN: 979-8-3315-1486-0.",
-                "Mr.K.Yuvaraj “AI-Driven XSS Vulnerability Scanner with Context-Aware Remediation for Web Application Security” 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA-2025), P.No.1839-1845, 4 December 2025, ISBN: 979-8-3315-5386-9.",
-                "K. Kathirvel and Dr. S. Hemalatha “A Multi-Metric Trust Based Approach for Detecting Black Hole Attacks in Wireless Sensor Network using K-Means Clustering” Issue Vol.49 No.2 (2025).",
-                "K. Kathirvel and Archana K.S “Automated Skin Cancer Diagnosis: A Multi-Stage Deep Learning Approach for Malignancy Detection and Classification Using Dermoscopic Images” IEEE Xplore, 11 August 2025, DOI: 10.1109/ICETEA64585.2025.11100109.",
-                "K. Kathirvel and Dr. S. Hemalatha “Shielding Wireless Sensor Networks: Unveiling Denial-of-Service Attacks Through Trust and Isolation Forest” Journal of Computational Analysis and Applications, Vol.33 No.06 (2024), DOI: 10.48047/JoCAAA.33.6.680-695.",
-                "K.kathirvel and Dr.S. Hemalatha “An Efficient Cluster Head Selection Method For Enhanced Security and Energy Optimization in Wireless Sensor Networks” IEEE Xplore, DOI: 10.1109/ICSSAS64001.2024.10760570.",
-                "M. Anand Kumar, G. Manivasagam and K. Kathirvel “Enhancing the Prediction using Bagging Ensambler Classifier” IEEE Xplore, 10 April 2023, DOI: 10.1109/IITCEE57236.2023.10090921.",
-                "Vasanthakumar S, “Ensemble Machine Learning Algorithms for Fake News Detection”, ICSCDS-2025, IEEE Xplore, August 2025, DOI: 10.1109/ICSCDS65426.2025.11167668.",
-                "Vasanthakumar S, “Detecting Attacks in Shortest Path and Network Topology using Machine Learning Algorithms”, IJPREMS, Vol.05, Issue 07, pp: 1447-1452, July 2025.",
-                "Vasanthakumar S, “Hybrid Approach of Image Processing and Deep Learning Techniques for Coconut Tree Disease Prediction and Detection”, NCRRAC’24, pp: 372-379, December 2024.",
-                "Vasanthakumar S, “Dual Model Phishing Detector using Decision Tree and Random Forest”, NCRRAC’24, pp: 392-398, December 2024.",
+                "Mr.K.Yuvaraj “Enhancing Student Credential Security: Integrating Hierarchical Merkle Trees with Multi-Factor Authentication in Blockchain” 2025 11th International Conference on Communication and Signal Processing (ICCSP) , P.No.7-12, 29 July 2025 ,“ISSN: 2836-1873",
+                "Mr.K.Yuvaraj “Yolo Based Real-Time Object Detection for Vehicles” 2025 International Conference on Emerging Technologies in Engineering Applications (ICETEA), P.No. 11 August 2025, ISBN:979-8-3315-1486-0",
+                "Mr.K.Yuvaraj “AI-Driven XSS Vulnerability Scanner with Context-Aware Remediation for Web Application Security” 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA-2025), P.No.1839-1845, 4 December 2025, ISBN: 979-8-3315-5386-9",
+                "K. Kathirvel and Dr. S. Hemalatha “A Multi- Metric Trust Based Approach for Detecting Black Hole Attacks in Wireless Sensor Network using K- Means Clustering” Issue Vol.49 No.2 (2025),",
+                "K. Kathirvel and Archana K.S “Automated Skin Cancer Diagnosis: A Multi- Stage Deep Learning Approach for Malignancy Detection and Classification Using Dermoscopic Images” Publicized in IEEE Xplore Issue 11 August 2025, DOI No: 10.1109/ICETEA64585.2025.11100109.",
+                "K. Kathirvel and Dr. S. Hemalatha “Shielding Wireless Sensor Networks: Unveiling Denial-of-Service Attacks Through Trust and Isolation Forest” Publication Journal of Computational Analysis and Applications issue Vol.33 No.06 (2024): JoCAAA Published 27-05-2024, DOI No: 10.48047/JoCAAA.33.6.680-695, Page No 618-695.",
+                "K.kathirvel and Dr.S. Hemalatha “An Efficient Cluster Head Selection Method For Enhanced Security and Energy Optimization in Wireless Sensor Networks” Publication IEEE Xplore , DOI: 10.1109/ICSSAS64001.2024.10760570, ISBN : 976-8-3503-6841-3, Page no: 1652-1657,1238-1243.",
+                "M. Anand Kumar, G. Manivasagam and K. Kathirvel “Enhancing the Prediction using Bagging Ensambler Classifier” Publicized in IEEE Xplore issue 10 April 2023 DOI: 10.1109/IITCEE57236.2023.10090921, Page No 486-495",
+                "Vasanthakumar S, “Ensemble Machine Learning Algorithms for Fake News Detection”, Proceedings of the 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025), IEEE Xplore, August 2025, DOI: 10.1109/ICSCDS65426.2025.11167668",
+                "Vasanthakumar S, “Detecting Attacks in Shortest Path and Network Topology using Machine Learning Algorithms”, International Journal of Progressive Research in Engineering Management and Science (IJPREMS), Vol. 05, Issue 07, pp: 1447-1452, July 2025, e-ISSN: 2583-106₂",
+                "Vasanthakumar S, “Hybrid Approach of Image Processing and Deep Learning Techniques for Coconut Tree Disease Prediction and Detection”, National Conference on Recent Research in Advanced Computing (NCRRAC’24), pp: 372-379, December 2024, ISBN: 978-93-341-5873-1",
+                "Vasanthakumar S, “Dual Model Phishing Detector using Decision Tree and Random Forest”, National Conference on Recent Research in Advanced Computing (NCRRAC’24), pp: 392-398, December 2024, ISBN: 978-93-341-5873-1",
                 "A.Vinitha, “IoT for Smart City Planning and Development”, IEEE Xplore, February 2025.",
                 "A.Vinitha, “A Paradigm Shift in Real-Time Detection: The YOLOv7 Approach to Trainable Freebie Optimization”, IEEE Xplore, April 2025.",
                 "A.Vinitha, “Paddy Leaf Disease Prediction using Artificial Intelligence and Machine Learning”, IEEE Xplore, December 2025.",
-                "Arunkumar N, Fingerprint Image Segmentation Using Machine Learning Techniques, ICETEA, 2025.",
-                "Ms.R.Nandhini, “Smart Farming using IoT and Machine Learning for Crop Monitoring and Disease Prediction”, IEEE Xplore, ICSCDS, August 2025.",
-                "Ms.R.Nandhini, “An Attention-Driven CNN Framework for Noise-Robust Image Denoising in Low-Light Environments”, ICESC-2025, September 2025.",
-                "Dr.A.Krishnaveni, “Phishing Attack Prediction using Several Machine Learning Techniques”, ICSES 2024, IEEE.",
-                "Dr.A.Krishnaveni, “Optimizing Glaucoma Detection using Graph Neural Networks and DBSCAN Clustering Techniques”, ICETCSMA’25, January 2025.",
-                "Dr.A.Krishnaveni, “Smart Animal Monitoring System for Farms using YOLO and OPENCV”, ICEARS 2025, IEEE.",
-                "Dr.A.Krishnaveni, “Analysis Study of Two Factor Authentication for Data Communication in Cloud”, IJIRE, March–April 2025.",
-                "Dr.A.Krishnaveni, “Factorizing Analysis of Two Factor Authentication Techniques for Rapid and Secure Communication”, Nanotechnology Perception, May–June 2024.",
-                "Mrs.K.Renuga, “Deep Learning Method for Parkinson Disease Prediction”, IEEE Xplore, September 2025.",
-                "Dr.M.M.Karthikeyan, “A SHAP-Enhanced Hybrid Stacked Ensemble Model Using XGBoost for Early Detection and Staging of Liver Cirrhosis”, IEEE Xplore, September 2025.",
-                "Dr.M.M.Karthikeyan, “A Comparative Study of Image Enhancement Methods: A Literature Review”, PUIRJ, July–September 2025.",
-                "Dr.M.M.Karthikeyan, “Review on Image Processing Techniques of Early Detection of Neurodegenerative Disorders”, PUIRP, July–August 2025.",
-                "Dr.M.M.Karthikeyan, “Building Resilient API Security Through a Five-Dimensional Framework for Data Breach Prevention in Modern Digital Ecosystems”, PUMRJ, June–July 2025.",
-                "Dr.M.M.Karthikeyan, “Optimizing Deep Image Super-Resolution Techniques for Low-Power Devices”, PUIIJ, May–June 2025.",
-                "K. Kavitha et al., “Cognitive AI for Precision Medicine: Integrative Drug Recommendation Through Intelligent Architectures”, ICCMC 2025, IEEE.",
-                "R. Sivakumar et al., “Building Smarter Systems with Advanced Computational Techniques”, ICICT 2025, IEEE.",
-                "N. Karthick, “Enhancing WSN Reliability: A Survey of Security, Privacy, And Routing Strategies”, PUIIJ, June 2025."
+                "Arunkumar N, Fingerprint Image Segmentation Using Machine Learning Techniques, International Conference on Emerging Technologies in Engineering Application (ICETEA),2025.",
+                "Ms.R.Nandhini, “Smart Farming using IoT and Machine Learning for Crop Monitoring and Disease Prediction”, IEEE Xplore, ICSCDS Conference 06-08, August 2025.",
+                "Ms.R.Nandhini, “An Attention-Driven CNN Framework for Noise-Robust Image Denoising in Low- Light Environments”, IEEE Xplore, 6th International Conference on Electronics and Sustainable Communication System (ICESC-2025) , 10-12 September 2025.",
+                "Dr.A.Krishnaveni, “Phishing Attack Prediction using Several Machine Learning Techniques”, 4th International Conference on Sustainable Expert Systems (ICSES) 15-17 October, 2024, Pokhara University, Nepal, IEEE ISBN: 979-8-3315-4035-7",
+                "Dr.A.Krishnaveni, “Optimizing Glaucoma Detection using Graph Neural Networks and DBSCAN Clustering Techniques”, Two Day International Conference on Evolving Technologies in Computing Science for Multidisciplinary Applications ICETCSMA’25 In collaboration with ICT ACADEMY January 7th & January 8th, 2025, NPR ARTS AND SCIENCE COLLEGE NPR Nagar, Natham, Dindigul-624401. ISBN: 978-93-6126-958-5",
+                "Dr.A.Krishnaveni, “Smart Animal Monitoring System for Farms using YOLO and OPENCV”, 3rd International Conference on Electronics and Renewable Systems (ICEARS) 2025, 11-13 February 2025 IEEE, St.Mother Theresa Engineering College, Tuticorin, Tamil Nadu, India. ISSN: 979-8-3315-0967-5",
+                "Dr.A.Krishnaveni, “Analysis Study of Two Factor Authentication for Data Communication in Cloud”, International Journal of Innovative Research in Engineering, Volume:6, Issue:2, March – April 2025, ISSN:2582-8746.",
+                "Dr.A.Krishnaveni, “Factorizing Analysis of Two Factor Authentication Techniques for Rapid and Secure Communication”, Nanotechnology Perception, Volume:20, Issue:07, May-June 2024, ISSN: 1660-6795.",
+                "Mrs.K.Renuga, “Deep Learning Method for Parkinson Disease Prediction”, IEEE Xplore, September – 2025.",
+                "Dr.M.M.Karthikeyan, “A SHAP-Enhanced Hybrid Stacked Ensemble Model Using XGBoost for Early Detection and Staging of Liver Cirrhosis”, IEEE Xplore, September-2025.",
+                "Dr.M.M.Karthikeyan, “A Comparative Study of Image Enhancement Methods: A Literature Review”, Partners Universal International Research Journal (PUIRJ), Volume: 04 Issue: 03 | July – September 2025 | ISSN: 2583-5602 .",
+                "Dr.M.M.Karthikeyan, “Review on Image Processing Techniques of Early Detection of Neurodegenerative Disorders”, Partners Universal Innovative Research Publication (PUIRP), Volume: 03 Issue: 04 | July-Aug 2025, ISSN: 3048-586X.",
+                "Dr.M.M.Karthikeyan, “Building Resilient API Security Through a Five-Dimensional Framework for Data Breach Prevention in Modern Digital Ecosystems”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume:02, Issue: 04, June-July 2025.",
+                "Dr.M.M.Karthikeyan, “Optimizing Deep Image Super-Resolution Techniques for Low-Power Devices”, Partners Universal International Innovation Journal (PUIIJ), Volume: 03, Issue: 03, May-June 2025, ISSN: 2583-9675.",
+                "K. Kavitha, M. Sivaraman, Y. S. Reddy, N. Amsaveni, M. Umamaheswari, R. Ganga Devi, “Cognitive AI for Precision Medicine: Integrative Drug Recommendation Through Intelligent Architectures”, 2025 8th International Conference on Computing Methodologies and Communication (ICCMC), Year: 2025, IEEE.",
+                "R. Sivakumar, V. B. Kirubanand, V. Ganesan, M. Sivaraman, A. Kumarachelvan, G. Ulaganathan, “Building Smarter Systems with Advanced Computational Techniques”, 2025 International Conference on Inventive Computation Technologies (ICICT), Year: 2025, IEEE.",
+                "N. Karthick, “Enhancing WSN Reliability: A Survey of Security, Privacy, And Routing Strategies”, Partners Universal International Innovation Journal (PUIIJ), Volume: 03, Issue: 03, pp: 96 – 114, June 2025, ISSN: 2583-9675"
               ]
             }
           ]
@@ -1130,7 +1811,6 @@
           "multiContent": [
             {
               "content": "",
-
               "contentList": [
                 "P.S. Soumya, S Mythili, Multi-Modality physiological signal analysis for driver cognitive distraction detection using Spectral Domain Reconstruction Graph Neural Network, Biomedical Signal Processing and Control, Volume 112, Part D, 2026, 108679, ISSN 1746-8094.",
                 "Mythili, S., and G. Karunakaran. “A Hybrid Approach for Content Filtering and Blacklisting in OSN.” 2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS). IEEE, 2024.",
@@ -1150,28 +1830,24 @@
           "multiContent": [
             {
               "content": "Dr.K.Kathirvel is working as an assistant professor in the department of computer science at Karpagam Academy of Higher Education,Coimbatore,Tamilnadu.He completed a M.Phil. degree in computer science from Karpagam University in 2009. He has 15 years and 7 month of teaching experience, and he has presented 15 papers at international conferences. His research area is networking (wireless sensor networking). He completed the Ph.D. at Karpagam Academy of Higher Education,Coimbatore",
-
               "contentList": [
-                "K.kathirvel and Dr.S. Hemalatha “An Efficient Cluster Head Selection Method For Enhanced Security and Energy Optimization in Wireless Sensor Networks” Publication IEEE Xplore, DOI: 10.1109/ICSSAS64001.2024.10760570, ISBN: 976-8-3503-6841-3, Page no: 1652-1657, 1238-1243.",
-                "K. Kathirvel and Dr. S. Hemalatha “Shielding Wireless Sensor Networks: Unveiling Denial-of-Service Attacks Through Trust and Isolation Forest” Journal of Computational Analysis and Applications, Vol.33 No.06 (2024), DOI: 10.48047/JoCAAA.33.6.680-695, Page No 618-695.",
-                "K. Kathirvel and Dr. S. Hemalatha “A Multi-Metric Trust Based Approach for Detecting Black Hole Attacks in Wireless Sensor Network using K-Means Clustering” Issue Vol.49 No.2 (2025).",
-                "K. Kathirvel and Ragunandhan.S “Graphical Password Authentication” International Journal of Advanced Research in Computer and Communication Engineering, Vol.11, Issue 5, May 2022, DOI: 10.17148/JARCCE.2022.11582, Page No 440-446.",
-                "K. Kathirvel and Dr. S. Hemalatha “Analysis of Various Wireless Sensor Network (WSN) Methods Based on Cluster Head Selection and Routing” Karpagam JCS, Vol.17, Issue 3, May–June 2022, Page No 125-129.",
-                "K. Kathirvel and Archana K.S “Automated Skin Cancer Diagnosis: A Multi-Stage Deep Learning Approach for Malignancy Detection and Classification Using Dermoscopic Images” IEEE Xplore, 11 August 2025, DOI: 10.1109/ICETEA64585.2025.11100109.",
-                "M. Anand Kumar, G. Manivasagam and K. Kathirvel “Enhancing the Prediction using Bagging Ensambler Classifier” IEEE Xplore, 10 April 2023, DOI: 10.1109/IITCEE57236.2023.10090921, Page No 486-495."
+                "K.kathirvel and Dr.S. Hemalatha “An Efficient Cluster Head Selection Method For Enhanced Security and Energy Optimization in Wireless Sensor Networks” Publication IEEE Xplore , DOI: 10.1109/ICSSAS64001.2024.10760570, ISBN : 976-8-3503-6841-3, Page no: 1652-1657,1238-1243.",
+                "K. Kathirvel and Dr. S. Hemalatha “Shielding Wireless Sensor Networks: Unveiling Denial-of-Service Attacks Through Trust and Isolation Forest” Publication Journal of Computational Analysis and Applications issue Vol.33 No.06 (2024): JoCAAA Published 27-05-2024, DOI No: 10.48047/JoCAAA.33.6.680-695, Page No 618-695.",
+                "K. Kathirvel and Dr. S. Hemalatha “A Multi- Metric Trust Based Approach for Detecting Black Hole Attacks in Wireless Sensor Network using K- Means Clustering” Issue Vol.49 No.2 (2025),",
+                "K. Kathirvel and Ragunandhan.S “Graphical Password Authentication” Publication International Journal of Advanced Research in Computer and Communication Engineering, Vol.11, issue 5, May 2022, DOI:10.17148JARCCE.2022.11582, Page No 440-446.",
+                "K. Kathirvel and Dr. S. Hemalatha “Analysis of Various Wireless Sensor Network (WSN) Methods Based on Cluster Head Selection and Routing” Karpagam JCS Vol.17 issue 3 May- Jun 2022, Page No 125-129.",
+                "K. Kathirvel and Archana K.S “Automated Skin Cancer Diagnosis: A Multi- Stage Deep Learning Approach for Malignancy Detection and Classification Using Dermoscopic Images” Publicized in IEEE Xplore Issue 11 August 2025, DOI No: 10.1109/ICETEA64585.2025.11100109.",
+                ">M. Anand Kumar, G. Manivasagam and K. Kathirvel “Enhancing the Prediction using Bagging Ensambler Classifier” Publicized in IEEE Xplore issue 10 April 2023 DOI: 10.1109/IITCEE57236.2023.10090921, Page No 486-495"
               ]
             },
-
             {
               "title": "BOOK PUBLISHED",
-
               "contentList": [
-                "1.K.Kathirvel and R.sasikala “Fundamentals of Wireless sensor Networks” First Edition , October-2023,LuLu Publisher ,ISBN :978-1-312-05870-5. BOOK CHAPTER"
+                "1.K.Kathirvel and R.sasikala “Fundamentals of Wireless sensor Networks” First Edition , October-2023,LuLu Publisher ,ISBN :978-1-312-05870-5."
               ]
             },
             {
               "title": "BOOK CHAPTER",
-
               "contentList": [
                 "Jhonson. J. W and K. Kathirvel “Evaluating the Effectiveness of ChatGPT in language Translation and Cross- Lingual Communication” Application of Mathematics in Science and Technology: International conference on Mathematical Applications in Science and Technology, Page no 434-439 (Publicized in Scopus).",
                 "Dhigambaran.M and K. Kathirvel “IoT based Energy Management using bidirectional visitor counter technique” Application of Mathematics in Science and Technology: International conference on Mathematical Applications in Science and Technology, Page no 451-457 (Publicized in Scopus)."
@@ -1181,7 +1857,6 @@
               "title": "PATENT :1",
               "content": "Design No: 400386-00 <br/> Date: 21/11/2023 Issue Date 15/01/2024 <br/>Title: Interactive Smart Board Display"
             },
-
             {
               "title": "PATENT :2",
               "content": "Application Number: 202211065243 <br/> Date of Filing: 14/11/2022 <br/> Title: A System for Industrial Emissions Monitoring Using the Internet of Thing & Cloud Technology <br/> Publication Date: 02/12/2022"
@@ -1189,7 +1864,7 @@
           ]
         },
         {
-          "faculty_name": "Vasanthakumar S",
+          "faculty_name": "Dr.S.Vasanthakumar",
           "multiContent": [
             {
               "contentList": [
@@ -1215,14 +1890,14 @@
             {
               "title": "BOOK PUBLICATIONS",
               "contentList": [
-                "Ms.A.Vinitha, “Cryptography and Network Security”, Charulatha Publications, ISBN: 978-93-6260-625-9, January 2025.",
-                "Ms.A.Vinitha, “Artificial Intelligence and Robotics: Building Smarter Machines”, Leilani Katie Publications, ISBN: 978-93-6348-3636-2, August 2025."
+                "Ms.A.Vinitha, “Cryptography and Network Security”, Charulatha Publications, ISBN: 13: 978-93-6260-625-9, January-2025.",
+                "Ms.A.Vinitha, “Artificial Intelligence and Robotics: Building Smarter Machines”, Leilani Katie Publications, ISBN: 978-93-6348-3636-2, August-2025."
               ]
             },
             {
               "title": "PATENT PUBLICATIONS",
               "contentList": [
-                "Ms.A.Vinitha, “Artificial Intelligence Based USB Device for Managing Multiple Smart Devices”, CBR Number: 210170, CBR Date: 13/05/2025 10:52:41."
+                "Ms.A.Vinitha, “Artificial Intelligence Based USB Device for Managing Multiple Smart Devices”, CBR Number: 210170, CBR Date:13/05/2025 10:52:41"
               ]
             }
           ]
@@ -1233,7 +1908,7 @@
             {
               "title": "PAPER PUBLICATIONS",
               "contentList": [
-                "Arunkumar N, Fingerprint Image Segmentation Using Machine Learning Techniques, International Conference on Emerging Technologies in Engineering Application (ICETEA), 2025."
+                "Arunkumar N, Fingerprint Image Segmentation Using Machine Learning Techniques, International Conference on Emerging Technologies in Engineering Application (ICETEA),2025."
               ]
             }
           ]
@@ -1244,7 +1919,7 @@
             {
               "contentList": [
                 "Ms.R.Nandhini, “Smart Farming using IoT and Machine Learning for Crop Monitoring and Disease Prediction”, IEEE Xplore, ICSCDS Conference 06-08, August 2025.",
-                "Ms.R.Nandhini, “An Attention-Driven CNN Framework for Noise-Robust Image Denoising in Low-Light Environments”, IEEE Xplore, 6th International Conference on Electronics and Sustainable Communication System (ICESC-2025), 10-12 September 2025."
+                "Ms.R.Nandhini, “An Attention-Driven CNN Framework for Noise-Robust Image Denoising in Low- Light Environments”, IEEE Xplore, 6th International Conference on Electronics and Sustainable Communication System (ICESC-2025) , 10-12 September 2025."
               ]
             }
           ]
@@ -1254,21 +1929,21 @@
           "multiContent": [
             {
               "contentList": [
-                "Dr.A.Krishnaveni, “Phishing Attack Prediction using Several Machine Learning Techniques”, 4th International Conference on Sustainable Expert Systems (ICSES), 15–17 October 2024, Pokhara University, Nepal, IEEE, ISBN: 979-8-3315-4035-7.",
-                "Dr.A.Krishnaveni, “Optimizing Glaucoma Detection using Graph Neural Networks and DBSCAN Clustering Techniques”, Two Day International Conference on Evolving Technologies in Computing Science for Multidisciplinary Applications (ICETCSMA’25), January 7–8, 2025, NPR Arts and Science College, Dindigul. ISBN: 978-93-6126-958-5.",
-                "Dr.A.Krishnaveni, “Smart System Security Software”, International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI 2025), 20–22 January 2025, IEEE, Surya Engineering College, Erode. ISSN: 979-8-3315-0982-8/25.",
-                "Dr.A.Krishnaveni, “A Novel Approach to Glaucoma Detection using GNNs and DBSCAN”, 3rd International Conference on Intelligent Data Communication Technologies & Internet of Things (IDCIoT 2025), 5–7 February 2025, IEEE, REVA University, Bengaluru. ISSN: 979-8-3315-2754-9/25.",
-                "Dr.A.Krishnaveni, “Design of a Real-Time Crime Monitoring System using Machine Learning”, 3rd International Conference on Intelligent Data Communication Technologies & Internet of Things (IDCIoT 2025), 5–7 February 2025, IEEE, REVA University, Bengaluru. ISSN: 979-8-3315-2754-9/25.",
-                "Dr.A.Krishnaveni, “Smart Animal Monitoring System for Farms using YOLO and OPENCV”, 3rd International Conference on Electronics and Renewable Systems (ICEARS 2025), 11–13 February 2025, IEEE, St. Mother Theresa Engineering College, Tuticorin. ISSN: 979-8-3315-0967-5.",
-                "Dr.A.Krishnaveni, “Factorizing Analysis of Two Factor Authentication Techniques for Rapid and Secure Communication”, Nanotechnology Perception, Volume 20, Issue 07, May–June 2024, ISSN: 1660-6795.",
-                "Dr.A.Krishnaveni, “Analysis Study of Two Factor Authentication for Data Communication in Cloud”, International Journal of Innovative Research in Engineering, Volume 6, Issue 2, March–April 2025, ISSN: 2582-8746.",
-                "Dr.A.Krishnaveni, “Quantum Teleportation Integrated with Fifth Generation (5G)”, 10th National Conference on Recent Trends and Advances in the Field of Information and Technology (NCIT’25), 7 March 2025, Karpagam Academy of Higher Education. ISBN: 978-93-49019-98-0.",
-                "Dr.A.Krishnaveni, “Early Detection of Lung Cancer Using Artificial Intelligence”, 10th National Conference on Recent Trends and Advances in the Field of Information and Technology (NCIT’25), 7 March 2025, Karpagam Academy of Higher Education. ISBN: 978-93-49019-98-0.",
-                "Dr.A.Krishnaveni, “Real-Time Multi-Factor Biometric Encryption for Secure and Scalable Authentication Systems”, 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025), IEEE Xplore.",
-                "Dr.A.Krishnaveni, “Improved Intrusion Detection in Wireless Networks using Random Forest and LDA”, 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025), IEEE Xplore.",
-                "Dr.A.Krishnaveni, “Hybrid ARIMA-LSTM Model for Real-Time Influenza Monitoring and Early Prediction”, 9th International Conference on Inventive Systems and Control (ICISC-2025), IEEE Xplore.",
-                "Dr.A.Krishnaveni, “A Hybrid GAN-CNN Approach for Predicting Tomato Leaf Diseases”, 9th International Conference on Inventive Systems and Control (ICISC-2025), IEEE Xplore.",
-                "Dr.A.Krishnaveni, “Securing Blockchain from Double-Spending: A Study of Attacks and Preventive Techniques”, 3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS 2025), IEEE Xplore."
+                "Dr.A.Krishnaveni, “Phishing Attack Prediction using Several Machine Learning Techniques”, 4th International Conference on Sustainable Expert Systems (ICSES) 15-17 October, 2024, Pokhara University, Nepal, IEEE ISBN: 979-8-3315-4035-7",
+                "Dr.A.Krishnaveni, “Optimizing Glaucoma Detection using Graph Neural Networks and DBSCAN Clustering Techniques”, Two Day International Conference on Evolving Technologies in Computing Science for Multidisciplinary Applications ICETCSMA’25 In collaboration with ICT ACADEMY January 7th & January 8th, 2025, NPR ARTS AND SCIENCE COLLEGE NPR Nagar, Natham, Dindigul-624401. ISBN: 978-93-6126-958-5",
+                "Dr.A.Krishnaveni, “Smart System Security Software”, International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI 2025), 20-22 January 2025, IEEE, Surya Engineering College, Erode, Tamilnadu. ISSN: 979-8-3315-0982-8/25",
+                "Dr.A.Krishnaveni, “A Novel Approach to Glaucoma Detection using GNNs and DBSCAN”, 3rd International Conference on Intelligent Data Communication Technologies & Internet of Things (IDCIoT) 2025, 5th to 7th February 2025 IEEE, REVA University, Bengaluru, India. ISSN: 979-8-3315-2754-9/25",
+                "Dr.A.Krishnaveni, “Design of A Real-time Crime Monitoring System using Machine Learning”, 3rd International Conference on Intelligent Data Communication Technologies & Internet of Things (IDCIoT) 2025, 5th to 7th February 2025 IEEE, REVA University, Bengaluru, India. ISSN: 979-8-3315-2754-9/25",
+                "Dr.A.Krishnaveni, “Smart Animal Monitoring System for Farms using YOLO and OPENCV”, 3rd International Conference on Electronics and Renewable Systems (ICEARS) 2025, 11-13 February 2025 IEEE, St.Mother Theresa Engineering College, Tuticorin, Tamil Nadu, India. ISSN: 979-8-3315-0967-5",
+                "Dr.A.Krishnaveni, “Factorizing Analysis of Two Factor Authentication Techniques for Rapid and Secure Communication”, Nanotechnology Perception, Volume:20, Issue:07, May-June 2024, ISSN: 1660-6795.",
+                "Dr.A.Krishnaveni, “Analysis Study of Two Factor Authentication for Data Communication in Cloud”, International Journal of Innovative Research in Engineering, Volume:6, Issue:2, March – April 2025, ISSN:2582-8746.",
+                "Dr.A.Krishnaveni, “Quantum Teleportation Integrated with Fifth Generation (5G)”, 10th National Conference on Recent Trends and Advances in the Field of Information and Technology (NCIT’25), Organized by Department of Computer Science, Karpagam Academy of Higher Education, 7th March-2025, ISBN:978-93-49019-98-0",
+                "Dr.A.Krishnaveni, “Early Detection of Lung Cancer Using Artificial Intelligence”, 10th National Conference on Recent Trends and Advances in the Field of Information and Technology (NCIT’25), Organized by Department of Computer Science, Karpagam Academy of Higher Education, 7th March-2025, ISBN:978-93-49019-98-0",
+                "Dr.A.Krishnaveni, “Real-Time Multi-Factor Biometric Encryption for Secure and Scalable Authentication Systems”, 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025), IEEE Explore.",
+                "Dr.A.Krishnaveni, “Improved Intrusion Detection in Wireless Networks using Random Forest and LDA”, 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS-2025), IEEE Explore.",
+                "Dr.A.Krishnaveni, “Hybrid ARIMA-LSTM Model for Real-Time Influenza Monitoring and Early Prediction”, 9th International Conference on Inventive Systems and Control (ICISC-2025), IEEE Explore.",
+                "Dr.A.Krishnaveni, “A Hybrid GAN-CNN Approach For Predicting Tomato Leaf Diseases”, 9th International Conference on Inventive Systems and Control (ICISC-2025), IEEE Explore.",
+                "Dr.A.Krishnaveni, “Securing Blockchain from Double-Spending: A Study of Attacks and Preventive Techniques”, 3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS 2025), IEEE Explore."
               ]
             }
           ]
@@ -1279,18 +1954,18 @@
             {
               "title": "PAPER PUBLICATIONS",
               "contentList": [
-                "Dr.M.M.Karthikeyan, “A SHAP-Enhanced Hybrid Stacked Ensemble Model Using XGBoost for Early Detection and Staging of Liver Cirrhosis”, IEEE Xplore, September 2025.",
-                "Dr.M.M.Karthikeyan, “A Comparative Study of Image Enhancement Methods: A Literature Review”, Partners Universal International Research Journal (PUIRJ), Volume 04, Issue 03, July–September 2025, ISSN: 2583-5602.",
-                "Dr.M.M.Karthikeyan, “Review on Image Processing Techniques of Early Detection of Neurodegenerative Disorders”, Partners Universal Innovative Research Publication (PUIRP), Volume 03, Issue 04, July–August 2025, ISSN: 3048-586X.",
-                "Dr.M.M.Karthikeyan, “Building Resilient API Security Through a Five-Dimensional Framework for Data Breach Prevention in Modern Digital Ecosystems”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume 02, Issue 04, June–July 2025.",
-                "Dr.M.M.Karthikeyan, “Optimizing Deep Image Super-Resolution Techniques for Low-Power Devices”, Partners Universal International Innovation Journal (PUIIJ), Volume 03, Issue 03, May–June 2025, ISSN: 2583-9675.",
-                "Dr.M.M.Karthikeyan, “Boomerang Careers: The Evolution of Professional Mobility and Strategic Job Transitions in the Post-Resignation Era”, Partners Universal International Innovation Journal (PUIIJ), Volume 03, Issue 03, May–June 2025, ISSN: 2583-9675.",
-                "Dr.M.M.Karthikeyan, “The English Paradigm: Natural Language Programming as the Future of Software Development”, Partners Universal International Innovation Journal (PUIIJ), Volume 02, Issue 03, May 2025.",
+                "Dr.M.M.Karthikeyan, “A SHAP-Enhanced Hybrid Stacked Ensemble Model Using XGBoost for Early Detection and Staging of Liver Cirrhosis”, IEEE Xplore, September-2025.",
+                "Dr.M.M.Karthikeyan, “A Comparative Study of Image Enhancement Methods: A Literature Review”, Partners Universal International Research Journal (PUIRJ), Volume: 04 Issue: 03 | July – September 2025 | ISSN: 2583-5602 .",
+                "Dr.M.M.Karthikeyan, “Review on Image Processing Techniques of Early Detection of Neurodegenerative Disorders”, Partners Universal Innovative Research Publication (PUIRP), Volume: 03 Issue: 04 | July-Aug 2025, ISSN: 3048-586X.",
+                "Dr.M.M.Karthikeyan, “Building Resilient API Security Through a Five-Dimensional Framework for Data Breach Prevention in Modern Digital Ecosystems”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume:02, Issue: 04, June-July 2025.",
+                "Dr.M.M.Karthikeyan, “Optimizing Deep Image Super-Resolution Techniques for Low-Power Devices”, Partners Universal International Innovation Journal (PUIIJ), Volume: 03, Issue: 03, May-June 2025, ISSN: 2583-9675.",
+                "Dr.M.M.Karthikeyan, “Boomerang Careers: The Evolution of Professional Mobility and Strategic Job Transitions in the Post-Resignation Era”, Partners Universal International Innovation Journal (PUIIJ), Volume: 03, Issue: 03, May-June 2025, ISSN: 2583-9675.",
+                "Dr.M.M.Karthikeyan, “The English Paradigm: Natural Language Programming as the Future of Software Development”, Partners Universal International Innovation Journal (PUIIJ), Volume: 02, Issue: 03, May 2025.",
                 "Dr.M.M.Karthikeyan, “Enhancing Mobile Network Security Through Blockchain Technology: A Zero Trust Approach Utilizing PoW, PoS, and BFT Algorithms”, IEEE Xplore, February 2025.",
-                "Dr.M.M.Karthikeyan, “The Future of Employment: Exploring Robotics and AI in the Workplace”, Partners Universal International Innovation Journal (PUIIJ), Volume 03, Issue 01, January–February 2025.",
-                "Dr.M.M.Karthikeyan, “Future of Work Trends: Key Insights for 2025”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume 02, Issue 01, December 2024–January 2025.",
-                "Dr.M.M.Karthikeyan, “The Emotional Connection: Exploring What Makes a Great Teacher”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume 01, Issue 03, August–September 2024.",
-                "Dr.M.M.Karthikeyan, “Reclaiming Our Minds: Mitigating the Negative Impacts of Excessive Doomscrolling”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume 01, Issue 03, August–September 2024."
+                "Dr.M.M.Karthikeyan, “The Future of Employment: Exploring Robotics and AI in the workplace”, Partners Universal International Innovation Journal (PUIIJ), Volume:03, Issue:01, January 2025 – February 2025.",
+                "Dr.M.M.Karthikeyan, “Future of work trends: Key insights for 2025”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume:02, Issue:01, December 2024 – January 2025.",
+                "Dr.M.M.Karthikeyan, “The Emotional Connection: Exploring What Makes a Great Teacher”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume:01, Issue: 03, August-September 2024.",
+                "Dr.M.M.Karthikeyan, “Reclaiming Our Minds: Mitigating the Negative Impacts of Excessive Doomscrolling”, Partners Universal Multidisciplinary Research Journal (PUMRJ), Volume:1, Issue:3, August-September 2024."
               ]
             },
             {
@@ -1299,12 +1974,11 @@
                 "Dr.M.M.Karthikeyan, “Cyber Security Essentials”, Leilani Katie Publications, 2025.",
                 "Dr.M.M.Karthikeyan, “Securing the Internet of Things”, Leilani Katie Publications, 2025.",
                 "Dr.M.M.Karthikeyan, “An Introduction to ML, DL and Natural Language Processing”, Leilani Katie Publications, 2025.",
-                "Dr.M.M.Karthikeyan, “Ethics and Social Implications of AI”, Leilani Katie Publications, 2025."
+                "Dr.M.M.Karthikeyan, “Ethics and Social Implifications of AI”, Leilani Katie Publications, 2025."
               ]
             }
           ]
         },
-
         {
           "faculty_name": "Dr.M.Sivaraman",
           "multiContent": [
@@ -1324,10 +1998,8 @@
                 "N. Karthick, “Enhancing WSN Reliability: A Survey of Security, Privacy, And Routing Strategies”, Partners Universal International Innovation Journal (PUIIJ), Volume: 03, Issue: 03, pp: 96 – 114, June 2025, ISSN: 2583-9675"
               ]
             },
-
             {
               "title": "N. Karthick Book publications",
-
               "contentList": [
                 "N. Karthick, “Cryptography and Network Security Essentials”, Leilani Katie Publication and Press, August 2025, ISBN: 978-93-6348-760-4"
               ]
@@ -1344,7 +2016,6 @@
             }
           ]
         },
-
         {
           "faculty_name": "BOOKS/BOOKCHAPTERS",
           "multiContent": [
@@ -1355,7 +2026,6 @@
             }
           ]
         },
-
         {
           "faculty_name": "PATENTS AND RESEARCH PAPERS PUBLISHED",
           "multiContent": [
@@ -1395,6 +2065,15 @@
             {
               "title": "Conference",
               "contentList": [
+                "Two-day programme, categorized under Level 3 activities of Quarter 1, on the topic “Prototype Development programme on Full Stack Cloud Product MVP” for the II B.Sc. and III B.Sc. Computer Science students of KAHE from 28.10.2026 to 29.10.2026.",
+                "Two-Day, Level 3 Programme on “Applied Innovation Programme of High-Performance Distributed System Prototype” under Quarter 1 for the III B. Sc and I M. Sc Computer Science students of Karpagam Academy of Higher Education from 15.10.2026 to 16.10.2026.",
+                "Online Programme on “AI Upskilling Programme on Google NotebookLM” for Teaching, Learning and Research for faculty members of Department of Computer Science, Computer Applications, Information Technology, Cyber Security and Cognitive Systems and Artificial Intelligence & Data Science in association with Be10x from 09.10.2026 to 10.10.2026",
+                "Three-Hours, level1 activities of Quarter 1 on “Awareness Talk on Software Copyrights and Technology Transfer” for the faculty members and I M.Sc. Computer Science students of Karpagam Academy of Higher Education on 23.09.2026.",
+                "Hands-on-Training Programme on “Design Thinking Using Adobe Illustrator” for I UG and I PG students on 18.09.2026.",
+                "Extension Activity on “Environmental Protection and Waste Management at Arisipalayam on 03.09.2026 along with 73 students and 2 faculty members.",
+                "Seminar on “Phases of Penetration Testing in Cyber Security” for the II B.Sc. Computer Science students on 25.08.2026.",
+                "Seminar on “Pathway to Success: UPSC, TNPSC & Banking Careers Program” for the students of II B.Sc. Computer Science students on 11.06.2026.",
+                "One-day Seminar on “Emerging Trends in Operating Systems” on 09.06.2026.",
                 "Seminar “Hardware-Assisted Virtualization Technologies in OS” on 17-06.2025",
                 "Two-Day Hands-on Training Session on “Creating and Identifying Phishing Attacks using Go Phish” on 26-06-2025 and 27-06-2025",
                 "Three-Day Bootcamp – “Bootcamp Blitz 2025: Design, Code & Conquer” on 15-07-2025 to 17-07-2025",
@@ -1439,15 +2118,14 @@
             }
           ]
         },
-
         {
           "title": "National / International Conference",
           "content": [
-            "National conference on “Emerging  Technologies: Robotics and IOT” (NCET ‘2020) conducted on February 28, 2020 by Mr.Sarathkumar Karunakaran, Software Developer, cognivgmbh, Bonn, Germany, has acted as the Chief guest of the inaugural function.",
-            "National conference on “Recent Trends and Advances in the Field of Information Technology” conducted on September 27, 2019 by Dr.M.Sundaresan, Professor, Department of  IT, Bharathiyar University, Coimbatore.",
-            "National Conference on “Emerging Trends in Computing and Communication” (NCCC’17)  was conducted on February 17, 2017. Dr.M.Hanumanthappa Professor & Chairman, Department of Computer Science & Applications, Bangalore University, Bangalore, has acted as the Chief guest of the inaugural function.",
+            "National conference on “Emerging Technologies: Robotics and IOT” (NCET ‘2020) conducted on February 28, 2020 by Mr.Sarathkumar Karunakaran, Software Developer, cognivgmbh, Bonn, Germany, has acted as the Chief guest of the inaugural function.",
+            "National conference on “Recent Trends and Advances in the Field of Information Technology” conducted on September 27, 2019 by Dr.M.Sundaresan, Professor, Department of IT, Bharathiyar University, Coimbatore.",
+            "National Conference on “Emerging Trends in Computing and Communication” (NCCC’17) was conducted on February 17, 2017. Dr.M.Hanumanthappa Professor & Chairman, Department of Computer Science & Applications, Bangalore University, Bangalore, has acted as the Chief guest of the inaugural function.",
             "A Karpagam Academy of Higher Education sponsored 4th National Conference on “Recent trends and Advances in Information Technology” on September 23, 2016 with Dr. Devi, Bharathiar University Coimbatore as a resource person which had 250 Participants.",
-            "A Karpagam Academy of Higher Education sponsored 3rd National Conference on “Recent Trends and Advances in Information Technology”, conducted on March 11, 2014 with  Dr. Devi, Bharathiar University Coimbatore as a resource person which had 185 Participants.",
+            "A Karpagam Academy of Higher Education sponsored 3rd National Conference on “Recent Trends and Advances in Information Technology”, conducted on March 11, 2014 with Dr. Devi, Bharathiar University Coimbatore as a resource person which had 185 Participants.",
             "A Karpagam Academy of Higher Education sponsored 2nd National Conference on “Recent Trends and Advances in Information Technology” was conducted on October 20, 2012 with Dr. R. Rajesh Bharathiar University, Coimbatore as resource person which had 105 Participants."
           ]
         },
@@ -1457,7 +2135,7 @@
             "National Webinar on “Big Data Analytics” on November 10, 2020 by Dr.Gakwaya N Joel, Assistant Professor, Department of Computer Science, Lowry Memorial College, Bangalore.",
             "National Webinar on “Cascade Style Sheets” on November 16, 2020 by S.Karthik, Developer TCS, Chennai.",
             "National Webinar on “Hadoop Framework” on November 20, 2020 by Dr.B.M.Bandgar,Associate Professor, JSPM’s Rajashi Shahu College of Engineering, Pune.",
-            "Power Seminar on “Career Opportunities for IT & ITES Sector” in association with ICT Academy on 25.01.2020. Resource persons were   Ms. Vaishnavee Balaji, Founder, Food Bank, Coimbatore & Youth India, Mr.Manoj Chenthamarakshan , Positive store – e commerce Business, Mr.Prashanth Ganesh, Devops Team Ltd, RFPio Inc , Coimbatore, Mr. Ajay Balaji, Partner Advisor, RFPio Ic, Coimbatore",
+            "Power Seminar on “Career Opportunities for IT & ITES Sector” in association with ICT Academy on 25.01.2020. Resource persons were Ms. Vaishnavee Balaji, Founder, Food Bank, Coimbatore & Youth India, Mr.Manoj Chenthamarakshan , Positive store – e commerce Business, Mr.Prashanth Ganesh, Devops Team Ltd, RFPio Inc , Coimbatore, Mr. Ajay Balaji, Partner Advisor, RFPio Ic, Coimbatore",
             "National Seminar on “Open-Source Software Computing Tools for Researchers” on January 27, 2017 by Dr. D. H. Manjaiah, Professor, Department of Computer Science, Mangalore University Mangalagangotri, Mangalore- 574 199 Karnataka.",
             "National Seminar on “Tools And Techniques To Do A Research & To Improve Scholarly Writing Skills” was conducted on July 30, 2016. Dr.B.Ramdoss, Former Head & Professor, Dept. of Computer Applications, National Institute of Technology, Tiruchirappalli has acted as the Resource Person."
           ]
@@ -1465,7 +2143,9 @@
         {
           "title": "National & State Level Workshop",
           "content": [
-            "One day National Workshop on “cloud literacy Day” For students on  October 16, 2019.",
+            "Two-day Workshop on Innovation, Prototype Validation, Value Proposition Fit and Business Fit for the II B.Sc. and II M.Sc. Computer Science students from 09.07.2026 to 10.07.2026.",
+            "Two-day “Workshop on Creative Web Design and Modern Content Management” for the II B.Sc. Computer Science students from 16.06.2026 to 17.06.2026.",
+            "One day National Workshop on “cloud literacy Day” For students on October 16, 2019.",
             "Two day state level workshop on “Computer Training for Mobile Applications and Tools” for School Headmasters and Teachers from May 29, 2017 to May 30, 2017.",
             "State level workshop on “Internet of Things (IoT)” Programme for School Headmasters and Teachers on April 15, 2017.",
             "National Workshop on “Cyber Security” was conducted on March 03, 2017. Mr. C. Balan, Joint director, CDAC, Thiruvananthapuram, has acted as the Resource Person.",
@@ -1478,7 +2158,7 @@
         {
           "title": "Technical Symposium",
           "content": [
-            "Technical Symposium on “TECHNOBUZZ” on 19.09.2025 at the Intra-Collegiate Level.",
+            "Technical Symposium on “TECHNOBUZZ” on 09.09.2026 (Intra Collegiate Level). .",
             "State Level Technical Symposium “Infosium 2020” conducted on February 12, 2020.",
             "National Level Technical Symposium “Infosium 2K18” on February 09, 2018.",
             "State Level Technical Symposium “Infosium 2017” conducted on February 28, 2017.",
@@ -1491,10 +2171,10 @@
             "Guest Lecture on “AI in Natural Language Processing: Making Machines Understand Language” on 12.09.2025.",
             "Guest Lecture on “The Role of AI in Digital Marketing-Personalized campaigns & predictive analytics” on 22.08.2025.",
             "Webinar on Software Testing with Selenium Tool on 23rd June, 2020 with Mrs.S.Ponmalar, Assistant Professor, Department of Computer science, PSGR Krishnammal college for women, Coimbatore has acted as the Resource Person.",
-            "Webinar on The Future of Future on 16th June, 2020 with Dr. A.Muruganatham, Associate Professor, Department of MCA, Kristu Jayanti College (Autonomous), Bengaluru  has acted as the Resource Person.",
+            "Webinar on The Future of Future on 16th June, 2020 with Dr. A.Muruganatham, Associate Professor, Department of MCA, Kristu Jayanti College (Autonomous), Bengaluru has acted as the Resource Person.",
             "Webinar on Interview Skills on 12th June, 2020 with Mr. K. Manikandan, Head, Training & Placement, New Prince Group of Institutions, Chennai has acted as the Resource Person.",
-            "Webinar on “Advanced Excel” on 10th  June, 2020 with Mr.J.Manoprince, Senior Associate, Amazon, Bangalore has acted as the Resource Person.",
-            "Webinar on “Emerging Technologies 2020” on  10th June, 2020 with Mr.V.Prasanna Sree Hari, Solution Architect, HP INC, Bangalore, has acted as the Resource Person",
+            "Webinar on “Advanced Excel” on 10th June, 2020 with Mr.J.Manoprince, Senior Associate, Amazon, Bangalore has acted as the Resource Person.",
+            "Webinar on “Emerging Technologies 2020” on 10th June, 2020 with Mr.V.Prasanna Sree Hari, Solution Architect, HP INC, Bangalore, has acted as the Resource Person",
             "Webinar on “Internet of Things” on 1st June, 2020 Dr.T.Amudha, Associate Professor, Department of Computer Applications, Bharathiar University has acted as the Resource Person.",
             "Webinar series on “Python Programming and CCNAv3” from 16th to 20th June, 2020 and Mr.Poovaragavan Velumani, Master Trainer, IBM Edunet has acted as the Resource Person.",
             "Webinar on “Introduction to AI and ML” on 28th May, 2020 and Mr. A L Sreedeep, Project Engineer, CDAC, Trivandrum has acted as the Resource Person.",
@@ -1503,22 +2183,22 @@
             "Webinar on “OWASP” on 2nd June, 2020 with Mr. Hiran Bose, Scientist E, CDAC, Trivandrum has acted as the Resource Person.",
             "Webinar on “Network traffic and flow analysis” on 29th May, 2020 with Mr. Hiran Bose, Scientist E, CDAC, Trivandrum has acted as the Resource Person.",
             "Webinar on “OSINT for Forensics” on 27th May, 2020 with Mr. Hiran Bose, Scientist E, CDAC, Trivandrum has acted as the Resource Person.",
-            "Webinar on “PHP Developer” on 24th May, 2020  with Resource Person R.B. Ganapathy Raman, PHP Developer, UDI global, Chennai",
+            "Webinar on “PHP Developer” on 24th May, 2020 with Resource Person R.B. Ganapathy Raman, PHP Developer, UDI global, Chennai",
             "Webinar on “Soft skill Development on 23rd May, 2020 with Resource Person Mr. Yuvanesh, Assistant System engineer, Tata Consultancy Services, Chennai.",
             "Conducted Guest Lecture on January 25, 2020 in “Career Opportunities for IT & ITES Sector” byVaishneevi Balaji Founder ICT Academy.",
-            "Conducted Guest Lecture on January 28, 2020 in “block chain Technology” by  Mr.Yokaraj Manaoharan, Group leader operations, Avantor, Rathinam The park, Coimbatore.",
+            "Conducted Guest Lecture on January 28, 2020 in “block chain Technology” by Mr.Yokaraj Manaoharan, Group leader operations, Avantor, Rathinam The park, Coimbatore.",
             "Conducted guest Lecture on August 22, 2019 in “Struts Framework” by Mr.Nathan S.M, Technical Director, Accent Techno Soft, Coimbatore.",
-            "Conducted Project Training on July 29, 2017 in Citizen Centric Mobile App for   e-Governance service. V.Karthi, Senior Software Developer, NIC, Chennai, acted as Resource person.",
+            "Conducted Project Training on July 29, 2017 in Citizen Centric Mobile App for e-Governance service. V.Karthi, Senior Software Developer, NIC, Chennai, acted as Resource person.",
             "Conducted guest Lecture on July 13, 2017 in Advanced Java, Servelts and Java Beans. Mr.Senthil, Senior Trainer, Sri Krishna I-Tech, Coimbatore acted as resource person.",
             "Conducted guest Lecture on June 30, 2017 in Advanced Trends in DOT NET Technologies Mr.K.Jeeva, Senior Software Engineer, ASCENTZ Technologies, Coimbatore acted as resource person.",
             "One day Seminar on “Script Language – JOOMLA” by Mr.Sunil Jose, Director, Amulya Infotech India Pvt.Ltd, Coimbatore on January 27, 2017.",
-            "Guest Lecture on  Real Time Applications of Operations Research on January 06, 2017 by Dr.T.Amudha, Assistant Professor, Department of Computer Science, Bharathiar University, Coimbatore.",
+            "Guest Lecture on Real Time Applications of Operations Research on January 06, 2017 by Dr.T.Amudha, Assistant Professor, Department of Computer Science, Bharathiar University, Coimbatore.",
             "Conducted guest Lecture in “Big Data” on March 10, 2016. Mr.Ravi Venkatraman, Senior Consultant & Head of Deliver Excellence, HP Sofware University, Coimbatore acted as resource person.",
-            "Guest Lecture on E- Learning on September 27, 2016 by Mrs. V.Rachel, Assistant Professor,  Department of Computer Science,  Avinashilingam University for Women,  Coimbatore.",
+            "Guest Lecture on E- Learning on September 27, 2016 by Mrs. V.Rachel, Assistant Professor, Department of Computer Science, Avinashilingam University for Women, Coimbatore.",
             "Conducted guest Lecture in “Internet of Things” on August 23, 2016. Mr.P.S.Felix, Senior Project Manager of CG-VAK Software & Exports Ltd., Coimbatore acted as resource person.",
             "Conducted guest Lecture in “Big Data on September 23, 2016. Ms.B.Ashwini, Project Leader, Accent TechnoSoft, Coimbatore acted as resource person.",
             "Conducted guest Lecture in Problem solving Techniques for Programming Languages on February 06, 2015. Ms.Shanthini, Associate Professor, Department of Computer Applications, Sri Ramakrishna Institute of Technology, Coimbatore acted as resource person.",
-            "Conducted guest Lecture in  Internet of Things on December 15, 2015. Dr. R. Lawrance, Director, Department of MCA, Ayya Nadar Janaki Ammal College, Sivakasi  acted as resource person.",
+            "Conducted guest Lecture in Internet of Things on December 15, 2015. Dr. R. Lawrance, Director, Department of MCA, Ayya Nadar Janaki Ammal College, Sivakasi acted as resource person.",
             "A Special Lecture was delivered by Mr.G.Ramesh Image Creative Education Coimbatore on January 03, 2014 on the topic of Guest Lecture on “Multimedia”.",
             "A Special Lecture was delivered by S. Thiyagarajan Operations Head Image – Institute of Multimedia Arts and Graphic Effects, on February 24, 2014 on the topic of “Right Career in Multimedia and its Job Opportunities”.",
             "A Special Lecture was delivered by Dr. L. Arockiam, Associate Professor, Department of Computer Science St.Joseph’s College, Trichy on February 24, 2014 on the topic of Guest Lecture on “Big Data”.",
@@ -1532,20 +2212,34 @@
         {
           "title": "Others",
           "content": [
+            "Celebration Programme on the occasion of “National Pollution Control Day” categorized under IIC Celebration-Quarter 2 activities, for the students of the Department of Computer Science, Karpagam Academy of Higher Education on 02.12.2026.",
+            "Seminar on “Digital Banking and Emerging Career Opportunities for Computer Science Graduates” for the students of I B.Sc. Computer Science on 23.11.2026.",
+            "Expert Talk on “Sardar Vallabhbhai Patel: The Architect of National Unity” on 31.10.2026.",
+            "Alumni Talk for second year UG students on 27.10.2026 on “Network Engineering in the Era of Artificial Intelligence” by our Alumni (2016–2019 batch) Mr.S.Shabarinath, Tech ,Lead, Network Engineer, Cognizant Technology Solutions, Chennai.",
+            "Workshop on “AI-Driven Network Detection and Response (NDR) & User and Entity Behavior Analytics (UEBA) on 21.08.2026 and 22.08.2026 for the II B.Sc Computer Science students.",
+            "One-day Seminar on “Emerging Technologies and Innovations in Web Application Development” for the I B.Sc. Computer Science students on 18.08.2026.",
+            "Extension activity on “Digital Literacy Awareness Programme” in Nachipalayam, Coimbatore on 18.08.2026 along with 70 students and 2 faculty members.",
+            "Dr.S.Mythili, Department of Computer Science to attend the National Digital Trust Summit-AION 2026 on 31.07.2026 at Bangalore.",
+            "Coding Contest using ANTIGRAVITY TOOL on 03.08.2026.",
+            "Coding Contest using Vibe Coding on 30.06.2026.",
+            "Alumni Talk on “Career Path for Cloud Engineer” on 12.06.2026 by our Alumni Ms.M. Anuruthi, (2020–2023 batch), Cloud Engineer, LTM, Coimbatore.",
+            "Extension Programme on “Awareness Program on E-Governance and Digital payments” on 02.04.2026 at Othakalmandapam along with 35 students and two faculty members.",
+            "Extension Programme on “Online Scam Awareness Program” on 12.03.2026 at Nalluthukuli along with 35 students and two faculty members.",
             "Coding Contest using Google AI Studio on 17.03.2026.",
             "AI Techno Fest on 06.03.2026. The three competitions: AI Arts Generations, AI Resume and Portfolio Build and AI Quiz Contest.",
             "Hands-on-Training Programme on “Network Security with Wireshark on Kali Linux” for II B.Sc students on 05.03.2026.",
             "Workshop on “3D- MODELING USING BLENDER” on 24.02.2026 at the Inter-Collegiate Level.",
             "Inauguration of CSI Student Chapter on 11.02.2026 at 10.00 A.M.",
-            "Alumni Talk on “Career Path in Digital Era” by our Alumni (2020 – 2023 batch) Mr. Prasanth Ragupathy, HR Associate and Digital Transformation, GEP Worldwide, Coimbatore on 06.02.2026.",
+            "Orientation Programme with the objective of creating awareness about TANSET and other competitive examinations on 11.02.2026 for the III BBA students.",
+            "Alumni Talk on “Career Path in Digital Era” by our Alumni (2020 – 2023 batch) Mr. Prasanth Ragupathy, HR Associate and Digital Transformation, GEP Worldwide, Coimbatore on 06.02.2026.",
             "Three-Day Program on “Emerging Challenges in Data Science and Analytics: From Data to Decisions” from 28.01.2026 to 30.01.2026.",
-            "Two-day Workshop on “Getting Started with Java: A Hands-On Workshop” on 05.01.2026 and 06.01.2026.",
+            "Two-day Workshop on “Getting Started with Java: A Hands-On Workshop” on 05.01.2026 and 06.01.2026.",
             "Seminar on “Aptitude for Future Opportunities Program” for III B.Sc CS students on 23.12.2025.",
             "Alumni Talk on “Roadmap to IT success: Placement, Learning and Corporate Life” by our Alumni student Ms. NITYASREE KRISHNASAMY, Business Analyst, Amadeus Software Labs, Bengaluru on 22.12.2025.",
             "Inauguration of “Code Hub Club” and organize a Poster Presentation competition for the students through the club on “Creativity and Technical Presentation Skills” on 22.12.2025.",
             "Seminar on “AI Assisted Software Engineering” for the students of KAHE on 22.12.2025.",
             "An Alumni talk on “Career Path of Programmer Analyst” on 19.12.2025 by our Alumni Student (2019-2022batch) Ms.K.Chandana, Programmer Analyst, Cognizant Technology Solutions, Coimbatore.",
-            "Alumni talk on “Journey of Automation Test Engineer” on 19.12.2025 by our Alumni Student (2019-2022 batch)  Ms.P. Sakthi, Testing Engineer,Nous Infosystems, Coimbatore.",
+            "Alumni talk on “Journey of Automation Test Engineer” on 19.12.2025 by our Alumni Student (2019-2022 batch) Ms.P. Sakthi, Testing Engineer,Nous Infosystems, Coimbatore.",
             "Two Days IIC Workshop on “Applying Design Thinking to AI Based System Developement” from 10.12.2025 and 11.12.2025.",
             "Five-day workshop on “Modern Web Application Development with MERN Stack” from 10.12.2025 onwards.",
             "Five-Days Faculty Development Program on “AI Enhanced Transformations in Wireless Networks and IoT Connectivity” for the Faculty Members across all Computer Science Streams from 08.12.2025 to 12.12.2025.",
@@ -1555,7 +2249,7 @@
             "Alumni Talk on “Progressing along the technical pathway” on 27.09.2025 by our Alumni student Mr. K. Manikandan is working as a Director – Training & Placement in New Prince Group of Institution, Chennai.",
             "Organized a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
             "Two days IIC Workshop on “The Role of Intellectual Property Rights in Fostering Innovation in IT” on 24.09.2025 to 25.09.2025",
-            "Organize a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
+            "organize a Career Counselling Programme on “Pathway to Success TNPSC Career Guidance and Counselling” on 27.09.2025.",
             "Seminar on “TNPSC-Banking Career Boost” on 23.09.2025.",
             "Two-day workshop on “Step into Mobile Innovation: Android Development Workshop” on 16.09.2025 and 17.09.2025.",
             "Career Counselling Programme on “Smart Strategies for Cracking Bank and Competitive Examinations” on 02.09.2025.",
@@ -1594,13 +2288,7 @@
           "label": "Gallery"
         }
       ],
-
       "images": [
-        {
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/Exibition.jpg",
-          "alt": "Exibition",
-          "title": "Exhibition"
-        },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/1-1024x517.jpg",
           "alt": "1",
@@ -1827,11 +2515,15 @@
           "title": "45"
         },
         {
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/47-1024x462.jpeg",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/46-1024x462.jpeg",
           "alt": "46",
           "title": "46"
         },
-
+        {
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/47-1024x462.jpeg",
+          "alt": "47",
+          "title": "47"
+        },
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/48-462x1024.jpeg",
           "alt": "48",
@@ -1877,7 +2569,6 @@
           "alt": "56",
           "title": "56"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/57-1024x462.jpeg",
           "alt": "57",
@@ -1928,7 +2619,6 @@
           "alt": "66",
           "title": "66"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/67-1024x768.jpeg",
           "alt": "67",
@@ -1979,7 +2669,6 @@
           "alt": "76",
           "title": "76"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/77-1024x768.jpeg",
           "alt": "77",
@@ -2030,7 +2719,6 @@
           "alt": "86",
           "title": "86"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/87-1024x768.jpeg",
           "alt": "87",
@@ -2081,7 +2769,6 @@
           "alt": "96",
           "title": "96"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/97-1024x576.jpeg",
           "alt": "97",
@@ -2132,7 +2819,6 @@
           "alt": "106",
           "title": "106"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/107-1024x462.jpeg",
           "alt": "107",
@@ -2183,7 +2869,6 @@
           "alt": "116",
           "title": "116"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/117-1024x576.jpeg",
           "alt": "117",
@@ -2234,8 +2919,6 @@
           "alt": "126",
           "title": "126"
         },
-
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/127-1024x682.jpeg",
           "alt": "127",
@@ -2286,7 +2969,6 @@
           "alt": "136",
           "title": "136"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/137-1024x682.jpeg",
           "alt": "137",
@@ -2337,7 +3019,6 @@
           "alt": "146",
           "title": "146"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/147-1024x682.jpeg",
           "alt": "147",
@@ -2388,7 +3069,6 @@
           "alt": "156",
           "title": "156"
         },
-
         {
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/157-1024x682.jpeg",
           "alt": "157",
