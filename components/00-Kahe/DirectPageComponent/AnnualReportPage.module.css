@@ -1,0 +1,78 @@
+.annualReportPage {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.pageTitle {
+  margin-bottom: 2rem;
+  color: var(--color-black);
+  font-family: var(--font-primary);
+  font-size: var(--h2);
+  font-weight: var(--f-bold);
+}
+
+.reportList {
+  display: grid;
+  gap: 1rem;
+  max-width: 1000px;
+}
+
+.reportItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  background: #fff;
+  box-shadow: var(--shadow-light);
+}
+
+.reportItem h2 {
+  margin: 0;
+  color: var(--color-heading);
+  font-family: var(--font-primary);
+  font-size: var(--h4);
+  font-weight: var(--f-bold);
+}
+
+.reportLink {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.6rem;
+  color: #176b3a;
+  font-family: var(--font-secondary);
+  font-size: var(--font-size-b3);
+  font-weight: var(--f-bold);
+  text-decoration: none;
+}
+
+.reportLink:hover {
+  color: #0e4f29;
+  text-decoration: underline;
+}
+
+.reportLink img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .pageTitle {
+    font-size: 32px;
+  }
+
+  .reportItem {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .reportItem h2 {
+    font-size: 24px;
+  }
+}
