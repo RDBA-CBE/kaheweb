@@ -118,7 +118,7 @@ function normalizeResponse(parsed, fallback, { excludeSuggestions = [] } = {}) {
     );
   }
 
-  // Drop hallucinated routes like /kahe/students/anti-ragging when page does not exist
+  // Drop hallucinated routes like /students/anti-ragging when page does not exist
   let safeLinks = filterValidLinks(links).slice(0, 6);
 
   let rawAnswer =

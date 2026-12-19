@@ -94,11 +94,13 @@
             "items": [
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/CSBS-RegulationsCurriculum-and-SyllabusBatch-2025-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/11/CSBS-RegulationsCurriculum-and-SyllabusBatch-2025-2026.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Tech-CSBS-2026-Batch-Curriculum-and-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/09/B.Tech-CSBS-2026-Batch-Curriculum-and-Syllabus.pdf",
+                "target": "_blank"
               }
             ]
           }
@@ -1382,7 +1384,8 @@
                           "links": [
                             {
                               "text": "Public Auditing Using Identity Based Cryptosystems On Multi-Copy Data Integrity In Cloud.",
-                              "href": "https://ictactjournals.in/paper/IJCT_Vol_13_Iss_3_Paper_5_2748_2752.pdf"
+                              "href": "https://ictactjournals.in/paper/IJCT_Vol_13_Iss_3_Paper_5_2748_2752.pdf",
+                              "target": "_blank"
                             }
                           ]
                         },
@@ -1446,7 +1449,8 @@
                           "links": [
                             {
                               "text": "Analysis of Spectrum Handoff in Cognitive Radio Network Using Spectrum Binary Particle Swarm Optimization",
-                              "href": "researchgate.net/profile/Mkalpana-Devi/publication/384892275_Analysis_of_Spectrum_Handoff_in_Cognitive_Radio_Network_Using_Spectrum_Binary_Particle_Swarm_Optimization/links/670cc39868e0f20a61121212/Analysis-of-Spectrum-Handoff-in-Cognitive-Radio-Network-Using-Spectrum-Binary-Particle-Swarm-Optimization.pdf"
+                              "href": "researchgate.net/profile/Mkalpana-Devi/publication/384892275_Analysis_of_Spectrum_Handoff_in_Cognitive_Radio_Network_Using_Spectrum_Binary_Particle_Swarm_Optimization/links/670cc39868e0f20a61121212/Analysis-of-Spectrum-Handoff-in-Cognitive-Radio-Network-Using-Spectrum-Binary-Particle-Swarm-Optimization.pdf",
+                              "target": "_blank"
                             }
                           ]
                         },

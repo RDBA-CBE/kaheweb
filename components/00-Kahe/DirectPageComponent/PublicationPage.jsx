@@ -1,11 +1,13 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, navigateBackWithFallback } from "@/utils/functions.utils";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import "venobox/dist/venobox.min.css";
 import TableCom from "../Components/PaginationTable";
 import ImageGrid from "../common-components/ImageGrid";
 
 const PublicationPage = ({ publicationsContent }) => {
+  const router = useRouter();
   console.log("Content", publicationsContent);
 
   const [activeIndex, setActiveIndex] = useState(0);
@@ -32,7 +34,7 @@ const PublicationPage = ({ publicationsContent }) => {
   };
 
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(router, publicationsContent?.breadcrumbItems);
   };
 
   return (
@@ -103,7 +105,7 @@ const PublicationPage = ({ publicationsContent }) => {
                 >
                   <span className="faculty-ti">{item.faculty_name}</span>
                   <span className="research-acc-icon">
-                    <i class="feather-chevron-down"></i>
+                    <i className="feather-chevron-down"></i>
                   </span>
                 </button>
 
@@ -185,7 +187,7 @@ const PublicationPage = ({ publicationsContent }) => {
                 >
                   <span className="faculty-ti">{item.faculty_name}</span>
                   <span className="research-acc-icon">
-                    <i class="feather-chevron-down"></i>
+                    <i className="feather-chevron-down"></i>
                   </span>
                 </button>
 
@@ -244,7 +246,7 @@ const PublicationPage = ({ publicationsContent }) => {
                     >
                       <span className="faculty-ti">{item.title}</span>
                       <span className="research-acc-icon">
-                        <i class="feather-chevron-down"></i>
+                        <i className="feather-chevron-down"></i>
                       </span>
                     </button>
 

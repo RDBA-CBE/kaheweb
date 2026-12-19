@@ -1,6 +1,6 @@
 "use client";
 
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import Link from "next/link";
 import React, { useState } from "react";
 
@@ -170,7 +170,7 @@ const PaginatedTable = ({ table }) => {
                       cell.url ? (
                         <Link
                           href={cell.url}
-                          target={cell.target}
+                          target={getLinkTarget(cell.url, cell.target)}
                           className="d-flex justify-content-between align-items-center"
                         >
                           <span>{cell.text}</span>

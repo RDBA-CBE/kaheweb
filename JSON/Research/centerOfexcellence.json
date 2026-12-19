@@ -5,10 +5,17 @@
     "bannerCon": "Driving innovation, quality, and leadership through academic and industry excellence.",
     "applyLink": "/"
   },
-
   "ResearchCentres": {
     "title": "List of Research Centres",
     "items1": [
+      {
+        "src": "/images/Kahe/general/g-overview.webp",
+        "content": "Centre for AI & Autonomous Aerial System"
+      },
+      {
+        "src": "/images/Kahe/general/g-overview.webp",
+        "content": "Centre for Immersive Reality & Gaming"
+      },
       {
         "src": "/images/Kahe/research/small-img/list-of-research-centres/1.webp",
         "content": "Centre for Cancer Research and Animal Cell Culture"
@@ -18,11 +25,11 @@
         "content": "Centre for Architecture and Heritage"
       },
       {
-      "src": "/images/Kahe/research/small-img/list-of-research-centres/3.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/3.webp",
         "content": "Centre for Natural products and functional foods"
       },
       {
-       "src": "/images/Kahe/research/small-img/list-of-research-centres/4.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/4.webp",
         "content": "Centre for Material Science"
       },
       {
@@ -34,7 +41,7 @@
         "content": "Centre for Advanced Battery Research"
       },
       {
-       "src": "/images/Kahe/research/small-img/list-of-research-centres/7.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/7.webp",
         "content": "Centre for Energy and Environment"
       },
       {
@@ -46,11 +53,11 @@
         "content": "Centre for Biophotonics and Technology"
       },
       {
-       "src": "/images/Kahe/research/small-img/list-of-research-centres/10.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/10.webp",
         "content": "Centre for Food nanotechnology"
       },
       {
-       "src": "/images/Kahe/research/small-img/list-of-research-centres/11.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/11.webp",
         "content": "Centre for Bioinformatics"
       },
       {
@@ -58,12 +65,11 @@
         "content": "Centre for Computational Physics"
       },
       {
-         "src": "/images/Kahe/research/small-img/list-of-research-centres/13.webp",
+        "src": "/images/Kahe/research/small-img/list-of-research-centres/13.webp",
         "content": "Centre for Active Pharmaceutical Ingredient"
       }
     ]
   },
-
   "centerforBioinformatics": {
     "content": [
       {
@@ -73,28 +79,25 @@
       }
     ]
   },
-
   "centreforMaterialsScience": {
     "content": [
       {
         "title1": "Centre for Materials Science",
         "content": "The Centre for Materials Science (CMS) is dedicated to pioneering research, technological innovation, and education in the field. With three cutting-edge laboratories focusing on functional materials, surface engineering, and material testing, CMS explores a wide spectrum of materials, from sustainable infrastructure to biomedical applications., we delve into diverse realms such as additive materials, energy storage solutions, sustainable infrastructure materials, and electronics/photonics devices. Through its endeavours, CMS aims to drive research advancements, foster technological innovation, provide education and training opportunities, facilitate international collaboration, and secure research funding to propel the field of Materials Science forward into the future. Join us in unlocking the potential of materials for a brighter, more sustainable future.",
-         "src": "/images/Kahe/research/COE/centre-for-materialsscience.webp"
+        "src": "/images/Kahe/research/COE/centre-for-materialsscience.webp"
       }
     ]
   },
-
   "centreforCancerResearch": {
     "content": [
       {
         "title1": "Centre for Cancer Research",
         "content": "Centre for Cancer Research is aimed at understanding the progression of cancer and actively study the role of growth factor signaling during the cancer metastasis. The centre has cell culture and animal house facilities. The centre is also collaborating clinicians for joint research initiatives. Expertise of the centre facilities include cell culture, molecular biology and small experimental animal-based experiments.",
-         "src": "/images/Kahe/research/COE/centre-for-cancerresearch.webp"
+        "src": "/images/Kahe/research/COE/centre-for-cancerresearch.webp"
       }
     ],
-     "src": "/images/Kahe/research/COE/centre-for-cancerresearch.webp"
+    "src": "/images/Kahe/research/COE/centre-for-cancerresearch.webp"
   },
-
   "CARVR": {
     "content": [
       {
@@ -104,7 +107,6 @@
       }
     ]
   },
-
   "CEE": {
     "content": [
       {
@@ -115,25 +117,24 @@
             "icon": "feather-chevrons-right",
             "clsname": "justify-content-start py-2",
             "text": "International Conference on Advanced Materials for Energy and Environment Sustainability (ICAME2S 2025)",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/02/ICAME2S_2025.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/02/ICAME2S_2025.pdf",
+            "target": "_blank"
           }
         ],
-         "src": "/images/Kahe/research/COE/center-for-cee.webp"
+        "src": "/images/Kahe/research/COE/center-for-cee.webp"
       }
     ]
   },
-
   "ABRC": {
     "content": [
       {
-        "title1": "Advanced battery research centre(ABRC)",
+        "title1": "Advanced battery research centre (ABRC)",
         "content": "ABRC works in collaboration with Industries to develop energy storage systems based on Lithium-ion, Metal-air batteries, solar Photovoltaic (PV) and Hydrogen fuel cells. ABRC is a battery testing centre with all latest equipment’s to test batteries as per various international standards. ABRC imparts value-based education and permits students to do project works, internships, helps to become entrepreneurs and generate employment.",
-         "src": "/images/Kahe/research/COE/abrc.webp"
+        "src": "/images/Kahe/research/COE/abrc.webp"
       }
     ],
-     "src": "/images/Kahe/research/COE/abrc.webp"
+    "src": "/images/Kahe/research/COE/abrc.webp"
   },
-
   "CMC": {
     "content": [
       {
@@ -142,15 +143,13 @@
         "src": "/images/Kahe/research/COE/cmc.webp"
       }
     ],
-     "src": "/images/Kahe/research/COE/cmc.webp"
+    "src": "/images/Kahe/research/COE/cmc.webp"
   },
-
   "centreforNatural": {
     "content": [
       {
         "title1": "Centre for Natural Products and Functional Foods",
         "title": "Funded Project:",
-
         "src": "/images/Kahe/research/COE/centre-for-narturalproducts.webp",
         "links": [
           {
@@ -187,57 +186,131 @@
             "icon": "feather-chevrons-right",
             "clsname": "justify-content-start py-2 mt-4",
             "text": "Description for DBT Instrument",
-            "url": "https://kahedu.edu.in/research/center-of-excellence/dbt-sponsored-instrument-facilities-under-ner-bpmc-scheme/"
+            "url": "/research/center-of-excellence/dbt-sponsored-instrument-facilities-under-ner-bpmc-scheme/"
           },
           {
             "icon": "feather-chevrons-right",
             "clsname": "justify-content-start py-2 ",
             "text": "Final Fixed Assets",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Final-FIXED-ASSETS-27.12.2024.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Final-FIXED-ASSETS-27.12.2024.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-
     "src": "/images/Kahe/general/g-overview.webp"
   },
-
   "sophisticatedInstruments": {
-    "title": "Sophisticated Instruments Facilities @ KAHE",
+    "title": "Sophisticated instruments facilities @ KAHE",
     "content": [
-      { "id": 1, "title": "ZOE Fluorescent cell imager" },
-      { "id": 2, "title": "Stratagene Mx 3005P" },
-      { "id": 3, "title": "Planetary ball mill" },
+      {
+        "id": 1,
+        "title": "ZOE Fluorescent cell imager"
+      },
+      {
+        "id": 2,
+        "title": "Stratagene Mx 3005P"
+      },
+      {
+        "id": 3,
+        "title": "Planetary ball mill"
+      },
       {
         "id": 4,
         "title": "Electrochemical workstations (CHI660E & VersaSTAT)"
       },
-      { "id": 5, "title": "HIOKI LCR metre" },
-      { "id": 6, "title": "Universal Testing Machine" },
-      { "id": 7, "title": "Micro Hardness Tester" },
-      { "id": 8, "title": "Horiba Fluorescence Spectrophotometer" },
-      { "id": 9, "title": "NETZSCH Simultaneous Thermal analyser" },
-      { "id": 10, "title": "NETZSCH Differential Scanning Calorimetery" },
-      { "id": 11, "title": "Thermal evaporation unit" },
-      { "id": 12, "title": "Battery multiple parameter tester" },
-      { "id": 13, "title": "UV-2450 UV Visible spectrophotometer" },
-      { "id": 14, "title": "Gas Chromatography" },
-      { "id": 15, "title": "Atomic Absorption Spectrophotometer" },
-      { "id": 16, "title": "2D gel Electrophoresis and Chemidoc" },
-      { "id": 17, "title": "Gene gun" },
-      { "id": 18, "title": "Fluorescence Microscopy" },
-      { "id": 19, "title": "Ultra High-performance Liquid Chromatography" },
-      { "id": 20, "title": "Rota vapour systems" },
-      { "id": 21, "title": "Raman spectrometer" },
-      { "id": 22, "title": "FTIR Spectrometer" },
-      { "id": 23, "title": "UV 3200 Double Beam Spectrophotometer" },
+      {
+        "id": 5,
+        "title": "HIOKI LCR metre"
+      },
+      {
+        "id": 6,
+        "title": "Universal Testing Machine"
+      },
+      {
+        "id": 7,
+        "title": "Micro Hardness Tester"
+      },
+      {
+        "id": 8,
+        "title": "Horiba Fluorescence Spectrophotometer"
+      },
+      {
+        "id": 9,
+        "title": "NETZSCH Simultaneous Thermal analyser"
+      },
+      {
+        "id": 10,
+        "title": "NETZSCH Differential Scanning Calorimetery"
+      },
+      {
+        "id": 11,
+        "title": "Thermal evaporation unit"
+      },
+      {
+        "id": 12,
+        "title": "Battery multiple parameter tester"
+      },
+      {
+        "id": 13,
+        "title": "UV-2450 UV Visible spectrophotometer"
+      },
+      {
+        "id": 14,
+        "title": "Gas Chromatography"
+      },
+      {
+        "id": 15,
+        "title": "Atomic Absorption Spectrophotometer"
+      },
+      {
+        "id": 16,
+        "title": "2D gel Electrophoresis and Chemidoc"
+      },
+      {
+        "id": 17,
+        "title": "Gene gun"
+      },
+      {
+        "id": 18,
+        "title": "Fluorescence Microscopy"
+      },
+      {
+        "id": 19,
+        "title": "Ultra High-performance Liquid Chromatography"
+      },
+      {
+        "id": 20,
+        "title": "Rota vapour systems"
+      },
+      {
+        "id": 21,
+        "title": "Raman spectrometer"
+      },
+      {
+        "id": 22,
+        "title": "FTIR Spectrometer"
+      },
+      {
+        "id": 23,
+        "title": "UV 3200 Double Beam Spectrophotometer"
+      },
       {
         "id": 24,
         "title": "Marvern Particle size and Zeta potential analyzer"
       },
-      { "id": 25, "title": "Fermenter with accessories" },
-      { "id": 26, "title": "Fraction collector" },
-      { "id": 27, "title": "Microwave synthesizer" }
+      {
+        "id": 25,
+        "title": "Fermenter with accessories"
+      },
+      {
+        "id": 26,
+        "title": "Fraction collector"
+      },
+      {
+        "id": 27,
+        "title": "Microwave synthesizer"
+      }
     ]
   }
 }

@@ -2,7 +2,7 @@ import React from "react";
 import ContentCard from "./ContentCard";
 import Slider from "../common-components/Slider";
 import Link from "next/link";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 
 const ParaImageSlider = ({ data, order }) => {
   return (
@@ -35,6 +35,7 @@ const ParaImageSlider = ({ data, order }) => {
                   <Link
                     className="kahe-btn-primary rbt-btn hover-icon-reverse"
                     href={data?.btn?.btnUrl}
+                    target={getLinkTarget(data?.btn?.btnUrl, data?.btn?.target)}
                   >
                     <span className="icon-reverse-wrapper">
                       <span className="btn-text">{data?.btn?.btnText}</span>

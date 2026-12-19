@@ -119,7 +119,7 @@
                   "text": ""
                 },
                 "col4": {
-                  "text": "Nominee from BoM"
+                  "text": "Nominee from Executive Council"
                 }
               },
               {
@@ -169,7 +169,7 @@
                   "text": "6"
                 },
                 "col2": {
-                  "text": "Mr. R. Saravanakumar, Chairman, Ganapathy Grand Son Groups of Companies, Coimbatore"
+                  "text": "Dr. R. Shanmugam, Advocate, Coimbatore"
                 },
                 "col3": {
                   "text": ""
@@ -183,7 +183,7 @@
                   "text": "7"
                 },
                 "col2": {
-                  "text": "Mr. J. Karthik, Managing Director, Mech ‘N’ Tech Engineers (P) Ltd, Coimbatore"
+                  "text": "Mr.Keerthivasan Venkat, Director, Ochera Ventures Pvt. Limited, Coimbatore."
                 },
                 "col3": {
                   "text": ""
@@ -197,7 +197,7 @@
                   "text": "8"
                 },
                 "col2": {
-                  "text": "Mr. P.S. Ramachandran, Centre Head, State Street, Coimbatore"
+                  "text": "Mr.T.Narendran, Vice President, Aquasub Engineering, Thudiyalur, Coimbatore"
                 },
                 "col3": {
                   "text": ""
@@ -211,7 +211,7 @@
                   "text": "9"
                 },
                 "col2": {
-                  "text": "Mr. C. Rajasekaran, Managing Director, Sekar Group of Companies, Coimbatore"
+                  "text": "Dr. Bharathiraja, General Manager, Business Development, Burman Hospitality, Bangalore."
                 },
                 "col3": {
                   "text": ""
@@ -225,7 +225,7 @@
                   "text": "10"
                 },
                 "col2": {
-                  "text": "Dr. V. Ragavi, Dean, Faculty of Arts, Science, Commerce and Management"
+                  "text": "Dr. V. Ragavi (FASCM / DEAN)"
                 },
                 "col3": {
                   "text": ""
@@ -239,7 +239,7 @@
                   "text": "11"
                 },
                 "col2": {
-                  "text": "Dr. A. Amudha, Dean, Faculty of Engineering"
+                  "text": "Dr. A. Amudha (FoE / DEAN)"
                 },
                 "col3": {
                   "text": ""
@@ -253,7 +253,7 @@
                   "text": "12"
                 },
                 "col2": {
-                  "text": "Ar. P. Kathiravan, Dean, Faculty of Architecture Design and Planning"
+                  "text": "Ar. P. Kathiravan (FADP / DEAN)"
                 },
                 "col3": {
                   "text": ""
@@ -267,7 +267,7 @@
                   "text": "13"
                 },
                 "col2": {
-                  "text": "Dr. D. Kumudha, Dean, Faculty of Pharmacy"
+                  "text": "Dr. D. Kumudha (FoP / DEAN)"
                 },
                 "col3": {
                   "text": ""
@@ -281,7 +281,7 @@
                   "text": "14"
                 },
                 "col2": {
-                  "text": "Dr. K. Sathish Kumar, Dept. of Mechanical Engineering"
+                  "text": "Dr.V. Janaka Maya Devi (FPA/DEAN)"
                 },
                 "col3": {
                   "text": ""
@@ -295,7 +295,7 @@
                   "text": "15"
                 },
                 "col2": {
-                  "text": "Dr. S. Veni, Dept. of Computer Science"
+                  "text": "Dr. S. Veni (Assistant Director, Research)"
                 },
                 "col3": {
                   "text": ""
@@ -309,7 +309,7 @@
                   "text": "16"
                 },
                 "col2": {
-                  "text": "Mr. K. Kathirvel, Dept. of Computer Science"
+                  "text": "Dr. R.Velmurugan (FASCM/ASP/Commerce)"
                 },
                 "col3": {
                   "text": ""
@@ -337,7 +337,7 @@
                   "text": "18"
                 },
                 "col2": {
-                  "text": "Dr. R. Santhosh, Head, Dept. of Computer Science and Engineering"
+                  "text": "Dr. D. Prema (FoE/AP/BME)"
                 },
                 "col3": {
                   "text": ""
@@ -351,7 +351,7 @@
                   "text": "19"
                 },
                 "col2": {
-                  "text": "Ar. M. R. Ramakrishnamoorthy, Faculty of Architecture Design and Planning"
+                  "text": "Ar. M. R. Ramakrishnamoorthy (FADP / ASP)"
                 },
                 "col3": {
                   "text": ""
@@ -365,7 +365,35 @@
                   "text": "20"
                 },
                 "col2": {
-                  "text": "Mr. G. Arjun Ajith (23ITU203) III B.Sc. IT"
+                  "text": "Dr. K. Gayathri (FoP / AP)"
+                },
+                "col3": {
+                  "text": ""
+                },
+                "col4": {
+                  "text": "Faculty Member"
+                }
+              },
+              {
+                "col1": {
+                  "text": "21"
+                },
+                "col2": {
+                  "text": "Dr. K. Kathirvel (FASCM / AP/Coordinator, IQAC)"
+                },
+                "col3": {
+                  "text": ""
+                },
+                "col4": {
+                  "text": "Faculty Member"
+                }
+              },
+              {
+                "col1": {
+                  "text": "22"
+                },
+                "col2": {
+                  "text": "Ms.S.M. Indhu Vathana (25BEBME022), II BME"
                 },
                 "col3": {
                   "text": ""
@@ -376,7 +404,7 @@
               },
               {
                 "col1": {
-                  "text": "21"
+                  "text": "23"
                 },
                 "col2": {
                   "text": "Director, IQAC"
@@ -513,7 +541,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Student Satisfaction Survey",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/SSS-Report-2023-24-07-05-2024.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/12/SSS-Report-2023-24-07-05-2024.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -525,7 +554,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Orientation Programme on Quality Issues in Maintaining Course File and Log Book",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/1.-Orientation-Programme-on-Quality-Issues-in-Maintaining-Course-File-and-Log-Book.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/1.-Orientation-Programme-on-Quality-Issues-in-Maintaining-Course-File-and-Log-Book.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -537,7 +567,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Workshop on Content Development for Digital Platforms",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/2.-Workshop-on-Content-Development-for-Digital-Platforms.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/2.-Workshop-on-Content-Development-for-Digital-Platforms.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -549,7 +580,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Workshop on Enhancing Academic Quality",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/3.-Workshop-on-Enhancing-Academic-Quality-1.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/05/3.-Workshop-on-Enhancing-Academic-Quality-1.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -561,7 +593,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Research Day Celebration 2024",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/Report-on-Research-Day-01-03-2024.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/Report-on-Research-Day-01-03-2024.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -578,31 +611,34 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Student Satisfaction Survey",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/1.Student-Satisfaction-Survey.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/1.Student-Satisfaction-Survey.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Orientation Programme on Quality Issues in Maintaining Course File and Log Book",
+              "subtitle": "Research Day 2023",
               "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Research Day 2023",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/2.Research-Day-2023.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/2.Research-Day-2023.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Workshop on Content Development for Digital Platforms",
+              "subtitle": "Workshop on Enhancing Quality of Teaching Learning Process",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Workshop on Enhancing Quality of Teaching Learning Process",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/3.Workshop-on-Enhancing-Quality-of-Teaching-Learning-Process.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/3.Workshop-on-Enhancing-Quality-of-Teaching-Learning-Process.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -614,7 +650,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Workshop on Student Centric Methods",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/4.Workshop-on-Student-Centric-Methods.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/4.Workshop-on-Student-Centric-Methods.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -626,31 +663,34 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Orientation Programme on Quality Issues in Maintaining Course file and Log book",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/5.Orientation-Programme-on-Quality-Issues-in-Maintaining-Course-file-and-Log-book.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/5.Orientation-Programme-on-Quality-Issues-in-Maintaining-Course-file-and-Log-book.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "Orientation Programme on Quality Issues in Documentation Process",
-              "id": 5,
+              "id": 6,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Orientation Programme on Quality Issues in Documentation Process",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/6.Orientation-Programme-on-Quality-Issues-in-Documentation-Process.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/6.Orientation-Programme-on-Quality-Issues-in-Documentation-Process.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "Orientation Programme on Revised MAR Template in Excel Format",
-              "id": 6,
+              "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Orientation Programme on Revised MAR Template in Excel Format",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/7.Orientation-Programme-on-Revised-MAR-Template-in-Excel-Format.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/7.Orientation-Programme-on-Revised-MAR-Template-in-Excel-Format.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -665,33 +705,36 @@
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Student Satisfaction Survey",
+                  "title": "Student Satisfaction Survey 2021-2022",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/12/SSS-Report-2021-2022.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/12/SSS-Report-2021-2022.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "Research Day Celebration 2022",
-              "id": 1,
+              "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Research Day Celebration 2022",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/03/Research-Day-Celebrations-2022.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/03/Research-Day-Celebrations-2022.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Research Day Celebration 2022",
-              "id": 1,
+              "subtitle": "Programme on National Education Policy 2020",
+              "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Programme on National Education Policy 2020",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/National-Education-Policy-2020-Vision-and-Action.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/National-Education-Policy-2020-Vision-and-Action.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -708,7 +751,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Workshop on Revised Guidelines on Assessment and Accreditation by NAAC",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/04/Report-on-Workshop-on-Revised-Guidelines-of-NAAC-20-11-2020.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/04/Report-on-Workshop-on-Revised-Guidelines-of-NAAC-20-11-2020.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -720,19 +764,21 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Faculty Orientation Programme 2020-2021",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/01/FoP-Report-20-21.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/01/FoP-Report-20-21.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Student Satisfaction Survey 2020-2021",
+              "subtitle": "Student Satisfaction Surveuy 2020-2021",
               "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Student Satisfaction Survey 2020-2021",
+                  "title": "Student Satisfaction Surveuy 2020-2021",
                   "item": "Download",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/01/Student-Satisfaction-Surveuy-2020-2021.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/01/Student-Satisfaction-Surveuy-2020-2021.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -749,7 +795,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Student Satisfaction Survey Academic Year 2019-2020",
                   "item": "Student Satisfaction Survey Academic Year 2019-2020",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/12/SSS-IQAC-2019-2020.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/12/SSS-IQAC-2019-2020.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -761,7 +808,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Administrative Training Programme for NTS",
                   "item": "Administrative Training Programme for NTS",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/09.03.2020-to-16.03.2020-Administrative-Training-Programme-for-NTS.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/09.03.2020-to-16.03.2020-Administrative-Training-Programme-for-NTS.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -773,7 +821,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Two day workshop on OBE for Faculty Members",
                   "item": "Two day workshop on OBE for Faculty Members",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/29.02.2020-to-01.03.2020-Two-day-workshop-on-OBE-for-Faculty-Membrs.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/29.02.2020-to-01.03.2020-Two-day-workshop-on-OBE-for-Faculty-Membrs.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -785,7 +834,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Orientation Programme for Faculty Members on Quality issues",
                   "item": "Orientation Programme for Faculty Members on Quality issues",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/19.02.2020-Orientation-Programme-for-Faculty-Members-on-Quality-issues.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/19.02.2020-Orientation-Programme-for-Faculty-Members-on-Quality-issues.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -797,7 +847,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Special lecture on enhancing quality of HE",
                   "item": "Special lecture on enhancing quality of HE",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/29.01.2020-Special-lecture-on-enhancing-quality-of-HE.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/29.01.2020-Special-lecture-on-enhancing-quality-of-HE.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -809,31 +860,34 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "First aid workshop report",
                   "item": "First aid workshop report",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/27.01.2020-First-aid-workshop-report.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/27.01.2020-First-aid-workshop-report.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Guidelines for Seminar, Conference, Symposia",
+              "subtitle": "Guidelines for Seminar, Conference,Symposia",
               "id": 7,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Guidelines for Seminar, Conference, Symposia",
-                  "item": "Guidelines for Seminar, Conference, Symposia",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/21.01.2020-Guidelines-for-SeminarConferenceSymposia.pdf"
+                  "title": "Guidelines for Seminar, Conference,Symposia",
+                  "item": "Guidelines for Seminar, Conference,Symposia",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/21.01.2020-Guidelines-for-SeminarConferenceSymposia.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Special Lecture on ICCSR Schemes Programmes including Fellowships and Projects",
+              "subtitle": "Special Lecture on “ICCSR Schemes Programmes including Fellowships and Projects",
               "id": 8,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Special Lecture on ICCSR Schemes Programmes including Fellowships and Projects",
-                  "item": "Special Lecture on ICCSR Schemes Programmes including Fellowships and Projects",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/03.01.2020-Special-Lecture-on-ICCSR-Schemes-Programmes-including-Fellowships-and-Projects.pdf"
+                  "title": "Special Lecture on “ICCSR Schemes Programmes including Fellowships and Projects",
+                  "item": "Special Lecture on “ICCSR Schemes Programmes including Fellowships and Projects",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/03.01.2020-Special-Lecture-on-ICCSR-Schemes-Programmes-including-Fellowships-and-Projects.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -845,19 +899,21 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "World Quality Day 2019",
                   "item": "World Quality Day 2019",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/14.11.2019-World-Quality-Day-2019.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/14.11.2019-World-Quality-Day-2019.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
-              "subtitle": "Special Lecture on the importance of publishing in Scopus Indexed Journals",
+              "subtitle": "Special Lecture on “ The importance of publishing in Scopus Indexed Journals” in association with CHRD",
               "id": 10,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Special Lecture on the importance of publishing in Scopus Indexed Journals in association with CHRD",
-                  "item": "Special Lecture on the importance of publishing in Scopus Indexed Journals in association with CHRD",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/11.10.2019-Special-Lecture-on-The-importance-of-publishing-in-Scopus-Indexed-Journals-in-association-with-CHRD.pdf"
+                  "title": "Special Lecture on “ The importance of publishing in Scopus Indexed Journals” in association with CHRD",
+                  "item": "Special Lecture on “ The importance of publishing in Scopus Indexed Journals” in association with CHRD",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/11.10.2019-Special-Lecture-on-The-importance-of-publishing-in-Scopus-Indexed-Journals-in-association-with-CHRD.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -874,7 +930,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Digital Promotion",
                   "item": "Digital Promotion",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/digital-promotion.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/digital-promotion.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -886,7 +943,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Outcome Based Education",
                   "item": "Outcome Based Education",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Outcome-Based-Education.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Outcome-Based-Education.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -898,7 +956,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Quality mandate staff meeting 25.09.2018",
                   "item": "Quality mandate staff meeting 25.09.2018",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Quality-mandate-staff-meeting-25.09.2018.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Quality-mandate-staff-meeting-25.09.2018.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -910,7 +969,8 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "World Quality Day",
                   "item": "World Quality Day",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/World-Quality-Day.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/World-Quality-Day.pdf",
+                  "target": "_blank"
                 }
               ]
             },
@@ -922,14 +982,15 @@
                   "src": "/images/Kahe/Innerpages/file.png",
                   "title": "Student Satisfaction Survey Academic Year 2018-2019",
                   "item": "Student Satisfaction Survey Academic Year 2018-2019",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/01/Student-Satisfaction-Survey-2018-2019.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/01/Student-Satisfaction-Survey-2018-2019.pdf",
+                  "target": "_blank"
                 }
               ]
             }
           ]
         },
         {
-          "title1": "Faculty Orientation programme",
+          "title1": "Faculty Orientation programme photos",
           "content": [
             {
               "subtitle": "Faculty Orientation Programme on NAAC Accrediation – New Guidelines",
@@ -937,9 +998,10 @@
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "title": "Faculty Orientation Programme on NAAC Accrediation – New Guidelines",
+                  "title": "Flex – NAAC Orientation Dec 2018",
                   "item": "Flex – NAAC Orientation Dec 2018",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/digital-promotion.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Flex-NAAC-Orientation-Dec-2018.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -1013,7 +1075,7 @@
             {
               "id": 14,
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/14-1024x768.jpg",
-              "alt": "top civil engineering colleges in coimbatore, India"
+              "alt": "top civil engineering colleges in coimbatore,India"
             },
             {
               "id": 15,
@@ -1032,80 +1094,128 @@
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Letter of initiative",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Letter-of-initiative.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Letter-of-initiative.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report_on_FDP",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report_on_FDP.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report_on_FDP.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "NTS Training Program",
-              "id": 1,
+              "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report -NTS Training 8.06.17 to 9.06.17",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-NTS-Training-8.06.17-to-9.06.17.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-NTS-Training-8.06.17-to-9.06.17.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Workshop for Non Teaching",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Workshop-for-Non-Teaching.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Workshop-for-Non-Teaching.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "SPSS",
-              "id": 1,
+              "id": 3,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report – 11.6.18 to 12.6.18",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-11.6.18-to-12.6.18.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-11.6.18-to-12.6.18.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report – 12.3.18 to 14.3.18",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-12.3.18-to-14.3.18.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-12.3.18-to-14.3.18.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report 4.6.18 to 7.6.18",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-4.6.18-to-7.6.18.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-4.6.18-to-7.6.18.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Report 14.11.17 to 17.11.17",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-14.11.17-to-17.11.17.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Report-14.11.17-to-17.11.17.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "Standardisation of Template",
-              "id": 1,
+              "id": 4,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Club Certificate",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Club-Certificate.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Club-Certificate.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Department and Associate Certificate",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Department-and-Associate-Certificate.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Department-and-Associate-Certificate.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Department Certificate",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Department-certificate.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Department-certificate.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Invitation",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Invitation.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Invitation.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Academic Audit",
+              "id": 5,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Academic Audit",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Academic-Audit.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Documentation Audit Report",
+              "id": 6,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Documentation Audit Report",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/documentation-audit-report.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "Orientation Program for Newly Joined Faculty Members",
+              "id": 7,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Orientation Program for Newly Joined Faculty Members",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Orientation-program-for-newly-joned-faculty-members.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -1121,40 +1231,45 @@
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "GST",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/GST.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/GST.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "IPR",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/IPR.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/IPR.pdf",
+                  "target": "_blank"
                 }
               ]
             },
             {
               "subtitle": "",
-              "id": 1,
+              "id": 2,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Examination Reforms and Mechanics of Setting Question Paper Workshop",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Examination-Reforms-and-Mechanics-of-Setting-Question-Paper-Workshop-21.01.2017.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Examination-Reforms-and-Mechanics-of-Setting-Question-Paper-Workshop-21.01.2017.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Feedback System Report",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/feedback-system-report.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/feedback-system-report.pdf",
+                  "target": "_blank"
                 },
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Role of IQAC and Quality Metrics in HEIs 12-09-16",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Role-of-IQAC-and-Quality-Metrics-in-HEIs-12-09-16.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Role-of-IQAC-and-Quality-Metrics-in-HEIs-12-09-16.pdf",
+                  "target": "_blank"
                 }
               ]
             }
           ]
         },
         {
-          "title1": "2016 – 2017",
+          "title1": "2015 – 2016",
           "content": [
             {
               "subtitle": "Quality Enhancement Programme",
@@ -1163,7 +1278,8 @@
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
                   "item": "Quality Enhancement Programme",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Quality-Enhancement-Programme-20.04.2016-to-24.04.2016.pdf"
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Quality-Enhancement-Programme-20.04.2016-to-24.04.2016.pdf",
+                  "target": "_blank"
                 }
               ]
             }
@@ -1177,19 +1293,25 @@
         "title": "NIRF 2025",
         "content": [
           {
-            "src":"/images/Kahe/IQAC/nirf/overall.svg",
+            "src": "/images/Kahe/Innerpages/file.png",
+            "title": "NIRF Home Page",
+            "url": "https://www.nirfindia.org/Home",
+            "target": "_blank"
+          },
+          {
+            "src": "/images/Kahe/IQAC/nirf/overall.svg",
             "title": "Overall",
             "url": "https://karpagam.com/fpdf/kahe/nirf-overall-2025/mobile/index.html",
             "target": "_blank"
           },
           {
-            "src":"/images/Kahe/IQAC/nirf/innovation.svg",
+            "src": "/images/Kahe/IQAC/nirf/innovation.svg",
             "title": "Innovation",
             "url": "https://karpagam.com/fpdf/kahe/nirf-innovation-2025/mobile/index.html",
             "target": "_blank"
           },
           {
-             "src":"/images/Kahe/IQAC/nirf/sdg.svg",
+            "src": "/images/Kahe/IQAC/nirf/sdg.svg",
             "title": "SDG",
             "url": "https://karpagam.com/fpdf/kahe/nirf-sdg-2025/mobile/index.html",
             "target": "_blank"
@@ -1279,18 +1401,13 @@
               {
                 "src": "/images/Kahe/Innerpages/file.png",
                 "item": "Open Link",
-                "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/08/KAHE-10.03.2021.pdf"
+                "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/08/KAHE-10.03.2021.pdf",
+                "target": "_blank"
               }
             ]
           }
         ],
-        "src": [
-          {
-            "id": 1,
-            "src": "ssss.jpg",
-            "alt": "top 10 biotechnology colleges in coimbatore"
-          }
-        ]
+        "src": []
       }
     },
     {
@@ -1309,12 +1426,12 @@
               {
                 "icon": "feather-phone-call",
                 "text": "0422 – 2980011 – 14.",
-                "url": "tel:0422298001114."
+                "url": "tel:04222980011"
               },
               {
                 "icon": "feather-mail",
                 "text": "iqac@kahedu.edu.in",
-                "url": "mailto:  iqac@kahedu.edu.in"
+                "url": "mailto:iqac@kahedu.edu.in"
               }
             ]
           }

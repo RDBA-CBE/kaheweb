@@ -11,6 +11,114 @@ export const truncateText = (text = "", maxLength = 100) => {
   return text.length > maxLength ? text.slice(0, maxLength) + "..." : text;
 };
 
+export const isPdfUrl = (url = "") =>
+  /\.pdf(\?|#|$)/i.test(String(url || "").trim());
+
+export const getLinkTarget = (url = "", target, fallback) => {
+  if (target === "__blank" || target === "blank") return "_blank";
+  if (target) return target;
+  if (isPdfUrl(url)) return "_blank";
+  return fallback;
+};
+
+export const isExternalUrl = (url = "") =>
+  /^(https?:)?\/\//i.test(String(url || "").trim());
+
+/**
+ * Builds inline image and container styles when width, height, or object-fit are specified in JSON.
+ */
+export const getCustomImageStyle = (item = {}) => {
+  const width = item?.imageWidth;
+  const height = item?.imageHeight;
+  const objectFit = item?.imageObjectFit || item?.objectFit;
+  const background = item?.imageBackground;
+
+  if (!width && !height && !objectFit && !background) {
+    return { hasImageStyles: false, imgStyle: undefined, wrapperStyle: undefined };
+  }
+
+  return {
+    hasImageStyles: true,
+    imgStyle: {
+      ...(width ? { width } : {}),
+      ...(height ? { height } : {}),
+      ...(objectFit ? { objectFit } : {}),
+      ...(background ? { background } : {}),
+      maxWidth: "100%",
+    },
+    wrapperStyle: {
+      maxHeight: "none",
+      ...(width ? { flex: "0 0 auto" } : {}),
+    },
+  };
+};
+
+export const formatSidebarLink = (link = "") => {
+  const trimmed = String(link || "").trim();
+  if (!trimmed || trimmed === "#" || trimmed === "/#") return "#";
+  if (isExternalUrl(trimmed)) return trimmed;
+  return `/${trimmed.replace(/^\/+/, "")}`;
+};
+
+export const isSidebarPathActive = (currentPath = "", link = "") => {
+  const trimmed = String(link || "").trim();
+  if (!trimmed || trimmed === "#" || trimmed === "/#" || isExternalUrl(trimmed)) {
+    return false;
+  }
+  const normalize = (path = "") => path.replace(/\/+$/, "");
+  return normalize(currentPath) === normalize(formatSidebarLink(trimmed));
+};
+
+const SPECIALIZATION_ACTIVE_MENU = {
+  "Department of Cyber Security": "cyber",
+  "Department of Cognitive Systems": "cognitive",
+  "Department of Commerce with Computer Applications": "bcomCA",
+  "Department of Commerce with IT": "bcomIT",
+  "Department of Professional Accounting": "bcomPA",
+  "Department of Business Process Services": "bcomBPS",
+  "Department of Business Process Service": "bcomBPS",
+  "Department of International Accounting and Finance": "bcomIAF",
+  "Department of Financial Analytics": "bcomFA",
+};
+
+export const syncDepartmentActiveMenu = (title = "", link = "") => {
+  if (typeof window === "undefined") return;
+  const isSharedDeptLink =
+    link.includes("department-of-computer-technology") ||
+    link.includes("department-of-commerce");
+  if (!isSharedDeptLink) return;
+
+  const activeKey = SPECIALIZATION_ACTIVE_MENU[title];
+  if (activeKey) {
+    localStorage.setItem("activeMenu", activeKey);
+  } else {
+    localStorage.removeItem("activeMenu");
+  }
+  window.dispatchEvent(new Event("activeMenuChanged"));
+};
+
+export const navigateBackWithFallback = (
+  router,
+  breadcrumbItems = [],
+  fallbackPath = "/academics"
+) => {
+  const parentCrumb = [...(breadcrumbItems || [])]
+    .reverse()
+    .find((item) => item?.href);
+
+  if (parentCrumb?.href) {
+    router.push(formatSidebarLink(parentCrumb.href));
+    return;
+  }
+
+  if (typeof window !== "undefined" && window.history.length > 1) {
+    window.history.back();
+    return;
+  }
+
+  router.push(fallbackPath);
+};
+
 export const FirstLetterUp = (text = "") => {
   return text || "";
 };

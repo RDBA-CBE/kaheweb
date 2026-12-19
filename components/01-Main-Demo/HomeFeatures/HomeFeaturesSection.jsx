@@ -10,11 +10,12 @@ const features = [
     link:"https://kahedu.edu.in/n/wp-content/uploads/2020/05/Webinar-01.04.2020.pdf",
     text: "Explore upcoming webinars, dates, speakers, and session details.",
     image: "/images/Kahe/home/IMAGE-14.jpg",
+    target: "_blank",
   },
   {
     id: 2,
     title: "Achievements",
-    link:"/kahe/achievements/",
+    link:"/achievements/",
     text: "Discover academic, research, and institutional achievements here.",
     image: "/images/Kahe/home/IMAGE-15.jpg",
     target: "_blank",
@@ -46,7 +47,7 @@ export default function HomeFeaturesSection() {
       </div>
 
       <div className={styles.ctaWrap}>
-       <Link href={"/kahe/achievements"}><button className={styles.cta}>KNOW MORE</button></Link> 
+       <Link href={"/achievements"}><button className={styles.cta}>KNOW MORE</button></Link> 
       </div>
     </section>
   );

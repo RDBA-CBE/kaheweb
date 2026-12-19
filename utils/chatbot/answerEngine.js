@@ -255,7 +255,7 @@ function megaMenuDesc(linkPath = "") {
       const link = String(item?.link || "")
         .replace(/\/$/, "")
         .toLowerCase();
-      if (link && (link === want || link.endsWith(want.replace(/^\/kahe/, "")))) {
+      if (link && (link === want || link.endsWith(want))) {
         const desc = stripHtml(item.desc || "");
         if (desc) return desc;
       }
@@ -352,7 +352,7 @@ const DEPARTMENT_CATALOG = [
   {
     title: "Department of Computer Science and Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_compsci_eng.json",
-    url: "/kahe/academics/engineering/computer-science-engineering",
+    url: "/academics/engineering/computer-science-engineering",
     patterns: [
       /\bcse\b/,
       /computer science and engineering/,
@@ -365,31 +365,31 @@ const DEPARTMENT_CATALOG = [
   {
     title: "Department of Electronics and Communication Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_electronics_communication_eng.json",
-    url: "/kahe/academics/engineering/electronics-communication-engineering",
+    url: "/academics/engineering/electronics-communication-engineering",
     patterns: [/\bece\b/, /electronics and communication/, /electronics communication/],
   },
   {
     title: "Department of Electrical and Electronics Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_electrical_electronics_eng.json",
-    url: "/kahe/academics/engineering/electrical-electronics-engineering",
+    url: "/academics/engineering/electrical-electronics-engineering",
     patterns: [/\beee\b/, /electrical and electronics/, /electrical electronics/],
   },
   {
     title: "Department of Mechanical Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_mech.json",
-    url: "/kahe/academics/engineering/mechanical-sciences-engineering",
+    url: "/academics/engineering/mechanical-sciences-engineering",
     patterns: [/\bmech\b/, /mechanical engineering/, /mechanical sciences/],
   },
   {
     title: "Department of Civil Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_civil_eng.json",
-    url: "/kahe/academics/engineering/civil-engineering",
+    url: "/academics/engineering/civil-engineering",
     patterns: [/\bcivil\b/, /civil engineering/],
   },
   {
     title: "Department of Artificial Intelligence and Data Science",
     file: "JSON/ACADEMIC/Engineering/dept_of_artificial_eng.json",
-    url: "/kahe/academics/engineering/department-of-artificial-intelligence-and-data-science",
+    url: "/academics/engineering/department-of-artificial-intelligence-and-data-science",
     patterns: [
       /\bai\s*&?\s*ds\b/,
       /\baids\b/,
@@ -400,55 +400,55 @@ const DEPARTMENT_CATALOG = [
   {
     title: "Department of Cyber Security",
     file: "JSON/ACADEMIC/Engineering/dept_of_cyber_security.json",
-    url: "/kahe/academics/engineering/department-of-cyber-security",
+    url: "/academics/engineering/department-of-cyber-security",
     patterns: [/cyber\s*security/, /\bcs\b.*eng/],
   },
   {
     title: "Department of Biomedical Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_biomedical_eng.json",
-    url: "/kahe/academics/engineering/department-of-biomedical-engineering",
+    url: "/academics/engineering/department-of-biomedical-engineering",
     patterns: [/biomedical/],
   },
   {
     title: "Department of Chemical Engineering",
     file: "JSON/ACADEMIC/Engineering/dept_of_chemical_eng.json",
-    url: "/kahe/academics/engineering/department-of-chemical-engineering",
+    url: "/academics/engineering/department-of-chemical-engineering",
     patterns: [/chemical engineering/, /\bchem(?:ical)?\s*eng/],
   },
   {
     title: "Department of Food Technology",
     file: "JSON/ACADEMIC/Engineering/dept_of_food_tech.json",
-    url: "/kahe/academics/engineering/department-of-food-technology",
+    url: "/academics/engineering/department-of-food-technology",
     patterns: [/food tech/],
   },
   {
     title: "Department of Biotechnology (Engineering)",
     file: "JSON/ACADEMIC/Engineering/dept_of_biotech_eng.json",
-    url: "/kahe/academics/engineering/biotechnology",
+    url: "/academics/engineering/biotechnology",
     patterns: [/biotech(?:nology)?.*eng|eng.*biotech/],
   },
   {
     title: "Department of Management",
     file: "JSON/ACADEMIC/Arts/dept_of_management.json",
-    url: "/kahe/academics/arts-science-and-humanities/department-of-management",
+    url: "/academics/arts-science-and-humanities/department-of-management",
     patterns: [/\bmanagement\b/, /\bmba\b.*dept|dept.*\bmba\b/],
   },
   {
     title: "Department of Computer Science",
     file: "JSON/ACADEMIC/Arts/dept_of_cs.json",
-    url: "/kahe/academics/arts-science-and-humanities/department-of-computer-science",
+    url: "/academics/arts-science-and-humanities/department-of-computer-science",
     patterns: [/department of computer science(?!\s+and\s+engineering)/, /\bcs\b.*arts/],
   },
   {
     title: "Department of Computer Application",
     file: "JSON/ACADEMIC/Arts/dept_of_ca.json",
-    url: "/kahe/academics/arts-science-and-humanities/department-of-computer-application",
+    url: "/academics/arts-science-and-humanities/department-of-computer-application",
     patterns: [/\bca\b.*dept|computer application|\bmca\b.*dept/],
   },
   {
     title: "Department of Information Technology",
     file: "JSON/ACADEMIC/Arts/dept_of_it.json",
-    url: "/kahe/academics/arts-science-and-humanities/department-of-information-technology",
+    url: "/academics/arts-science-and-humanities/department-of-information-technology",
     patterns: [/\bit\b.*dept|information technology/],
   },
 ];
@@ -509,13 +509,13 @@ function facultyAnswerForQuery(query = "") {
       answer: hubContentAnswer("Faculty", [
         {
           title: "Faculty of Engineering",
-          url: "/kahe/academics/engineering",
-          text: megaMenuDesc("/kahe/academics/engineering"),
+          url: "/academics/engineering",
+          text: megaMenuDesc("/academics/engineering"),
         },
         {
           title: "Arts, Science and Humanities",
-          url: "/kahe/academics/arts-science-and-humanities",
-          text: megaMenuDesc("/kahe/academics/arts-science-and-humanities"),
+          url: "/academics/arts-science-and-humanities",
+          text: megaMenuDesc("/academics/arts-science-and-humanities"),
         },
       ]),
     };
@@ -669,7 +669,7 @@ function howToApplyFromWebsite() {
       lines.push(
         `• **Application form:** ${stripHtml(block.content)} — ${mdLink(
           "Downloads",
-          "/kahe/admissions/downloads"
+          "/admissions/downloads"
         )}`
       );
       continue;
@@ -696,8 +696,8 @@ function howToApplyFromWebsite() {
   lines.push(
     `• Full steps: ${mdLink(
       "How to Apply",
-      "/kahe/admissions/admission-details/how-to-apply"
-    )} and ${mdLink("Admissions", "/kahe/admissions")}`
+      "/admissions/admission-details/how-to-apply"
+    )} and ${mdLink("Admissions", "/admissions")}`
   );
 
   const uniquePhones = [...new Set(phones.filter(Boolean))];
@@ -938,18 +938,18 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Support", [
         {
           title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
+          url: "/admissions",
+          text: megaMenuDesc("/admissions"),
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
         {
           title: "About Us",
-          url: "/kahe/about-us",
-          text: megaMenuDesc("/kahe/about-us"),
+          url: "/about-us",
+          text: megaMenuDesc("/about-us"),
         },
       ]);
       showEnquiry = true;
@@ -986,33 +986,33 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("For Students", [
         {
           title: "Students",
-          url: "/kahe/students",
+          url: "/students",
           text: studentServices
             ? `Student services: ${studentServices}`
             : "Student services and portal options",
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
+          url: "/admissions/admission-details/how-to-apply",
           text: applyText || "Application steps and admissions guidance",
         },
         {
           title: "Examinations",
-          url: "/kahe/examinations",
+          url: "/examinations",
           text:
             stripHtml(exam?.bannerCon?.bannerCon || "") ||
             "Exam notifications, CIA and ESE information",
         },
         {
           title: "Hostel",
-          url: "/kahe/campus-life/hostel",
+          url: "/campus-life/hostel",
           text:
             stripHtml(hostel?.bannerCon?.bannerCon || "") ||
             "Boys Hostel and Girls Hostel facilities",
         },
         {
           title: "Bus Schedule",
-          url: "/kahe/bus-schedule",
+          url: "/bus-schedule",
           text:
             stripHtml(bus?.examiNotify?.title1 || "") ||
             "Transport facilities available for staff and students",
@@ -1035,24 +1035,24 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("For Parents", [
         {
           title: "Admissions",
-          url: "/kahe/admissions",
+          url: "/admissions",
           text: "Admissions overview and programme pathways",
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
+          url: "/admissions/admission-details/how-to-apply",
           text: applyText || "Application steps and admissions guidance",
         },
         {
           title: "Hostel",
-          url: "/kahe/campus-life/hostel",
+          url: "/campus-life/hostel",
           text:
             stripHtml(hostel?.bannerCon?.bannerCon || "") ||
             "Safe and comfortable residential facilities",
         },
         {
           title: "Scholarship",
-          url: "/kahe/scholarship",
+          url: "/scholarship",
           text: websiteSnippet(scholarship?.student_att?.description || "", 1),
         },
         {
@@ -1073,42 +1073,42 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Campus & Facilities", [
         {
           title: "Campus Life",
-          url: "/kahe/campus-life",
+          url: "/campus-life",
           text:
             websiteSnippet(campus?.overview?.content?.[0]?.content || "", 1) ||
             stripHtml(campus?.bannerCon?.bannerCon || ""),
         },
         {
           title: "Hostel",
-          url: "/kahe/campus-life/hostel",
+          url: "/campus-life/hostel",
           text:
             stripHtml(hostel?.bannerCon?.bannerCon || "") ||
             "Boys Hostel and Girls Hostel facilities",
         },
         {
           title: "Bus Schedule",
-          url: "/kahe/bus-schedule",
+          url: "/bus-schedule",
           text:
             stripHtml(bus?.examiNotify?.title1 || "") ||
             "Transport facilities available for staff and students",
         },
         {
           title: "Sports",
-          url: "/kahe/campus-life/sports",
+          url: "/campus-life/sports",
           text:
             stripHtml(sports?.bannerCon?.bannerCon || "") ||
             websiteSnippet(sports?.overview?.content?.[0]?.content || "", 1),
         },
         {
           title: "Health Facilities",
-          url: "/kahe/campus-life/health-facilities",
+          url: "/campus-life/health-facilities",
           text:
             stripHtml(health?.bannerCon?.bannerCon || "") ||
             "On-campus medical facilities for a healthy campus community",
         },
         {
           title: "NCC / NSS / YRC",
-          url: "/kahe/campus-life/yugadya-swachh-bharat-ncc-nss",
+          url: "/campus-life/yugadya-swachh-bharat-ncc-nss",
           text: "Student bodies: NCC, NSS and Youth Red Cross",
         },
       ]);
@@ -1125,21 +1125,21 @@ function buildAnswer(query, facts) {
         {
           title: "Fee refund policy",
           url: FEE_REFUND_PDF,
-          text: megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
+          text: megaMenuDesc("/admissions/fee-refund-policy") ||
             "Clear and fair fee refund procedures for students",
         },
         {
           title: "Scholarship",
-          url: "/kahe/scholarship",
+          url: "/scholarship",
           text:
             scholarshipDesc ||
-            megaMenuDesc("/kahe/scholarship") ||
+            megaMenuDesc("/scholarship") ||
             "Government and KAHE scholarship support for eligible students",
         },
         {
           title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
+          url: "/admissions",
+          text: megaMenuDesc("/admissions"),
         },
       ]);
       showEnquiry = false;
@@ -1168,14 +1168,14 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("MBA eligibility", [
         {
           title: "Department of Management",
-          url: "/kahe/academics/arts-science-and-humanities/department-of-management",
+          url: "/academics/arts-science-and-humanities/department-of-management",
           text:
             overview ||
             `Programme offered: ${intake}. Specialisations include Finance, Marketing, Human Resources, Management Information Systems and Operations Management.`,
         },
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: admitDesc,
         },
         ...(fascmPg?.url
@@ -1189,9 +1189,9 @@ function buildAnswer(query, facts) {
           : []),
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
+          url: "/admissions/admission-details/pg-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/pg-programs") ||
+            megaMenuDesc("/admissions/admission-details/pg-programs") ||
             `KAHE offers ${intake} under Faculty of Arts, Science, Commerce and Management.`,
         },
       ]);
@@ -1235,19 +1235,19 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("MBA", [
         {
           title: "Department of Management",
-          url: "/kahe/academics/arts-science-and-humanities/department-of-management",
+          url: "/academics/arts-science-and-humanities/department-of-management",
           text: overview,
         },
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: admitDesc,
         },
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
+          url: "/admissions/admission-details/pg-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/pg-programs") ||
+            megaMenuDesc("/admissions/admission-details/pg-programs") ||
             "Full list of PG programmes",
         },
       ]);
@@ -1269,16 +1269,16 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("B.Tech eligibility", [
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: desc,
         },
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
+          url: "/admissions/admission-details/ug-programs",
           text:
             list.length > 0
               ? list.slice(0, 5).join(", ")
-              : megaMenuDesc("/kahe/admissions/admission-details/ug-programs"),
+              : megaMenuDesc("/admissions/admission-details/ug-programs"),
         },
         ...(reg?.url
           ? [
@@ -1291,8 +1291,8 @@ function buildAnswer(query, facts) {
           : []),
         {
           title: "Faculty of Engineering",
-          url: "/kahe/academics/engineering",
-          text: megaMenuDesc("/kahe/academics/engineering"),
+          url: "/academics/engineering",
+          text: megaMenuDesc("/academics/engineering"),
         },
       ]);
       infoCards = engineeringAdmissionsCards();
@@ -1310,14 +1310,14 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("MCA", [
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
+          url: "/admissions/admission-details/pg-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/pg-programs") ||
+            megaMenuDesc("/admissions/admission-details/pg-programs") ||
             admitDesc,
         },
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: admitDesc,
         },
         {
@@ -1327,8 +1327,8 @@ function buildAnswer(query, facts) {
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
       ]);
       infoCards = artsAdmissionsCards();
@@ -1348,20 +1348,20 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("BBA", [
         {
           title: "Department of Management",
-          url: "/kahe/academics/arts-science-and-humanities/department-of-management",
+          url: "/academics/arts-science-and-humanities/department-of-management",
           text: overview,
         },
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
+          url: "/admissions/admission-details/ug-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/ug-programs") ||
+            megaMenuDesc("/admissions/admission-details/ug-programs") ||
             admitDesc,
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
       ]);
       related = [];
@@ -1374,25 +1374,25 @@ function buildAnswer(query, facts) {
       const items = [
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: desc,
         },
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
+          url: "/admissions/admission-details/ug-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/ug-programs") ||
+            megaMenuDesc("/admissions/admission-details/ug-programs") ||
             (list.length ? list.slice(0, 4).join(", ") : "Engineering UG programmes"),
         },
         {
           title: "Faculty of Engineering",
-          url: "/kahe/academics/engineering",
-          text: megaMenuDesc("/kahe/academics/engineering"),
+          url: "/academics/engineering",
+          text: megaMenuDesc("/academics/engineering"),
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
       ];
       answer = hubContentAnswer("B.E / B.Tech", items);
@@ -1411,18 +1411,18 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Architecture", [
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
+          url: "/admissions/admission-details/admission-procedure",
           text: desc,
         },
         {
           title: "Faculty of Architecture",
-          url: "/kahe/academics/architecture",
-          text: megaMenuDesc("/kahe/academics/architecture"),
+          url: "/academics/architecture",
+          text: megaMenuDesc("/academics/architecture"),
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
       ]);
       related = [];
@@ -1433,18 +1433,18 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Pharmacy", [
         {
           title: "Faculty of Pharmacy",
-          url: "/kahe/academics/pharmacy",
-          text: megaMenuDesc("/kahe/academics/pharmacy") || desc,
+          url: "/academics/pharmacy",
+          text: megaMenuDesc("/academics/pharmacy") || desc,
         },
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
-          text: megaMenuDesc("/kahe/admissions/admission-details/pg-programs"),
+          url: "/admissions/admission-details/pg-programs",
+          text: megaMenuDesc("/admissions/admission-details/pg-programs"),
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
       ]);
       related = [];
@@ -1461,13 +1461,13 @@ function buildAnswer(query, facts) {
         },
         {
           title: "Statutory Committees",
-          url: "/kahe/statutory-committees",
-          text: megaMenuDesc("/kahe/statutory-committees"),
+          url: "/statutory-committees",
+          text: megaMenuDesc("/statutory-committees"),
         },
         {
           title: "Students",
-          url: "/kahe/students",
-          text: megaMenuDesc("/kahe/students") || "Student services and portal options",
+          url: "/students",
+          text: megaMenuDesc("/students") || "Student services and portal options",
         },
       ]);
       related = [];
@@ -1482,9 +1482,9 @@ function buildAnswer(query, facts) {
       if (eng) answer += `• **Engineering:** ${eng}\n`;
       if (arch) answer += `• **Architecture:** ${arch}\n`;
       answer +=
-        `\n• ${mdLink("Admission Procedure", "/kahe/admissions/admission-details/admission-procedure")}\n` +
-        `• ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}\n` +
-        `• ${mdLink("Downloads", "/kahe/admissions/downloads")}`;
+        `\n• ${mdLink("Admission Procedure", "/admissions/admission-details/admission-procedure")}\n` +
+        `• ${mdLink("How to Apply", "/admissions/admission-details/how-to-apply")}\n` +
+        `• ${mdLink("Downloads", "/admissions/downloads")}`;
       showEnquiry = true;
       related = [];
       break;
@@ -1502,13 +1502,13 @@ function buildAnswer(query, facts) {
           title: "Fee refund policy",
           url: FEE_REFUND_PDF,
           text:
-            megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
+            megaMenuDesc("/admissions/fee-refund-policy") ||
             "Clear and fair fee refund procedures for students",
         },
         {
           title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
+          url: "/admissions",
+          text: megaMenuDesc("/admissions"),
         },
       ]);
       related = [];
@@ -1520,13 +1520,13 @@ function buildAnswer(query, facts) {
           title: "Fee refund policy",
           url: FEE_REFUND_PDF,
           text:
-            megaMenuDesc("/kahe/admissions/fee-refund-policy") ||
+            megaMenuDesc("/admissions/fee-refund-policy") ||
             "Clear and fair fee refund procedures for students",
         },
         {
           title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions"),
+          url: "/admissions",
+          text: megaMenuDesc("/admissions"),
         },
       ]);
       showEnquiry = true;
@@ -1544,21 +1544,21 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Hostel", [
         {
           title: "Hostel",
-          url: "/kahe/campus-life/hostel",
+          url: "/campus-life/hostel",
           text:
             stripHtml(hostel?.bannerCon?.bannerCon || "") ||
             "Boys Hostel and Girls Hostel — safe and comfortable residential facilities",
         },
         {
           title: "Campus Life",
-          url: "/kahe/campus-life",
+          url: "/campus-life",
           text:
             websiteSnippet(campus?.overview?.content?.[0]?.content || "", 1) ||
             stripHtml(campus?.bannerCon?.bannerCon || ""),
         },
         {
           title: "Health Facilities",
-          url: "/kahe/campus-life/health-facilities",
+          url: "/campus-life/health-facilities",
           text:
             stripHtml(health?.bannerCon?.bannerCon || "") ||
             "On-campus medical facilities for a healthy campus community",
@@ -1572,7 +1572,7 @@ function buildAnswer(query, facts) {
       const routes = busRoutes(8);
       answer = "**Bus Schedule**\n\n";
       if (routes.length) answer += routes.join("\n") + "\n\n";
-      answer += `• ${mdLink("Bus Schedule", "/kahe/bus-schedule")}`;
+      answer += `• ${mdLink("Bus Schedule", "/bus-schedule")}`;
       related = [];
       break;
     }
@@ -1581,13 +1581,13 @@ function buildAnswer(query, facts) {
       const docs = data?.student_att?.content || [];
       const desc = websiteSnippet(data?.student_att?.description || "", 2);
       const bonVoyage = megaMenuDesc(
-        "/kahe/office-of-international-affairs/bon-voyage-scholarship"
+        "/office-of-international-affairs/bon-voyage-scholarship"
       );
       const items = [
         {
           title: "Scholarship",
-          url: "/kahe/scholarship",
-          text: desc || megaMenuDesc("/kahe/scholarship"),
+          url: "/scholarship",
+          text: desc || megaMenuDesc("/scholarship"),
         },
         ...docs
           .filter((d) => d?.title && d?.url)
@@ -1598,7 +1598,7 @@ function buildAnswer(query, facts) {
           })),
         {
           title: "Bon Voyage Scholarship",
-          url: "/kahe/office-of-international-affairs/bon-voyage-scholarship",
+          url: "/office-of-international-affairs/bon-voyage-scholarship",
           text:
             bonVoyage ||
             "Merit-based support for international exposure and study abroad",
@@ -1611,10 +1611,10 @@ function buildAnswer(query, facts) {
     case "placement": {
       const data = readJson("JSON/Training/overview.json");
       const cell = readJson("JSON/Training/training_&_placements.json");
-      const placementUrl = "/kahe/placement";
-      const cellUrl = "/kahe/placement/training-and-placement-cell";
-      const recruitersUrl = "/kahe/placement/recruiting-companies";
-      const contactUrl = "/kahe/placement/contact-details";
+      const placementUrl = "/placement";
+      const cellUrl = "/placement/training-and-placement-cell";
+      const recruitersUrl = "/placement/recruiting-companies";
+      const contactUrl = "/placement/placement-contact-details";
 
       const wantsEligibility = /eligib|criteria|qualify|qualified|cut.?off/i.test(
         query
@@ -1676,14 +1676,14 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Library", [
         {
           title: "Library",
-          url: "/kahe/academics/library",
-          text: megaMenuDesc("/kahe/academics/library") || "Central library resources",
+          url: "/academics/library",
+          text: megaMenuDesc("/academics/library") || "Central library resources",
         },
         {
           title: "LMS",
-          url: "/kahe/academics/library/learning-management-system-lms",
+          url: "/academics/library/learning-management-system-lms",
           text:
-            megaMenuDesc("/kahe/academics/library/learning-management-system-lms") ||
+            megaMenuDesc("/academics/library/learning-management-system-lms") ||
             "Learning Management System",
         },
       ]);
@@ -1694,23 +1694,23 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Research", [
         {
           title: "Research",
-          url: "/kahe/research",
-          text: megaMenuDesc("/kahe/research"),
+          url: "/research",
+          text: megaMenuDesc("/research"),
         },
         {
           title: "Research Guidelines",
-          url: "/kahe/research/research-guide-lines",
-          text: megaMenuDesc("/kahe/research/research-guide-lines"),
+          url: "/research/research-guide-lines",
+          text: megaMenuDesc("/research/research-guide-lines"),
         },
         {
           title: "Patents",
-          url: "/kahe/research/patents",
-          text: megaMenuDesc("/kahe/research/patents"),
+          url: "/research/patents",
+          text: megaMenuDesc("/research/patents"),
         },
         {
           title: "Ph.D Guides",
-          url: "/kahe/research/list-of-ph-d-guides-for-research",
-          text: megaMenuDesc("/kahe/research/list-of-ph-d-guides-for-research"),
+          url: "/research/list-of-ph-d-guides-for-research",
+          text: megaMenuDesc("/research/list-of-ph-d-guides-for-research"),
         },
       ]);
       related = [];
@@ -1720,21 +1720,21 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("International Affairs", [
         {
           title: "Office of International Affairs",
-          url: "/kahe/office-of-international-affairs",
-          text: megaMenuDesc("/kahe/office-of-international-affairs"),
+          url: "/office-of-international-affairs",
+          text: megaMenuDesc("/office-of-international-affairs"),
         },
         {
           title: "International Admissions",
-          url: "/kahe/office-of-international-affairs/international-admissions",
+          url: "/office-of-international-affairs/international-admissions",
           text: megaMenuDesc(
-            "/kahe/office-of-international-affairs/international-admissions"
+            "/office-of-international-affairs/international-admissions"
           ),
         },
         {
           title: "Bon Voyage Scholarship",
-          url: "/kahe/office-of-international-affairs/bon-voyage-scholarship",
+          url: "/office-of-international-affairs/bon-voyage-scholarship",
           text: megaMenuDesc(
-            "/kahe/office-of-international-affairs/bon-voyage-scholarship"
+            "/office-of-international-affairs/bon-voyage-scholarship"
           ),
         },
       ]);
@@ -1750,21 +1750,21 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Campus Life", [
         {
           title: "Campus Life",
-          url: "/kahe/campus-life",
+          url: "/campus-life",
           text:
             websiteSnippet(campus?.overview?.content?.[0]?.content || "", 1) ||
             stripHtml(campus?.bannerCon?.bannerCon || ""),
         },
         {
           title: "Sports",
-          url: "/kahe/campus-life/sports",
+          url: "/campus-life/sports",
           text:
             stripHtml(sports?.bannerCon?.bannerCon || "") ||
             websiteSnippet(sports?.overview?.content?.[0]?.content || "", 1),
         },
         {
           title: "NCC",
-          url: "/kahe/campus-life/yugadya-swachh-bharat-ncc-nss/national-cadet-corps",
+          url: "/campus-life/yugadya-swachh-bharat-ncc-nss/national-cadet-corps",
           text:
             stripHtml(ncc?.bannerCon?.bannerCon || "") ||
             websiteSnippet(ncc?.overview?.content?.[0]?.content || ncc?.bannerCon?.title || "", 1) ||
@@ -1772,14 +1772,14 @@ function buildAnswer(query, facts) {
         },
         {
           title: "NSS",
-          url: "/kahe/campus-life/yugadya-swachh-bharat-ncc-nss/national-service-scheme",
+          url: "/campus-life/yugadya-swachh-bharat-ncc-nss/national-service-scheme",
           text:
             stripHtml(nss?.bannerCon?.bannerCon || "") ||
             "National Service Scheme",
         },
         {
           title: "YRC",
-          url: "/kahe/campus-life/yugadya-swachh-bharat-ncc-nss/youth-red-cross",
+          url: "/campus-life/yugadya-swachh-bharat-ncc-nss/youth-red-cross",
           text:
             stripHtml(yrc?.bannerCon?.bannerCon || "") ||
             "Youth Red Cross",
@@ -1795,28 +1795,28 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Examinations", [
         {
           title: "Examinations",
-          url: "/kahe/examinations",
+          url: "/examinations",
           text:
             stripHtml(exam?.bannerCon?.bannerCon || "") ||
             "Exam hub for notifications, CIA and ESE",
         },
         {
           title: "Exam Notification",
-          url: "/kahe/examinations/exam-notification",
+          url: "/examinations/exam-notification",
           text:
             stripHtml(exam?.bannerCon?.bannerCon || "") ||
             stripHtml(exam?.examiNotify?.title || "Circular"),
         },
         {
           title: "CIA Test",
-          url: "/kahe/examinations/cia-test",
+          url: "/examinations/cia-test",
           text:
             stripHtml(cia?.bannerCon?.bannerCon || cia?.bannerCon?.title || "") ||
             "CIA Test",
         },
         {
           title: "ESE Test",
-          url: "/kahe/examinations/ese-test",
+          url: "/examinations/ese-test",
           text:
             stripHtml(ese?.bannerCon?.bannerCon || ese?.bannerCon?.title || "") ||
             "ESE Test",
@@ -1830,8 +1830,8 @@ function buildAnswer(query, facts) {
       answer = `**Campus location**\n\n${facts.location || ""}`.trim();
       infoCards = cardsFromCollegeFacts(facts, { mode: "location" });
       answer +=
-        `\n\n• ${mdLink("About Us", "/kahe/about-us")}\n` +
-        `• ${mdLink("Campus Life", "/kahe/campus-life")}`;
+        `\n\n• ${mdLink("About Us", "/about-us")}\n` +
+        `• ${mdLink("Campus Life", "/campus-life")}`;
       related = [];
       break;
     }
@@ -1845,15 +1845,15 @@ function buildAnswer(query, facts) {
         ),
       ];
       answer +=
-        `\n\n• ${mdLink("Admissions", "/kahe/admissions")}\n` +
-        `• ${mdLink("How to Apply", "/kahe/admissions/admission-details/how-to-apply")}`;
+        `\n\n• ${mdLink("Admissions", "/admissions")}\n` +
+        `• ${mdLink("How to Apply", "/admissions/admission-details/how-to-apply")}`;
       related = [];
       break;
     }
     case "ug_programmes": {
       answer = programmeListAnswer(
         "UG Programmes",
-        "/kahe/admissions/admission-details/ug-programs",
+        "/admissions/admission-details/ug-programs",
         programmesByFaculty("JSON/Admission/UGProgramme.json", "UgProgramme")
       );
       related = [];
@@ -1862,7 +1862,7 @@ function buildAnswer(query, facts) {
     case "pg_programmes": {
       answer = programmeListAnswer(
         "PG Programmes",
-        "/kahe/admissions/admission-details/pg-programs",
+        "/admissions/admission-details/pg-programs",
         programmesByFaculty("JSON/Admission/PGProgramme.json", "PgProgramme")
       );
       related = [];
@@ -1871,7 +1871,7 @@ function buildAnswer(query, facts) {
     case "research_programmes": {
       answer = programmeListAnswer(
         "Research Programmes",
-        "/kahe/admissions/admission-details/research-programs",
+        "/admissions/admission-details/research-programs",
         programmesByFaculty(
           "JSON/Admission/researchProgramme.json",
           "ResearchProgramme"
@@ -1884,23 +1884,23 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("List of courses", [
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
+          url: "/admissions/admission-details/ug-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/ug-programs") ||
+            megaMenuDesc("/admissions/admission-details/ug-programs") ||
             "Under Graduate Programmes",
         },
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
+          url: "/admissions/admission-details/pg-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/pg-programs") ||
+            megaMenuDesc("/admissions/admission-details/pg-programs") ||
             "Post Graduate Programmes",
         },
         {
           title: "Research Programmes",
-          url: "/kahe/admissions/admission-details/research-programs",
+          url: "/admissions/admission-details/research-programs",
           text:
-            megaMenuDesc("/kahe/admissions/admission-details/research-programs") ||
+            megaMenuDesc("/admissions/admission-details/research-programs") ||
             "Ph.D / Research Programmes",
         },
       ]);
@@ -1914,17 +1914,17 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("About KAHE", [
         {
           title: "About Us",
-          url: "/kahe/about-us",
-          text: text || megaMenuDesc("/kahe/about-us"),
+          url: "/about-us",
+          text: text || megaMenuDesc("/about-us"),
         },
         {
           title: "Vision & Mission",
-          url: "/kahe/vision-and-mission",
-          text: megaMenuDesc("/kahe/vision-and-mission") || "Vision and Mission",
+          url: "/vision-and-mission",
+          text: megaMenuDesc("/vision-and-mission") || "Vision and Mission",
         },
         {
           title: "Campus Life",
-          url: "/kahe/campus-life",
+          url: "/campus-life",
           text:
             websiteSnippet(campus?.overview?.content?.[0]?.content || "", 1) ||
             stripHtml(campus?.bannerCon?.bannerCon || ""),
@@ -1945,23 +1945,23 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Lateral entry", [
         {
           title: "Admissions",
-          url: "/kahe/admissions",
-          text: megaMenuDesc("/kahe/admissions") || "Admissions overview",
+          url: "/admissions",
+          text: megaMenuDesc("/admissions") || "Admissions overview",
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
-          text: applyText || megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+          url: "/admissions/admission-details/how-to-apply",
+          text: applyText || megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
-          text: megaMenuDesc("/kahe/admissions/admission-details/ug-programs"),
+          url: "/admissions/admission-details/ug-programs",
+          text: megaMenuDesc("/admissions/admission-details/ug-programs"),
         },
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
-          text: megaMenuDesc("/kahe/admissions/admission-details/admission-procedure"),
+          url: "/admissions/admission-details/admission-procedure",
+          text: megaMenuDesc("/admissions/admission-details/admission-procedure"),
         },
       ]);
       showEnquiry = true;
@@ -1981,31 +1981,31 @@ function buildAnswer(query, facts) {
       answer = hubContentAnswer("Admissions", [
         {
           title: "Admission Procedure",
-          url: "/kahe/admissions/admission-details/admission-procedure",
-          text: megaMenuDesc("/kahe/admissions/admission-details/admission-procedure"),
+          url: "/admissions/admission-details/admission-procedure",
+          text: megaMenuDesc("/admissions/admission-details/admission-procedure"),
         },
         {
           title: "How to Apply",
-          url: "/kahe/admissions/admission-details/how-to-apply",
+          url: "/admissions/admission-details/how-to-apply",
           text:
             applyText ||
-            megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+            megaMenuDesc("/admissions/admission-details/how-to-apply"),
         },
         {
           title: "UG Programmes",
-          url: "/kahe/admissions/admission-details/ug-programs",
-          text: megaMenuDesc("/kahe/admissions/admission-details/ug-programs"),
+          url: "/admissions/admission-details/ug-programs",
+          text: megaMenuDesc("/admissions/admission-details/ug-programs"),
         },
         {
           title: "PG Programmes",
-          url: "/kahe/admissions/admission-details/pg-programs",
-          text: megaMenuDesc("/kahe/admissions/admission-details/pg-programs"),
+          url: "/admissions/admission-details/pg-programs",
+          text: megaMenuDesc("/admissions/admission-details/pg-programs"),
         },
         {
           title: "International Admissions",
-          url: "/kahe/office-of-international-affairs/international-admissions",
+          url: "/office-of-international-affairs/international-admissions",
           text: megaMenuDesc(
-            "/kahe/office-of-international-affairs/international-admissions"
+            "/office-of-international-affairs/international-admissions"
           ),
         },
       ]);
@@ -2058,13 +2058,13 @@ function buildAnswer(query, facts) {
         answer = hubContentAnswer("Admissions", [
           {
             title: "Admissions",
-            url: "/kahe/admissions",
-            text: megaMenuDesc("/kahe/admissions"),
+            url: "/admissions",
+            text: megaMenuDesc("/admissions"),
           },
           {
             title: "How to Apply",
-            url: "/kahe/admissions/admission-details/how-to-apply",
-            text: megaMenuDesc("/kahe/admissions/admission-details/how-to-apply"),
+            url: "/admissions/admission-details/how-to-apply",
+            text: megaMenuDesc("/admissions/admission-details/how-to-apply"),
           },
         ]);
         showEnquiry = true;

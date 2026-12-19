@@ -1,0 +1,46 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
+    "title": "Annual Report",
+    "bannerCon": "Reviewing institutional milestones, academic growth, and annual progress at KAHE.",
+    "applyLink": "/"
+  },
+  "annualReport": {
+    "title": "Annual Report",
+    "content": [
+      {
+        "subtitle": "Annual Report 2017/2018",
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Click here",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Annual-Report-2017-2018.pdf",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "Annual Report 2016",
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Click here",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Annual-Report-2016.pdf",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "Annual Report 2015",
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Click here",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2019/11/Annual-Report-2015.pdf",
+            "target": "_blank"
+          }
+        ]
+      }
+    ]
+  }
+}

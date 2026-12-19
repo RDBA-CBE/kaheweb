@@ -1,11 +1,13 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, navigateBackWithFallback } from "@/utils/functions.utils";
+import { useRouter } from "next/navigation";
 import React from "react";
 import TableCom from "../Components/PaginationTable";
 import Testimonial from "../Components/Testimonial";
 
 const DeptPlacementCom = ({ data }) => {
+  const router = useRouter();
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(router, data?.breadcrumbItems);
   };
   return (
     <div

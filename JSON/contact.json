@@ -1,0 +1,42 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
+    "title": "Contact",
+    "bannerCon": "This page is for general enquiries about Karpagam Academy of Higher Education. For admission enquiries, visit the Admissions page. For placement or recruiter enquiries, visit the Placement Contact Details page.",
+    "applyLink": "/"
+  },
+  "contact": {
+    "title": "Contact",
+    "sub_title": "KARPAGAM ACADEMY OF HIGHER EDUCATION",
+    "content": "(Deemed to be University)<br/>(Established Under Section 3 of UGC Act, 1956)<br/>Pollachi Main Road, Eachanari Post,<br/>Coimbatore – 641 021, Tamil Nadu, India.",
+    "links": [
+      {
+        "title": "Phone : ",
+        "content": "+91-422 – 2980011 – 14",
+        "url": "tel:+914222980011"
+      },
+      {
+        "title": "E-mail : ",
+        "content": "office.ir1@kahedu.edu.in",
+        "url": "mailto:office.ir1@kahedu.edu.in"
+      }
+    ],
+    "src": "/images/Kahe/general/g-overview.webp"
+  },
+  "otherEnquiries": {
+    "visible": true,
+    "title": "Looking for something else?",
+    "content": [
+      {
+        "text": "For admission enquiries, application support, eligibility, fees, or course admission details, visit our",
+        "linkText": "Admission Enquiry",
+        "url": "/admissions/"
+      },
+      {
+        "text": "For recruiter, campus hiring, or student placement support, visit our",
+        "linkText": "Placement Contact Details",
+        "url": "/placement/placement-contact-details/"
+      }
+    ]
+  }
+}

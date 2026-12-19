@@ -6,139 +6,154 @@
     "applyLink": "/"
   },
 
-  "facAchievemnets": [
+  "moreAchievementsUrl": "/student-faculty-achievements",
+  "facultyAchievementsArchive": [
     {
-      "title1": "Faculty of Arts Science  and Humanities",
-
-      "content": [
+      "faculty": "Faculty of Arts Science and Humanities",
+      "departments": [
         {
-          "subtitle": "Computer Science",
-          "id": 1,
-          "list": [
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. S. Manjupriya",
-              "item": "Dr. S. Manjupriya",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards_Manju.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. M. Mohankumar",
-              "item": "Dr. M. Mohankumar",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Dr.M.Mohankumar-1.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. S. Saravana Kumar",
-              "item": "Dr. S. Saravana Kumar",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Dr.S.Saravana-Kumar.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. Genish T",
-              "item": "Dr. Genish T",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Genish.-T.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Ms. K. Kanimozhi",
-              "item": "Ms. K. Kanimozhi",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-K.Kanimozhi.pdf",
-              "target": "_blank"
-            }
+          "name": "Computer Science",
+          "items": [
+            { "name": "Dr. S. Manjupriya", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards_Manju.pdf" },
+            { "name": "Dr. M. Mohankumar", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Dr.M.Mohankumar-1.pdf" },
+            { "name": "Dr. S. Saravana Kumar", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Dr.S.Saravana-Kumar.pdf" },
+            { "name": "Dr. Genish T", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-Genish.-T.pdf" },
+            { "name": "Ms. K. Kanimozhi", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Awards-K.Kanimozhi.pdf" }
           ]
         },
-
         {
-          "subtitle": "Department of  Mathematics",
-          "id": 1,
-          "list": [
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Ms. M. Sangeetha",
-              "item": "Ms. M. Sangeetha",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Faculty-Achievement.pdf",
-              "target": "_blank"
-            }
+          "name": "Department of Mathematics",
+          "items": [
+            { "name": "Ms. M. Sangeetha", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Faculty-Achievement.pdf" }
           ]
         }
       ]
     },
-
     {
-      "title1": "Engineering",
-
-      "content": [
+      "faculty": "Engineering",
+      "departments": [
         {
-          "subtitle": "Electronics and Communication Engineering",
-          "id": 1,
-          "list": [
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. Baskar",
-              "item": "Dr. Baskar",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/Dr.Baskar.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Dr. Kamalraj",
-              "item": "Dr. Kamalraj",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/Dr.Kamalraj.pdf",
-              "target": "_blank"
-            }
+          "name": "Electronics and Communication Engineering",
+          "items": [
+            { "name": "Dr. Baskar", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/Dr.Baskar.pdf" },
+            { "name": "Dr. Kamalraj", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/03/Dr.Kamalraj.pdf" }
           ]
         }
       ]
     }
   ],
-
-  "stuAchievemnets": [
+  "studentAchievementsArchive": [
     {
-      "title1": "Faculty of Arts Science  and Humanities",
-
-      "content": [
+      "faculty": "Faculty of Arts Science and Humanities",
+      "departments": [
         {
-          "subtitle": "Department of Management",
-          "id": 1,
-          "list": [
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Mr. S. Sathish",
-              "item": "Mr. S. Sathish",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Mr.-S.-Sathish.pdf",
-              "target": "_blank"
-            }
+          "name": "Department of Management",
+          "items": [
+            { "name": "Mr. S. Sathish", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/Mr.-S.-Sathish.pdf" }
           ]
         },
-
         {
-          "subtitle": "Department of  Mathematics",
-          "id": 1,
-          "list": [
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Mr. K. Sabarinath",
-              "item": "Mr. K. Sabarinath",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/STUDENT-ACHIEVEMENT-SABARINATH.pdf",
-              "target": "_blank"
-            },
-            {
-              "src": "/images/Kahe/Innerpages/file.png",
-              "title": "Mr. S. Vignesh",
-              "item": "Mr. S. Vignesh",
-              "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/STUDENT-ACHIEVEMENT-VIGNESH.pdf",
-              "target": "_blank"
-            }
+          "name": "Department of Mathematics",
+          "items": [
+            { "name": "Mr. K. Sabarinath", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/STUDENT-ACHIEVEMENT-SABARINATH.pdf" },
+            { "name": "Mr. S. Vignesh", "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/STUDENT-ACHIEVEMENT-VIGNESH.pdf" }
           ]
         }
       ]
     }
-
-  
+  ],
+  "facAchievemnets": [
+    {
+      "title": "Hon'ble Chancellor of KAHE, on being conferred the prestigious Padma Shri Award in Science and Engineering",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/HONBLE-CHANCELLOR-OF-KAHE-On-being-conffered-the-prestigious-Padma-Shri-Award-in-Science-and-Engineering.jpg",
+      "url": "https://www.instagram.com/p/DamTAw1I4Ff/"
+    }
+  ],
+  "stuAchievemnets": [
+    {
+      "title": "Men’s Volleyball Team Has Secured First Place At The 45th PSG Trophy State Level Intercollegiate Volleyball Tournament",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Mens-Volleyball-Team-has-secured-First-Place-at-the-45th-PSG-Trophy-State-Level-Intercollegiate-Volleyball-Tournament-held-recently-at-PSG-College-of-Arts-Science-Coimbatore.jpg",
+      "url": "https://www.instagram.com/p/DU2kSZxkTf7/"
+    },
+    {
+      "title": "Odoo X KAHE Hackathon 2026",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Odoo-x-Kahe-Hackathon-2026.jpg",
+      "url": "https://www.instagram.com/reel/DaAYgARDcNs/"
+    },
+    {
+      "title": "THE Asia University Rankings 2026, placed in the 601–800 band",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/THE-Asia-University-Rankings-2026-placed-in-the-601–800-band.jpg",
+      "url": "https://www.instagram.com/p/DXjD_MdFQaX/"
+    },
+    {
+      "title": "In the World University Rankings by Subject 2026, KAHE is placed in the worldwide band 1001–1250 for Engineering",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/won-2nd-prize-in-Cybercatalyst-2026-organized-by-the-Department-of-Cyber-Security-at-Veltech-University-Chennai.jpg",
+      "url": "https://www.instagram.com/p/DT4_hNzlMBu/"
+    },
+    {
+      "title": "KAHE has secured a position in the worldwide band 1001–1250 for Physical Sciences",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/KAHE-has-secured-a-position-in-the-worldwide-band-1001–1250-for-Physical-Sciences.jpg",
+      "url": "https://www.instagram.com/p/DT4-jjBlPjm/"
+    },
+    {
+      "title": "World University Rankings by Subject 2026, KAHE is placed in the worldwide band 601–800 in Life Sciences",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/he-World-University-Rankings-by-Subject-2026-KAHE-is-placed-in-the-Worldwide-Band-601–800-in-Life-Sciences.jpg",
+      "url": "https://www.instagram.com/p/DT2RjnGFFmA/"
+    },
+    {
+      "title": "Merit Award at the “Build the Future – BIM Contest 2025”, organised by L&T EduTech in collaboration with Autodesk",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Merit-Award-at-the-Build-the-Future-–-BIM-Contest-2025-organised-by-LT-EduTech-in-collaboration-with-Autodesk.jpg",
+      "url": "https://www.instagram.com/p/DTzLdXQFCmr/"
+    },
+    {
+      "title": "Team India in the 7th Rollball World Cup 2025 securing the Gold Medal, Dubai, UAE",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Team-India-in-the-7th-Rollball-World-Cup-2025-and-securing-the-Gold-Medal-held-at-Shabab-Al-Ahli-Dubai-Club-Dubai-UAE.jpg",
+      "url": "https://www.instagram.com/p/DTC1LUqkf-t/"
+    },
+    {
+      "title": "World University Rankings by Subject 2026, KAHE is placed in the worldwide band 1001+ for Computer Science",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/In-the-World-University-Rankings-by-Subject-2026-KAHE-is-placed-in-the-worldwide-band-1001-for-Computer-Science.jpg",
+      "url": "https://www.instagram.com/p/DT49lSvlEVx/"
+    },
+    {
+      "title": "Sub Lieutenant Joel Joseph Golden on his selection to the Indian Navy (SSC – GS Executive)",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Sub-Lieutenant-Joel-Joseph-Golden-on-his-selection-to-the-Indian-Navy-SSC-–-GS-Executive.jpg",
+      "url": "https://www.instagram.com/p/DUBWEy9Ekky/"
+    },
+    {
+      "title": "Javith Khan B, II Year BCA student, wins ₹15 Lakhs in MSME Ideathon 5.0",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/KAHE-FASCM-as-Javith-Khan-B-a-II-Year-BCA-student-achieves-remarkable-success-by-winning-₹15-Lakhs-in-MSME-Ideathon-5.0.jpg",
+      "url": "https://www.instagram.com/p/DWlucV6FCDu/"
+    },
+    {
+      "title": "First place in the South Zone Inter-University Handball Championship",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/First-Place-in-the-South-Zone-Inter-University-Handball-Championship.jpg",
+      "url": "https://www.instagram.com/p/DWgN2SblC8O/"
+    },
+    {
+      "title": "India Design Week Finale 2026, March 26–27",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/he-India-Design-Week-Finale-held-on-March-26–27-2026.-Following-a-rigorous-selection-process.jpg",
+      "url": "https://www.instagram.com/p/DWbRNtIFMJz/"
+    },
+    {
+      "title": "Second prize in Cybercatalyst 2026, Veltech University, Chennai",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/won-2nd-prize-in-Cybercatalyst-2026-organized-by-the-Department-of-Cyber-Security-at-Veltech-University-Chennai-1.jpg",
+      "url": "https://www.instagram.com/p/DUsR45UkVjO/"
+    },
+    {
+      "title": "Best Paper Award for “BiVO₄-Based Thermochromic Pigment for Indication of Hot Surfaces” at ICETSTM 2026",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/he_Best_Paper_Award_for_their_research_titled_BiVO4-Based_Thermochromic_Pigment_for_Indication_of_Hot_Surfaces_at_the_International_Conference_on_Emerging_Trends_in_Science_Technology_and_Management_I.jpg",
+      "url": "https://www.instagram.com/p/DVN8RFxkVU5/"
+    },
+    {
+      "title": "M. Prathap, II Year M.Com., receives the Assistant Health Inspector Appointment Order under the 3% Sports Quota",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Department-of-Physical-Education-and-Sports-proudly-congratulates-M.-Prathap-II-Year-M.Com_.-our-accomplished-KAHE-Volleyball-Player-on-receiving-the-Assistant-Health-Inspector-Appointment-Order-u.jpg",
+      "url": "https://www.instagram.com/p/DVacTwVkTXF/"
+    },
+    {
+      "title": "Alumnus Mr. Vignesh receives the Municipal Administration & Water Supply Engineer I appointment under the 3% Sports Quota",
+      "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Department_of_Physical_Education_and_Sports_proudly_congratulates_Mr._Vignesh_Alumni_our_accomplished_Wushu_Silambam_player_on_receiving_the_prestigious_Municipal_Administration__Water_Supply_Engineer.jpg",
+      "url": "https://www.instagram.com/p/DVadE3Rkfc3/"
+    }
   ]
 }

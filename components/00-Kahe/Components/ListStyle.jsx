@@ -1,5 +1,5 @@
 import FourDiamondIcon from "@/public/images/Kahe/icons/FourDiamondIcon";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import React from "react";
 
 const ListStyle = ({ data }) => {
@@ -29,7 +29,7 @@ const ListStyle = ({ data }) => {
 
               {item.url ? (
                 <span>
-                  <a href={item.url} target={item?.target ? "_blank" : ""}>{item.title}</a>
+                  <a href={item.url} target={getLinkTarget(item.url, item?.target)}>{item.title}</a>
                 </span>
               ) : (
                 <span>{item.title}</span>
@@ -47,7 +47,7 @@ const ListStyle = ({ data }) => {
                 </span>
                 {item.url ? (
                   <span>
-                    <a href={item.url}  target={item?.target ? "_blank" : ""}>{item.title}</a>
+                    <a href={item.url} target={getLinkTarget(item.url, item?.target)}>{item.title}</a>
                   </span>
                 ) : (
                   <span>{item.title}</span>

@@ -1,9 +1,12 @@
 "use client";
 
+import { navigateBackWithFallback } from "@/utils/functions.utils";
+import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import "venobox/dist/venobox.min.css";
 
 const CampusEventGallery = ({ data }) => {
+  const router = useRouter();
   useEffect(() => {
     let vb;
 
@@ -22,7 +25,11 @@ const CampusEventGallery = ({ data }) => {
   }, []);
 
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(
+      router,
+      data?.breadcrumbItems,
+      "/campus-life/campus-events"
+    );
   };
 
   console.log("data", data);

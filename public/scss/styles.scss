@@ -3713,4 +3713,143 @@
   text-decoration: #000;
 }
 
+.kahe-inline-link {
+  color: #116338 !important;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.kahe-inline-link:hover {
+  color: #0b4627 !important;
+}
+
+.imageLink-sec--custom {
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.imageLink-sec--custom:not(:last-child) {
+  margin-bottom: 40px;
+}
+
+.imageLink-sec--float {
+  display: flow-root !important;
+  width: 100%;
+}
+
+.imageLink-sec--float:not(:last-child) {
+  margin-bottom: 40px;
+}
+
+.imageLink-item2--float {
+  float: right;
+  margin: 0 0 16px 32px;
+  display: block;
+  max-height: none;
+}
+
+.imageFirst .imageLink-item2--float {
+  float: left;
+  margin: 0 32px 16px 0;
+}
+
+.imageLink-newline-para {
+  margin-bottom: 16px;
+}
+
+.imageLink-newline-para:last-of-type {
+  margin-bottom: 0;
+}
+
+.imageLink-remaining {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+.imageLink-item2--custom {
+  max-height: none;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+@media (max-width: 768px) {
+  .imageLink-sec--custom {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .imageLink-sec--float {
+    display: flex !important;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .imageLink-item2--float,
+  .imageFirst .imageLink-item2--float {
+    float: none;
+    margin: 12px 0 0 0;
+    order: 99;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .imageLink-item2--custom {
+    width: 100%;
+    flex: auto !important;
+  }
+}
+
+.kahe-next-link-wrap {
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.kahe-next-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.kahe-next-link--button {
+  padding: 10px 22px;
+  background-color: #116338;
+  color: #ffffff !important;
+  border: 1.5px solid #116338;
+  border-radius: 8px;
+}
+
+.kahe-next-link--button:hover {
+  background-color: #0b4627;
+  border-color: #0b4627;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+.kahe-next-link--outline {
+  padding: 10px 22px;
+  background-color: transparent;
+  color: #116338 !important;
+  border: 1.5px solid #116338;
+  border-radius: 8px;
+}
+
+.kahe-next-link--outline:hover {
+  background-color: #116338;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+}
+
+.kahe-next-link--inline {
+  gap: 6px;
+}
+
+
+
 

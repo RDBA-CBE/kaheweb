@@ -1,6 +1,6 @@
 "use client";
 
-import { FirstLetterUp, truncateText } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget, truncateText } from "@/utils/functions.utils";
 import Link from "next/link";
 import React, { useState } from "react";
 import "./YoutubeVideoSection.scss";
@@ -38,7 +38,7 @@ const YoutubeVideoSection = ({ data }) => {
               <div className="py-4">
                 <Link
                   className="kahe-btn-primary rbt-btn hover-icon-reverse"
-                  href={data?.btnLink} target={data?.target}
+                  href={data?.btnLink} target={getLinkTarget(data?.btnLink, data?.target)}
                 >
                  
                     <span className="icon-reverse-wrapper">

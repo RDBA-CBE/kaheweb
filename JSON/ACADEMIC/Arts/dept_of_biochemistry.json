@@ -109,11 +109,13 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/UG-Biochemistry_Syllabus_2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/UG-Biochemistry_Syllabus_2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/BSc-Biochemistry_2021-2022_Regulations-curriculum-and-syllabi.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/BSc-Biochemistry_2021-2022_Regulations-curriculum-and-syllabi.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -125,15 +127,18 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/PG-Biochemistry_Syllabus_2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/PG-Biochemistry_Syllabus_2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/MSc-Biochemistry_2021-2022_Regulations-curriculum-and-syllabi.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/MSc-Biochemistry_2021-2022_Regulations-curriculum-and-syllabi.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochemistry-PG-syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochemistry-PG-syllabus.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -145,11 +150,13 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-Biochemistry_Syllabus_2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-Biochemistry_Syllabus_2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochemistry-PG-syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochemistry-PG-syllabus.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -161,19 +168,23 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-Biochemistry_Syllabus_2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-Biochemistry_Syllabus_2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.Phil-Ph.D-Biochemistry_Syllabus_2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/M.Phil-Ph.D-Biochemistry_Syllabus_2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochem-Ph.D-syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Biochem-Ph.D-syllabus.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/Ph.D-Biochemistry_Syllabus_2023-2024.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/08/Ph.D-Biochemistry_Syllabus_2023-2024.pdf",
+                "target": "_blank"
               }
             ]
           }

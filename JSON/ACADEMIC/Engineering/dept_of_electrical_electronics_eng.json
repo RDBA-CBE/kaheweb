@@ -104,31 +104,38 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/BE-EEE-curriculam-and-syllabus-2020-2021-FT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/BE-EEE-curriculam-and-syllabus-2020-2021-FT.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/FT-BE-EEE-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/FT-BE-EEE-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/21A_BE_EEE_FT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/21A_BE_EEE_FT.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/B.E-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/B.E-Syllabus.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.E.EEE_.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.E.EEE_.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/EEE-UG-syllabus-20825-final.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/EEE-UG-syllabus-20825-final.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/UG-syllabus-modified-110826.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/UG-syllabus-modified-110826.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -140,15 +147,18 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/12/BE-EEE-PT_2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/12/BE-EEE-PT_2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PT-BE-EEE-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PT-BE-EEE-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/21B_BE_EEE_PT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/21B_BE_EEE_PT.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -160,35 +170,43 @@
             "items": [
               {
                 "year": "2019-2020",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-ME-POWER-SYS_-FT_SYLLABUS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/2019-ME-POWER-SYS_-FT_SYLLABUS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/ME-PSE-curriculam-and-syllabus-2020-2021-FT.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/ME-PSE-curriculam-and-syllabus-2020-2021-FT.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/FT-ME-Power-Systems-Engineering-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/FT-ME-Power-Systems-Engineering-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/FT-ME-PSE-2022-2023-CURRICULUM-AND-SYLLBAUS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/FT-ME-PSE-2022-2023-CURRICULUM-AND-SYLLBAUS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/M.E.Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/M.E.Syllabus.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/M.E.-EEE.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/M.E.-EEE.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/M.E.-syllabus-25-26-final-13825.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/M.E.-syllabus-25-26-final-13825.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PG-syllabus-2026-final-060826-1.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/PG-syllabus-2026-final-060826-1.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -200,19 +218,23 @@
             "items": [
               {
                 "year": "2018-2019",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/PT-ME-PSE-2018.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/PT-ME-PSE-2018.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2019-2020",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/PT-ME-PSE-2019.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/01/PT-ME-PSE-2019.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/12/ME-EEE-PT-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/12/ME-EEE-PT-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PT-ME-Power-Systems-Engineering-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/PT-ME-Power-Systems-Engineering-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               }
             ]
           },
@@ -224,31 +246,38 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-EEE-2020-2021.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/Ph.D-EEE-2020-2021.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Phd-Course-Work-Syllabus-2021-2022.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Phd-Course-Work-Syllabus-2021-2022.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Phd-Course-Work-2022-2023-CURRICULUM-AND-SYLLBAUS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/Phd-Course-Work-2022-2023-CURRICULUM-AND-SYLLBAUS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/Phd-Course-Work-2023-Total.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2023/10/Phd-Course-Work-2023-Total.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.D-EEE.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/Ph.D-EEE.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/Phd-Course-Work-2025.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/08/Phd-Course-Work-2025.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Phd-syll_merged-2026-final.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/Phd-syll_merged-2026-final.pdf",
+                "target": "_blank"
               }
             ]
           }

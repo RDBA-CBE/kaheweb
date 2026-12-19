@@ -1,0 +1,328 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
+    "title": "Centre For Material Science",
+    "bannerCon": "Pioneering research in Advanced Materials, Corrosion Engineering, Material Characterization, and Functional Materials.",
+    "applyLink": "/"
+  },
+  "overview": {
+    "content": [
+      {
+        "title1": "Centre For Material Science",
+        "content": "Introducing this lab seemed like the appropriate next step in developing and diversifying materials research at Karpagam Academy of Higher Education, Coimbatore. Currently, there are a variety of projects underway in this field. We have planned to fix under graduate students and post graduate students will be in charge of each project make an effort to introduce the new materials possible for any given application.\n\nMaterials processing, the basis of materials engineering, is the relationship among structure, properties, and processing: any one determines the other two. Our research is on the design and control of the processes that lead to the required structure or properties in materials. We could use mathematical modeling to identify and quantify the effect of different process parameters on the structure and properties of materials, and measure the thermo-physical properties that are used in the models.",
+        "fullWidthAfterImage": false
+      }
+    ]
+  },
+  "vision": {
+    "subTitle": "Vision",
+    "src": "/images/Kahe/icons/academics/vision.svg",
+    "description": "To be a centre of excellence in Advanced Materials and Processing"
+  },
+  "mission": {
+    "subTitle": "Mission",
+    "src": "/images/Kahe/icons/academics/mission.svg",
+    "content": [
+      "To grow empowering students and professionals with state-of-art knowledge and technological skills.",
+      "To enabling Industries to adopt effective solutions in Advanced Materials and Processing areas through research and consultancy.",
+      "Evolving appropriate sustainable technologies for rural needs.",
+      "To undertake collaborative projects with academia and industries."
+    ]
+  },
+  "facilitiesTitle": "Facilities in CMS",
+  "corrosionEngineeringLab": {
+    "content": [
+      {
+        "title": "Major Equipments In Corrosion Engineering Laboratory",
+        "ulcls": "ps-0 mt-3",
+        "links": [
+          {
+            "icon": "feather-check",
+            "clsname": "mb-3",
+            "text": "To simulate and study hot corrosion in gas turbines various testing procedures have been developed."
+          },
+          {
+            "icon": "feather-check",
+            "clsname": "mb-3",
+            "text": "Hot Corrosion may lead to accelerated corrosion of engineering alloys."
+          },
+          {
+            "icon": "feather-check",
+            "clsname": "mb-3",
+            "text": "High-temperature corrosion is a mechanism of corrosion that takes place in gas turbines, diesel engines, furnaces, or other machinery coming in contact with hot gas containing certain contaminants."
+          },
+          {
+            "icon": "feather-check",
+            "clsname": "mb-3",
+            "text": "The furnaces consist of a quartz tube in which the wafers are placed on a carrier made of quartz glass."
+          },
+          {
+            "icon": "feather-check",
+            "clsname": "mb-3",
+            "text": "For heating there are several heating zones and for chemical supply multiple pipes. Quartz glass has a very high melting point (above 1500 °C) and thus is applicable for high temperature processes."
+          }
+        ],
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/hot-corrosion-furnace.jpg",
+        "imageWidth": "460px",
+        "imageHeight": "340px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false
+      },
+      {
+        "content": "The new VersaStudio software is included with all VersaSTAT 3 systems. Systems are provided for a range of voltammetry and corrosion applications.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/f3.jpg",
+        "imageWidth": "460px",
+        "imageHeight": "220px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false,
+        "order": "imageFirst"
+      }
+    ]
+  },
+  "materialsTestingTitle": "Major Equipments In Materials Testing And Characterization Laboratory Facilities:",
+  "materialsTestingLab": {
+    "content": [
+      {
+        "content": "The Leica DM750 M is an entry-level materials microscope for bright field, oblique and polarized light. It was specifically designed to serve the needs of standard quality control and materials analysis in the quality control laboratory as well as the general educational needs in universities of applied sciences and technical colleges.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-1-1.jpg",
+        "imageWidth": "420px",
+        "imageHeight": "360px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false
+      },
+      {
+        "content": "It has Open type cross head, Hydraulic wedge action grips, Long test stroke and dual test space, Loading accuracy as high as ± 1%, Straining at variable speeds to suit a wide range of materials, Printer & PC graphs enable to study the behavior of the material, Motor driven threaded columns for quick effortless adjustment of lower cross-head-to facilitate rapid fixing of test specimen, Large effective clearance between columns enables testing of standards specimens as well as structures, Robust straining frame of an extremely rigid construction, Safe operation ensured by means of safety devices, Fully enclosed and protected pressure transducer, RS 232 serial port to transfer data to computer for analysis/storage evaluation etc",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-2-1.jpg",
+        "imageWidth": "420px",
+        "imageHeight": "360px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false,
+        "order": "imageFirst"
+      },
+      {
+        "content": "In addition to conventional HV, HK measuring mode, four kinds of measuring mode (fracture toughness (KC), light-load Brinell, Xbar, cylindrical correction) was carried. The assist function which can identify the testing condition which is optimum is carried. The testing condition which is optimum can be confirmed by satisfying 2 from 3 condition of thickness, hardness, testing force. Auto Turret perform a series of load operations and the object lens for measuring comes automatically back to central position after making indentation. Positive turret stop ensures exact alignment of the indenter to the measuring and scanning objectives. This allows precise placement of the diamond impression on your test sample.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-3-1.jpg",
+        "imageWidth": "420px",
+        "imageHeight": "360px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false
+      }
+    ]
+  },
+  "functionalMaterialsTitle": "Major Equipments In Functional Materials Lab",
+  "functionalMaterialsLab": {
+    "content": [
+      {
+        "content": "The ball mill is main equipment in Functional lab. To prepare nanomaterial by physical method ball mill is a good choice. The preparation of nanomaterial by chemical synthesis requires some controlled process and additional chemicals. The ball mill is a solid state synthesis and it does not require any chemical reaction.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-4a.jpg",
+        "imageWidth": "460px",
+        "imageHeight": "240px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false,
+        "order": "imageFirst"
+      },
+      {
+        "content": "The prepared sample should be annealed or sintered to get a desired product. For this we need furnace. The oxides samples can be annealed without the vacuum furnace. But for any metallic samples the annealing or sintering should be done under vacuum or in inert atmosphere. Hence the furnace is necessary for preparing the final product of the sample. The furnace will reach upto 1400 deg C and the vaccum will approach to mbar. Magnetic and thermoelectric materials can be prepared.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-5a.jpg",
+        "imageWidth": "460px",
+        "imageHeight": "240px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false
+      },
+      {
+        "content": "The hot press is used to make a pellet of powdered sample. We will be preparing the sample from ball mill and after for any required property to study the powder has to be pelletized. Some powder sample will not change to pellet due to the nature of samples (nano size), hence with the high temperature the sample can be pelletized using the hot press.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Facility-6-a.jpg",
+        "imageWidth": "460px",
+        "imageHeight": "240px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": false,
+        "order": "imageFirst"
+      }
+    ]
+  },
+  "facilitiesGallery": {
+    "title": "Facilities Gallery",
+    "imageObjectFit": "contain",
+    "imageHeight": "240px",
+    "imageBackground": "#ffffff",
+    "images": [
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-1-500x450.jpg",
+        "alt": "CMS Facility 1",
+        "title": "Facility 1"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-2-500x450.jpg",
+        "alt": "CMS Facility 2",
+        "title": "Facility 2"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-3-500x450.jpg",
+        "alt": "CMS Facility 3",
+        "title": "Facility 3"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-4-500x450.jpg",
+        "alt": "CMS Facility 4",
+        "title": "Facility 4"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-11-500x450.jpg",
+        "alt": "CMS Facility 11",
+        "title": "Facility 11"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-10-500x450.jpg",
+        "alt": "CMS Facility 10",
+        "title": "Facility 10"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-9-500x450.jpg",
+        "alt": "CMS Facility 9",
+        "title": "Facility 9"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-8-500x450.jpg",
+        "alt": "CMS Facility 8",
+        "title": "Facility 8"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-7-500x450.jpg",
+        "alt": "CMS Facility 7",
+        "title": "Facility 7"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-6-500x450.jpg",
+        "alt": "CMS Facility 6",
+        "title": "Facility 6"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-5-500x450.jpg",
+        "alt": "CMS Facility 5",
+        "title": "Facility 5"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-12-500x450.jpg",
+        "alt": "CMS Facility 12",
+        "title": "Facility 12"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-13-500x450.jpg",
+        "alt": "CMS Facility 13",
+        "title": "Facility 13"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-14-500x450.jpg",
+        "alt": "CMS Facility 14",
+        "title": "Facility 14"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-15-500x450.jpg",
+        "alt": "CMS Facility 15",
+        "title": "Facility 15"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-16-500x450.jpg",
+        "alt": "CMS Facility 16",
+        "title": "Facility 16"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-17-500x450.jpg",
+        "alt": "CMS Facility 17",
+        "title": "Facility 17"
+      },
+      {
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/facility-18-500x450.jpg",
+        "alt": "CMS Facility 18",
+        "title": "Facility 18"
+      }
+    ]
+  },
+  "researchGroup": {
+    "title": "Research Group",
+    "content": [
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/10/p2.png",
+        "title": "Dr.S.Manivannan",
+        "subtitle": "Head – Centre for Material Science"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/gopal-1.png",
+        "title": "Dr.P.M.Gopal",
+        "subtitle": "Material Testing and Characterization (i/c)"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/kavimani.png",
+        "title": "Dr.V.Kavimani",
+        "subtitle": "Corrosion Engineering (i/c)"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/10/p4.png",
+        "title": "Dr.S.Esakki Muthu",
+        "subtitle": "Functional Material Lab (i/c)"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/sakthivel.png",
+        "title": "Dr.P.Sakthivel",
+        "subtitle": "Sample Preparation Lab (i/c)"
+      }
+    ]
+  },
+  "brochures": {
+    "content": [
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-4 col-12",
+        "btnText": "Download Brochure",
+        "btnUrl": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/CMS-brochure.pdf",
+        "target": "_blank"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-4 col-12",
+        "btnText": "Download CMS Book",
+        "btnUrl": "https://kahedu.edu.in/n/wp-content/uploads/2021/10/Centre-for-Material-Science-book.pdf",
+        "target": "_blank"
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-4 col-12",
+        "btnText": "Download Short Brochure",
+        "btnUrl": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/CMS-Short-Brochure.pdf",
+        "target": "_blank"
+      }
+    ]
+  },
+  "requisition": {
+    "title": "REQUISITION FOR SAMPLE ANALYSIS",
+    "content": [
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-8 col-md-10 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "subtitle": "Download the Requisition for Sample Analysis form here.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "text": "cms@kahedu.edu.in",
+            "url": "mailto:cms@kahedu.edu.in"
+          }
+        ],
+        "btnText": "Download Testing Request",
+        "btnUrl": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/Testig-Request.pdf",
+        "target": "_blank"
+      }
+    ]
+  }
+}

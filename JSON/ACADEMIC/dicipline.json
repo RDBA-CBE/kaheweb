@@ -1,92 +1,88 @@
 {
-   "bannerCon": {
+  "bannerCon": {
     "bannerImg": "/images/Kahe/academics/discipline/disipline-banner.webp",
     "title": "Discipline",
-    "bannerCon": "Measuring understanding continuously, ensuring academic growth.",
+    "bannerCon": "Promoting responsible behaviour, mutual respect and a disciplined campus environment.",
     "applyLink": "/"
   },
-
   "overview": {
     "title": "Discipline",
-    "content": "As per the UGC regulations on curbing the Menace of Ragging in Higher Education Institution, 2009 (Under Section 26(1)(g) of the UGC Act, 1956) and Tamil Nadu Prohibition of Ragging Act 1997, Ragging means display of noisy, disorderly conduct or doing any act which causes or is likely to cause physical or psychological harm, fear, shame, or embarrassment to a student in any educational institution. This includes teasing, abusing, playing practical jokes, causing hurt, or forcing a student to do any act which they would not ordinarily do willingly. Ragging is prohibited within or outside the institution. Any student who commits, participates, abets, or propagates ragging shall be punished with imprisonment up to three years and/or a fine up to Rs. 25,000. Such students shall also be dismissed from the institution and barred from admission to any other educational institution. The decision of the Board of Management shall be final.",
+    "content": "As per the UGC regulations on curbing the Menace of Ragging in Higher Education Institution, 2009 (Under Section 26(1) (g) of the UGC Act, 1956) and Tamil Nadu Prohibition of Ragging Act 1997, Ragging means display of noisy, disorderly conduct of doing any act which causes or is likely to cause physical or psychological harm or raise apprehension or fear or shame or embarrassment to a student in any educational institution and includes (a) teasing, abusing of, playing practical jokes on, or causing hurt to such student or (b) asking a student to do any act or perform something which such student will not, in the ordinary course, willingly do. The Act prohibits ragging within or outside any educational institution. Whoever directly or indirectly commits, participates, abets or propagates ragging shall be punished with imprisonment for a term, which may extend to THREE years and shall be liable to a fine, which may extend to Rs. 25,000/ – Any student convicted of an offence under the section 4 shall also be dismissed from the educational institution and such students shall not be admitted in any other educational institution. The decision of the Board of Management shall be final.",
     "src": "/images/Kahe/academics/discipline/disipline.webp",
     "alt": "overview Image",
-    "sub_title":"Ragging"
-
+    "sub_title": "Ragging"
   },
   "Behaviour": {
     "title": "Behaviour",
     "content": [
-     
-  {
-    "id": 1,
-    "title": "It is imperative on the part of the students to attend the classes, functions and other extra and co-curricular activities regularly and punctually."
-  },
-  {
-    "id": 2,
-    "title": "The students should wear the ID cards. Without ID cards, they shall not be allowed inside class room/examination hall."
-  },
-  {
-    "id": 3,
-    "title": "Students must occupy their seats in the respective classes well before the lecturers enter the classes. When a lecturer enters the class, the students should stand up in their places as a mark of respect."
-  },
-  {
-    "id": 4,
-    "title": "Latecomers will not be permitted inside the classroom without the permission slip from the Head of the Department concerned or Registrar."
-  },
-  {
-    "id": 5,
-    "title": "Students should not absent themselves from Karpagam Academy of Higher Education without applying for leave. Those students who could not attend classes on medical grounds must produce a medical certificate along with the leave letter."
-  },
-  {
-    "id": 6,
-    "title": "Smoking is strictly prohibited inside the campus. Students found using intoxicants and drugs will be summarily dismissed."
-  },
-  {
-    "id": 7,
-    "title": "Incase of cancellation of a class, students should be in the library."
-  },
-  {
-    "id": 8,
-    "title": "Students should refrain from participating in any kind of political or communal activities."
-  },
-  {
-    "id": 9,
-    "title": "Students found guilty of damaging, destroying the institution’s property should replace the same at their own cost."
-  },
-  {
-    "id": 10,
-    "title": "Students should not sit on the parapet walls or on the steps or staircases."
-  },
-  {
-    "id": 11,
-    "title": "Students found guilty of writing, scribbling, painting on the walls, desks etc., will be penalised suitably with fine."
-  },
-  {
-    "id": 12,
-    "title": "Students must identify those who cause damage to the institution’s property and report the same to the Registrar."
-  },
-  {
-    "id": 13,
-    "title": "Outsiders will not be permitted to meet the students during working hours."
-  },
-  {
-    "id": 14,
-    "title": "Students found guilty of using foul language or behaving rudely towards the staff members, will be expelled from Karpagam Academy of Higher Education."
-  },
-  {
-    "id": 15,
-    "title": "Any requisition or letter written by the student to the Registrar should be sent through the tutor and the HOD concerned."
-  },
-  {
-    "id": 16,
-    "title": "Eve-teasers will be dismissed from Karpagam Academy of Higher Education."
-  },
-  {
-    "id": 17,
-    "title": "Keeping and/or using the cell phone inside Karpagam Academy of Higher Education campus is prohibited. However, they are permitted to use within the hostel premises before or after the silent hours. If found in use, the cell phone will be confiscated and returned only after the completion of the course to the student at the time of leaving Karpagam Academy of Higher Education with TC."
-  }
-
+      {
+        "id": 1,
+        "title": "It is imperative on the part of the students to attend the classes, functions and other extra and co-curricular activities regularly and punctually."
+      },
+      {
+        "id": 2,
+        "title": "The students should wear the ID cards. Without ID cards, they shall not be allowed inside class room/examination hall."
+      },
+      {
+        "id": 3,
+        "title": "Students must occupy their seats in the respective classes well before the lecturers enter the classes. When a lecturer enters the class, the students should stand up in their places as a mark of respect."
+      },
+      {
+        "id": 4,
+        "title": "Latecomers will not be permitted inside the classroom without the permission slip from the Head of the Department concerned or Registrar."
+      },
+      {
+        "id": 5,
+        "title": "Students should not absent themselves from Karpagam Academy of Higher Education without applying for leave. Those students who could not attend classes on medical grounds must produce a medical certificate along with the leave letter."
+      },
+      {
+        "id": 6,
+        "title": "Smoking is strictly prohibited inside the campus. Students found using intoxicants and drugs will be summarily dismissed."
+      },
+      {
+        "id": 7,
+        "title": "Incase of cancellation of a class, students should be in the library."
+      },
+      {
+        "id": 8,
+        "title": "Students should refrain from participating in any kind of political or communal activities."
+      },
+      {
+        "id": 9,
+        "title": "Students found guilty of damaging, destroying the institution’s property should replace the same at their own cost."
+      },
+      {
+        "id": 10,
+        "title": "Students should not sit on the parapet walls or on the steps or staircases."
+      },
+      {
+        "id": 11,
+        "title": "Students found guilty of writing, scribbling, painting on the walls, desks etc., will be penalised suitably with fine."
+      },
+      {
+        "id": 12,
+        "title": "Students must identify those who cause damage to the institution’s property and report the same to the Registrar."
+      },
+      {
+        "id": 13,
+        "title": "Outsiders will not be permitted to meet the students during working hours."
+      },
+      {
+        "id": 14,
+        "title": "Students found guilty of using foul language or behaving rudely towards the staff members, will be expelled from Karpagam Academy of Higher Education."
+      },
+      {
+        "id": 15,
+        "title": "Any requisition or letter written by the student to the Registrar should be sent through the tutor and the HOD concerned."
+      },
+      {
+        "id": 16,
+        "title": "Eve-teasers will be dismissed from Karpagam Academy of Higher Education."
+      },
+      {
+        "id": 17,
+        "title": "Keeping and/or using the cell phone inside Karpagam Academy of Higher Education campus is prohibited. However, they are permitted to use within the hostel premises before or after the silent hours. If found in use, the cell phone will be confiscated and returned only after the completion of the course to the student at the time of leaving Karpagam Academy of Higher Education with TC."
+      }
     ]
   }
 }

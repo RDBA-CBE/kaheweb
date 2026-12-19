@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { getLinkTarget } from "@/utils/functions.utils";
 
 const AboutOverview = ({ data }) => {
   return (
@@ -53,7 +54,9 @@ const AboutOverview = ({ data }) => {
                             {item.title}&nbsp;
                           </span>
                           <span>
-                            <a href={item.url}>{item.content}</a>
+                            <a href={item.url} target={getLinkTarget(item.url, item.target)}>
+                              {item.content}
+                            </a>
                           </span>
                         </li>
                       ))}
@@ -71,7 +74,11 @@ const AboutOverview = ({ data }) => {
                   )}
                   {data?.btn && (
                     <div className="view-more-button mt--35 sal-animate">
-                      <a className="rbt-moderbt-btn" href={data?.btnLink}>
+                      <a
+                        className="rbt-moderbt-btn"
+                        href={data?.btnLink}
+                        target={getLinkTarget(data?.btnLink, data?.target)}
+                      >
                         <span className="moderbt-btn-text">{data?.btn}</span>
                         <i className="feather-arrow-right"></i>
                       </a>

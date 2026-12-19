@@ -68,7 +68,8 @@
             "items": [
               {
                 "year": "2020-2021",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/FINAL-2020-21-CURRICULAM-AND-SYLLABUS-COPY_CHEMICAL-ENGINEERING.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/07/FINAL-2020-21-CURRICULAM-AND-SYLLABUS-COPY_CHEMICAL-ENGINEERING.pdf",
+                "target": "_blank"
               }
             ]
           }
@@ -248,6 +249,9 @@
         {
           "type": "gallery",
           "slug": "department-of-chemical-engineering",
+          "imageObjectFit": "contain",
+          "imageHeight": "240px",
+          "imageBackground": "#ffffff",
           "breadcrumbItems": [
             {
               "label": "Academics",

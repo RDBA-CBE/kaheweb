@@ -2,7 +2,7 @@
   "title": "Department of Artificial Intelligence & Data Science",
   "bannerCon": "Innovating at the intersection of Artificial Intelligence and Data Science, to drive smarter and impactful solutions.",
   "applyLink": "#",
-  "bannerImg": "/images/Kahe/academics/arts-and-science/ai/ai-banner.webp",
+  "bannerImg": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/AI-DS.jpg",
   "tabs": [
     {
       "id": "overview",
@@ -62,22 +62,22 @@
               {
                 "icon": "rs-icon-book",
                 "value": "2021",
-                "label": "Established"
+                "label": "Establishment"
               },
               {
                 "icon": "rs-icon-book",
                 "value": "988",
-                "label": "Student Strength (Ay 2025-2026)"
+                "label": "Student Strength (AY 2025-2026)"
               },
               {
                 "icon": "rs-icon-fund",
                 "value": "21",
-                "label": "Higher Studies"
+                "label": "Higher Studies (Last 5 Years)"
               },
               {
                 "icon": "rs-icon-lab",
                 "value": "126",
-                "text": " NPTEL Courses Completed"
+                "text": "Total Number of NPTEL Courses Completed (Last 5 Years)"
               },
               {
                 "icon": "rs-icon-complete",
@@ -87,12 +87,12 @@
               {
                 "icon": "rs-icon-complete",
                 "value": "129",
-                "text": "Publications"
+                "text": "Publications (Last 5 Years)"
               },
               {
                 "icon": "rs-icon-complete",
                 "value": "543",
-                "text": "Internship -National"
+                "text": "Internship - National (Last 5 Years)"
               }
             ]
           }
@@ -106,14 +106,30 @@
                 "title": "Dr. R. Gunasundari",
                 "caption": "Professor & Programme Coordinator – Computer Science Stream",
                 "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science.\n\nWith over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development.\n\nA distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars.\n\nHer research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development.\nDr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
-                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg"
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg",
+                "imageWidth": "260px",
+                "imageHeight": "330px",
+                "imageObjectFit": "contain",
+                "fullWidthAfterImage": true,
+                "nextLink": {
+                  "text": "",
+                  "url": "",
+                  "variant": "button"
+                }
               },
               {
-                "title1": "Head of the Department (HOD)",
-                "title": "Dr. G . Anitha",
-                "caption": "Associate Professor & Head",
-                "content": "Karpagam Academy of Higher Educations Department of Artificial Intelligence, Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.\n\nIn modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.\n\nWe train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
-                "src": "/images/Kahe/team-13.png"
+                "title1": "HOD",
+                "content": "Karpagam Academy of Higher Education's Department of Artificial Intelligence and Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.\n\nIn modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.\n\nWe train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/AI-DS-HOD.png",
+                "imageWidth": "340px",
+                "imageHeight": "300px",
+                "imageObjectFit": "contain",
+                "fullWidthAfterImage": true,
+                "nextLink": {
+                  "text": "",
+                  "url": "",
+                  "variant": "button"
+                }
               }
             ]
           }
@@ -150,27 +166,33 @@
             "items": [
               {
                 "year": "2021-2022",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/2021-BSc-CS-AI-DS-COLOR-CODED.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/09/2021-BSc-CS-AI-DS-COLOR-CODED.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2022-2023",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8E_BSc_CS__AI_DS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2022/07/8E_BSc_CS__AI_DS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2023-2024",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B-SC-CS-AI-DS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2024/04/B-SC-CS-AI-DS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2024-2025",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.-Sc.-AI-DS.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/01/B.-Sc.-AI-DS.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2025-2026",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/AIDS-SYLLABUS-2025-2026.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2025/10/AIDS-SYLLABUS-2025-2026.pdf",
+                "target": "_blank"
               },
               {
                 "year": "2026-2027",
-                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/AIDS-Curriculum-Syllabus.pdf"
+                "link": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/AIDS-Curriculum-Syllabus.pdf",
+                "target": "_blank"
               }
             ]
           }
@@ -197,7 +219,7 @@
         },
         {
           "label": "Department of Artificial Intelligence & Data Science",
-          "href": "/academics/arts-science-and-humanities/department-of-ai-and-ds"
+          "href": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science"
         },
         {
           "label": "Faculty"
@@ -205,13 +227,13 @@
       ],
       "faculty": [
         {
-          "name": "Dr. G. ANITHA",
+          "name": "Dr. G . Anitha",
           "designation": "Associate Professor & Head",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/anitha_200x250.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., M.Phil., Ph.D.,"
+              "value": "MCA., M.Phil., Ph.D."
             },
             {
               "label": "Teaching Experience",
@@ -245,53 +267,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. S. S. SENTHIL PRIYA",
-          "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d1_cropped.png",
-          "keyvalueCon": [
-            {
-              "label": "Qualification",
-              "value": "M.Sc., M.C.A., M.Phil., (Ph.D)"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "7 Years"
-            },
-            {
-              "label": "Research Experience",
-              "value": "–"
-            },
-            {
-              "label": "Specialization",
-              "value": "Data Mining"
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: 02; Peer Reviewed – 05"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "–; Under Guidance: –"
-            },
-            {
-              "label": "Email",
-              "value": "senthilpriya.ssampathkumar@kahedu.edu.in",
-              "type": "email"
-            }
-          ],
-          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-S.-SENTHILPRIYA.pdf",
-          "profileText": "Click Here",
-          "target": "_blank",
-          "iconSrc": "/images/Kahe/Innerpages/education.png"
-        },
-        {
-          "name": "Dr. R. CHENNAPPAN",
-          "designation": "Assistant Professor",
+          "name": "Dr. R. Chennappan",
+          "designation": "Associate Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d2_cropped.png",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "MCA., M.Sc. (Phy)., M.Phil., SET., Ph.D."
+              "value": "MCA, MSc(Phy)., M.Phil, SET"
             },
             {
               "label": "Teaching Experience",
@@ -325,13 +307,53 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. A. HEMA AMBIHA",
+          "name": "Mrs. S. Senthilpriya",
+          "designation": "Assistant Professor",
+          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d1_cropped.png",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil. (Ph.D)"
+            },
+            {
+              "label": "Teaching Experience",
+              "value": "7 Years"
+            },
+            {
+              "label": "Research Experience",
+              "value": "–"
+            },
+            {
+              "label": "Specialization",
+              "value": "Data Mining"
+            },
+            {
+              "label": "Publication",
+              "value": "Scopus: 02; Peer Reviewed – 05"
+            },
+            {
+              "label": "Ph.D. Produced",
+              "value": "–; Under Guidance: –"
+            },
+            {
+              "label": "Email",
+              "value": "senthilpriya.ssampathkumar@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-S.-SENTHILPRIYA.pdf",
+          "profileText": "Click Here",
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
+        },
+        {
+          "name": "Dr. A. Hema Ambiha",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/HEMA_AMBIHA_cropped.png",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., M.Phil., Ph.D."
+              "value": "MCA., M.Phil. Ph.D"
             },
             {
               "label": "Teaching Experience",
@@ -365,13 +387,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. P. SATHIYAPRIYA",
+          "name": "Mrs. P. Sathiyapriya",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d3_cropped.png",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "MCA., M.Phil., (Ph.D)"
+              "value": "MCA., M.Phil. (Ph.D)"
             },
             {
               "label": "Teaching Experience",
@@ -405,13 +427,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mr. H. RAMPRASANTH",
+          "name": "Mr. H. Ramprasanth",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/RAMPRASANTH_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "MCA., M.Phil., (Ph.D)"
+              "value": "MCA., M.Phil. (Ph.D)"
             },
             {
               "label": "Teaching Experience",
@@ -445,13 +467,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. A. VINITHA",
+          "name": "Mrs. A. Vinitha",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/VINITHA_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D).,"
+              "value": "MCA.,"
             },
             {
               "label": "Teaching Experience",
@@ -485,13 +507,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mr. G. SAMPRAKASH",
+          "name": "Mr. G. Samprakash",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/SAMPRAKASH_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A.,(Ph.D).,"
+              "value": "MCA., (Ph.D)"
             },
             {
               "label": "Teaching Experience",
@@ -525,13 +547,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. NITHYA",
+          "name": "Mrs. N. Nithya",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/NITHYA_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.Sc., M.Phil., B.Ed., (Ph.D)"
+              "value": "M.Sc., M.Phil., B.Ed.,"
             },
             {
               "label": "Teaching Experience",
@@ -565,13 +587,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. V. KOWSALYA",
+          "name": "Ms. V. Kowsalya",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/KOWSALYA_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D).,"
+              "value": "MCA., (Ph.D)"
             },
             {
               "label": "Teaching Experience",
@@ -605,13 +627,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. R. SOWMIYA",
+          "name": "Ms. R. Sowmiya",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/SOWMIYA_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D).,"
+              "value": "MCA.,"
             },
             {
               "label": "Teaching Experience",
@@ -645,37 +667,17 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. P. E. ANUSREE",
+          "name": "Ms. P. E. Anusree",
           "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/ANUSREE_200x250.jpg",
+          "src": "",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., NET"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "4 Years"
-            },
-            {
-              "label": "Research Experience",
-              "value": "Nil"
-            },
-            {
-              "label": "Specialization",
-              "value": ""
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: 2; Peer Reviewed – 3"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "0; Under Guidance: 0"
+              "value": "MCA., NET"
             },
             {
               "label": "Email",
-              "value": "anusreepe.gangadharan@kahedu.edu.in",
+              "value": "anusree.gangadharan@kahedu.edu.in",
               "type": "email"
             }
           ],
@@ -685,37 +687,17 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. UMA MAHESHWARI",
+          "name": "Mrs. N. Uma maheshwari",
           "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d4_cropped.png",
+          "src": "",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "MCA., M.Phil., (Ph.D).,"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "19 Years"
-            },
-            {
-              "label": "Research Experience",
-              "value": "Nil"
-            },
-            {
-              "label": "Specialization",
-              "value": "Computer Networks"
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: 6; Peer Reviewed – 2"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "0; Under Guidance: 0"
+              "value": "M.C.A., M.Phil.,"
             },
             {
               "label": "Email",
-              "value": "umamaheswarin.narayanan@kahedu.edu.in",
+              "value": "umamaheswari.narayanan@kahedu.edu.in",
               "type": "email"
             }
           ],
@@ -725,13 +707,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. R. K. KEERTHANA",
+          "name": "Ms. R. K. Keerthana",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d5_cropped.png",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D)"
+              "value": "MCA.,"
             },
             {
               "label": "Teaching Experience",
@@ -765,13 +747,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. V. VADIVU",
+          "name": "Dr. V. Vadivu",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/d6_cropped.png",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.Sc. (IT)., M.Phil., Ph.D."
+              "value": "M.Sc. (IT)., M.Phil., Ph.D.,"
             },
             {
               "label": "Teaching Experience",
@@ -805,13 +787,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Ms. N. SHANMUGALAKSHMI",
+          "name": "Ms. N. Shanmugalakshmi",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Shanmugalakshmi_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D)"
+              "value": "MCA.,"
             },
             {
               "label": "Teaching Experience",
@@ -845,13 +827,13 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Mrs. N. KRITHIKA",
+          "name": "Mrs. N. Krithika",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Krithika_cropped.jpg",
           "keyvalueCon": [
             {
               "label": "Qualification",
-              "value": "M.C.A., (Ph.D).,"
+              "value": "M.C.A.,"
             },
             {
               "label": "Teaching Experience",
@@ -885,7 +867,27 @@
           "iconSrc": "/images/Kahe/Innerpages/education.png"
         },
         {
-          "name": "Dr. P. VIJAYAKUMAR",
+          "name": "Dr. S. SenthilKumar",
+          "designation": "Assistant Professor",
+          "src": "",
+          "keyvalueCon": [
+            {
+              "label": "Qualification",
+              "value": "MCA., M.Phil., Ph.D."
+            },
+            {
+              "label": "Email",
+              "value": "senthilkumar.seethapathy@kahedu.edu.in",
+              "type": "email"
+            }
+          ],
+          "profile": "https://kahedu.edu.in/n/wp-content/uploads/2025/07/S.-SENTHIL-KUMAR.pdf",
+          "profileText": "Click Here",
+          "target": "_blank",
+          "iconSrc": "/images/Kahe/Innerpages/education.png"
+        },
+        {
+          "name": "Dr. P. Vijayakumar",
           "designation": "Assistant Professor",
           "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Vijayakumar_cropped.png",
           "keyvalueCon": [
@@ -923,126 +925,6 @@
           "profileText": "Click Here",
           "target": "_blank",
           "iconSrc": "/images/Kahe/Innerpages/education.png"
-        },
-        {
-          "name": "Mr. A. GOBINATH",
-          "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gobinath_cropped.jpg",
-          "keyvalueCon": [
-            {
-              "label": "Qualification",
-              "value": "M.Sc., M.Phil., (Ph.D.,)"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "2 Months"
-            },
-            {
-              "label": "Research Experience",
-              "value": "Nil"
-            },
-            {
-              "label": "Specialization",
-              "value": "Data Science"
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: -; WoS – 2; Peer Reviewed – 4"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "–; Under Guidance: –"
-            },
-            {
-              "label": "Email",
-              "value": "gobinath.annadurai@kahedu.edu.in",
-              "type": "email"
-            }
-          ],
-          "profile": "",
-          "profileText": "",
-          "target": "_blank",
-          "iconSrc": "/images/Kahe/Innerpages/education.png"
-        },
-        {
-          "name": "Dr BRINDHA N V",
-          "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/08/BRINDHA_cropped.png",
-          "keyvalueCon": [
-            {
-              "label": "Qualification",
-              "value": "M.C.A., M.Phil., NET, Ph.D.,"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "17 Years"
-            },
-            {
-              "label": "Research Experience",
-              "value": "Nil"
-            },
-            {
-              "label": "Specialization",
-              "value": "Network Security"
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: 06; WoS – 01; Peer Reviewed – 06; SCI – 01"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "–; Under Guidance: –"
-            },
-            {
-              "label": "Email",
-              "value": "brindha.velusamy@kahedu.edu.in",
-              "type": "email"
-            }
-          ],
-          "profile": "",
-          "profileText": "",
-          "target": "_blank",
-          "iconSrc": "/images/Kahe/Innerpages/education.png"
-        },
-        {
-          "name": "Mr. S. GOPALAKRISHNAN",
-          "designation": "Assistant Professor",
-          "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/GOPALAKRISHNAN_cropped.jpg",
-          "keyvalueCon": [
-            {
-              "label": "Qualification",
-              "value": "M.C.A., M.Phil., MBA., (Ph.D.,)"
-            },
-            {
-              "label": "Teaching Experience",
-              "value": "18 Years"
-            },
-            {
-              "label": "Research Experience",
-              "value": "Nil"
-            },
-            {
-              "label": "Specialization",
-              "value": "Network Security"
-            },
-            {
-              "label": "Publication",
-              "value": "Scopus: 02; WoS – -; Peer Reviewed – 06; SCI – 01"
-            },
-            {
-              "label": "Ph.D. Produced",
-              "value": "–; Under Guidance: –"
-            },
-            {
-              "label": "Email",
-              "value": "gopalakrishnan.subramanian@kahedu.edu.in",
-              "type": "email"
-            }
-          ],
-          "profile": "",
-          "profileText": "",
-          "target": "_blank",
-          "iconSrc": "/images/Kahe/Innerpages/education.png"
         }
       ]
     },
@@ -1060,7 +942,7 @@
         },
         {
           "label": "Department of Artificial Intelligence & Data Science",
-          "href": "/academics/arts-science-and-humanities/department-of-ai-and-ds"
+          "href": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science"
         },
         {
           "label": "Publication"
@@ -1164,7 +1046,7 @@
         },
         {
           "label": "Department of Artificial Intelligence & Data Science",
-          "href": "/academics/arts-science-and-humanities/department-of-ai-and-ds"
+          "href": "/academics/arts-science-and-humanities/department-of-artificial-intelligence-data-science"
         },
         {
           "label": "Events"
@@ -1172,7 +1054,7 @@
       ],
       "items": [
         {
-          "title": "Event Organized",
+          "title": "Event Organised",
           "multiContent": [
             {
               "title": "Conference",

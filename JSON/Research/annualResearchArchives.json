@@ -5,7 +5,65 @@
     "bannerCon": "To be a leading institution in the field of education, providing quality education and training to students and professionals.",
     "applyLink": "/"
   },
-
+  "annualResearch17": {
+    "title": "17th Annual Research Congress: 06.12.2025",
+    "content": [
+      {
+        "subtitle": "17th Annual Research Congress Brochure",
+        "id": 1,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Open Brochure",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2025/11/Final-Brochure-17th-KAHEARC-2025-PDF.pdf",
+            "target": "_blank"
+          }
+        ]
+      },
+      {
+        "subtitle": "17th Annual Research Congress Report",
+        "id": 2,
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Open Report",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/17th-KAHEARC-2025-Report.pdf",
+            "target": "_blank"
+          }
+        ]
+      }
+    ],
+    "src": [
+      {
+        "id": 1,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.14-AM-1-1024x473.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.14-AM-1-1024x473.jpeg",
+        "alt": "",
+        "title": "WhatsApp Image 2025-12-10 at 11.45.14 AM (1)"
+      },
+      {
+        "id": 2,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.19-AM-1024x518.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.19-AM-1024x518.jpeg",
+        "alt": "",
+        "title": "WhatsApp Image 2025-12-10 at 11.45.19 AM"
+      },
+      {
+        "id": 3,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.16-AM-2-1024x473.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.16-AM-2-1024x473.jpeg",
+        "alt": "",
+        "title": "WhatsApp Image 2025-12-10 at 11.45.16 AM (2)"
+      },
+      {
+        "id": 4,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.12-AM-2-1024x473.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/WhatsApp-Image-2025-12-10-at-11.45.12-AM-2-1024x473.jpeg",
+        "alt": "",
+        "title": "WhatsApp Image 2025-12-10 at 11.45.12 AM (2)"
+      }
+    ]
+  },
   "annualResearch16": {
     "title": "16th Annual Research Congress – 14.12.2024",
     "content": [
@@ -15,26 +73,62 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/KAHEARC_Brochure_2024.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2024/11/KAHEARC_Brochure_2024.pdf",
+            "target": "_blank"
           }
         ]
       },
       {
         "subtitle": "16th Annual Research Congress Report",
-        "id": 1,
+        "id": 2,
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Report",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/16th-KAHEARC-2024-Report.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/03/16th-KAHEARC-2024-Report.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-    "src": [{ "id": 1, "src": "/images/Kahe/Innerpages/image-1.jpg" }]
+    "src": [
+      {
+        "id": 1,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-7-1024x769.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-7-1024x769.jpeg",
+        "alt": "",
+        "title": "16th KAHEARC-2024 7"
+      },
+      {
+        "id": 2,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-6-1024x769.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-6-1024x769.jpeg",
+        "alt": "",
+        "title": "16th KAHEARC-2024 6"
+      },
+      {
+        "id": 3,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-5-1024x769.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-5-1024x769.jpeg",
+        "alt": "",
+        "title": "16th KAHEARC-2024 5"
+      },
+      {
+        "id": 4,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-2-1024x769.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-2-1024x769.jpeg",
+        "alt": "",
+        "title": "16th KAHEARC-2024 2"
+      },
+      {
+        "id": 5,
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-1-1024x769.jpeg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/16th-KAHEARC-2024-1-1024x769.jpeg",
+        "alt": "",
+        "title": "16th KAHEARC-2024 1"
+      }
+    ]
   },
   "annualResearch15": {
     "title": "15th Annual Research Congress – 09.12.2023",
@@ -45,9 +139,9 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/11/annual-research-congress-brochure.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/11/annual-research-congress-brochure.pdf",
+            "target": "_blank"
           }
         ]
       },
@@ -57,14 +151,14 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Report",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/12/15th-KAHEARC-2023-Report.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/12/15th-KAHEARC-2023-Report.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-    "src": [{ "id": 1, "src": "/images/Kahe/Innerpages/image-1.jpg" }]
+    "src": []
   },
   "annualResearch14": {
     "title": "14th Annual Research Congress – 10.12.2022",
@@ -75,9 +169,9 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/14th-KAHEARC-Brochure.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/14th-KAHEARC-Brochure.pdf",
+            "target": "_blank"
           }
         ]
       },
@@ -87,9 +181,9 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-
             "item": "Open Report",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/14th-KAHEARC-2022-Report.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/14th-KAHEARC-2022-Report.pdf",
+            "target": "_blank"
           }
         ]
       }
@@ -98,60 +192,69 @@
       {
         "id": 1,
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/1.jpg",
-        "alt": "Annual Research Congress - Karpagam Academy - 5"
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/1.jpg",
+        "alt": "Annual Research Congress - Karpagam Academy - 5",
+        "title": "1"
       },
       {
         "id": 2,
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/2.jpg",
-        "alt": "Annual Research Congress - Karpagam Academy - 4"
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/2.jpg",
+        "alt": "Annual Research Congress - Karpagam Academy - 4",
+        "title": "2"
       },
       {
         "id": 3,
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/3.jpg",
-        "alt": "Annual Research Congress - Karpagam Academy - 3"
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/3.jpg",
+        "alt": "Annual Research Congress - Karpagam Academy - 3",
+        "title": "3"
       },
       {
         "id": 4,
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/4.jpg",
-        "alt": "Annual Research Congress - Karpagam Academy - 2"
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/4.jpg",
+        "alt": "Annual Research Congress - Karpagam Academy - 2",
+        "title": "4"
       },
       {
         "id": 5,
         "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/5.jpg",
-        "alt": "Annual Research Congress - Karpagam Academy - 1"
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/5.jpg",
+        "alt": "Annual Research Congress - Karpagam Academy - 1",
+        "title": "5"
       }
     ]
   },
-
   "annualResearch13": {
     "title": "13th Annual Research Congress – 18-12-2021",
-
     "content": [
       {
-        "subtitle": "13th Annual Research Congress Brochure",
+        "subtitle": "13th Annual Research Congress Report",
         "id": 1,
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-            "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/13th-KAHEARC-Broucher.pdf"
+            "item": "Open Report",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/10/Report-of-the-13th-KAHEARC-2021.pdf",
+            "target": "_blank"
           }
         ]
       },
       {
-        "subtitle": "13th Annual Research Congress Report",
+        "subtitle": "13th Annual Research Congress Brochure",
         "id": 2,
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-            "item": "Open Report",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2022/10/Report-of-the-13th-KAHEARC-2021.pdf"
+            "item": "Open Brochure",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/13th-KAHEARC-Broucher.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-
-    "src": [{ "id": 1, "src": "/images/Kahe/Innerpages/image-1.jpg" }]
+    "src": []
   },
   "annualResearch12": {
     "title": "12th Annual Research Congress – 11-12-2020",
@@ -163,7 +266,8 @@
           {
             "src": "/images/Kahe/Innerpages/file.png",
             "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/research.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/research.pdf",
+            "target": "_blank"
           }
         ]
       },
@@ -173,13 +277,13 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-            "item": "Open Report",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/report-1.pdf"
+            "item": "Open Writeup",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/report-1.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-
     "src": [
       {
         "id": 1,
@@ -211,10 +315,8 @@
       }
     ]
   },
-
   "annualResearch11": {
     "title": "11th Annual Research Congress – 14-12-2019",
-
     "content": [
       {
         "subtitle": "11th Annual Research Congress Brochure",
@@ -223,7 +325,8 @@
           {
             "src": "/images/Kahe/Innerpages/file.png",
             "item": "Open Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/11th-Annual-Research-Congress-Brochure.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/11th-Annual-Research-Congress-Brochure.pdf",
+            "target": "_blank"
           }
         ]
       },
@@ -234,30 +337,38 @@
           {
             "src": "/images/Kahe/Innerpages/file.png",
             "item": "Open Writeup",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/11th-Annual-Research-Congress-Writeup.pdf"
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/11th-Annual-Research-Congress-Writeup.pdf",
+            "target": "_blank"
           }
         ]
       }
     ],
-
     "src": [
       {
         "id": 1,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124815-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124815-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124815-scaled-1024x576.jpg",
+        "alt": "KAHE, Top Engineering College in Coimbatore",
+        "title": "IMG_20200508_124815"
       },
       {
         "id": 2,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124858-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124858-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124858-scaled-1024x576.jpg",
+        "alt": "best arts and science college in coimbatore",
+        "title": "IMG_20200508_124858"
       },
       {
         "id": 3,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124759-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124759-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124759-scaled-1024x576.jpg",
+        "alt": "Top Microbiology College In India",
+        "title": "IMG_20200508_124759"
       }
     ]
   },
   "annualResearch10": {
     "title": "10th Annual Research Congress – 08-12-2018",
-
     "content": [
       {
         "subtitle": "10th Annual Research Congress Brochure",
@@ -265,32 +376,46 @@
         "list": [
           {
             "src": "/images/Kahe/Innerpages/file.png",
-            "item": "10th Annual Research Congress Brochure",
-            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/10th-Annual-Research-Congress-Brochure.pdf"
+            "item": "Open Brochure",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/10th-Annual-Research-Congress-Brochure.pdf",
+            "target": "_blank"
           }
         ]
       },
       {
         "subtitle": "10th Annual Research Congress Writeup",
         "id": 2,
-        "src": "/images/Kahe/Innerpages/file.png",
-        "item": "10th Annual Research Congress Writeup",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/10th-Annual-Research-Congress-Writeup.pdf"
+        "list": [
+          {
+            "src": "/images/Kahe/Innerpages/file.png",
+            "item": "Open Writeup",
+            "url": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/10th-Annual-Research-Congress-Writeup.pdf",
+            "target": "_blank"
+          }
+        ]
       }
     ],
-
     "src": [
       {
         "id": 1,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124009-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124009-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124009-scaled-1024x576.jpg",
+        "alt": "b tech food technology colleges in coimbatore",
+        "title": "IMG_20200508_124009"
       },
       {
         "id": 2,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124034-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124034-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124034-scaled-1024x576.jpg",
+        "alt": "best biomedical engineering colleges in coimbatore",
+        "title": "IMG_20200508_124034"
       },
       {
         "id": 3,
-        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124109-scaled-1024x576.jpg"
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124109-scaled-1024x576.jpg",
+        "full": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/IMG_20200508_124109-scaled-1024x576.jpg",
+        "alt": "private universities in India",
+        "title": "IMG_20200508_124109"
       }
     ]
   }

@@ -11,101 +11,77 @@
       {
         "bgcolor": "bg-lmaroon shadow-none",
         "gridCls": " col-md-6 col-sm-6 col-12",
-
         "ConClsName": "text-start",
-        "subtitle": "Mr. C. Subasadhasivam",
-        "content": "Manager – Corporate Relation",
+        "subtitle": "Placement Contact Details",
+        "content": "Mr. Krishna kumar Athithan, Training officer – Lead",
         "links": [
           {
             "icon": "feather-phone-call",
-            "text": "+91 73730 07704",
-            "url": "tel:+917373007704"
+            "text": "9488384798",
+            "url": "tel:+919488384798"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "7418058877",
+            "url": "tel:+917418058877"
           },
           {
             "icon": "feather-mail",
-            "text": " kiplacement@karpagam.com",
-            "url": "mailto: kiplacement@karpagam.com"
+            "text": "training@kahedu.edu.in",
+            "url": "mailto:training@kahedu.edu.in"
           }
         ]
       },
-
       {
         "bgcolor": "bg-lmaroon shadow-none",
         "gridCls": " col-md-6 col-sm-6 col-12",
-
         "ConClsName": "text-start",
-        "subtitle": "Mr. Krishna kumar Athithan",
-        "content": "Training officer – Lead",
+        "subtitle": "Admissions Contact Details",
+        "content": "Admissions Officer, Karpagam Academy of Higher Education, Eachanari Post, Pollachi Main Road, Coimbatore – 641 021, Tamil Nadu, India.",
         "links": [
           {
             "icon": "feather-phone-call",
-
-            "text": "9488384798",
-            "url": "tel:+9488384798"
+            "text": "+91 422 2980011 – 14",
+            "url": "tel:+914222980011"
           },
           {
             "icon": "feather-phone-call",
-
-            "text": "+91 73730 07704",
-            "url": "tel:+917373007704"
+            "text": "9384049309",
+            "url": "tel:+919384049309"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "9384049307",
+            "url": "tel:+919384049307"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "9384049305",
+            "url": "tel:+919384049305"
           },
           {
             "icon": "feather-mail",
-            "text": " training@kahedu.edu.in",
-            "url": "mailto: training@kahedu.edu.in"
+            "text": "admissions@kahedu.edu.in",
+            "url": "mailto:admissions@kahedu.edu.in"
           }
         ]
-      },
-
+      }
+    ]
+  },
+  "intro": "This page is for placement contact details, recruiter enquiries, campus hiring, corporate relations, student placement support and Training and Placement Cell communication.",
+  "otherEnquiries": {
+    "visible": true,
+    "title": "Looking for something else?",
+    "content": [
       {
-        "bgcolor": "bg-lmaroon shadow-none",
-        "gridCls": " col-12",
-
-        "ConClsName": "text-start",
-
-        "subtitle": "Social Links",
-        "content": "Vist KAHE's Links",
-
-      
-        
-        "socialLinks": [
-          {
-            "name": "Facebook",
-            "icon": "fab fa-facebook-f",
-            "url": "https://www.facebook.com/wekaheians/",
-            "target": "_blank"
-          },
-          {
-            "name": "Twitter",
-            "icon1": " 𝕏",
-            "url": "https://twitter.com/wekaheians",
-            "target": "_blank"
-          },
-          {
-            "name": "LinkedIn",
-            "icon": "fab fa-linkedin-in",
-            "url": "https://www.linkedin.com/company/wekaheians/",
-            "target": "_blank"
-          },
-          {
-            "name": "Instagram",
-            "icon": "fab fa-instagram",
-            "url": "https://instagram.com/wekaheians",
-            "target": "_blank"
-          },
-          {
-            "name": "YouTube",
-            "icon": "fab fa-youtube",
-            "url": "https://www.youtube.com/@wekaheians",
-            "target": "_blank"
-          },
-          {
-            "name": "Pinterest",
-            "icon": "fab fa-pinterest",
-            "url": "https://in.pinterest.com/wekaheians/",
-            "target": "_blank"
-          }
-        ]
+        "text": "For admission enquiries, application support, eligibility, fees, or course admission details, visit our",
+        "linkText": "Admission Enquiry",
+        "url": "/admissions/"
+      },
+      {
+        "text": "For general college enquiries, campus address, phone numbers, and office contact details, visit our",
+        "linkText": "General Enquiries Contact",
+        "url": "/contact/"
       }
     ]
   }

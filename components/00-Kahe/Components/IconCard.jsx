@@ -1,4 +1,4 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
 import Link from "next/link";
 import React from "react";
 
@@ -21,7 +21,7 @@ const IconCard = ({ data }) => {
             {item.content && <p className="fg-desc">{item.content}</p>}
             {item?.url && (
               <div className="read-more-btn mt-auto">
-                <Link href={item?.url} target={item?.target && item?.target}>
+                <Link href={item?.url} target={getLinkTarget(item?.url, item?.target)}>
                   <span className="rbt-btn-link">
                     {item?.btnText} <i className="feather-arrow-up-right"></i>
                   </span>

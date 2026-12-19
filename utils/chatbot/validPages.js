@@ -9,7 +9,7 @@ function walkAppRoutes(dir, base = "") {
   const results = [];
   if (!fs.existsSync(dir)) return results;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith(".")) continue;
+    if (entry.name.startsWith(".") || entry.name === "api") continue;
     // skip dynamic segments for exact allow-list; they can't be linked generically
     if (entry.name.startsWith("[")) continue;
     const full = path.join(dir, entry.name);
@@ -24,10 +24,10 @@ function walkAppRoutes(dir, base = "") {
 
 export function getValidRouteSet() {
   if (cachedRouteSet) return cachedRouteSet;
-  const fromApp = walkAppRoutes(path.join(process.cwd(), "app/kahe"), "/kahe");
+  const fromApp = walkAppRoutes(path.join(process.cwd(), "app"), "");
   const fromKb = (knowledgeBase.pages || [])
     .map((p) => p.link)
-    .filter((l) => typeof l === "string" && l.startsWith("/kahe"));
+    .filter((l) => typeof l === "string" && l.startsWith("/") && !l.startsWith("/api"));
 
   cachedRouteSet = new Set(
     [...fromApp, ...fromKb, "/"].map((l) => String(l).replace(/\/$/, "") || "/")
@@ -38,7 +38,7 @@ export function getValidRouteSet() {
 export function normalizeInternalPath(url = "") {
   try {
     const asInternal = toInternalPath(url);
-    if (asInternal.startsWith("/kahe") || asInternal === "/") return asInternal;
+    if (asInternal.startsWith("/")) return asInternal;
     if (/^https?:\/\//i.test(url)) return url;
     let p = String(url).trim();
     if (!p.startsWith("/")) return "";
@@ -51,7 +51,7 @@ export function normalizeInternalPath(url = "") {
 
 /**
  * Keep only real site pages or absolute http(s) document links.
- * Drops hallucinated paths like /kahe/students/anti-ragging when page does not exist.
+ * Drops hallucinated paths like /students/anti-ragging when page does not exist.
  */
 function getKnownDocumentUrls() {
   return new Set((knowledgeBase.documents || []).map((d) => d.url));
@@ -67,9 +67,9 @@ export function filterValidLinks(links = [], { allowExternal = true } = {}) {
     if (!link?.url) continue;
     const raw = String(link.url).trim();
 
-    // Absolute URL that is actually an app page on any host → treat as /kahe path
+    // Absolute URL that is actually an app page → treat as internal path
     const maybePath = toInternalPath(raw);
-    if (maybePath.startsWith("/kahe")) {
+    if (maybePath.startsWith("/")) {
       if (!routes.has(maybePath)) continue;
       if (seen.has(maybePath)) continue;
       seen.add(maybePath);
@@ -100,7 +100,7 @@ export function filterValidLinks(links = [], { allowExternal = true } = {}) {
     }
 
     const pathOnly = normalizeInternalPath(raw);
-    if (!pathOnly || !pathOnly.startsWith("/kahe")) continue;
+    if (!pathOnly || !pathOnly.startsWith("/")) continue;
 
     if (!routes.has(pathOnly)) continue;
     if (seen.has(pathOnly)) continue;

@@ -2,6 +2,7 @@
 
 import {
   FirstLetterUp,
+  getCustomImageStyle,
   splitChar,
   splitFirstAndRemaining,
 } from "@/utils/functions.utils";
@@ -10,6 +11,7 @@ import ImageCard from "../ImageCard";
 import Slider from "../../common-components/Slider";
 import CounterStyle from "../CounterStyle";
 import ImageLink from "../ImageLink";
+import JsonNextLink from "../JsonNextLink";
 
 const Overview = ({ overviewContent }) => {
   const overviewItem = overviewContent?.find(
@@ -52,16 +54,27 @@ const Overview = ({ overviewContent }) => {
   // Split content when overviewItem or splitLimit changes
   useEffect(() => {
     if (overviewItem?.contents) {
-      // Use splitFirstAndRemaining with 2 paragraphs worth of content
+      if (overviewItem?.fullWidthAfterImage === false) {
+        setSplitResult({
+          firstPart: overviewItem.contents,
+          remaining: "",
+        });
+        return;
+      }
+
+      const targetLimit =
+        overviewItem?.firstParaLimit ?? splitLimit * 2;
       const result = splitFirstAndRemaining(
         overviewItem.contents,
-        splitLimit * 2
+        targetLimit
       );
       setSplitResult(result);
     }
   }, [overviewItem, splitLimit]);
 
   if (!overviewItem) return null;
+
+  const { imgStyle: overviewImgStyle } = getCustomImageStyle(overviewItem);
 
   return (
     <div className="overview-main-wrapper" id="overview">
@@ -80,11 +93,13 @@ const Overview = ({ overviewContent }) => {
               <div className="first-part-content">
                 {splitChar(
                   splitResult.firstPart,
-                  splitLimit,
+                  overviewItem?.firstParaSplit ?? splitLimit,
                   overviewItem?.tagClasses
                 )}
               </div>
             )}
+
+            <JsonNextLink link={overviewItem?.nextLink} />
           </div>
         </div>
 
@@ -94,7 +109,11 @@ const Overview = ({ overviewContent }) => {
           </div>
         ) : (
           <div className="overview-right">
-            <img src={overviewItem?.image} alt="overview image" />
+            <img
+              src={overviewItem?.image}
+              alt="overview image"
+              style={overviewImgStyle}
+            />
           </div>
         )}
       </div>

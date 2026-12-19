@@ -129,19 +129,19 @@ const Footer = () => {
         {/* Top Links */}
         <div className="row py-4">
           <div className="col-12 d-flex flex-wrap gap-3 gap-md-5 flex-column flex-md-row text-start">
-            <a href="/kahe//parents/" className="iitm-footer-link">
+            <a href="/parents/" className="iitm-footer-link">
               Parents
             </a>
 
-            <a href="/kahe/students/" className="iitm-footer-link">
+            <a href="/students/" className="iitm-footer-link">
               Students
             </a>
 
-            <a href="/kahe/scholarship/" className="iitm-footer-link">
+            <a href="/scholarship/" className="iitm-footer-link">
               Scholarship
             </a>
 
-            <a href="/kahe/bus-schedule/" className="iitm-footer-link">
+            <a href="/bus-schedule/" className="iitm-footer-link">
               Bus Schedule
             </a>
           </div>
@@ -156,7 +156,7 @@ const Footer = () => {
           <div className="col-12 col-md-2 mb-2">
             <ul className="iitm-footer-list">
               <li>
-                <a href="/kahe/admissions" className="iitm-footer-link">
+                <a href="/admissions" className="iitm-footer-link">
                   Admissions
                 </a>
               </li>
@@ -166,7 +166,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="/kahe/campus-life" className="iitm-footer-link">
+                <a href="/campus-life" className="iitm-footer-link">
                   Campus Life
                 </a>
               </li>
@@ -175,28 +175,33 @@ const Footer = () => {
                   Code of Conduct
                 </a>
               </li>
+              <li>
+                <a href="https://conferences.kahedu.edu.in/" className="iitm-footer-link" target="_blank" rel="noopener noreferrer">
+                  Conferences
+                </a>
+              </li>
             </ul>
           </div>
 
           <div className="col-12 col-md-2 mb-2">
             <ul className="iitm-footer-list">
               <li>
-                <a href="/kahe/research/center-of-excellence/" className="iitm-footer-link">
+                <a href="/research/center-of-excellence/" className="iitm-footer-link">
                   Centre of Excellence
                 </a>
               </li>
               <li>
-                <a href="/kahe/academics/" className="iitm-footer-link">
+                <a href="/academics/" className="iitm-footer-link">
                   Departments
                 </a>
               </li>
               <li>
-                <a href="/kahe/admissions/downloads/" className="iitm-footer-link">
+                <a href="/admissions/downloads/" className="iitm-footer-link">
                   Downloads
                 </a>
               </li>
               <li>
-                <a href="/kahe/administration/iqac/" className="iitm-footer-link">
+                <a href="/administration/iqac/" className="iitm-footer-link">
                   IQAC Cell
                 </a>
               </li>
@@ -212,7 +217,7 @@ const Footer = () => {
               </li>
 
               <li>
-                <a href="/kahe/kahe-media-centre-studio-360/" className="iitm-footer-link">
+                <a href="/kahe-media-centre-studio-360/" className="iitm-footer-link">
                   KAHE Media Centre - Studio 360°
                 </a>
               </li>
@@ -232,17 +237,17 @@ const Footer = () => {
           <div className="col-12 col-md-2 mb-2">
             <ul className="iitm-footer-list">
               <li>
-                <a href="/kahe/academics/library/" className="iitm-footer-link">
+                <a href="/academics/library/" className="iitm-footer-link">
                   Library
                 </a>
               </li>
               <li>
-                <a href="/kahe/academics/library/learning-management-system-lms/" className="iitm-footer-link">
+                <a href="/academics/library/learning-management-system-lms/" className="iitm-footer-link">
                   Learning Management System (LMS)
                 </a>
               </li>
               <li>
-                <a href="/kahe/academics/reports/" className="iitm-footer-link">
+                <a href="/academics/reports/" className="iitm-footer-link">
                   Mandatory Disclosure
                 </a>
               </li>
@@ -252,7 +257,7 @@ const Footer = () => {
           <div className="col-12 col-md-2 mb-2">
             <ul className="iitm-footer-list">
               <li>
-                <a href="/kahe/kahe-media-centre-studio-360/" className="iitm-footer-link">
+                <a href="/kahe-media-centre-studio-360/" className="iitm-footer-link">
                   Media Centre
                 </a>
               </li>
@@ -272,7 +277,7 @@ const Footer = () => {
           <div className="col-12 col-md-2 mb-2">
             <ul className="iitm-footer-list">
               <li>
-                <a href="/kahe/academics/regulations/" className="iitm-footer-link">
+                <a href="/academics/regulations/" className="iitm-footer-link">
                   Rules & Regulations
                 </a>
               </li>
@@ -313,7 +318,7 @@ const Footer = () => {
                   <div className="col-12 mb-3">
                     <ul className="iitm-footer-list text-start">
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/admissions">
+                        <a className="iitm-footer-link" href="/admissions">
                           Admissions
                         </a>
                       </li>
@@ -323,7 +328,7 @@ const Footer = () => {
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/campus-life">
+                        <a className="iitm-footer-link" href="/campus-life">
                           Campus Life
                         </a>
                       </li>
@@ -332,24 +337,29 @@ const Footer = () => {
                           Code of Conduct
                         </a>
                       </li>
+                      <li>
+                        <a className="iitm-footer-link" href="https://conferences.kahedu.edu.in/" target="_blank" rel="noopener noreferrer">
+                          Conferences
+                        </a>
+                      </li>
 
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/research/center-of-excellence/">
+                        <a className="iitm-footer-link" href="/research/center-of-excellence/">
                           Centre of Excellence
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/academics/">
+                        <a className="iitm-footer-link" href="/academics/">
                           Departments
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/admissions/downloads/">
+                        <a className="iitm-footer-link" href="/admissions/downloads/">
                           Downloads
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/administration/iqac/">
+                        <a className="iitm-footer-link" href="/administration/iqac/">
                           IQAC Cell
                         </a>
                       </li>
@@ -360,7 +370,7 @@ const Footer = () => {
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/kahe-media-centre-studio-360/">
+                        <a className="iitm-footer-link" href="/kahe-media-centre-studio-360/">
                           KAHE Media Centre - Studio 360°
                         </a>
                       </li>
@@ -376,23 +386,23 @@ const Footer = () => {
                       </li>
 
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/academics/library/">
+                        <a className="iitm-footer-link" href="/academics/library/">
                           Library
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/academics/library/learning-management-system-lms/">
+                        <a className="iitm-footer-link" href="/academics/library/learning-management-system-lms/">
                           Learning Management System (LMS)
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/academics/reports/">
+                        <a className="iitm-footer-link" href="/academics/reports/">
                           Mandatory Disclosure
                         </a>
                       </li>
 
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/kahe-media-centre-studio-360/">
+                        <a className="iitm-footer-link" href="/kahe-media-centre-studio-360/">
                           Media Centre
                         </a>
                       </li>
@@ -408,7 +418,7 @@ const Footer = () => {
                       </li>
 
                       <li>
-                        <a className="iitm-footer-link" href="/kahe/academics/regulations/">
+                        <a className="iitm-footer-link" href="/academics/regulations/">
                           Rules & Regulations
                         </a>
                       </li>
@@ -435,13 +445,13 @@ const Footer = () => {
         {/* Policy / Reports */}
         <div className="row py-4">
           <div className="col-12 d-flex flex-wrap gap-3 gap-md-5 flex-column flex-md-row text-start">
-            <a href="/kahe/tbi" className="iitm-footer-link">
+            <a href="/tbi" className="iitm-footer-link">
               Technology Business Incubator
             </a>
-            <a href="/kahe/current-vacancies/" className="iitm-footer-link" target="_blank">
+            <a href="/current-vacancies/" className="iitm-footer-link">
               Current Vacancies
             </a>
-            <a href="/kahe/placement/recruiting-companies" className="iitm-footer-link" target="_blank">
+            <a href="http://karpagam.edu.in/Recruitment/#one" className="iitm-footer-link" target="_blank">
               Recruitment
             </a>
           </div>

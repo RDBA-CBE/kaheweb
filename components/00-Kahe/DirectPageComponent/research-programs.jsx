@@ -52,7 +52,7 @@ const ResearchPrograms = () => {
                       <Link
                         className="kahe-btn-primary rbt-btn hover-icon-reverse btn-lg px-5 py-4"
                         href={Researchprogramm?.ResearchProgramme?.apply_link}
-                        target="blank"
+                        target="_blank"
                       >
                         <span className="icon-reverse-wrapper">
                           <span className="btn-text">

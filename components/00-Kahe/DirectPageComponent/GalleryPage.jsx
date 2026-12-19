@@ -1,9 +1,44 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, getCustomImageStyle, navigateBackWithFallback } from "@/utils/functions.utils";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import React, { useEffect } from "react";
 import "venobox/dist/venobox.min.css";
 
+const DEFAULT_GALLERY_IMAGE_STYLE = {
+  objectFit: "contain",
+  height: "240px",
+  background: "#ffffff",
+  maxWidth: "100%",
+};
+
+export const GalleryGrid = ({ images = [], defaultImageStyle }) => (
+  <div className="lab-container parent-gallery-container">
+    {images.map((item, i) => {
+      const { imgStyle } = getCustomImageStyle(item);
+      const resolvedStyle = {
+        ...DEFAULT_GALLERY_IMAGE_STYLE,
+        ...defaultImageStyle,
+        ...imgStyle,
+      };
+
+      return (
+        <Link
+          className="lab-item child-gallery-single"
+          key={i}
+          href={item.src}
+          data-gall="gallery01"
+          title={item.title}
+        >
+          <img src={item.src} alt={item.alt || item.title || ""} style={resolvedStyle} />
+          {item.title && <p>{item.title}</p>}
+        </Link>
+      );
+    })}
+  </div>
+);
+
 const GalleryPage = ({ content }) => {
+  const router = useRouter();
   useEffect(() => {
     import("venobox/dist/venobox.min.js").then((venobox) => {
       new venobox.default({
@@ -15,14 +50,11 @@ const GalleryPage = ({ content }) => {
     });
   }, []);
 
-  const bannerCon = {
-    bannerImg: "/images/Kahe/breadcrumb/banner-inner1.jpg",
-    title: "Events",
+  const goBack = () => {
+    navigateBackWithFallback(router, content?.breadcrumbItems);
   };
 
-  const goBack = () => {
-    window.history.back();
-  };
+  const { imgStyle: sectionImageStyle } = getCustomImageStyle(content || {});
 
   return (
     <>
@@ -56,54 +88,28 @@ const GalleryPage = ({ content }) => {
           </div>
         </div>
         {content?.multiImages ? (
-          content?.multiImages?.map((item, i) => (
-            <>
-              <div>
-                <h3 className="main-ti text-black pt-4 mb-0">{item?.title}</h3>
-              </div>{" "}
-              <div className="lab-container parent-gallery-container">
-                {item.images.map((item, i) => (
-                  <Link
-                    className="lab-item child-gallery-single"
-                    key={i}
-                    href={item.src}
-                    data-gall="gallery01"
-                    title={item.title}
-                    // style={
-                    //   i === 4 && content.images.length > 5
-                    //     ? { position: "relative" }
-                    //     : {}
-                    // }
-                  >
-                    <img src={item.src} alt={item.alt} />
-
-                    {item.title && <p>{item.title}</p>}
-                  </Link>
-                ))}
-              </div>
-            </>
-          ))
+          content?.multiImages?.map((item, i) => {
+            const { hasImageStyles: hasGroupStyles, imgStyle: groupStyle } =
+              getCustomImageStyle(item);
+            return (
+              <React.Fragment key={i}>
+                <div>
+                  <h3 className="main-ti text-black pt-4 mb-0">{item?.title}</h3>
+                </div>
+                <GalleryGrid
+                  images={item.images}
+                  defaultImageStyle={
+                    hasGroupStyles ? groupStyle : sectionImageStyle
+                  }
+                />
+              </React.Fragment>
+            );
+          })
         ) : content?.images ? (
-          <div className="lab-container parent-gallery-container">
-            {content.images.map((item, i) => (
-              <Link
-                className="lab-item child-gallery-single"
-                key={i}
-                href={item.src}
-                data-gall="gallery01"
-                title={item.title}
-                // style={
-                //   i === 4 && content.images.length > 5
-                //     ? { position: "relative" }
-                //     : {}
-                // }
-              >
-                <img src={item.src} alt={item.alt} />
-
-                {item.title && <p>{item.title}</p>}
-              </Link>
-            ))}
-          </div>
+          <GalleryGrid
+            images={content.images}
+            defaultImageStyle={sectionImageStyle}
+          />
         ) : null}
       </section>
     </>
