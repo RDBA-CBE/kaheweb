@@ -1,0 +1,149 @@
+.antiRaggingPage {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.pageTitle {
+  margin-bottom: 2rem;
+  color: #153b1c;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.contactColumn {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.contactCard,
+.regulations {
+  border: 1px solid #e4eee6;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(21, 59, 28, 0.08);
+  padding: 1.5rem;
+}
+
+.contactCard h2 {
+  margin-bottom: 0.75rem;
+  color: #153b1c;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.contactCard ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.contactCard li {
+  margin: 0.4rem 0;
+}
+
+.contactCard a,
+.regulationLink {
+  color: #176b3a;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contactCard a:hover,
+.regulationLink:hover {
+  text-decoration: underline;
+}
+
+.regulations {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.regulations h2 {
+  margin-bottom: 2rem;
+  color: #8d241d;
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.regulationLink {
+  margin: 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid #e4eee6;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(21, 59, 28, 0.08);
+}
+
+.committeeTable {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+}
+
+.committeeTable th,
+.committeeTable td {
+  border-bottom: 1px solid #e4eee6;
+  padding: 0.9rem 1rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.committeeTable th {
+  background: #176b3a;
+  color: #fff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.committeeTable tbody tr:nth-child(even) {
+  background: #f5faf6;
+}
+
+.committeeTable tbody tr:hover {
+  background: #edf6ef;
+}
+
+.committeeTable td a {
+  color: #176b3a;
+  overflow-wrap: anywhere;
+}
+
+.tableCaption {
+  padding: 0.75rem 1rem;
+  color: #526357;
+  text-align: left;
+}
+
+@media (max-width: 767px) {
+  .antiRaggingPage {
+    padding-top: 2rem;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pageTitle {
+    font-size: 1.65rem;
+  }
+
+  .regulations h2 {
+    font-size: 1.4rem;
+  }
+}
