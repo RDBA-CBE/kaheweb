@@ -21,6 +21,53 @@ export const getLinkTarget = (url = "", target, fallback) => {
   return fallback;
 };
 
+export const isExternalUrl = (url = "") =>
+  /^(https?:)?\/\//i.test(String(url || "").trim());
+
+export const formatSidebarLink = (link = "") => {
+  const trimmed = String(link || "").trim();
+  if (!trimmed || trimmed === "#" || trimmed === "/#") return "#";
+  if (isExternalUrl(trimmed)) return trimmed;
+  return `/${trimmed.replace(/^\/+/, "")}`;
+};
+
+export const isSidebarPathActive = (currentPath = "", link = "") => {
+  const trimmed = String(link || "").trim();
+  if (!trimmed || trimmed === "#" || trimmed === "/#" || isExternalUrl(trimmed)) {
+    return false;
+  }
+  const normalize = (path = "") => path.replace(/\/+$/, "");
+  return normalize(currentPath) === normalize(formatSidebarLink(trimmed));
+};
+
+const SPECIALIZATION_ACTIVE_MENU = {
+  "Department of Cyber Security": "cyber",
+  "Department of Cognitive Systems": "cognitive",
+  "Department of Commerce with Computer Applications": "bcomCA",
+  "Department of Commerce with IT": "bcomIT",
+  "Department of Professional Accounting": "bcomPA",
+  "Department of Business Process Services": "bcomBPS",
+  "Department of Business Process Service": "bcomBPS",
+  "Department of International Accounting and Finance": "bcomIAF",
+  "Department of Financial Analytics": "bcomFA",
+};
+
+export const syncDepartmentActiveMenu = (title = "", link = "") => {
+  if (typeof window === "undefined") return;
+  const isSharedDeptLink =
+    link.includes("department-of-computer-technology") ||
+    link.includes("department-of-commerce");
+  if (!isSharedDeptLink) return;
+
+  const activeKey = SPECIALIZATION_ACTIVE_MENU[title];
+  if (activeKey) {
+    localStorage.setItem("activeMenu", activeKey);
+  } else {
+    localStorage.removeItem("activeMenu");
+  }
+  window.dispatchEvent(new Event("activeMenuChanged"));
+};
+
 export const FirstLetterUp = (text = "") => {
   return text || "";
 };
