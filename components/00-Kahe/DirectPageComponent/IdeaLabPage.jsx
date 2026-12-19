@@ -1,10 +1,8 @@
 "use client";
 
 import data from "@/JSON/ideaLab.json";
-import { subMenu } from "@/JSON/ACADEMIC/Overview";
 import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import StickyBreadcrumb from "@/components/00-Kahe/common-components/StickyNavBan";
-import Sidebar2 from "@/components/00-Kahe/common-components/Sidebar2";
 import ImageLink from "@/components/00-Kahe/Components/ImageLink";
 import ImageCard from "@/components/00-Kahe/Components/ImageCard";
 import ListStyle from "@/components/00-Kahe/Components/ListStyle";
@@ -18,7 +16,7 @@ const IdeaLabPage = () => {
       <InnerBanner data={data?.bannerCon} />
 
       <section className="bg-white breadcrumb sticky-top">
-        <StickyBreadcrumb items={breadcrumbItems} />
+        <StickyBreadcrumb items={breadcrumbItems} quickLink={false} />
       </section>
 
       <main className="section-bg1">
@@ -46,8 +44,6 @@ const IdeaLabPage = () => {
           <AddContentCard data={data?.personnel} />
         </section>
       </main>
-
-      <Sidebar2 subMenu={subMenu} />
     </>
   );
 };

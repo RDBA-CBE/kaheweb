@@ -249,6 +249,9 @@
         {
           "type": "gallery",
           "slug": "department-of-chemical-engineering",
+          "imageObjectFit": "contain",
+          "imageHeight": "240px",
+          "imageBackground": "#ffffff",
           "breadcrumbItems": [
             {
               "label": "Academics",

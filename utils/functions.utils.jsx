@@ -31,8 +31,9 @@ export const getCustomImageStyle = (item = {}) => {
   const width = item?.imageWidth;
   const height = item?.imageHeight;
   const objectFit = item?.imageObjectFit || item?.objectFit;
+  const background = item?.imageBackground;
 
-  if (!width && !height && !objectFit) {
+  if (!width && !height && !objectFit && !background) {
     return { hasImageStyles: false, imgStyle: undefined, wrapperStyle: undefined };
   }
 
@@ -42,6 +43,7 @@ export const getCustomImageStyle = (item = {}) => {
       ...(width ? { width } : {}),
       ...(height ? { height } : {}),
       ...(objectFit ? { objectFit } : {}),
+      ...(background ? { background } : {}),
       maxWidth: "100%",
     },
     wrapperStyle: {
