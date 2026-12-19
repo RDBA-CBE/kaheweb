@@ -1614,7 +1614,7 @@ function buildAnswer(query, facts) {
       const placementUrl = "/placement";
       const cellUrl = "/placement/training-and-placement-cell";
       const recruitersUrl = "/placement/recruiting-companies";
-      const contactUrl = "/placement/contact-details";
+      const contactUrl = "/placement/placement-contact-details";
 
       const wantsEligibility = /eligib|criteria|qualify|qualified|cut.?off/i.test(
         query

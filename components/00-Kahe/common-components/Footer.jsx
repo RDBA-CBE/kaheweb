@@ -201,7 +201,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="https://kahedu.edu.in/IQAC/#" className="iitm-footer-link">
+                <a href="/administration/iqac/" className="iitm-footer-link">
                   IQAC Cell
                 </a>
               </li>
@@ -359,7 +359,7 @@ const Footer = () => {
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="https://kahedu.edu.in/IQAC/#">
+                        <a className="iitm-footer-link" href="/administration/iqac/">
                           IQAC Cell
                         </a>
                       </li>
@@ -445,7 +445,7 @@ const Footer = () => {
         {/* Policy / Reports */}
         <div className="row py-4">
           <div className="col-12 d-flex flex-wrap gap-3 gap-md-5 flex-column flex-md-row text-start">
-            <a href="https://kahedu.edu.in/tbi/" className="iitm-footer-link">
+            <a href="/tbi" className="iitm-footer-link">
               Technology Business Incubator
             </a>
             <a href="/current-vacancies/" className="iitm-footer-link">

@@ -2,6 +2,7 @@
 "use client";
 
 import { Placement } from "@/JSON/ACADEMIC/Overview";
+import Link from "next/link";
 import data from "../../../JSON/Training/Contact.json";
 import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import Sidebar from "../common-components/Sidebar";
@@ -49,9 +50,10 @@ const PlacementContactCom = () => {
                     (item, index) => (
                       <p key={index}>
                         {item.text}{" "}
-                        <a href={item.url}>
+                        <Link href={item.url} className="kahe-inline-link">
                           {item.linkText}
-                        </a>.
+                        </Link>
+                        .
                       </p>
                     )
                   )}
