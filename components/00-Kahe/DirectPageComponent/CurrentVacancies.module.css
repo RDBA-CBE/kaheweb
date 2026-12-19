@@ -1,0 +1,68 @@
+.vacanciesPage {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.intro {
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.adLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 945px);
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #e4eee6;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(21, 59, 28, 0.1);
+  color: #176b3a;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.adLink img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.adLink span {
+  padding: 1rem;
+}
+
+.adLink:hover span {
+  text-decoration: underline;
+}
+
+.applyInfo {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.applyInfo h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.applyInfo a {
+  color: #176b3a;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+@media (max-width: 575px) {
+  .vacanciesPage {
+    padding-top: 2rem;
+  }
+
+  .intro {
+    font-size: 1rem;
+  }
+}

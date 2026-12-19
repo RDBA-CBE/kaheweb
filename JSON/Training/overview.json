@@ -5,7 +5,6 @@
     "bannerCon": "Placements that turn knowledge into careers, and aspirations into achievements.",
     "applyLink": "/"
   },
-
   "Placements": {
     "content": [
       {
@@ -15,46 +14,78 @@
       }
     ]
   },
-
   "recruiters": {
     "title": "Prominent Recruiters",
     "content": [
-      { "img": "/images/Kahe/recruiters/logo-1.png" },
-      { "img": "/images/Kahe/recruiters/logo-2.png" },
-      { "title": "", "img": "/images/Kahe/recruiters/logo-3.png" },
       {
         "img": "/images/Kahe/recruiters/logo-1.png"
       },
       {
-        "img": "/images/Kahe/recruiters/logo-1.png"
+        "img": "/images/Kahe/recruiters/logo-2.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-4.png" },
-      { "img": "/images/Kahe/recruiters/logo-5.png" },
-      {  "img": "/images/Kahe/recruiters/logo-6.png" },
-      { "img": "/images/Kahe/recruiters/logo-7.png" },
-      { "img": "/images/Kahe/recruiters/logo-8.png" },
-      { "img": "/images/Kahe/recruiters/logo-9.png" },
-      { "img": "/images/Kahe/recruiters/logo-10.png" },
-      { "img": "/images/Kahe/recruiters/logo-11.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-3.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-4.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-5.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-6.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-7.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-8.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-9.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-10.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-11.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-12.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-13.png" },
-      { "img": "/images/Kahe/recruiters/logo-14.png" },
-      { "img": "/images/Kahe/recruiters/logo-15.png" },
-      { "img": "/images/Kahe/recruiters/logo-16.png" },
-      { "img": "/images/Kahe/recruiters/logo-17.png" },
       {
-        "img": "/images/Kahe/recruiters/logo-1.png"
+        "img": "/images/Kahe/recruiters/logo-13.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-18.png" },
-      { "img": "/images/Kahe/recruiters/logo-19.png" },
-      {"img": "/images/Kahe/recruiters/logo-20.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-14.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-15.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-16.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-17.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-18.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-19.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-20.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-21.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-22.png" },
-      { "img": "/images/Kahe/recruiters/logo-23.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-22.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-23.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-24.png"
       },
@@ -64,49 +95,79 @@
       {
         "img": "/images/Kahe/recruiters/logo-26.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-27.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-27.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-28.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-29.png" },
-      { "img": "/images/Kahe/recruiters/logo-30.png" },
       {
-        "img": "/images/Kahe/recruiters/logo-1.png"
+        "img": "/images/Kahe/recruiters/logo-29.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-31.png" },
       {
-        "img": "/images/Kahe/recruiters/logo-1.png"
+        "img": "/images/Kahe/recruiters/logo-30.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-32.png" },
-      { "img": "/images/Kahe/recruiters/logo-33.png" },
-      {"img": "/images/Kahe/recruiters/logo-34.png" },
-      { "img": "/images/Kahe/recruiters/logo-35.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-31.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-32.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-33.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-34.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-35.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-36.png"
       },
       {
         "img": "/images/Kahe/recruiters/logo-37.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-38.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-38.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-39.png"
       },
-      {"img": "/images/Kahe/recruiters/logo-40.png" },
+      {
+        "img": "/images/Kahe/recruiters/logo-40.png"
+      },
       {
         "img": "/images/Kahe/recruiters/logo-41.png"
       },
       {
         "img": "/images/Kahe/recruiters/logo-42.png"
       },
-      { "img": "/images/Kahe/recruiters/logo-43.png" }
+      {
+        "img": "/images/Kahe/recruiters/logo-43.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-44.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-45.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-46.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-47.png"
+      },
+      {
+        "img": "/images/Kahe/recruiters/logo-48.png"
+      }
     ]
   },
-
   "testimonials": {
     "title": "Testimonials",
-    "btnText": "View More",
+    "btnText": "More Videos",
     "btnLink": "https://www.youtube.com/c/KAHE-Official",
-    "target":"_blank",
+    "target": "_blank",
     "content": [
       {
         "id": 1,
@@ -117,7 +178,7 @@
       },
       {
         "id": 2,
-        "title": "Student Testimonial | Best BioTechnology College in Coimbatore | Karpagam Academy of Higher Education",
+        "title": "Student Testimonial | Best BioTechnology College in Coimbatore |Karpagam Academy of Higher Education",
         "caption": "Student Testimonial",
         "thumbnail": "https://img.youtube.com/vi/BAuPjDrzt5A/hqdefault.jpg",
         "videoUrl": "https://www.youtube.com/watch?v=BAuPjDrzt5A"
@@ -145,14 +206,14 @@
       },
       {
         "id": 6,
-        "title": "Student Testimonial by Pooja, placed at Bajaj Finserve",
+        "title": "Student Testimonial by Pooja, placed at Bajaj Finserve.",
         "caption": "Placement Testimonial",
         "thumbnail": "https://img.youtube.com/vi/rACly7VZc08/hqdefault.jpg",
         "videoUrl": "https://www.youtube.com/watch?v=rACly7VZc08"
       },
       {
         "id": 7,
-        "title": "Students Testimonial Final Year Student of Pharmacy - JAYAHARNIKA M R",
+        "title": "Students Testimonial  Final Year Student  of Pharmacy - JAYAHARNIKA M R",
         "caption": "Student Testimonial",
         "thumbnail": "https://img.youtube.com/vi/KJ6-2E9oQBs/hqdefault.jpg",
         "videoUrl": "https://www.youtube.com/watch?v=KJ6-2E9oQBs"
@@ -166,7 +227,7 @@
       },
       {
         "id": 9,
-        "title": "Student Testimonial | Best Computer Application College in Coimbatore | Karpagam Academy",
+        "title": "Student Testimonial | Best Computer Application College in Coimbatore  | Karpagam Academy",
         "caption": "Student Testimonial",
         "thumbnail": "https://img.youtube.com/vi/f2lloXf0-ZY/hqdefault.jpg",
         "videoUrl": "https://www.youtube.com/watch?v=f2lloXf0-ZY"
@@ -174,9 +235,9 @@
       {
         "id": 10,
         "title": "Student Testimonial | Best Engineering College in Coimbatore | Karpagam Academy of Higher Education",
-        "doctor": "Student Testimonial",
         "thumbnail": "https://img.youtube.com/vi/wTr39dlYqFU/hqdefault.jpg",
-        "videoUrl": "https://www.youtube.com/watch?v=wTr39dlYqFU"
+        "videoUrl": "https://www.youtube.com/watch?v=wTr39dlYqFU",
+        "caption": "Student Testimonial"
       }
     ]
   }
