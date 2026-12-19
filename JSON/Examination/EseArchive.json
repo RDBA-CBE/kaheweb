@@ -372,7 +372,7 @@
           },
           {
             "col1": {
-              "text": "4"
+              "text": "5"
             },
             "col2": {
               "text": "PG 2023 BATCH – APR 2025",
@@ -465,12 +465,21 @@
         "url": "/examinations/ese-test"
       },
       {
+        "title": "ESE – Archives",
+        "url": "/examinations/ese-archives"
+      },
+      {
+        "title": "Examination Reforms",
+        "url": "/examinations/examination-reforms"
+      },
+      {
         "title": "Results",
-        "url": "https://karpagam.edu.in/Automation/studentOnline.do?param=login&Id=1"
+        "url": "http://karpagam.edu.in/Automation/studentOnline.do?param=login&Id=1",
+        "target": "_blank"
       },
       {
         "title": "eSanad Notification",
-        "url": "https://kahedu.edu.in/n/wp-content/uploads/2021/11/eSanad-notification.pdf",
+        "url": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/eSanad-notification-updated-as-on-27.7.2026.pdf",
         "target": "_blank"
       }
     ]

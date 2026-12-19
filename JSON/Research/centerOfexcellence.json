@@ -9,6 +9,14 @@
     "title": "List of Research Centres",
     "items1": [
       {
+        "src": "/images/Kahe/general/g-overview.webp",
+        "content": "Centre for AI & Autonomous Aerial System"
+      },
+      {
+        "src": "/images/Kahe/general/g-overview.webp",
+        "content": "Centre for Immersive Reality & Gaming"
+      },
+      {
         "src": "/images/Kahe/research/small-img/list-of-research-centres/1.webp",
         "content": "Centre for Cancer Research and Animal Cell Culture"
       },
@@ -120,7 +128,7 @@
   "ABRC": {
     "content": [
       {
-        "title1": "Advanced battery research centre(ABRC)",
+        "title1": "Advanced battery research centre (ABRC)",
         "content": "ABRC works in collaboration with Industries to develop energy storage systems based on Lithium-ion, Metal-air batteries, solar Photovoltaic (PV) and Hydrogen fuel cells. ABRC is a battery testing centre with all latest equipment’s to test batteries as per various international standards. ABRC imparts value-based education and permits students to do project works, internships, helps to become entrepreneurs and generate employment.",
         "src": "/images/Kahe/research/COE/abrc.webp"
       }
@@ -193,7 +201,7 @@
     "src": "/images/Kahe/general/g-overview.webp"
   },
   "sophisticatedInstruments": {
-    "title": "Sophisticated Instruments Facilities @ KAHE",
+    "title": "Sophisticated instruments facilities @ KAHE",
     "content": [
       {
         "id": 1,
