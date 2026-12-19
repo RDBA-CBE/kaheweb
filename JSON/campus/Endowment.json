@@ -5,17 +5,14 @@
     "bannerCon": "Distinguished talks that inspire knowledge, research, and scholarly excellence.",
     "applyLink": "/"
   },
-
-
-  "endowment":{
+  "endowment": {
     "content": [
       {
-        "title1": "Endowment Lectures"
-        
-        
+        "title1": "Endowment Lectures",
+        "linkText": "Click here to view the Endowment Lectures document.",
+        "link": "https://kahedu.edu.in/n/wp-content/uploads/2020/05/Endowment-Lectures-1.pdf",
+        "target": "_blank"
       }
     ]
   }
-  }
-
-  
+}

@@ -1,3 +1,4 @@
+
 import PlacementContactCom from "@/components/00-Kahe/Training&PlacementComs/PlacementContactCom";
 
 export const metadata = {
@@ -8,6 +9,7 @@ const page = () => {
   return (
     <>
       <PlacementContactCom/>
+    
     </>
   );
 };

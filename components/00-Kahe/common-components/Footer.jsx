@@ -175,6 +175,11 @@ const Footer = () => {
                   Code of Conduct
                 </a>
               </li>
+              <li>
+                <a href="https://conferences.kahedu.edu.in/" className="iitm-footer-link" target="_blank" rel="noopener noreferrer">
+                  Conferences
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -196,7 +201,7 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="/administration/iqac/" className="iitm-footer-link">
+                <a href="https://kahedu.edu.in/IQAC/#" className="iitm-footer-link">
                   IQAC Cell
                 </a>
               </li>
@@ -332,6 +337,11 @@ const Footer = () => {
                           Code of Conduct
                         </a>
                       </li>
+                      <li>
+                        <a className="iitm-footer-link" href="https://conferences.kahedu.edu.in/" target="_blank" rel="noopener noreferrer">
+                          Conferences
+                        </a>
+                      </li>
 
                       <li>
                         <a className="iitm-footer-link" href="/research/center-of-excellence/">
@@ -349,7 +359,7 @@ const Footer = () => {
                         </a>
                       </li>
                       <li>
-                        <a className="iitm-footer-link" href="/administration/iqac/">
+                        <a className="iitm-footer-link" href="https://kahedu.edu.in/IQAC/#">
                           IQAC Cell
                         </a>
                       </li>
@@ -435,13 +445,13 @@ const Footer = () => {
         {/* Policy / Reports */}
         <div className="row py-4">
           <div className="col-12 d-flex flex-wrap gap-3 gap-md-5 flex-column flex-md-row text-start">
-            <a href="/tbi" className="iitm-footer-link">
+            <a href="https://kahedu.edu.in/tbi/" className="iitm-footer-link">
               Technology Business Incubator
             </a>
-            <a href="/current-vacancies/" className="iitm-footer-link" target="_blank">
+            <a href="/current-vacancies/" className="iitm-footer-link">
               Current Vacancies
             </a>
-            <a href="/placement/recruiting-companies" className="iitm-footer-link" target="_blank">
+            <a href="http://karpagam.edu.in/Recruitment/#one" className="iitm-footer-link" target="_blank">
               Recruitment
             </a>
           </div>
