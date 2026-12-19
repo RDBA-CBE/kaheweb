@@ -5,73 +5,208 @@
     "bannerCon": "Sharing expertise, exchanging knowledge, and fostering international academic growth.",
     "applyLink": "/"
   },
-
   "Overview": {
     "content": [
       {
         "title1": "Overview",
-        "content":"The Faculty Exchange Program at Karpagam Academy of Higher Education (KAHE) offers esteemed faculty members the opportunity to engage in reciprocal academic exchanges with partner institutions across the globe. Through this program, faculty members are invited to submit applications for participation, thereby facilitating the exchange of expertise, knowledge and teaching methodologies on an international scale.The duration of each faculty exchange program is meticulously outlined in the corresponding Memorandum of Understanding (MoU) with the partnering institution. This stipulated timeframe ensures clarity and transparency, providing participants with a structured framework for their academic endeavors abroad. Furthermore, the duration of these programs may vary depending on the nature of the collaboration and the specific objectives outlined in the MoU.The Faculty Exchange Program not only serves as a platform for professional development but also fosters cross-cultural understanding and collaboration among academic peers. By immersing themselves in diverse educational environments, participating faculty members gain invaluable insights, broaden their perspectives, and forge meaningful connections with colleagues from around the world.Overall, the Faculty Exchange Program epitomizes KAHE’s commitment to fostering academic excellence, global engagement and collaborative scholarship, thereby enriching the educational experience for both faculty members and students alike."
+        "content": "The Faculty Exchange Program at Karpagam Academy of Higher Education (KAHE) offers esteemed faculty members the opportunity to engage in reciprocal academic exchanges with partner institutions across the globe. Through this program, faculty members are invited to submit applications for participation, thereby facilitating the exchange of expertise, knowledge and teaching methodologies on an international scale. The duration of each faculty exchange program is meticulously outlined in the corresponding Memorandum of Understanding (MoU) with the partnering institution. This stipulated timeframe ensures clarity and transparency, providing participants with a structured framework for their academic endeavors abroad. Furthermore, the duration of these programs may vary depending on the nature of the collaboration and the specific objectives outlined in the MoU. The Faculty Exchange Program not only serves as a platform for professional development but also fosters cross-cultural understanding and collaboration among academic peers. By immersing themselves in diverse educational environments, participating faculty members gain invaluable insights, broaden their perspectives, and forge meaningful connections with colleagues from around the world. Overall, the Faculty Exchange Program epitomizes KAHE’s commitment to fostering academic excellence, global engagement and collaborative scholarship, thereby enriching the educational experience for both faculty members and students alike."
       }
     ]
   },
-
   "FacultyList": {
     "title": "Faculty Exchange programme",
     "content": [
       {
         "head": [
-          { "id": "col1", "label": "Name of the Faculty" },
-          { "id": "col2", "label": "Name of the University" },
-          { "id": "col3", "label": "Country" }
+          {
+            "id": "col1",
+            "label": "Name of the Faculty"
+          },
+          {
+            "id": "col2",
+            "label": "Name of the University"
+          },
+          {
+            "id": "col3",
+            "label": "Country"
+          }
         ],
         "data": [
           {
-            "col1": { "text": "Mr. Zihong Yue" },
-            "col2": { "text": "Xiamen University" },
-            "col3": { "text": "China" }
+            "col1": {
+              "text": "Prof. Dr. Richi Nayak"
+            },
+            "col2": {
+              "text": "Queensland University"
+            },
+            "col3": {
+              "text": "Australia"
+            }
           },
           {
-            "col1": { "text": "Prof. Jing-Jou Tang" },
-            "col2": { "text": "Southern Taiwan University of Science and Technology" },
-            "col3": { "text": "Taiwan" }
+            "col1": {
+              "text": "Prof. Ajay Pandey"
+            },
+            "col2": {
+              "text": "Queensland University"
+            },
+            "col3": {
+              "text": "Australia"
+            }
           },
           {
-            "col1": { "text": "Dr. Vivekanandhan Chinnasamy" },
-            "col2": { "text": "Botswana International University of Science and Technology." },
-            "col3": { "text": "Botswana" }
+            "col1": {
+              "text": "Ms. Kavitha Somasundaram"
+            },
+            "col2": {
+              "text": "DAAD Information Centre Chennai"
+            },
+            "col3": {
+              "text": "India"
+            }
           },
           {
-            "col1": { "text": "Dr.Giridharan Renganathan" },
-            "col2": { "text": "University of Kent" },
-            "col3": { "text": "United Kingdom" }
+            "col1": {
+              "text": "Ms. Antoinette Stephen"
+            },
+            "col2": {
+              "text": "DAAD Information Centre Chennai"
+            },
+            "col3": {
+              "text": "India"
+            }
           },
           {
-            "col1": { "text": "Dr.Po-Ming Lee" },
-            "col2": { "text": "Southern Taiwan University of Science and Technology" },
-            "col3": { "text": "Taiwan" }
+            "col1": {
+              "text": "Dr. William Boozang"
+            },
+            "col2": {
+              "text": "Curry College, Massachusetts, USA"
+            },
+            "col3": {
+              "text": "USA"
+            }
           },
           {
-            "col1": { "text": "Dr. Md. Golam Hafez" },
-            "col2": { "text": "Chittagong University of Engineering and Technology" },
-            "col3": { "text": "Bangladesh" }
+            "col1": {
+              "text": "Ms. Afsha Aziz"
+            },
+            "col2": {
+              "text": "Curry College, Massachusetts, USA"
+            },
+            "col3": {
+              "text": "USA"
+            }
           },
           {
-            "col1": { "text": "Dr.Kayatri Govindaraju" },
-            "col2": { "text": "Universiti malaya" },
-            "col3": { "text": "Malaysia" }
+            "col1": {
+              "text": "Prof. Dr. Sankar Sekar"
+            },
+            "col2": {
+              "text": "Dongguk University"
+            },
+            "col3": {
+              "text": "South Korea"
+            }
+          },
+          {
+            "col1": {
+              "text": "Prof. Jing-Jou Tang"
+            },
+            "col2": {
+              "text": "STUST"
+            },
+            "col3": {
+              "text": "Taiwan"
+            }
+          },
+          {
+            "col1": {
+              "text": "Mr. Zihong Yue"
+            },
+            "col2": {
+              "text": "Xiamen University"
+            },
+            "col3": {
+              "text": "China"
+            }
+          },
+          {
+            "col1": {
+              "text": "Prof. Jing-Jou Tang"
+            },
+            "col2": {
+              "text": "Southern Taiwan University of Science and Technology"
+            },
+            "col3": {
+              "text": "Taiwan"
+            }
+          },
+          {
+            "col1": {
+              "text": "Dr. Vivekanandhan Chinnasamy"
+            },
+            "col2": {
+              "text": "Botswana International University of Science and Technology."
+            },
+            "col3": {
+              "text": "Botswana"
+            }
+          },
+          {
+            "col1": {
+              "text": "Dr. Giridharan Renganathan"
+            },
+            "col2": {
+              "text": "University of Kent"
+            },
+            "col3": {
+              "text": "United Kingdom"
+            }
+          },
+          {
+            "col1": {
+              "text": "Dr. Po-Ming Lee"
+            },
+            "col2": {
+              "text": "Southern Taiwan University of Science and Technology"
+            },
+            "col3": {
+              "text": "Taiwan"
+            }
+          },
+          {
+            "col1": {
+              "text": "Dr. Md. Golam Hafez"
+            },
+            "col2": {
+              "text": "Chittagong University of Engineering and Technology"
+            },
+            "col3": {
+              "text": "Bangladesh"
+            }
+          },
+          {
+            "col1": {
+              "text": "Dr. Kayatri Govindaraju"
+            },
+            "col2": {
+              "text": "Universiti Malaya"
+            },
+            "col3": {
+              "text": "Malaysia"
+            }
           }
         ]
       }
     ]
   },
-
   "testimonials": {
     "title": "Testimonials",
     "content": [
       {
         "id": 1,
         "title": "Dr.Kayatri Govindaraja Testimonial Video",
-
         "thumbnail": "https://i.ytimg.com/vi/IL7bdYI3-2g/maxres2.jpg",
         "videoUrl": "https://www.youtube.com/watch?v=IL7bdYI3-2g"
       }
