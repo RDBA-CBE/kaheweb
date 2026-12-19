@@ -10,127 +10,7 @@
       {
         "tabTi": "Applications",
         "tabId": "applications",
-        "title": "Faculty of Arts, Science, Commerce and Management",
-        "annualResearch12": {
-          "title": "Faculty of Pharmacy",
-          "content": [
-            {
-              "subtitle": "APPLICATION FORM FOR B.Pharm / M.Pharm.",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Pharm-M.Pharm_.pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "APPLICATION FORM FOR Pharm.D",
-              "id": 2,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-Pharm.D.pdf",
-                  "target": "_blank"
-                }
-              ]
-            }
-          ],
-          "src": [
-            {
-              "id": 1,
-              "src": "/images/Kahe/general/downloads/faculty-of-pharmacy.webp",
-              "target": "_blank"
-            }
-          ]
-        },
-        "annualResearch13": {
-          "title": "Faculty of Architecture, Design and Planning",
-          "content": [
-            {
-              "subtitle": "APPLICATION FORM FOR B.Arch. / M.Arch.",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Arch_.-M.Arch_..pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "APPLICATION FORM FOR B.Des. (Interior Design / Fashion Design)",
-              "id": 2,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Des_..pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "APPLICATION FORM FOR M.Plan.",
-              "id": 3,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-M.Plan_.pdf",
-                  "target": "_blank"
-                }
-              ]
-            }
-          ],
-          "src": [
-            {
-              "id": 1,
-             "src": "/images/Kahe/general/downloads/faculty-of-architecture.webp",
-              "target": "_blank"
-            }
-          ]
-        },
-        "annualResearch14": {
-          "title": "Faculty of Engineering",
-          "content": [
-            {
-              "subtitle": "APPLICATION FORM FOR B.E. / B.Tech.",
-              "id": 1,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.E.-B.Tech_..pdf",
-                  "target": "_blank"
-                }
-              ]
-            },
-            {
-              "subtitle": "APPLICATION FORM FOR M.E. / M.Tech.",
-              "id": 2,
-              "list": [
-                {
-                  "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Report",
-                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-M.E.-M.Tech_..pdf",
-                  "target": "_blank"
-                }
-              ]
-            }
-          ],
-          "src": [
-            {
-              "id": 1,
-              "src": "/images/Kahe/general/downloads/faculty-of-engineering.webp",
-              "alt": "Annual Research Congress - Karpagam Academy - 5"
-            }
-          ]
-        },
+        "title": "Applications",
         "annualResearch15": {
           "title": "Faculty of Arts, Science, Commerce and Management",
           "content": [
@@ -140,7 +20,7 @@
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
+                  "item": "Open Application Form",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Sc_.-B.Com_.-BCA-BBA.pdf",
                   "target": "_blank"
                 }
@@ -152,7 +32,7 @@
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
-                  "item": "Open Brochure",
+                  "item": "Open Application Form",
                   "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-MBA-MCA-M.Sc_.-M.Com_..pdf",
                   "target": "_blank"
                 }
@@ -161,8 +41,128 @@
           ],
           "src": [
             {
-              "id": 1,
-               "src": "/images/Kahe/general/downloads/faculty-of-arts-science.webp"
+              "id": 3,
+              "src": "/images/Kahe/general/downloads/faculty-of-arts-science.webp"
+            }
+          ]
+        },
+        "annualResearch14": {
+          "title": "Faculty of Engineering",
+          "content": [
+            {
+              "subtitle": "APPLICATION FORM FOR B.E. / B.Tech.",
+              "id": 4,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.E.-B.Tech_..pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "APPLICATION FORM FOR M.E. / M.Tech.",
+              "id": 5,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-M.E.-M.Tech_..pdf",
+                  "target": "_blank"
+                }
+              ]
+            }
+          ],
+          "src": [
+            {
+              "id": 6,
+              "src": "/images/Kahe/general/downloads/faculty-of-engineering.webp",
+              "alt": "Faculty of Engineering"
+            }
+          ]
+        },
+        "annualResearch13": {
+          "title": "Faculty of Architecture, Design and Planning",
+          "content": [
+            {
+              "subtitle": "APPLICATION FORM FOR B.Arch. / M.Arch.",
+              "id": 7,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Arch_.-M.Arch_..pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "APPLICATION FORM FOR B.Des. (Interior Design / Fashion Design)",
+              "id": 8,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Des_..pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "APPLICATION FORM FOR M.Plan.",
+              "id": 9,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-M.Plan_.pdf",
+                  "target": "_blank"
+                }
+              ]
+            }
+          ],
+          "src": [
+            {
+              "id": 10,
+              "src": "/images/Kahe/general/downloads/faculty-of-architecture.webp",
+              "target": "_blank"
+            }
+          ]
+        },
+        "annualResearch12": {
+          "title": "Faculty of Pharmacy",
+          "content": [
+            {
+              "subtitle": "APPLICATION FORM FOR B.Pharm / M.Pharm.",
+              "id": 11,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-B.Pharm-M.Pharm_.pdf",
+                  "target": "_blank"
+                }
+              ]
+            },
+            {
+              "subtitle": "APPLICATION FORM FOR Pharm.D",
+              "id": 12,
+              "list": [
+                {
+                  "src": "/images/Kahe/Innerpages/file.png",
+                  "item": "Open Application Form",
+                  "url": "https://kahedu.edu.in/n/wp-content/uploads/2023/07/APPLICATION-FORM-FOR-Pharm.D.pdf",
+                  "target": "_blank"
+                }
+              ]
+            }
+          ],
+          "src": [
+            {
+              "id": 13,
+              "src": "/images/Kahe/general/downloads/faculty-of-pharmacy.webp",
+              "target": "_blank"
             }
           ]
         }
@@ -170,13 +170,13 @@
       {
         "tabTi": "Prospectus",
         "tabId": "prospectus",
-        "title": "Karpagam Academy of Higher Education Brochure",
+        "title": "Prospectus",
         "annualResearch15": {
           "title": "",
           "content": [
             {
               "subtitle": "Karpagam Academy of Higher Education Brochure",
-              "id": 1,
+              "id": 14,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
@@ -186,11 +186,10 @@
                 }
               ]
             }
-            
           ],
           "src": [
             {
-              "id": 1,
+              "id": 15,
               "src": "/images/Kahe/Innerpages/image-1.jpg",
               "target": "_blank"
             }
@@ -201,7 +200,7 @@
           "content": [
             {
               "subtitle": "Architecture Brochure",
-              "id": 1,
+              "id": 16,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
@@ -214,19 +213,18 @@
           ],
           "src": [
             {
-              "id": 1,
+              "id": 17,
               "src": "/images/Kahe/Innerpages/image-1.jpg",
               "target": "_blank"
             }
           ]
         },
-        
         "annualResearch13": {
           "title": "",
           "content": [
             {
               "subtitle": "Faculty of Performing Arts",
-              "id": 1,
+              "id": 18,
               "list": [
                 {
                   "src": "/images/Kahe/Innerpages/file.png",
@@ -239,17 +237,13 @@
           ],
           "src": [
             {
-              "id": 1,
+              "id": 19,
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2023/01/1.jpg",
-              "alt": "Annual Research Congress - Karpagam Academy - 5"
+              "alt": "Faculty of Performing Arts"
             }
           ]
         }
-       
       }
-    
-    ],
-    "image": "/images/Kahe/Innerpages/research-programme.png",
-    "apply_link": "https://admissions.kifees.com/phd"
+    ]
   }
 }

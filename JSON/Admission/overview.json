@@ -2,34 +2,33 @@
   "admissionOverview": {
     "bannerCon": {
       "bannerImg": "/images/Kahe/admissions/Overview/admissions-overview-banner.png",
-      "title": "Admission",
-      "bannerCon": "To be a leading institution in the field of education, providing quality education and training to students and professionals.",
+      "title": "Admissions",
+      "bannerCon": "This page is for KAHE admission enquiries, application support, course admission details, eligibility, fee-related admission questions, and UG, PG and research admission contact information.",
       "applyLink": "/"
     },
-
     "admission": {
       "title": "Admissions Officer",
-      "content": "Karpagam Academy of Higher Education, <br/> Eachanari Post, <br/> Pollachi Main Road,<br/> Coimbatore – 641 021, <br/> Tamil Nadu, India.",
+      "content": "Karpagam Academy of Higher Education,<br/> Eachanari Post<br/> Pollachi Main Road,<br/> Coimbatore – 641 021,<br/> Tamil Nadu, India.",
       "links": [
         {
           "title": "Phone : ",
           "content": "+91 422 2980011 – 14",
-          "url": "tel:+91422298001114"
+          "url": "tel:+914222980011"
         },
         {
           "title": "Mobile : ",
           "content": "9384049309",
-          "url": "tel:9384049309"
+          "url": "tel:+919384049309"
         },
         {
           "title": "Mobile : ",
           "content": "9384049307",
-          "url": "tel:9384049307"
+          "url": "tel:+919384049307"
         },
         {
           "title": "Mobile : ",
           "content": "9384049305",
-          "url": "tel:9384049305"
+          "url": "tel:+919384049305"
         },
         {
           "title": "Email : ",
@@ -38,12 +37,34 @@
         }
       ],
       "src": "/images/Kahe/admissions/Overview/overview-admissionsofficer.png",
-
       "btn": "Apply Now",
       "btnLink": "/admissions/admission-details/how-to-apply"
     },
-
-    "address": {
+    "otherEnquiries": {
+      "visible": true,
+      "title": "Looking for something else?",
+      "description": "Connect with the right team for your specific enquiries.",
+      "items": [
+        {
+          "id": 1,
+          "icon": "placement",
+          "title": "Placement Contact Details",
+          "content": "For recruiter enquiries, campus hiring and student placement support, connect with our Training & Placement team.",
+          "btn": "Placement Contact Details",
+          "btnLink": "/placement/contact-details/"
+        },
+        {
+          "id": 2,
+          "icon": "contact",
+          "title": "General Enquiries Contact",
+          "content": "For general college enquiries, campus address, phone numbers and office contact information, reach out to our team.",
+          "btn": "General Enquiries Contact",
+          "btnLink": "/contact/"
+        }
+      ]
+    },
+    "informationCentres": {
+      "visible": false,
       "title": "INFORMATION CENTRE ADDRESS AND CONTACT DETAILS",
       "content": [
         {
@@ -67,7 +88,6 @@
             }
           ]
         },
-
         {
           "title": "Mettupalayam",
           "links": [
