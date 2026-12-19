@@ -3713,6 +3713,18 @@
   text-decoration: #000;
 }
 
+.kahe-inline-link {
+  color: #116338 !important;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.kahe-inline-link:hover {
+  color: #0b4627 !important;
+}
+
 
 
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import {
   BriefcaseBusiness,
+  GraduationCap,
   Headset,
   ArrowRight
 } from "lucide-react";
@@ -9,6 +10,7 @@ import styles from "./OtherEnquiries.module.css";
 
 const icons = {
   placement: BriefcaseBusiness,
+  admissions: GraduationCap,
   contact: Headset
 };
 
@@ -18,7 +20,7 @@ export default function OtherEnquiries({ data }) {
   return (
     <section className={styles.section} aria-labelledby="other-enquiries-title">
       <div className={styles.heading}>
-        <span className={styles.eyebrow}>Admission support</span>
+        <span className={styles.eyebrow}>{data.eyebrow || "Admission support"}</span>
         <h2 id="other-enquiries-title">{data.title}</h2>
         <p>{data.description}</p>
       </div>
