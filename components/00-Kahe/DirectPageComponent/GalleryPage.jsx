@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import React, { useEffect } from "react";
 import "venobox/dist/venobox.min.css";
 
-const GalleryGrid = ({ images = [], defaultImageStyle }) => (
+export const GalleryGrid = ({ images = [], defaultImageStyle }) => (
   <div className="lab-container parent-gallery-container">
     {images.map((item, i) => {
       const { hasImageStyles, imgStyle } = getCustomImageStyle(item);

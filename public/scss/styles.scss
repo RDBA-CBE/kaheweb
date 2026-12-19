@@ -3730,6 +3730,10 @@
   align-items: flex-start;
 }
 
+.imageLink-sec--custom:not(:last-child) {
+  margin-bottom: 40px;
+}
+
 .imageLink-sec--float {
   display: flow-root !important;
   width: 100%;
@@ -3744,6 +3748,11 @@
   margin: 0 0 16px 32px;
   display: block;
   max-height: none;
+}
+
+.imageFirst .imageLink-item2--float {
+  float: left;
+  margin: 0 32px 16px 0;
 }
 
 .imageLink-newline-para {
@@ -3777,7 +3786,8 @@
     gap: 16px;
   }
 
-  .imageLink-item2--float {
+  .imageLink-item2--float,
+  .imageFirst .imageLink-item2--float {
     float: none;
     margin: 12px 0 0 0;
     order: 99;

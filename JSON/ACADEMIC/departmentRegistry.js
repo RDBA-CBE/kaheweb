@@ -15,6 +15,7 @@ import deptManagement from "./Arts/dept_of_management.json";
 import deptMaths from "./Arts/dept_of_maths.json";
 import deptMicro from "./Arts/dept_of_micro.json";
 import deptPhysics from "./Arts/dept_of_physics.json";
+import deptEngAerospace from "./Engineering/dept_of_aerospace_eng.json";
 import deptEngArtificial from "./Engineering/dept_of_artificial_eng.json";
 import deptEngBiomedical from "./Engineering/dept_of_biomedical_eng.json";
 import deptEngBiotech from "./Engineering/dept_of_biotech_eng.json";
@@ -50,6 +51,7 @@ const DEPARTMENT_DATA = [
   deptMaths,
   deptMicro,
   deptPhysics,
+  deptEngAerospace,
   deptEngArtificial,
   deptEngBiomedical,
   deptEngBiotech,

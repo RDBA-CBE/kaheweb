@@ -47,6 +47,7 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
         {data?.content?.map((item, index) => {
           const { hasImageStyles, imgStyle, wrapperStyle } =
             getCustomImageStyle(item);
+          const itemOrder = item?.order || order;
           const useFloatFullWidth = item?.fullWidthAfterImage === true;
           const hasCustomLayout =
             item?.fullWidthAfterImage !== undefined ||
@@ -171,7 +172,7 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
           if (useFloatFullWidth) {
             return (
               <div
-                className={`imageLink-sec imageLink-sec--float ${order ? `${order}` : ""}`.trim()}
+                className={`imageLink-sec imageLink-sec--float ${itemOrder ? `${itemOrder}` : ""}`.trim()}
                 key={index}
               >
                 {renderRightImage("imageLink-item2--float")}
@@ -193,10 +194,10 @@ const ImageLink = ({ data, firstParaLimit, firstParaSplit, order }) => {
 
           return (
             <div
-              className={`imageLink-sec ${hasCustomLayout ? "imageLink-sec--custom" : ""} ${order ? `${order}` : ""}`.trim()}
+              className={`imageLink-sec ${hasCustomLayout ? "imageLink-sec--custom" : ""} ${itemOrder ? `${itemOrder}` : ""}`.trim()}
               key={index}
             >
-              <div className={`imageLink-item1 ${order ? `${order}` : ""}`}>
+              <div className={`imageLink-item1 ${itemOrder ? `${itemOrder}` : ""}`}>
                 {renderHeadingAndUrl1()}
 
                 {/* First part */}
