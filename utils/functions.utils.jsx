@@ -24,6 +24,33 @@ export const getLinkTarget = (url = "", target, fallback) => {
 export const isExternalUrl = (url = "") =>
   /^(https?:)?\/\//i.test(String(url || "").trim());
 
+/**
+ * Builds inline image and container styles when width, height, or object-fit are specified in JSON.
+ */
+export const getCustomImageStyle = (item = {}) => {
+  const width = item?.imageWidth;
+  const height = item?.imageHeight;
+  const objectFit = item?.imageObjectFit || item?.objectFit;
+
+  if (!width && !height && !objectFit) {
+    return { hasImageStyles: false, imgStyle: undefined, wrapperStyle: undefined };
+  }
+
+  return {
+    hasImageStyles: true,
+    imgStyle: {
+      ...(width ? { width } : {}),
+      ...(height ? { height } : {}),
+      ...(objectFit ? { objectFit } : {}),
+      maxWidth: "100%",
+    },
+    wrapperStyle: {
+      maxHeight: "none",
+      ...(width ? { flex: "0 0 auto" } : {}),
+    },
+  };
+};
+
 export const formatSidebarLink = (link = "") => {
   const trimmed = String(link || "").trim();
   if (!trimmed || trimmed === "#" || trimmed === "/#") return "#";

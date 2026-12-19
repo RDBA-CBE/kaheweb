@@ -106,12 +106,30 @@
                 "title": "Dr. R. Gunasundari",
                 "caption": "Professor & Programme Coordinator – Computer Science Stream",
                 "content": "Dr. R. Gunasundari MCA M.Phil. Ph.D., serves as Professor in the Department of Computer Applications and as Programme Coordinator for the Computer Science Stream at Karpagam Academy of Higher Education. She oversees academic planning and programme coordination across five departments: Computer Science, Computer Applications, Information Technology, Computer Technology, and Artificial Intelligence & Data Science.\n\nWith over 23 years of teaching experience, including 20 years at the University level, she has made significant contributions to academic excellence, curriculum development, programme administration, and faculty development.\n\nA distinguished researcher, Dr. R. Gunasundari has published 104 research papers, including 7 SCI/Web of Science-indexed, 66 Scopus-indexed, and 31 peer-reviewed publications. She has presented 43 research papers at National and International conferences and has actively participated in 57 conferences, workshops, and seminars.\n\nHer research accomplishments include one funded research project and two patents, demonstrating her commitment to innovation and Applied Research. Her areas of expertise include Computer Science, Computer Applications, Research Methodology, and Academic Programme Development.\nDr. R. Gunasundari actively contributes to institutional quality initiatives, including NAAC, IQAC, and Outcome-Based Education (OBE) frameworks, while providing leadership in academic planning, programme management, and faculty development. Her extensive experience and commitment to excellence continue to strengthen teaching, research, and academic administration within the Computer Science stream.",
-                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg"
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/07/Gunasundari-236x300.jpg",
+                "imageWidth": "260px",
+                "imageHeight": "330px",
+                "imageObjectFit": "contain",
+                "fullWidthAfterImage": true,
+                "nextLink": {
+                  "text": "",
+                  "url": "",
+                  "variant": "button"
+                }
               },
               {
                 "title1": "HOD",
                 "content": "Karpagam Academy of Higher Education's Department of Artificial Intelligence and Data Science provides undergraduate students with a top-notch education. Important subjects like artificial intelligence (AI), data analytics, machine learning, deep learning, computer vision, natural language processing (NLP), data science, big data, and generative AI are all covered in our courses.\n\nIn modern labs and smart classrooms, students learn while practicing. Through projects, research, and internships, they also gain practical experience that strengthens their technical and collaboration abilities. Students are prepared for jobs in corporations, research, or perhaps launching their own businesses after graduation.\n\nWe train students to contribute to the development of technology in the future as well as to stay current with emerging technologies. Our mission is to develop professionals in data science and artificial intelligence who are capable, accountable, socially conscious and prepared to take on challenges wherever in the world.",
-                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/AI-DS-HOD.png"
+                "src": "https://kahedu.edu.in/n/wp-content/uploads/2025/12/AI-DS-HOD.png",
+                "imageWidth": "340px",
+                "imageHeight": "300px",
+                "imageObjectFit": "contain",
+                "fullWidthAfterImage": true,
+                "nextLink": {
+                  "text": "",
+                  "url": "",
+                  "variant": "button"
+                }
               }
             ]
           }
