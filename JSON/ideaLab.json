@@ -1,0 +1,334 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/breadcrumb/banner-inner1.jpg",
+    "title": "AICTE IDEA LAB",
+    "bannerCon": "Fostering creativity, innovation, hands-on learning, and entrepreneurial thinking at KAHE.",
+    "applyLink": "/"
+  },
+  "about": {
+    "content": [
+      {
+        "title1": "About AICTE IDEA LAB",
+        "content": "The AICTE IDEA LAB (Idea, Development, Evaluation and Application) Lab is a flagship initiative of the All India Council for Technical Education (AICTE) aimed at nurturing creativity, innovation, hands-on learning, and entrepreneurial thinking among students and faculty of engineering and technology institutions.\n\nKarpagam Academy of Higher Education (KAHE) has been sanctioned an AICTE–IDEA Laboratory with a total outlay of ₹90 lakh. This includes ₹60 lakh as non-recurring grants for procuring advanced equipment, tools, and prototyping infrastructure, and ₹30 lakh as recurring grants to support training programmes, workshops, innovation challenges, industry interactions, and outreach activities over a period of two years.\n\nThe IDEA Lab at Karpagam Academy of Higher Education (KAHE) will function as a multidisciplinary innovation space enabling students and faculty to translate ideas into functional prototypes and scalable solutions, thereby contributing to the national innovation and start-up ecosystem while addressing societal and industrial challenges.",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/Why-you-should-choose-2.jpeg",
+        "imageWidth": "460px",
+        "imageHeight": "310px",
+        "imageObjectFit": "contain",
+        "fullWidthAfterImage": true
+      }
+    ]
+  },
+  "vision": {
+    "subTitle": "Vision",
+    "src": "/images/Kahe/icons/academics/vision.svg",
+    "description": "In alignment with the vision of AICTE IDEA Lab and the institutional vision of Karpagam Academy of Higher Education (KAHE), the IDEA Lab envisions:",
+    "content": [
+      "To emerge as a premier centre for innovation, design, and entrepreneurship, fostering a strong culture of creativity, problem-solving, and experiential learning.",
+      "To empower students and faculty to leverage cutting-edge technologies, design thinking, and multidisciplinary collaboration for developing impactful and sustainable solutions.",
+      "To bridge the gap between academic knowledge and real-world application, serving as a catalyst for technological innovation, entrepreneurial success, and societal transformation."
+    ]
+  },
+  "mission": {
+    "subTitle": "Mission",
+    "src": "/images/Kahe/icons/academics/mission.svg",
+    "description": "The mission of the AICTE IDEA Lab at Karpagam Academy of Higher Education (KAHE) is to:",
+    "content": [
+      "Create an inclusive and dynamic innovation ecosystem that nurtures ideation, experimentation, prototyping, and validation through hands-on learning.",
+      "Integrate theoretical foundations with practical exposure, enabling learners to address real-world challenges using advanced engineering and emerging technologies.",
+      "Foster entrepreneurial mindset and start-up readiness by providing mentoring, industry engagement, and pathways from concept to commercialization.",
+      "Strengthen industry–academia collaboration in alignment with academic excellence, research relevance, and societal impact.",
+      "Develop responsible, skilled, and innovative professionals who contribute meaningfully to national development and global competitiveness."
+    ]
+  },
+  "objectives": {
+    "title": "Objectives",
+    "description": "The key objectives of the AICTE IDEA Lab are to:",
+    "content": [
+      {
+        "title": "Promote experiential and outcome-based learning by engaging students and faculty in design thinking, hands-on experimentation, and prototype development."
+      },
+      {
+        "title": "Encourage innovation and creativity by enabling learners to convert ideas into viable products, systems, and solutions."
+      },
+      {
+        "title": "Support entrepreneurship and start-up incubation through structured mentoring, product development support, and exposure to innovation ecosystems."
+      },
+      {
+        "title": "Facilitate interdisciplinary learning, integrating mechanical, electrical, electronics, computer science, and emerging technologies into real-world applications."
+      },
+      {
+        "title": "Enhance industry–academia interaction through collaborative projects, expert lectures, internships, innovation challenges, and mentorship by industry professionals."
+      },
+      {
+        "title": "Build a vibrant and sustainable innovation culture that promotes teamwork, leadership, networking, and knowledge sharing among students, faculty, alumni, and industry partners."
+      },
+      {
+        "title": "Provide state-of-the-art infrastructure, tools, and fabrication facilities for prototyping, testing, validation, and iterative improvement of innovative solutions."
+      }
+    ]
+  },
+  "personnel": {
+    "title": "Operation and Management Personnel",
+    "content": [
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/1.png",
+        "title": "Chief Mentor",
+        "subtitle": "Dr. A. Amudha, Dean/Professor",
+        "content": "Department of EEE,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "dean.engineering@kahedu.edu.in",
+            "url": "mailto:dean.engineering@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91-9443935495",
+            "url": "tel:919443935495"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/2.png",
+        "title": "Faculty Coordinator",
+        "subtitle": "Dr. K. P. Sridhar, Head/Professor",
+        "content": "Department of ECE,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "capsridhar@gmail.com",
+            "url": "mailto:capsridhar@gmail.com"
+          },
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "sridhar.kp@kahedu.edu.in",
+            "url": "mailto:sridhar.kp@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9842291558",
+            "url": "tel:919842291558"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/3.png",
+        "title": "Faculty Co-Coordinator",
+        "subtitle": "Dr. S. Baskar, Professor, Assistant Professor",
+        "content": "Department of ECE,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "baskar.s@kahedu.edu.in",
+            "url": "mailto:baskar.s@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9790198732",
+            "url": "tel:919790198732"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/4.png",
+        "title": "Tech Guru 1",
+        "subtitle": "R. Suresh Balaji, Assistant Professor",
+        "content": "Mechanical Engineering,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "rsureshbalajiaerolec@kahedu.edu.in",
+            "url": "mailto:rsureshbalajiaerolec@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9994860798",
+            "url": "tel:919994860798"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/5.png",
+        "title": "Tech Guru 2",
+        "subtitle": "T. Senthil Kumar, Assistant Professor",
+        "content": "Department of ECE,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "senthilkumar.thiyagarajan@kahedu.edu.in",
+            "url": "mailto:senthilkumar.thiyagarajan@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9944258625",
+            "url": "tel:919944258625"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/6.png",
+        "title": "Tech Guru 3",
+        "subtitle": "Dr. A. Senthilkumar, Assistant Professor",
+        "content": "Department of Biomedical Engineering,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "senthilkumar.arunachalam@kahedu.edu.in",
+            "url": "mailto:senthilkumar.arunachalam@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9894551494",
+            "url": "tel:919894551494"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/7.png",
+        "title": "Tech Guru 4",
+        "subtitle": "Mr. V. Santhosh, Assistant Professor",
+        "content": "Department of Mechanical Engineering,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "santhosh.velmurugan@kahedu.edu.in",
+            "url": "mailto:santhosh.velmurugan@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9500748029",
+            "url": "tel:919500748029"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/8.png",
+        "title": "Tech Guru 5",
+        "subtitle": "Dr. V. Johnpaul, Assistant Professor",
+        "content": "Department of Civil Engineering,<br/>Karpagam Academy of Higher Education.",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "johnpaul.v@kahedu.edu.in",
+            "url": "mailto:johnpaul.v@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9952506549",
+            "url": "tel:919952506549"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/9.png",
+        "title": "Student Ambassador 1",
+        "subtitle": "J Jim George",
+        "content": "Designation: Student Coordinator<br/>Department: Mechanical Engineering",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "24beme018@kahedu.edu.in",
+            "url": "mailto:24beme018@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 7904001093",
+            "url": "tel:917904001093"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/10.png",
+        "title": "Student Ambassador 2",
+        "subtitle": "M Barath",
+        "content": "Designation: Student Coordinator<br/>Department: Mechanical Engineering",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "24beme009@kahedu.edu.in",
+            "url": "mailto:24beme009@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9944562134",
+            "url": "tel:919944562134"
+          }
+        ]
+      },
+      {
+        "bgcolor": "bg-lmaroon shadow-none",
+        "gridCls": "col-lg-4 col-md-6 col-sm-6 col-12",
+        "ConClsName": "text-start",
+        "ulcls": "text-start px-4",
+        "src": "https://kahedu.edu.in/n/wp-content/uploads/2026/01/11.png",
+        "title": "Student Ambassador 3",
+        "subtitle": "Katumba Sharif",
+        "content": "Designation: Student Coordinator<br/>Department: Mechanical Engineering",
+        "links": [
+          {
+            "icon": "feather-mail",
+            "clsname": "text-break",
+            "text": "24beme022@kahedu.edu.in",
+            "url": "mailto:24beme022@kahedu.edu.in"
+          },
+          {
+            "icon": "feather-phone-call",
+            "text": "+91 9384902963",
+            "url": "tel:919384902963"
+          }
+        ]
+      }
+    ]
+  }
+}
