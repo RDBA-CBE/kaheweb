@@ -18,7 +18,7 @@ const DBTSponsored = () => {
 
   const breadcrumbItems = [
     { label: "Research", href: `research` },
-    { label: "Center of Excellence", href: `centerofexcellence` },
+    { label: "Center of Excellence", href: `/research/center-of-excellence` },
     { label: "DBT Sponsored Instrument Facilities Under NER (Bpmc) Scheme" },
   ];
 

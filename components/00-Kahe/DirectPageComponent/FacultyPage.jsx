@@ -1,7 +1,12 @@
 "use client";
-import { FirstLetterUp, getLinkTarget } from "@/utils/functions.utils";
+import {
+  FirstLetterUp,
+  getLinkTarget,
+  navigateBackWithFallback,
+} from "@/utils/functions.utils";
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import IconCard from "../Components/IconCard";
 import TableCom from "../Components/TableCom";
 
@@ -76,9 +81,11 @@ const FacultyPhoto = ({ faculty }) => {
 };
 
 const FacultyPage = ({ facultyContent }) => {
+  const router = useRouter();
   const isCommerce = facultyContent?.slug === "department-of-commerce";
+
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(router, facultyContent?.breadcrumbItems);
   };
 
   return (

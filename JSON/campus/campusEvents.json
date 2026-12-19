@@ -663,6 +663,22 @@
     {
       "title": "Pranaya 2024",
       "slug": "pranaya-2024",
+      "breadcrumbItems": [
+        {
+          "label": "Campus Life",
+          "href": "campus-life"
+        },
+        {
+          "label": "Campus Events",
+          "href": "/campus-life/campus-events"
+        },
+        {
+          "label": "Campus Gallery"
+        },
+        {
+          "label": "Pranaya 2024"
+        }
+      ],
       "images": [
         {
           "id": 1,

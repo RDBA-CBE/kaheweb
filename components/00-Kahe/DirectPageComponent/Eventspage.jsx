@@ -1,15 +1,17 @@
 "use client";
 import InnerSubBanner from "@/components/00-Kahe/common-components/InnerSubBanner";
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, navigateBackWithFallback } from "@/utils/functions.utils";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import ParaImageSlider from "../Components/ParaImageSlider";
 import TableCom from "../Components/TableCom";
 import ImageGrid from "../common-components/ImageGrid";
 
 const Eventspage = ({ eventsContent }) => {
+  const router = useRouter();
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(router, eventsContent?.breadcrumbItems);
   };
   return (
     <>

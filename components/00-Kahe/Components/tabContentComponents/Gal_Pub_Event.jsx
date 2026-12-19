@@ -17,13 +17,13 @@ const Gal_Pub_Event = ({
   const goToGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(InfraGallery));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${InfraGallery.slug}`);
+    router.push(`/gallery/${InfraGallery.slug}?type=infra`);
   };
 
   const goToresearch = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(researchFacilities));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${researchFacilities.slug}`);
+    router.push(`/gallery/${researchFacilities.slug}?type=research`);
   };
 
   const goToPublication = () => {
@@ -44,7 +44,7 @@ const Gal_Pub_Event = ({
   const goToDeptGallery = () => {
     sessionStorage.setItem("galleryData", JSON.stringify(galleryContent));
     sessionStorage.setItem("galleryUrl", window.location.href);
-    router.push(`/gallery/${galleryContent.slug}`);
+    router.push(`/gallery/${galleryContent.slug}?type=department`);
   };
 
   const goToDeptLabotaory = () => {

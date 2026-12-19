@@ -2025,6 +2025,23 @@
         {
           "type": "gallery",
           "slug": "department-of-architecture",
+          "breadcrumbItems": [
+            {
+              "label": "Academics",
+              "href": "/academics"
+            },
+            {
+              "label": "Faculty of Architecture, Design and Planning",
+              "href": "/academics/architecture/"
+            },
+            {
+              "label": "Department of Architecture",
+              "href": "/academics/architecture/department-of-architecture"
+            },
+            {
+              "label": "Infrastructure Gallery"
+            }
+          ],
           "images": [
             {
               "src": "https://kahedu.edu.in/n/wp-content/uploads/2021/02/1-12-scaled-150x150.jpg",

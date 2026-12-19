@@ -68,6 +68,28 @@ export const syncDepartmentActiveMenu = (title = "", link = "") => {
   window.dispatchEvent(new Event("activeMenuChanged"));
 };
 
+export const navigateBackWithFallback = (
+  router,
+  breadcrumbItems = [],
+  fallbackPath = "/academics"
+) => {
+  const parentCrumb = [...(breadcrumbItems || [])]
+    .reverse()
+    .find((item) => item?.href);
+
+  if (parentCrumb?.href) {
+    router.push(formatSidebarLink(parentCrumb.href));
+    return;
+  }
+
+  if (typeof window !== "undefined" && window.history.length > 1) {
+    window.history.back();
+    return;
+  }
+
+  router.push(fallbackPath);
+};
+
 export const FirstLetterUp = (text = "") => {
   return text || "";
 };

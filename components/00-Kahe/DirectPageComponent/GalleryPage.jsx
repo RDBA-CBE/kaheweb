@@ -1,9 +1,11 @@
-import { FirstLetterUp } from "@/utils/functions.utils";
+import { FirstLetterUp, navigateBackWithFallback } from "@/utils/functions.utils";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import "venobox/dist/venobox.min.css";
 
 const GalleryPage = ({ content }) => {
+  const router = useRouter();
   useEffect(() => {
     import("venobox/dist/venobox.min.js").then((venobox) => {
       new venobox.default({
@@ -21,7 +23,7 @@ const GalleryPage = ({ content }) => {
   };
 
   const goBack = () => {
-    window.history.back();
+    navigateBackWithFallback(router, content?.breadcrumbItems);
   };
 
   return (
