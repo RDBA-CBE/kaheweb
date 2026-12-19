@@ -70,6 +70,7 @@
   },
   "intro": "This page is for placement contact details, recruiter enquiries, campus hiring, corporate relations, student placement support and Training and Placement Cell communication.",
   "otherEnquiries": {
+    "visible": true,
     "title": "Looking for something else?",
     "content": [
       {
@@ -78,7 +79,7 @@
         "url": "/admissions/"
       },
       {
-        "text": "For general college enquiries, address, phone number, and office contact details, visit our",
+        "text": "For general college enquiries, campus address, phone numbers, and office contact details, visit our",
         "linkText": "General Enquiries Contact",
         "url": "/contact/"
       }

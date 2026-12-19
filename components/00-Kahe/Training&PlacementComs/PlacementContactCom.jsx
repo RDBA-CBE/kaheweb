@@ -2,12 +2,12 @@
 "use client";
 
 import { Placement } from "@/JSON/ACADEMIC/Overview";
-import Link from "next/link";
 import data from "../../../JSON/Training/Contact.json";
 import InnerBanner from "@/components/00-Kahe/common-components/InnerBanner";
 import Sidebar from "../common-components/Sidebar";
 import AddContentCard from "../Components/AddContentCard";
 import Breadcrumb from "../common-components/BreadCrumb";
+import OtherEnquiries from "../DirectPageComponent/OtherEnquiries";
 
 const PlacementContactCom = () => {
   const Training = data;
@@ -39,26 +39,7 @@ const PlacementContactCom = () => {
                 data={Training?.placementContact}
               />
 
-              {/* Other Enquiries */}
-              {Training?.otherEnquiries && (
-                <div className="mt--30">
-                  <h4>
-                    {Training.otherEnquiries.title}
-                  </h4>
-
-                  {Training.otherEnquiries.content?.map(
-                    (item, index) => (
-                      <p key={index}>
-                        {item.text}{" "}
-                        <Link href={item.url} className="kahe-inline-link">
-                          {item.linkText}
-                        </Link>
-                        .
-                      </p>
-                    )
-                  )}
-                </div>
-              )}
+              <OtherEnquiries data={Training?.otherEnquiries} insideContainer />
 
             </div>
 

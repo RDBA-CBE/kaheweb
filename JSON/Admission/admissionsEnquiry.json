@@ -1,0 +1,122 @@
+{
+  "bannerCon": {
+    "bannerImg": "/images/Kahe/admissions/Overview/admissions-overview-banner.png",
+    "title": "Admissions Enquiry",
+    "bannerCon": "Get guidance and assistance with the admission process at Karpagam Academy of Higher Education.",
+    "applyLink": "/"
+  },
+  "enquiry": {
+    "title": "ADMISSION ENQUIRY",
+    "subtitle": "Submit your details and preferred programme, and our admissions team will get in touch with you.",
+    "image": "https://kahedu.edu.in/n/wp-content/uploads/2026/02/Online_School_and_Education_10_.jpg",
+    "imageAlt": "Admission",
+    "mandatoryNote": "* All fields are Mandatory",
+    "submitText": "Submit",
+    "courseCategories": [
+      {
+        "label": "ARTS AND SCIENCE",
+        "courses": [
+          "B.Com.",
+          "B.Com. Computer Application",
+          "B.Com. Information Technology",
+          "B.Com. Professional Accounting",
+          "B.Com. Business Process Services (In Association with Tata Consultancy Services)",
+          "B.Com. International Accounting and Finance (In Association with ACCA, London, UK.)",
+          "B.Com. Financial Analytics (In Association with National Stock Exchange (NSE), Mumbai)",
+          "B.Com. FinTech (In Association with National Stock Exchange (NSE), Mumbai)",
+          "BBA",
+          "BCA",
+          "B.Sc. Computer Science",
+          "B. Sc. Computer Technology",
+          "B.Sc. Information Technology",
+          "B.Sc. Computer Science (Cognitive Systems) (In Association with Tata Consultancy Services)",
+          "B.Sc. Computer Science (Artificial Intelligence and Data Science)",
+          "B.Sc. Computer Science (Cyber Security)",
+          "B.Sc. Biotechnology",
+          "B.Sc. Microbiology",
+          "MBA",
+          "MCA",
+          "M.Com.",
+          "M.Sc. Computer Science",
+          "M.Sc. Chemistry",
+          "M.Sc. Physics",
+          "M.Sc. Mathematics",
+          "M.Sc. Biotechnology",
+          "M.Sc. Microbiology"
+        ]
+      },
+      {
+        "label": "ENGINEERING",
+        "courses": [
+          "B.E. Biomedical Engineering",
+          "B.E. Civil Engineering",
+          "B.E. Computer Science and Engineering",
+          "B.E. Computer Science and Engineering (Cyber Security)",
+          "B.E. Electronics and Communication Engineering",
+          "B.E. Electronics and Communication Engineering (VLSI Design & Technology)",
+          "B.E. Electrical and Electronics Engineering",
+          "B.E. Mechanical Engineering",
+          "B.Tech. Artificial Intelligence and Data Science",
+          "B.Tech. Computer Science and Business Systems (Powered by TCS)",
+          "B.Tech. Biotechnology",
+          "B.Tech. Food Technology",
+          "M.E. Computer Science and Engineering",
+          "M.E. Structural Engineering",
+          "M.E. Power Systems Engineering",
+          "M.E. VLSI Design",
+          "M.E. CAD/CAM Robotics"
+        ]
+      },
+      {
+        "label": "PHARMACY & NURSING",
+        "courses": [
+          "B.Pharm.",
+          "B.Sc. Nursing",
+          "M.Pharm. Pharmaceutics",
+          "M.Pharm. Pharmaceutical Analysis",
+          "M.Pharm. Pharmacology",
+          "Pharm. D",
+          "Pharm. D (PB)",
+          "Ph.D."
+        ]
+      },
+      {
+        "label": "ARCHITECTURE",
+        "courses": [
+          "B.Arch",
+          "B.Des. Interior Design",
+          "B.Des. Fashion Design",
+          "M.Arch Advance Design",
+          "M.Plan. Town and Country Planning"
+        ]
+      },
+      {
+        "label": "ALLIED HEALTH SCIENCE",
+        "courses": [
+          "B.Sc. Cardiac Technology",
+          "B.Sc. Dialysis Technology",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant",
+          "B.Sc. Radiography & Imaging Technology",
+          "B.Sc. Medical Laboratory Technology",
+          "B.Sc. Cardio Pulmonary Perfusion Care Technology"
+        ]
+      },
+      {
+        "label": "PERFORMING ARTS",
+        "courses": [
+          "B.A. Music",
+          "B.A Violin",
+          "B.A Bharatanatyam",
+          "M.A. Music",
+          "M.A Violin",
+          "M.A Bharatanatyam",
+          "Ph.D. Music",
+          "Ph.D. Violin",
+          "Ph.D. Bharatanatyam"
+        ]
+      }
+    ]
+  }
+}

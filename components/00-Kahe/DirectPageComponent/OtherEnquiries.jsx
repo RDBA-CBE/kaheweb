@@ -1,59 +1,39 @@
 import Link from "next/link";
-import {
-  BriefcaseBusiness,
-  GraduationCap,
-  Headset,
-  ArrowRight
-} from "lucide-react";
 
-import styles from "./OtherEnquiries.module.css";
+export default function OtherEnquiries({ data, insideContainer = false }) {
+  if (!data?.visible && !data?.items?.length && !data?.content?.length) {
+    return null;
+  }
+  if (data?.visible === false) return null;
 
-const icons = {
-  placement: BriefcaseBusiness,
-  admissions: GraduationCap,
-  contact: Headset
-};
+  const lines = data?.content?.length ? data.content : data?.items || [];
 
-export default function OtherEnquiries({ data }) {
-  if (!data?.visible) return null;
+  const inner = (
+    <div className={insideContainer ? "mt--30" : ""}>
+      <h4 className="mb-3">{data.title}</h4>
+      {lines.map((item, index) => {
+        const href = item.url || item.btnLink || "#";
+        const linkLabel = item.linkText || item.btn || item.title;
+        const prefixText = item.text || item.content || "";
+
+        return (
+          <p key={item.id ?? index} className="mb-2">
+            {prefixText}{" "}
+            <Link href={href} className="kahe-inline-link">
+              {linkLabel}
+            </Link>
+            {item.suffix !== undefined ? item.suffix : " page."}
+          </p>
+        );
+      })}
+    </div>
+  );
+
+  if (insideContainer) return inner;
 
   return (
-    <section className={styles.section} aria-labelledby="other-enquiries-title">
-      <div className={styles.heading}>
-        <span className={styles.eyebrow}>{data.eyebrow || "Admission support"}</span>
-        <h2 id="other-enquiries-title">{data.title}</h2>
-        <p>{data.description}</p>
-      </div>
-
-      <div className={styles.grid}>
-        {data.items?.map((item, index) => {
-          const Icon = icons[item.icon] || Headset;
-
-          return (
-            <article className={styles.card} key={item.id}>
-              <div className={styles.cardTop}>
-                <div className={styles.icon} aria-hidden="true">
-                  <Icon size={27} strokeWidth={1.8} />
-                </div>
-                <span className={styles.cardNumber}>
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-              </div>
-
-              <h3>{item.title}</h3>
-              <p>{item.content}</p>
-
-              <Link
-                href={item.btnLink}
-                className={styles.button}
-              >
-                {item.btn}
-                <ArrowRight size={18} aria-hidden="true" />
-              </Link>
-            </article>
-          );
-        })}
-      </div>
+    <section className="section-wid py-5">
+      {inner}
     </section>
   );
 }

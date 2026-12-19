@@ -43,23 +43,16 @@
     "otherEnquiries": {
       "visible": true,
       "title": "Looking for something else?",
-      "description": "Connect with the right team for your specific enquiries.",
-      "items": [
+      "content": [
         {
-          "id": 1,
-          "icon": "placement",
-          "title": "Placement Contact Details",
-          "content": "For recruiter enquiries, campus hiring and student placement support, connect with our Training & Placement team.",
-          "btn": "Placement Contact Details",
-          "btnLink": "/placement/placement-contact-details/"
+          "text": "For recruiter enquiries, campus hiring, or student placement support, visit our",
+          "linkText": "Placement Contact Details",
+          "url": "/placement/placement-contact-details/"
         },
         {
-          "id": 2,
-          "icon": "contact",
-          "title": "General Enquiries Contact",
-          "content": "For general college enquiries, campus address, phone numbers and office contact information, reach out to our team.",
-          "btn": "General Enquiries Contact",
-          "btnLink": "/contact/"
+          "text": "For general college enquiries, campus address, phone numbers, and office contact information, visit our",
+          "linkText": "General Enquiries Contact",
+          "url": "/contact/"
         }
       ]
     },

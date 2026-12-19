@@ -25,25 +25,17 @@
   },
   "otherEnquiries": {
     "visible": true,
-    "eyebrow": "General support",
     "title": "Looking for something else?",
-    "description": "Connect with the right team for your specific enquiries.",
-    "items": [
+    "content": [
       {
-        "id": 1,
-        "icon": "admissions",
-        "title": "Admission Enquiry",
-        "content": "For admission enquiries, application support, eligibility, fees, or course admission details, visit our Admission Enquiry page.",
-        "btn": "Admission Enquiry",
-        "btnLink": "/admissions/"
+        "text": "For admission enquiries, application support, eligibility, fees, or course admission details, visit our",
+        "linkText": "Admission Enquiry",
+        "url": "/admissions/"
       },
       {
-        "id": 2,
-        "icon": "placement",
-        "title": "Placement Contact Details",
-        "content": "For recruiter, campus hiring, or student placement support, visit our Placement Contact Details page.",
-        "btn": "Placement Contact Details",
-        "btnLink": "/placement/placement-contact-details/"
+        "text": "For recruiter, campus hiring, or student placement support, visit our",
+        "linkText": "Placement Contact Details",
+        "url": "/placement/placement-contact-details/"
       }
     ]
   }
