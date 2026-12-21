@@ -5,10 +5,12 @@ import React, { useEffect } from "react";
 import "venobox/dist/venobox.min.css";
 
 const DEFAULT_GALLERY_IMAGE_STYLE = {
-  objectFit: "contain",
+  width: "100%",
   height: "240px",
-  background: "#ffffff",
-  maxWidth: "100%",
+  objectFit: "cover",
+  objectPosition: "center",
+  display: "block",
+  borderRadius: "6px",
 };
 
 export const GalleryGrid = ({ images = [], defaultImageStyle }) => (
@@ -92,9 +94,9 @@ const GalleryPage = ({ content }) => {
             const { hasImageStyles: hasGroupStyles, imgStyle: groupStyle } =
               getCustomImageStyle(item);
             return (
-              <React.Fragment key={i}>
-                <div>
-                  <h3 className="main-ti text-black pt-4 mb-0">{item?.title}</h3>
+              <div key={i} className={i === 0 ? "mt-3 mb-4" : "mt-5 mb-4"}>
+                <div className="mb-3">
+                  <h3 className="main-ti text-black mb-0">{item?.title}</h3>
                 </div>
                 <GalleryGrid
                   images={item.images}
@@ -102,7 +104,7 @@ const GalleryPage = ({ content }) => {
                     hasGroupStyles ? groupStyle : sectionImageStyle
                   }
                 />
-              </React.Fragment>
+              </div>
             );
           })
         ) : content?.images ? (
