@@ -2757,11 +2757,35 @@
   flex: 1;
 }
 
+// .imageLink-item2 {
+//   flex: 0.5;
+//   display: flex;  
+//     max-height: 350px;
+// }
+// .imageLink-item2 img {
+//   border-radius: 20px;
+//   object-fit: cover;
+//   width: 100%;
+// }
+
 .imageLink-item2 {
-  flex: 0.5;
-  display: flex;  
-  // justify-content: center;
-  max-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex: 0.5 1 0%;
+    min-width: 0;
+    max-height: none;
+}
+
+.imageLink-item2 img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    object-position: top center;
+    border-radius: 20px;
 }
 
 .imageLink-item2.slider {
@@ -2783,11 +2807,7 @@
   order: 1;
 }
 
-.imageLink-item2 img {
-  border-radius: 20px;
-  object-fit: cover;
-  width: 100%;
-}
+
 .rbt-btn-link {
   font-size: 16px;
 }
@@ -3851,5 +3871,74 @@
 }
 
 
+
+/* Common Gallery Grid */
+
+.parent-gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Gallery Item */
+
+.parent-gallery-container .child-gallery-single {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+/* Gallery Image Container */
+
+.parent-gallery-container .rbt-gallery {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Gallery Image */
+
+.parent-gallery-container .gallery-image {
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effect */
+
+.parent-gallery-container .child-gallery-single:hover
+.gallery-image {
+    transform: scale(1.04);
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+    .parent-gallery-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .parent-gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
 
 
